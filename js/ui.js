@@ -1,0 +1,437 @@
+import { DECADES, LIST_META, getDecade, getGenreStyle, getInitials } from "./config.js";
+import {
+  CATALOG,
+  ALL_CATALOG,
+  getActiveListAlbums,
+  getDisplayRank,
+  getFilteredAlbums,
+} from "./data.js";
+import { applyArtToDOM, getCoverUrl, queueArtFetch } from "./art.js";
+
+export const el = {
+  listTabs: document.querySelectorAll(".list-tab"),
+  statLabel: document.getElementById("statLabel"),
+  statBadge: document.getElementById("statBadge"),
+  statTotal: document.getElementById("statTotal"),
+  searchInput: document.getElementById("searchInput"),
+  clearSearchBtn: document.getElementById("clearSearchBtn"),
+  decadeFilter: document.getElementById("decadeFilter"),
+  genreFilter: document.getElementById("genreFilter"),
+  sortSelect: document.getElementById("sortSelect"),
+  resetFiltersBtn: document.getElementById("resetFiltersBtn"),
+  emptyResetBtn: document.getElementById("emptyResetBtn"),
+  gridViewBtn: document.getElementById("gridViewBtn"),
+  listViewBtn: document.getElementById("listViewBtn"),
+  gridView: document.getElementById("gridView"),
+  listView: document.getElementById("listView"),
+  listTableBody: document.getElementById("listTableBody"),
+  emptyState: document.getElementById("emptyState"),
+  statFiltered: document.getElementById("statFiltered"),
+  statTopArtists: document.getElementById("statTopArtists"),
+  decadeBreakdown: document.getElementById("decadeBreakdown"),
+  // Detail Modal
+  detailModal: document.getElementById("detailModal"),
+  closeDetailBtn: document.getElementById("closeDetailBtn"),
+  modalBanner: document.getElementById("modalBanner"),
+  modalVinyl: document.getElementById("modalVinyl"),
+  modalArtImg: document.getElementById("modalArtImg"),
+  modalRankBadge: document.getElementById("modalRankBadge"),
+  modalGenrePill: document.getElementById("modalGenrePill"),
+  modalTitle: document.getElementById("modalTitle"),
+  modalArtist: document.getElementById("modalArtist"),
+  modalMetaRank: document.getElementById("modalMetaRank"),
+  modalMetaYear: document.getElementById("modalMetaYear"),
+  modalMetaDecade: document.getElementById("modalMetaDecade"),
+  modalListCount: document.getElementById("modalListCount"),
+  modalRankAM: document.getElementById("modalRankAM"),
+  modalRankRS: document.getElementById("modalRankRS"),
+  modalRankCoS: document.getElementById("modalRankCoS"),
+  modalRankNME: document.getElementById("modalRankNME"),
+  modalPtsAM: document.getElementById("modalPtsAM"),
+  modalPtsRS: document.getElementById("modalPtsRS"),
+  modalPtsCoS: document.getElementById("modalPtsCoS"),
+  modalPtsNME: document.getElementById("modalPtsNME"),
+  modalLabel: document.getElementById("modalLabel"),
+  modalNote: document.getElementById("modalNote"),
+  refetchCoverBtn: document.getElementById("refetchCoverBtn"),
+  copyAlbumJsonBtn: document.getElementById("copyAlbumJsonBtn"),
+  refreshArtBtn: document.getElementById("refreshArtBtn"),
+  // Weights Controls
+  weightsPanel: document.getElementById("weightsPanel"),
+  weightPresets: document.querySelectorAll(".weight-preset"),
+  wAMSlider: document.getElementById("wAMSlider"),
+  wRSSlider: document.getElementById("wRSSlider"),
+  wCoSSlider: document.getElementById("wCoSSlider"),
+  wNMESlider: document.getElementById("wNMESlider"),
+  wAMLabel: document.getElementById("wAMLabel"),
+  wRSLabel: document.getElementById("wRSLabel"),
+  wCoSLabel: document.getElementById("wCoSLabel"),
+  wNMELabel: document.getElementById("wNMELabel"),
+  // Export Modal
+  openExportBtn: document.getElementById("openExportBtn"),
+  exportModal: document.getElementById("exportModal"),
+  closeExportBtn: document.getElementById("closeExportBtn"),
+  exportScopeCurrent: document.getElementById("exportScopeCurrent"),
+  exportScopeUnified: document.getElementById("exportScopeUnified"),
+  downloadJsonBtn: document.getElementById("downloadJsonBtn"),
+  copyJsonBtn: document.getElementById("copyJsonBtn"),
+  downloadCsvBtn: document.getElementById("downloadCsvBtn"),
+  copyCsvBtn: document.getElementById("copyCsvBtn"),
+  toast: document.getElementById("toast"),
+};
+
+let toastTimeout;
+
+export function showToast(message) {
+  el.toast.textContent = message;
+  el.toast.classList.remove("opacity-0", "translate-y-4");
+  el.toast.classList.add("opacity-100", "translate-y-0");
+  clearTimeout(toastTimeout);
+  toastTimeout = setTimeout(() => {
+    el.toast.classList.add("opacity-0", "translate-y-4");
+    el.toast.classList.remove("opacity-100", "translate-y-0");
+  }, 2400);
+}
+
+export function copyText(text, successMsg) {
+  try {
+    const textarea = document.createElement("textarea");
+    textarea.value = text;
+    textarea.style.position = "fixed";
+    textarea.style.opacity = "0";
+    document.body.appendChild(textarea);
+    textarea.focus();
+    textarea.select();
+    document.execCommand("copy");
+    document.body.removeChild(textarea);
+    showToast(successMsg || "Copied to clipboard!");
+  } catch (_) {
+    showToast("Unable to copy automatically.");
+  }
+}
+
+export function downloadFile(content, filename, mimeType) {
+  const blob = new Blob([content], { type: mimeType });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+  showToast(`Downloaded ${filename}`);
+}
+
+export function initGenres() {
+  const genres = [...new Set(ALL_CATALOG.map((a) => a.genre))].sort();
+  el.genreFilter.innerHTML = `<option value="all">All Genres</option>`;
+  genres.forEach((g) => {
+    const opt = document.createElement("option");
+    opt.value = g;
+    opt.textContent = g;
+    el.genreFilter.appendChild(opt);
+  });
+}
+
+export function syncWeightUI(state) {
+  el.wAMSlider.value = state.weights.am;
+  el.wRSSlider.value = state.weights.rs;
+  el.wCoSSlider.value = state.weights.cos;
+  el.wNMESlider.value = state.weights.nme;
+  el.wAMLabel.textContent = `${Number(state.weights.am).toFixed(1)}×`;
+  el.wRSLabel.textContent = `${Number(state.weights.rs).toFixed(1)}×`;
+  el.wCoSLabel.textContent = `${Number(state.weights.cos).toFixed(1)}×`;
+  el.wNMELabel.textContent = `${Number(state.weights.nme).toFixed(1)}×`;
+}
+
+export function syncViewButtons(state) {
+  if (state.view === "grid") {
+    el.gridViewBtn.className =
+      "inline-flex items-center gap-1.5 rounded-lg bg-zinc-800 px-3 py-1.5 text-xs font-semibold text-white transition";
+    el.listViewBtn.className =
+      "inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-400 transition hover:text-white";
+  } else {
+    el.listViewBtn.className =
+      "inline-flex items-center gap-1.5 rounded-lg bg-zinc-800 px-3 py-1.5 text-xs font-semibold text-white transition";
+    el.gridViewBtn.className =
+      "inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-400 transition hover:text-white";
+  }
+}
+
+export function syncExportScopeUI(state) {
+  if (state.exportScope === "unified") {
+    el.exportScopeUnified.className =
+      "flex-1 rounded-lg bg-zinc-800 px-3 py-1.5 text-xs font-semibold text-white transition";
+    el.exportScopeCurrent.className =
+      "flex-1 rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-400 transition hover:text-white";
+  } else {
+    el.exportScopeCurrent.className =
+      "flex-1 rounded-lg bg-zinc-800 px-3 py-1.5 text-xs font-semibold text-white transition";
+    el.exportScopeUnified.className =
+      "flex-1 rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-400 transition hover:text-white";
+  }
+}
+
+function renderRankBadges(album) {
+  const badges = [];
+  if (album.ranks.apple !== null) {
+    badges.push(
+      `<span class="rounded-md bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-bold text-rose-300 border border-rose-500/25">AM #${album.ranks.apple}</span>`
+    );
+  }
+  if (album.ranks.rs !== null) {
+    badges.push(
+      `<span class="rounded-md bg-amber-500/15 px-1.5 py-0.5 text-[10px] font-bold text-amber-300 border border-amber-500/25">RS #${album.ranks.rs}</span>`
+    );
+  }
+  if (album.ranks.cos !== null) {
+    badges.push(
+      `<span class="rounded-md bg-cyan-500/15 px-1.5 py-0.5 text-[10px] font-bold text-cyan-300 border border-cyan-500/25">CoS #${album.ranks.cos}</span>`
+    );
+  }
+  if (album.ranks.nme !== null) {
+    badges.push(
+      `<span class="rounded-md bg-violet-500/15 px-1.5 py-0.5 text-[10px] font-bold text-violet-300 border border-violet-500/25">NME #${album.ranks.nme}</span>`
+    );
+  }
+  return badges.join("");
+}
+
+function updateMetadata(state, onDecadeToggle) {
+  const active = getActiveListAlbums(state.list);
+  const meta = LIST_META[state.list] || LIST_META.consensus;
+  el.statBadge.textContent = meta.badge;
+  el.statBadge.className = `rounded-full px-2 py-0.5 text-[10px] font-semibold ${meta.color}`;
+  el.statTotal.textContent = active.length;
+
+  const artistCounts = {};
+  active.forEach((a) => {
+    artistCounts[a.artist] = (artistCounts[a.artist] || 0) + 1;
+  });
+  const multiArtists = Object.entries(artistCounts)
+    .filter(([, count]) => count > 1)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 6);
+
+  el.statTopArtists.innerHTML = multiArtists
+    .map(
+      ([name, count]) =>
+        `<span class="inline-block mr-2 text-zinc-200">${name} <span class="text-[#fa2d48] font-bold">(${count})</span></span>`
+    )
+    .join("");
+
+  const decadeCounts = {};
+  DECADES.forEach((d) => {
+    decadeCounts[d] = 0;
+  });
+  active.forEach((a) => {
+    const d = getDecade(a.year);
+    if (decadeCounts[d] !== undefined) decadeCounts[d]++;
+  });
+
+  el.decadeBreakdown.innerHTML = DECADES.map(
+    (d) => `
+      <button data-decade="${d}" class="decade-pill inline-flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-[#09090b] px-2.5 py-1 text-xs transition hover:border-[#fa2d48]/60 hover:text-white">
+        <span class="font-semibold text-zinc-300">${d}</span>
+        <span class="rounded bg-zinc-800 px-1.5 py-0.5 text-[10px] font-bold text-[#fa2d48]">${decadeCounts[d]}</span>
+      </button>
+    `
+  ).join("");
+
+  document.querySelectorAll(".decade-pill").forEach((btn) => {
+    const dec = btn.getAttribute("data-decade");
+    const activeDec = dec === state.decade;
+    btn.classList.toggle("border-[#fa2d48]", activeDec);
+    btn.classList.toggle("bg-[#fa2d48]/10", activeDec);
+    btn.addEventListener("click", () => onDecadeToggle?.(dec));
+  });
+}
+
+export function renderAll(state, callbacks = {}) {
+  el.weightsPanel.classList.toggle("hidden", state.list !== "consensus");
+  updateMetadata(state, callbacks.onDecadeToggle);
+  syncViewButtons(state);
+
+  const list = getFilteredAlbums(state);
+
+  el.listTabs.forEach((tab) => {
+    const isActive = tab.getAttribute("data-list") === state.list;
+    tab.className = isActive
+      ? "list-tab flex-1 min-w-[140px] rounded-xl bg-[#fa2d48] px-3.5 py-2.5 text-xs font-bold text-white shadow-lg shadow-rose-950/40 transition sm:text-sm"
+      : "list-tab flex-1 min-w-[140px] rounded-xl bg-transparent px-3.5 py-2.5 text-xs font-bold text-zinc-400 transition hover:bg-zinc-800/70 hover:text-white sm:text-sm";
+  });
+
+  el.statFiltered.textContent = `showing ${list.length}`;
+  const isFiltered =
+    state.search || state.decade !== "all" || state.genre !== "all" || state.sort !== "rank-asc";
+  el.resetFiltersBtn.classList.toggle("hidden", !isFiltered);
+  el.clearSearchBtn.classList.toggle("hidden", !state.search);
+
+  if (list.length === 0) {
+    el.gridView.classList.add("hidden");
+    el.listView.classList.add("hidden");
+    el.emptyState.classList.remove("hidden");
+    return;
+  }
+
+  el.emptyState.classList.add("hidden");
+  const isConsensus = state.list === "consensus";
+
+  if (state.view === "grid") {
+    el.gridView.classList.remove("hidden");
+    el.listView.classList.add("hidden");
+    el.gridView.innerHTML = list
+      .map((a, idx) => {
+        const style = getGenreStyle(a.genre);
+        const badgeVal = getDisplayRank(a, state.list);
+        const displayPos = isConsensus ? `#${idx + 1}` : `#${badgeVal}`;
+        const cachedUrl = getCoverUrl(a);
+        const initials = getInitials(a.title, a.artist);
+        return `
+          <article data-album-key="${a.key}" class="album-card group relative flex cursor-pointer flex-col rounded-2xl border border-zinc-800/80 bg-[#121216] p-4 transition duration-200 hover:border-zinc-600/80 hover:bg-[#17171c]">
+            <div class="mb-4 flex items-center justify-between gap-2">
+              <div class="relative flex h-20 w-20 shrink-0 items-center">
+                <div class="vinyl-disc absolute left-3 h-16 w-16 rounded-full">
+                  <div class="absolute inset-0 m-auto h-5 w-5 rounded-full bg-gradient-to-br ${style.gradient} opacity-90"></div>
+                  <div class="absolute inset-0 m-auto h-1.5 w-1.5 rounded-full bg-[#09090b]"></div>
+                </div>
+                <div class="cover-art sleeve-placeholder relative z-10 flex h-20 w-20 flex-col justify-between overflow-hidden rounded-xl bg-gradient-to-br ${style.gradient} p-2 shadow-lg">
+                  <img data-art-key="${a.key}" src="${cachedUrl}" alt="${a.title} cover" onerror="this.classList.remove('loaded')" class="album-art-img ${cachedUrl ? "loaded" : ""} absolute inset-0 h-full w-full object-cover" loading="lazy" />
+                  <span class="relative z-10 self-start rounded bg-black/60 px-1.5 py-0.5 text-[10px] font-black leading-none text-white backdrop-blur-sm">${displayPos}</span>
+                  <span class="relative z-10 self-end text-[11px] font-black tracking-wider text-white/75 drop-shadow">${cachedUrl ? "" : initials}</span>
+                </div>
+              </div>
+              <div class="flex flex-col items-end gap-1 self-start">
+                <span class="rounded-full px-2.5 py-0.5 text-[10px] font-semibold ${style.pill}">${a.genre}</span>
+                ${isConsensus ? `<span class="text-[10px] font-mono font-semibold text-zinc-400">${badgeVal} pts</span>` : ""}
+              </div>
+            </div>
+
+            <h3 class="line-clamp-2 text-base font-bold leading-snug text-white group-hover:text-[#fa2d48] transition">${a.title}</h3>
+            <p class="mt-1 line-clamp-1 text-sm text-zinc-400">${a.artist}</p>
+
+            <div class="mt-3 flex flex-wrap gap-1.5">
+              ${renderRankBadges(a)}
+            </div>
+
+            <div class="mt-auto flex items-center justify-between pt-3.5 text-xs text-zinc-500">
+              <span class="font-semibold text-zinc-300">${a.year}</span>
+              <span class="truncate pl-2">${a.label}</span>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+  } else {
+    el.gridView.classList.add("hidden");
+    el.listView.classList.remove("hidden");
+    el.listTableBody.innerHTML = list
+      .map((a, idx) => {
+        const style = getGenreStyle(a.genre);
+        const badgeVal = getDisplayRank(a, state.list);
+        const cachedUrl = getCoverUrl(a);
+        const initials = getInitials(a.title, a.artist);
+        return `
+          <tr data-album-key="${a.key}" class="cursor-pointer transition hover:bg-zinc-800/40">
+            <td class="px-4 py-3 font-black text-zinc-300">${isConsensus ? `#${idx + 1}` : badgeVal}</td>
+            <td class="px-4 py-3 font-semibold text-white">
+              <div class="flex items-center gap-3">
+                <div class="sleeve-placeholder relative h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-gradient-to-br ${style.gradient} flex items-center justify-center shadow">
+                  <span class="text-[10px] font-black text-white/80">${initials}</span>
+                  <img data-art-key="${a.key}" src="${cachedUrl}" alt="${a.title}" onerror="this.classList.remove('loaded')" class="album-art-img ${cachedUrl ? "loaded" : ""} absolute inset-0 h-full w-full object-cover" loading="lazy" />
+                </div>
+                <div class="min-w-0">
+                  <div class="truncate font-semibold text-white">${a.title}</div>
+                  ${isConsensus ? `<div class="text-[10px] font-mono text-zinc-500">${badgeVal} Borda pts</div>` : ""}
+                </div>
+              </div>
+            </td>
+            <td class="px-4 py-3 text-zinc-300">${a.artist}</td>
+            <td class="hidden px-4 py-3 lg:table-cell">
+              <div class="flex flex-wrap gap-1">${renderRankBadges(a)}</div>
+            </td>
+            <td class="hidden px-4 py-3 sm:table-cell">
+              <span class="inline-flex rounded-full px-2.5 py-0.5 text-[10px] font-semibold ${style.pill}">${a.genre}</span>
+            </td>
+            <td class="px-4 py-3 text-right font-mono text-xs text-zinc-300">${a.year}</td>
+            <td class="hidden px-4 py-3 text-xs text-zinc-500 md:table-cell">${a.label}</td>
+          </tr>
+        `;
+      })
+      .join("");
+  }
+
+  list.forEach((a) => queueArtFetch(a));
+}
+
+export function openDetailModal(key, state) {
+  const album = CATALOG.get(key);
+  if (!album) return;
+  state.selectedAlbum = album;
+
+  const style = getGenreStyle(album.genre);
+  const displayRank =
+    state.list === "consensus" ? `${album.consensusScore}` : `#${getDisplayRank(album, state.list)}`;
+
+  el.modalBanner.className = `relative flex items-end gap-5 p-6 pb-5 pt-10 bg-gradient-to-br ${style.gradient}`;
+  el.modalVinyl.className =
+    "sleeve-placeholder relative flex h-24 w-24 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-white/20 bg-black/30 backdrop-blur-md shadow-2xl sm:h-28 sm:w-28";
+
+  const cachedUrl = getCoverUrl(album);
+  el.modalArtImg.classList.remove("loaded");
+  if (cachedUrl) {
+    applyArtToDOM(album.key, cachedUrl, el.modalArtImg, state.selectedAlbum?.key);
+  } else {
+    el.modalArtImg.src = "";
+    queueArtFetch(album, true);
+  }
+
+  el.modalRankBadge.textContent = displayRank;
+  el.modalGenrePill.className =
+    "mb-2 inline-flex rounded-full bg-black/35 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white border border-white/20";
+  el.modalGenrePill.textContent = album.genre;
+  el.modalTitle.textContent = album.title;
+  el.modalArtist.textContent = album.artist;
+  el.modalMetaRank.textContent = `${album.consensusScore} pts`;
+  el.modalMetaYear.textContent = album.year;
+  el.modalMetaDecade.textContent = getDecade(album.year);
+  el.modalListCount.textContent = `${album.listCount} of 4 lists · avg #${album.avgRank ?? "—"}`;
+  el.modalRankAM.textContent = album.ranks.apple ? `#${album.ranks.apple}` : "Not in Top 100";
+  el.modalRankRS.textContent = album.ranks.rs ? `#${album.ranks.rs}` : "Not in Top 100";
+  el.modalRankCoS.textContent = album.ranks.cos ? `#${album.ranks.cos}` : "Not in Top 100";
+  el.modalRankNME.textContent = album.ranks.nme ? `#${album.ranks.nme}` : "Not in Top 100";
+  el.modalPtsAM.textContent = `${album.bordaRaw.apple} Borda pts`;
+  el.modalPtsRS.textContent = `${album.bordaRaw.rs} Borda pts`;
+  el.modalPtsCoS.textContent = `${album.bordaRaw.cos} Borda pts`;
+  el.modalPtsNME.textContent = `${album.bordaRaw.nme} Borda pts`;
+  el.modalLabel.textContent = album.label;
+  el.modalNote.textContent = album.note;
+
+  el.detailModal.classList.remove("hidden");
+  el.detailModal.classList.add("flex");
+  document.body.style.overflow = "hidden";
+}
+
+export function closeDetailModal() {
+  el.detailModal.classList.add("hidden");
+  el.detailModal.classList.remove("flex");
+  document.body.style.overflow = "";
+}
+
+export function openExportModal() {
+  el.exportModal.classList.remove("hidden");
+  el.exportModal.classList.add("flex");
+  document.body.style.overflow = "hidden";
+}
+
+export function closeExportModal() {
+  el.exportModal.classList.add("hidden");
+  el.exportModal.classList.remove("flex");
+  document.body.style.overflow = "";
+}
+
+export function closeAllModals() {
+  closeDetailModal();
+  closeExportModal();
+}
