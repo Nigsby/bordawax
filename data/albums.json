@@ -1,0 +1,1550 @@
+{
+  "albums": {
+    "1989-taylors-version-taylor-swift": {
+      "artist": "Taylor Swift",
+      "genre": "Pop",
+      "label": "Republic",
+      "note": "Swift's definitive synth-pop triumph re-recorded with crisp clarity and treasured 'From the Vault' additions.",
+      "title": "1989 (Taylor's Version)",
+      "year": 2023
+    },
+    "21-adele": {
+      "artist": "Adele",
+      "genre": "Pop",
+      "label": "XL / Columbia",
+      "note": "A towering heartbreak ballad cycle carried by one of the most commanding vocal performances of the 21st century.",
+      "title": "21",
+      "year": 2011
+    },
+    "3-feet-high-and-rising-de-la-soul": {
+      "artist": "De La Soul",
+      "genre": "Hip-Hop",
+      "label": "Tommy Boy",
+      "note": "Playful, daisy-age hip-hop brimming with eclectic samples from Johnny Cash to Hall & Oates.",
+      "title": "3 Feet High and Rising",
+      "year": 1989
+    },
+    "a-love-supreme-john-coltrane": {
+      "artist": "John Coltrane",
+      "genre": "Jazz",
+      "label": "Impulse!",
+      "note": "A four-part spiritual jazz suite radiating transcendent improvisation and devotion.",
+      "title": "A Love Supreme",
+      "year": 1965
+    },
+    "a-seat-at-the-table-solange": {
+      "artist": "Solange",
+      "genre": "R&B/Soul",
+      "label": "Saint / Columbia",
+      "note": "Poised, silky R&B and spoken-word interludes celebrating Black resilience, healing, and pride.",
+      "title": "A Seat at the Table",
+      "year": 2016
+    },
+    "abbey-road-the-beatles": {
+      "artist": "The Beatles",
+      "genre": "Rock",
+      "label": "Apple",
+      "note": "The Beatles' swansong in the studio, crowned by the breathtaking side-two medley and lush Moog synthesizer textures.",
+      "title": "Abbey Road",
+      "year": 1969
+    },
+    "after-the-gold-rush-neil-young": {
+      "artist": "Neil Young",
+      "genre": "Rock",
+      "label": "Reprise",
+      "note": "Intimate piano and acoustic folk-rock meditations on love, nature, and fragile hope.",
+      "title": "After the Gold Rush",
+      "year": 1970
+    },
+    "aja-steely-dan": {
+      "artist": "Steely Dan",
+      "genre": "Rock",
+      "label": "ABC",
+      "note": "Studio-perfectionist jazz-rock featuring elite session musicians and sardonic, literate lyrics.",
+      "title": "Aja",
+      "year": 1977
+    },
+    "all-eyez-on-me-2pac": {
+      "artist": "2Pac",
+      "genre": "Hip-Hop",
+      "label": "Death Row / Interscope",
+      "note": "Hip-hop's first double studio album of original material, bursting with charisma, defiance, and West Coast bounce.",
+      "title": "All Eyez on Me",
+      "year": 1996
+    },
+    "am-arctic-monkeys": {
+      "artist": "Arctic Monkeys",
+      "genre": "Rock",
+      "label": "Domino",
+      "note": "Sleek, nocturnal desert-rock riffs fused with hip-hop swing and razor-sharp late-night lyricism.",
+      "title": "AM",
+      "year": 2013
+    },
+    "american-idiot-green-day": {
+      "artist": "Green Day",
+      "genre": "Rock",
+      "label": "Reprise",
+      "note": "An explosive punk-rock opera critiquing early-2000s media and politics.",
+      "title": "American Idiot",
+      "year": 2004
+    },
+    "anti-rihanna": {
+      "artist": "Rihanna",
+      "genre": "R&B/Soul",
+      "label": "Westbury Road / Roc Nation",
+      "note": "Rihanna casts aside predictable pop formulas for psychedelic soul, dancehall, and sultry experimentation.",
+      "title": "Anti",
+      "year": 2016
+    },
+    "appetite-for-destruction-guns-n-roses": {
+      "artist": "Guns N' Roses",
+      "genre": "Rock",
+      "label": "Geffen",
+      "note": "Dangerous, riff-heavy Sunset Strip hard rock overflowing with raw adrenaline and classic hooks.",
+      "title": "Appetite for Destruction",
+      "year": 1987
+    },
+    "aquemini-outkast": {
+      "artist": "Outkast",
+      "genre": "Hip-Hop",
+      "label": "LaFace / Arista",
+      "note": "Psychedelic Southern hip-hop bursting with live instrumentation, funk horns, and visionary storytelling.",
+      "title": "Aquemini",
+      "year": 1998
+    },
+    "are-you-experienced-the-jimi-hendrix-experience": {
+      "artist": "The Jimi Hendrix Experience",
+      "genre": "Rock",
+      "label": "Track / Reprise",
+      "note": "Hendrix reimagines the electric guitar as an instrument of psychedelic wonder and boundless power.",
+      "title": "Are You Experienced",
+      "year": 1967
+    },
+    "astral-weeks-van-morrison": {
+      "artist": "Van Morrison",
+      "genre": "Folk",
+      "label": "Warner Bros.",
+      "note": "Hypnotic, stream-of-consciousness Celtic soul recorded with acoustic jazz improvisers.",
+      "title": "Astral Weeks",
+      "year": 1968
+    },
+    "astroworld-travis-scott": {
+      "artist": "Travis Scott",
+      "genre": "Hip-Hop",
+      "label": "Cactus Jack / Grand Hustle / Epic",
+      "note": "A psychedelic, roller-coaster trap spectacle packed with sweeping beat switches and cosmic atmosphere.",
+      "title": "Astroworld",
+      "year": 2018
+    },
+    "automatic-for-the-people-r-e-m": {
+      "artist": "R.E.M.",
+      "genre": "Alternative",
+      "label": "Warner Bros.",
+      "note": "Haunted, baroque acoustic meditations on mortality, nostalgia, and quiet endurance.",
+      "title": "Automatic for the People",
+      "year": 1992
+    },
+    "back-in-black-ac-dc": {
+      "artist": "AC/DC",
+      "genre": "Rock",
+      "label": "Albert / Atlantic",
+      "note": "Unstoppable hard-rock riffs and thunderous drums serving as a roaring tribute to Bon Scott.",
+      "title": "Back in Black",
+      "year": 1980
+    },
+    "back-to-black-amy-winehouse": {
+      "artist": "Amy Winehouse",
+      "genre": "R&B/Soul",
+      "label": "Island",
+      "note": "Raw, witty songwriting draped in vintage 1960s girl-group and soul arrangements produced by Mark Ronson and Salaam Remi.",
+      "title": "Back to Black",
+      "year": 2006
+    },
+    "baduizm-erykah-badu": {
+      "artist": "Erykah Badu",
+      "genre": "R&B/Soul",
+      "label": "Kedar / Universal",
+      "note": "A cool, jazzy neo-soul debut establishing Badu as a singular spiritual and rhythmic voice.",
+      "title": "Baduizm",
+      "year": 1997
+    },
+    "beggars-banquet-the-rolling-stones": {
+      "artist": "The Rolling Stones",
+      "genre": "Rock",
+      "label": "Decca / London",
+      "note": "The Stones return to their rootsy blues-rock swagger with 'Sympathy for the Devil'.",
+      "title": "Beggars Banquet",
+      "year": 1968
+    },
+    "beyonce-beyonce": {
+      "artist": "Beyoncé",
+      "genre": "R&B/Soul",
+      "label": "Parkwood / Columbia",
+      "note": "The surprise visual-album drop that revolutionized music release strategy while pushing R&B into sleek, mature territory.",
+      "title": "Beyoncé",
+      "year": 2013
+    },
+    "bitches-brew-miles-davis": {
+      "artist": "Miles Davis",
+      "genre": "Jazz",
+      "label": "Columbia",
+      "note": "A swirling, electric jazz-fusion cauldron that shattered genre boundaries forever.",
+      "title": "Bitches Brew",
+      "year": 1970
+    },
+    "blonde-frank-ocean": {
+      "artist": "Frank Ocean",
+      "genre": "R&B/Soul",
+      "label": "Boys Don't Cry",
+      "note": "An avant-garde, impressionistic masterpiece exploring memory, longing, and identity with hushed vocal intimacy.",
+      "title": "Blonde",
+      "year": 2016
+    },
+    "blonde-on-blonde-bob-dylan": {
+      "artist": "Bob Dylan",
+      "genre": "Rock",
+      "label": "Columbia",
+      "note": "Wild, mercurial double album blending surrealist lyricism with Nashville blues-rock swing.",
+      "title": "Blonde on Blonde",
+      "year": 1966
+    },
+    "blood-on-the-tracks-bob-dylan": {
+      "artist": "Bob Dylan",
+      "genre": "Folk",
+      "label": "Columbia",
+      "note": "A searing, poetic masterpiece of heartbreak and memory widely hailed as Dylan's emotional peak.",
+      "title": "Blood on the Tracks",
+      "year": 1975
+    },
+    "blue-joni-mitchell": {
+      "artist": "Joni Mitchell",
+      "genre": "Folk",
+      "label": "Reprise",
+      "note": "Unvarnished emotional honesty paired with innovative open guitar tunings and crystalline soprano melodies.",
+      "title": "Blue",
+      "year": 1971
+    },
+    "blue-lines-massive-attack": {
+      "artist": "Massive Attack",
+      "genre": "Electronic",
+      "label": "Wild Bunch / Virgin",
+      "note": "Bristol's pioneering trip-hop fusion of dub bass, hip-hop breaks, and velvety soul vocals.",
+      "title": "Blue Lines",
+      "year": 1991
+    },
+    "body-talk-robyn": {
+      "artist": "Robyn",
+      "genre": "Pop",
+      "label": "Konichiwa",
+      "note": "Heartbreak transformed into euphoric, crystalline Swedish electropop perfection.",
+      "title": "Body Talk",
+      "year": 2010
+    },
+    "born-to-run-bruce-springsteen": {
+      "artist": "Bruce Springsteen",
+      "genre": "Rock",
+      "label": "Columbia",
+      "note": "Widescreen, Wall-of-Sound heartland rock brimming with romantic yearning and open-highway escapism.",
+      "title": "Born to Run",
+      "year": 1975
+    },
+    "channel-orange-frank-ocean": {
+      "artist": "Frank Ocean",
+      "genre": "R&B/Soul",
+      "label": "Def Jam",
+      "note": "Widescreen neo-soul storytelling balancing cinematic nostalgia with razor-sharp wit.",
+      "title": "Channel Orange",
+      "year": 2012
+    },
+    "closer-joy-division": {
+      "artist": "Joy Division",
+      "genre": "Alternative",
+      "label": "Factory",
+      "note": "A stark, hypnotic post-punk monument echoing with gothic dread and beauty.",
+      "title": "Closer",
+      "year": 1980
+    },
+    "confessions-usher": {
+      "artist": "Usher",
+      "genre": "R&B/Soul",
+      "label": "Arista",
+      "note": "Smooth, chart-dominating R&B drama blending silky falsetto ballads with crunk-era club smashes.",
+      "title": "Confessions",
+      "year": 2004
+    },
+    "control-janet-jackson": {
+      "artist": "Janet Jackson",
+      "genre": "Pop",
+      "label": "A&M",
+      "note": "Industrial-tinged funk-pop powered by Jam & Lewis as Janet claimed full creative and personal independence.",
+      "title": "Control",
+      "year": 1986
+    },
+    "cross-justice": {
+      "artist": "Justice",
+      "genre": "Electronic",
+      "label": "Ed Banger / Because",
+      "note": "Crushing French electro-house fusing slap-bass funk with stadium-metal distortion.",
+      "title": "Cross",
+      "year": 2007
+    },
+    "daydream-nation-sonic-youth": {
+      "artist": "Sonic Youth",
+      "genre": "Alternative",
+      "label": "Enigma / Blast First",
+      "note": "Sprawling, noise-rock landmark turning alternate guitar tunings into hypnotic downtown symphonies.",
+      "title": "Daydream Nation",
+      "year": 1988
+    },
+    "definitely-maybe-oasis": {
+      "artist": "Oasis",
+      "genre": "Rock",
+      "label": "Creation",
+      "note": "Roaring, euphoric Britpop debut overflowing with swagger, giant choruses, and working-class ambition.",
+      "title": "Definitely Maybe",
+      "year": 1994
+    },
+    "different-class-pulp": {
+      "artist": "Pulp",
+      "genre": "Alternative",
+      "label": "Island",
+      "note": "Jarvis Cocker's razor-sharp Britpop masterpiece of class, yearning, and disco-tinted indie drama.",
+      "title": "Different Class",
+      "year": 1995
+    },
+    "discovery-daft-punk": {
+      "artist": "Daft Punk",
+      "genre": "Electronic",
+      "label": "Virgin",
+      "note": "A joyous French house odyssey built on disco samples, vocoders, and pure nostalgic euphoria.",
+      "title": "Discovery",
+      "year": 2001
+    },
+    "disintegration-the-cure": {
+      "artist": "The Cure",
+      "genre": "Alternative",
+      "label": "Fiction / Elektra",
+      "note": "Lush, towering gothic-rock soundscapes shimmering with six-string basslines and romantic melancholy.",
+      "title": "Disintegration",
+      "year": 1989
+    },
+    "dog-man-star-suede": {
+      "artist": "Suede",
+      "genre": "Alternative",
+      "label": "Nude",
+      "note": "Lush, cinematic glam-rock melodrama swept up in towering strings and romantic decadence.",
+      "title": "Dog Man Star",
+      "year": 1994
+    },
+    "doggystyle-snoop-dogg": {
+      "artist": "Snoop Dogg",
+      "genre": "Hip-Hop",
+      "label": "Death Row / Interscope",
+      "note": "Snoop's silky, laid-back vocal flow gliding effortlessly over Dr. Dre's gleaming G-funk beats.",
+      "title": "Doggystyle",
+      "year": 1993
+    },
+    "doolittle-pixies": {
+      "artist": "Pixies",
+      "genre": "Alternative",
+      "label": "4AD / Elektra",
+      "note": "Surreal, loud-quiet-loud alt-rock gems that directly inspired 1990s grunge.",
+      "title": "Doolittle",
+      "year": 1989
+    },
+    "dry-pj-harvey": {
+      "artist": "PJ Harvey",
+      "genre": "Alternative",
+      "label": "Too Pure",
+      "note": "Raw, blistering debut trio record bursting with blues grit and fearless lyricism.",
+      "title": "Dry",
+      "year": 1992
+    },
+    "dummy-portishead": {
+      "artist": "Portishead",
+      "genre": "Electronic",
+      "label": "Go! Beat",
+      "note": "Film-noir trip-hop perfection driven by dusty breakbeats, eerie theremins, and Beth Gibbons's haunted alto.",
+      "title": "Dummy",
+      "year": 1994
+    },
+    "dusty-in-memphis-dusty-springfield": {
+      "artist": "Dusty Springfield",
+      "genre": "R&B/Soul",
+      "label": "Philips / Atlantic",
+      "note": "Sultry blue-eyed soul draped in glowing Memphis horns and timeless heartbreak.",
+      "title": "Dusty in Memphis",
+      "year": 1969
+    },
+    "electric-ladyland-the-jimi-hendrix-experience": {
+      "artist": "The Jimi Hendrix Experience",
+      "genre": "Rock",
+      "label": "Reprise",
+      "note": "Hendrix's expansive double-album vision of cosmic blues, funk, and studio wizardry.",
+      "title": "Electric Ladyland",
+      "year": 1968
+    },
+    "enter-the-wu-tang-36-chambers-wu-tang-clan": {
+      "artist": "Wu-Tang Clan",
+      "genre": "Hip-Hop",
+      "label": "Loud / RCA",
+      "note": "Gritty Staten Island lyricism paired with RZA's stark, martial-arts-sampled beats.",
+      "title": "Enter the Wu-Tang (36 Chambers)",
+      "year": 1993
+    },
+    "exile-in-guyville-liz-phair": {
+      "artist": "Liz Phair",
+      "genre": "Alternative",
+      "label": "Matador",
+      "note": "A sharp, witty indie-rock song-by-song answer to Exile on Main St.",
+      "title": "Exile in Guyville",
+      "year": 1993
+    },
+    "exile-on-main-st-the-rolling-stones": {
+      "artist": "The Rolling Stones",
+      "genre": "Rock",
+      "label": "Rolling Stones",
+      "note": "Swampy, glorious rock 'n' roll excess mixing blues, gospel, and country in a French villa basement.",
+      "title": "Exile on Main St.",
+      "year": 1972
+    },
+    "exodus-bob-marley-and-the-wailers": {
+      "artist": "Bob Marley and the Wailers",
+      "genre": "Reggae",
+      "label": "Island / Tuff Gong",
+      "note": "Recorded in London exile, uniting militant liberation anthems with sublime roots reggae love songs.",
+      "title": "Exodus",
+      "year": 1977
+    },
+    "flower-boy-tyler-the-creator": {
+      "artist": "Tyler, the Creator",
+      "genre": "Hip-Hop",
+      "label": "Columbia",
+      "note": "Lush, jazzy chords and tender self-reflection marking Tyler's stunning artistic evolution.",
+      "title": "Flower Boy",
+      "year": 2017
+    },
+    "folklore-taylor-swift": {
+      "artist": "Taylor Swift",
+      "genre": "Alternative",
+      "label": "Republic",
+      "note": "Hushed, literary indie-folk storytelling crafted in lockdown with Aaron Dessner and Jack Antonoff.",
+      "title": "Folklore",
+      "year": 2020
+    },
+    "forever-changes-love": {
+      "artist": "Love",
+      "genre": "Rock",
+      "label": "Elektra",
+      "note": "A baroque, psychedelic folk-rock masterpiece blending lush strings, acoustic guitars, and eerie poetic resignation.",
+      "title": "Forever Changes",
+      "year": 1967
+    },
+    "franz-ferdinand-franz-ferdinand": {
+      "artist": "Franz Ferdinand",
+      "genre": "Alternative",
+      "label": "Domino",
+      "note": "Sharp, danceable Glasgow art-rock built for disco floors and guitar-pop hooks.",
+      "title": "Franz Ferdinand",
+      "year": 2004
+    },
+    "fun-house-the-stooges": {
+      "artist": "The Stooges",
+      "genre": "Rock",
+      "label": "Elektra",
+      "note": "Primal, saxophone-shrieking garage-rock chaos recorded live in the studio.",
+      "title": "Fun House",
+      "year": 1970
+    },
+    "funeral-arcade-fire": {
+      "artist": "Arcade Fire",
+      "genre": "Alternative",
+      "label": "Merge",
+      "note": "Anthemic, cathartic indie rock exploding with strings, accordions, and communal fervor.",
+      "title": "Funeral",
+      "year": 2004
+    },
+    "get-rich-or-die-tryin-50-cent": {
+      "artist": "50 Cent",
+      "genre": "Hip-Hop",
+      "label": "Shady / Aftermath / Interscope",
+      "note": "A blockbuster gangsta-rap juggernaut propelled by infectious hooks and unstoppable momentum.",
+      "title": "Get Rich or Die Tryin'",
+      "year": 2003
+    },
+    "golden-hour-kacey-musgraves": {
+      "artist": "Kacey Musgraves",
+      "genre": "Country",
+      "label": "MCA Nashville",
+      "note": "Luminous, dreamy country-pop infused with gentle disco warmth and open-hearted optimism.",
+      "title": "Golden Hour",
+      "year": 2018
+    },
+    "good-kid-m-a-a-d-city-kendrick-lamar": {
+      "artist": "Kendrick Lamar",
+      "genre": "Hip-Hop",
+      "label": "Top Dawg / Aftermath / Interscope",
+      "note": "A cinematic coming-of-age short film set in Compton, cementing Kendrick Lamar as a generational storyteller.",
+      "title": "good kid, m.A.A.d city",
+      "year": 2012
+    },
+    "goodbye-yellow-brick-road-elton-john": {
+      "artist": "Elton John",
+      "genre": "Pop",
+      "label": "DJM / MCA",
+      "note": "A dazzling double album bursting with glam-rock hooks, soaring ballads, and Bernie Taupin's vivid stories.",
+      "title": "Goodbye Yellow Brick Road",
+      "year": 1973
+    },
+    "graceland-paul-simon": {
+      "artist": "Paul Simon",
+      "genre": "Pop",
+      "label": "Warner Bros.",
+      "note": "An exuberant cross-cultural fusion uniting Simon's lyricism with South African mbaqanga rhythms.",
+      "title": "Graceland",
+      "year": 1986
+    },
+    "harvest-neil-young": {
+      "artist": "Neil Young",
+      "genre": "Rock",
+      "label": "Reprise",
+      "note": "Warm country-rock comfort paired with stark orchestral reflections.",
+      "title": "Harvest",
+      "year": 1972
+    },
+    "hatful-of-hollow-the-smiths": {
+      "artist": "The Smiths",
+      "genre": "Alternative",
+      "label": "Rough Trade",
+      "note": "Essential BBC session compilation spotlighting The Smiths' crystalline jangle and sharp wit.",
+      "title": "Hatful of Hollow",
+      "year": 1984
+    },
+    "heroes-david-bowie": {
+      "artist": "David Bowie",
+      "genre": "Rock",
+      "label": "RCA",
+      "note": "Anthemic Berlin-era triumph uniting roaring Fripp guitars with icy ambient electronics.",
+      "title": "Heroes",
+      "year": 1977
+    },
+    "highway-61-revisited-bob-dylan": {
+      "artist": "Bob Dylan",
+      "genre": "Rock",
+      "label": "Columbia",
+      "note": "Dylan fully embraces electric rock, delivering surreal poetic fire ignited by 'Like a Rolling Stone'.",
+      "title": "Highway 61 Revisited",
+      "year": 1965
+    },
+    "homogenic-bjork": {
+      "artist": "Björk",
+      "genre": "Electronic",
+      "label": "One Little Indian",
+      "note": "Icelandic string ensembles colliding with volcanic electronic beats and soaring, fearless vocals.",
+      "title": "Homogenic",
+      "year": 1997
+    },
+    "horses-patti-smith": {
+      "artist": "Patti Smith",
+      "genre": "Rock",
+      "label": "Arista",
+      "note": "Beat poetry electrified by raw proto-punk energy, opening the door for alternative rock.",
+      "title": "Horses",
+      "year": 1975
+    },
+    "hotel-california-eagles": {
+      "artist": "Eagles",
+      "genre": "Rock",
+      "label": "Asylum",
+      "note": "Sun-bleached harmonies wrapping around a dark, allegorical portrait of 1970s California excess.",
+      "title": "Hotel California",
+      "year": 1976
+    },
+    "hounds-of-love-kate-bush": {
+      "artist": "Kate Bush",
+      "genre": "Pop",
+      "label": "EMI",
+      "note": "Fairlight CMI art-pop mastery split between dazzling singles and the haunting 'The Ninth Wave' suite.",
+      "title": "Hounds of Love",
+      "year": 1985
+    },
+    "hunky-dory-david-bowie": {
+      "artist": "David Bowie",
+      "genre": "Rock",
+      "label": "RCA",
+      "note": "Warm, piano-led art-rock classic introducing Bowie's dazzling range as a storyteller and pop chameleon.",
+      "title": "Hunky Dory",
+      "year": 1971
+    },
+    "i-never-loved-a-man-the-way-i-love-you-aretha-franklin": {
+      "artist": "Aretha Franklin",
+      "genre": "R&B/Soul",
+      "label": "Atlantic",
+      "note": "The breakthrough where the Queen of Soul found her unmistakable voice with Muscle Shoals grooves.",
+      "title": "I Never Loved a Man the Way I Love You",
+      "year": 1967
+    },
+    "i-put-a-spell-on-you-nina-simone": {
+      "artist": "Nina Simone",
+      "genre": "Jazz",
+      "label": "Philips",
+      "note": "Commanding, spellbinding performances jumping effortlessly from smoky jazz to fiery blues and R&B.",
+      "title": "I Put a Spell on You",
+      "year": 1965
+    },
+    "illmatic-nas": {
+      "artist": "Nas",
+      "genre": "Hip-Hop",
+      "label": "Columbia",
+      "note": "Ten tightly woven tracks of vivid Queensbridge street poetry over golden-era production.",
+      "title": "Illmatic",
+      "year": 1994
+    },
+    "in-rainbows-radiohead": {
+      "artist": "Radiohead",
+      "genre": "Alternative",
+      "label": "XL / TBD",
+      "note": "Warm, intimate art-rock perfection famously debuted with a pay-what-you-want release.",
+      "title": "In Rainbows",
+      "year": 2007
+    },
+    "in-the-aeroplane-over-the-sea-neutral-milk-hotel": {
+      "artist": "Neutral Milk Hotel",
+      "genre": "Alternative",
+      "label": "Merge",
+      "note": "Fuzzy acoustic indie-folk epic bursting with brass horns, surreal imagery, and ecstatic devotion.",
+      "title": "In the Aeroplane Over the Sea",
+      "year": 1998
+    },
+    "innervisions-stevie-wonder": {
+      "artist": "Stevie Wonder",
+      "genre": "R&B/Soul",
+      "label": "Tamla / Motown",
+      "note": "A razor-sharp funk and soul commentary on urban life, spirituality, and political disillusionment.",
+      "title": "Innervisions",
+      "year": 1973
+    },
+    "is-this-it-the-strokes": {
+      "artist": "The Strokes",
+      "genre": "Rock",
+      "label": "RCA / Rough Trade",
+      "note": "Lean, effortlessly cool garage rock that reignited guitar music for the new millennium.",
+      "title": "Is This It",
+      "year": 2001
+    },
+    "it-takes-a-nation-of-millions-to-hold-us-back-public-enemy": {
+      "artist": "Public Enemy",
+      "genre": "Hip-Hop",
+      "label": "Def Jam / Columbia",
+      "note": "Urgent political firestorms layered over the Bomb Squad's chaotic, dense sample collages.",
+      "title": "It Takes a Nation of Millions to Hold Us Back",
+      "year": 1988
+    },
+    "jagged-little-pill-alanis-morissette": {
+      "artist": "Alanis Morissette",
+      "genre": "Rock",
+      "label": "Maverick / Reprise",
+      "note": "Cathartic, fiercely honest alternative rock anthems delivered with unforgettable vocal intensity.",
+      "title": "Jagged Little Pill",
+      "year": 1995
+    },
+    "john-lennon-plastic-ono-band-john-lennon": {
+      "artist": "John Lennon",
+      "genre": "Rock",
+      "label": "Apple",
+      "note": "Stark, primal-scream emotional honesty stripping rock down to its rawest core.",
+      "title": "John Lennon/Plastic Ono Band",
+      "year": 1970
+    },
+    "kid-a-radiohead": {
+      "artist": "Radiohead",
+      "genre": "Alternative",
+      "label": "Parlophone / Capitol",
+      "note": "A daring left turn away from guitars into glitchy electronics, krautrock pulses, and haunted ambient brass.",
+      "title": "Kid A",
+      "year": 2000
+    },
+    "kind-of-blue-miles-davis": {
+      "artist": "Miles Davis",
+      "genre": "Jazz",
+      "label": "Columbia",
+      "note": "The definitive modal jazz recording—cool, spacious, timeless, and endlessly influential.",
+      "title": "Kind of Blue",
+      "year": 1959
+    },
+    "lady-soul-aretha-franklin": {
+      "artist": "Aretha Franklin",
+      "genre": "R&B/Soul",
+      "label": "Atlantic",
+      "note": "Gospel-powered soul perfection featuring 'Chain of Fools' and '(You Make Me Feel Like) A Natural Woman'.",
+      "title": "Lady Soul",
+      "year": 1968
+    },
+    "led-zeppelin-ii-led-zeppelin": {
+      "artist": "Led Zeppelin",
+      "genre": "Rock",
+      "label": "Atlantic",
+      "note": "Thunderous hard-rock riffs and blues-drenched fury recorded on the road between electrifying live shows.",
+      "title": "Led Zeppelin II",
+      "year": 1969
+    },
+    "led-zeppelin-iv-led-zeppelin": {
+      "artist": "Led Zeppelin",
+      "genre": "Rock",
+      "label": "Atlantic",
+      "note": "Heavy metal thunder meets mystical English folk, crowned by 'Stairway to Heaven'.",
+      "title": "Led Zeppelin IV",
+      "year": 1971
+    },
+    "lemonade-beyonce": {
+      "artist": "Beyoncé",
+      "genre": "R&B/Soul",
+      "label": "Parkwood / Columbia",
+      "note": "A fearless visual album weaving rock, country, trap, and soul into an unflinching meditation on betrayal and Black womanhood.",
+      "title": "Lemonade",
+      "year": 2016
+    },
+    "let-england-shake-pj-harvey": {
+      "artist": "PJ Harvey",
+      "genre": "Alternative",
+      "label": "Island",
+      "note": "Ghostly, autoharp-driven folk-rock meditation on war, memory, and national identity.",
+      "title": "Let England Shake",
+      "year": 2011
+    },
+    "let-it-bleed-the-rolling-stones": {
+      "artist": "The Rolling Stones",
+      "genre": "Rock",
+      "label": "Decca / London",
+      "note": "Dark, gospel-tinged rock classics closing the turbulent 1960s with unforgettable grit.",
+      "title": "Let It Bleed",
+      "year": 1969
+    },
+    "like-a-prayer-madonna": {
+      "artist": "Madonna",
+      "genre": "Pop",
+      "label": "Sire / Warner Bros.",
+      "note": "Confessional, gospel-infused pop daringly intertwining faith, family, and rebellion.",
+      "title": "Like a Prayer",
+      "year": 1989
+    },
+    "listen-without-prejudice-vol-1-george-michael": {
+      "artist": "George Michael",
+      "genre": "Pop",
+      "label": "Columbia",
+      "note": "A sophisticated, soul-searching pivot spotlighting Michael's craft as a mature songwriter and vocalist.",
+      "title": "Listen Without Prejudice Vol. 1",
+      "year": 1990
+    },
+    "live-at-the-apollo-james-brown": {
+      "artist": "James Brown",
+      "genre": "R&B/Soul",
+      "label": "King",
+      "note": "One of the most electrifying live albums ever captured, radiating unstoppable gospel-soul energy.",
+      "title": "Live at the Apollo",
+      "year": 1963
+    },
+    "london-calling-the-clash": {
+      "artist": "The Clash",
+      "genre": "Rock",
+      "label": "CBS / Epic",
+      "note": "An explosive double LP expanding punk's borders into reggae, ska, rockabilly, and jazz with fierce urgency.",
+      "title": "London Calling",
+      "year": 1979
+    },
+    "love-deluxe-sade": {
+      "artist": "Sade",
+      "genre": "R&B/Soul",
+      "label": "Epic",
+      "note": "Silky, restrained quiet-storm soul exuding timeless elegance and emotional depth.",
+      "title": "Love Deluxe",
+      "year": 1992
+    },
+    "loveless-my-bloody-valentine": {
+      "artist": "My Bloody Valentine",
+      "genre": "Alternative",
+      "label": "Creation",
+      "note": "A swirling, dreamlike cathedral of fuzz-drenched shoegaze guitars and whispered melodies.",
+      "title": "Loveless",
+      "year": 1991
+    },
+    "low-david-bowie": {
+      "artist": "David Bowie",
+      "genre": "Rock",
+      "label": "RCA",
+      "note": "Groundbreaking Berlin-era collaboration with Brian Eno splitting crisp art-rock from ambient synth vistas.",
+      "title": "Low",
+      "year": 1977
+    },
+    "lust-for-life-iggy-pop": {
+      "artist": "Iggy Pop",
+      "genre": "Rock",
+      "label": "RCA",
+      "note": "Recharged Berlin classic powered by razor-sharp riffs and Iggy's unmistakable swagger.",
+      "title": "Lust for Life",
+      "year": 1977
+    },
+    "marquee-moon-television": {
+      "artist": "Television",
+      "genre": "Rock",
+      "label": "Elektra",
+      "note": "Interlocking, razor-sharp post-punk guitar solos soaring over tense New York rhythms.",
+      "title": "Marquee Moon",
+      "year": 1977
+    },
+    "master-of-puppets-metallica": {
+      "artist": "Metallica",
+      "genre": "Metal",
+      "label": "Elektra",
+      "note": "Complex, thrash-metal architecture tackling control, war, and addiction with ferocious precision.",
+      "title": "Master of Puppets",
+      "year": 1986
+    },
+    "meat-is-murder-the-smiths": {
+      "artist": "The Smiths",
+      "genre": "Alternative",
+      "label": "Rough Trade",
+      "note": "Fierce, urgent sophomore LP pairing Marr's funk-tinged riffs with Morrissey's most biting commentary.",
+      "title": "Meat Is Murder",
+      "year": 1985
+    },
+    "melodrama-lorde": {
+      "artist": "Lorde",
+      "genre": "Pop",
+      "label": "Universal / Lava / Republic",
+      "note": "A vivid, ecstatic synth-pop chronicle of a single house party and young heartbreak.",
+      "title": "Melodrama",
+      "year": 2017
+    },
+    "mezzanine-massive-attack": {
+      "artist": "Massive Attack",
+      "genre": "Electronic",
+      "label": "Circa / Virgin",
+      "note": "Nocturnal, bass-heavy trip-hop drenched in industrial guitars and hypnotic tension.",
+      "title": "Mezzanine",
+      "year": 1998
+    },
+    "music-for-the-masses-depeche-mode": {
+      "artist": "Depeche Mode",
+      "genre": "Electronic",
+      "label": "Mute / Sire",
+      "note": "Dark, industrial-tinged synth-pop built for massive stadium sing-alongs.",
+      "title": "Music for the Masses",
+      "year": 1987
+    },
+    "my-aim-is-true-elvis-costello": {
+      "artist": "Elvis Costello",
+      "genre": "Alternative",
+      "label": "Stiff / Columbia",
+      "note": "Sharp, furious pub-rock and new-wave wit packed with unforgettable hooks.",
+      "title": "My Aim Is True",
+      "year": 1977
+    },
+    "my-beautiful-dark-twisted-fantasy-kanye-west": {
+      "artist": "Kanye West",
+      "genre": "Hip-Hop",
+      "label": "Roc-A-Fella / Def Jam",
+      "note": "Maximalist hip-hop grandeur fusing progressive rock samples, choir arrangements, and unfiltered self-examination.",
+      "title": "My Beautiful Dark Twisted Fantasy",
+      "year": 2010
+    },
+    "my-life-in-the-bush-of-ghosts-brian-eno-david-byrne": {
+      "artist": "Brian Eno & David Byrne",
+      "genre": "Electronic",
+      "label": "Sire / E.G.",
+      "note": "Visionary found-sound sampling experiment blending polyrhythmic funk with archival radio voices.",
+      "title": "My Life in the Bush of Ghosts",
+      "year": 1981
+    },
+    "my-life-mary-j-blige": {
+      "artist": "Mary J. Blige",
+      "genre": "R&B/Soul",
+      "label": "Uptown / MCA",
+      "note": "A deeply cathartic cornerstone of hip-hop soul laid over classic, gritty East Coast beats.",
+      "title": "My Life",
+      "year": 1994
+    },
+    "never-mind-the-bollocks-heres-the-sex-pistols-sex-pistols": {
+      "artist": "Sex Pistols",
+      "genre": "Rock",
+      "label": "Virgin",
+      "note": "Snarling, anarchic UK punk rock that blew open British pop culture.",
+      "title": "Never Mind the Bollocks, Here's the Sex Pistols",
+      "year": 1977
+    },
+    "nevermind-nirvana": {
+      "artist": "Nirvana",
+      "genre": "Rock",
+      "label": "DGC",
+      "note": "The visceral grunge landmark that shattered 1980s hair-metal excess and redefined mainstream rock overnight.",
+      "title": "Nevermind",
+      "year": 1991
+    },
+    "norman-fucking-rockwell-lana-del-rey": {
+      "artist": "Lana Del Rey",
+      "genre": "Alternative",
+      "label": "Polydor / Interscope",
+      "note": "Sweeping California baroque-pop examining American mythmaking with lush, poetic grace.",
+      "title": "Norman Fucking Rockwell!",
+      "year": 2019
+    },
+    "off-the-wall-michael-jackson": {
+      "artist": "Michael Jackson",
+      "genre": "Pop",
+      "label": "Epic",
+      "note": "Joyous, disco-funk perfection marking Michael Jackson's thrilling arrival as a solo superstar.",
+      "title": "Off the Wall",
+      "year": 1979
+    },
+    "ok-computer-radiohead": {
+      "artist": "Radiohead",
+      "genre": "Alternative",
+      "label": "Parlophone / Capitol",
+      "note": "A prophetic, claustrophobic art-rock epic capturing late-20th-century alienation and technological anxiety.",
+      "title": "OK Computer",
+      "year": 1997
+    },
+    "origin-of-symmetry-muse": {
+      "artist": "Muse",
+      "genre": "Rock",
+      "label": "Taste / Mushroom",
+      "note": "Operatic, fuzz-drenched space rock colliding Rachmaninoff piano runs with towering riffs.",
+      "title": "Origin of Symmetry",
+      "year": 2001
+    },
+    "paid-in-full-eric-b-rakim": {
+      "artist": "Eric B. & Rakim",
+      "genre": "Hip-Hop",
+      "label": "4th & B'way / Island",
+      "note": "Rakim's cool, complex internal rhymes forever elevated the art of MCing.",
+      "title": "Paid in Full",
+      "year": 1987
+    },
+    "paranoid-black-sabbath": {
+      "artist": "Black Sabbath",
+      "genre": "Metal",
+      "label": "Vertigo / Warner Bros.",
+      "note": "Doom-laden riffs and apocalyptic visions that forged the blueprint for heavy metal.",
+      "title": "Paranoid",
+      "year": 1970
+    },
+    "parklife-blur": {
+      "artist": "Blur",
+      "genre": "Alternative",
+      "label": "Food / Parlophone",
+      "note": "Witty, kaleidoscope portrait of modern British life spanning music-hall pop, punk, and synth ballads.",
+      "title": "Parklife",
+      "year": 1994
+    },
+    "pauls-boutique-beastie-boys": {
+      "artist": "Beastie Boys",
+      "genre": "Hip-Hop",
+      "label": "Capitol",
+      "note": "A dizzying, encyclopedic sample-collage masterpiece crafted with the Dust Brothers.",
+      "title": "Paul's Boutique",
+      "year": 1989
+    },
+    "pet-sounds-the-beach-boys": {
+      "artist": "The Beach Boys",
+      "genre": "Pop",
+      "label": "Capitol",
+      "note": "Brian Wilson's symphonic pop miracle, layering harpsichords, theremins, and celestial harmonies into teenage symphonies.",
+      "title": "Pet Sounds",
+      "year": 1966
+    },
+    "pink-moon-nick-drake": {
+      "artist": "Nick Drake",
+      "genre": "Folk",
+      "label": "Island",
+      "note": "Twenty-eight hushed minutes of transcendent solo acoustic guitar and fragile nocturnal intimacy.",
+      "title": "Pink Moon",
+      "year": 1972
+    },
+    "psychocandy-the-jesus-and-mary-chain": {
+      "artist": "The Jesus and Mary Chain",
+      "genre": "Alternative",
+      "label": "Blanco y Negro",
+      "note": "Sweet 1960s girl-group pop melodies drowned inside exhilarating walls of howling guitar feedback.",
+      "title": "Psychocandy",
+      "year": 1985
+    },
+    "pure-heroine-lorde": {
+      "artist": "Lorde",
+      "genre": "Pop",
+      "label": "Universal",
+      "note": "Minimalist synth-pop capturing suburban teen restlessness with razor-sharp observational wit.",
+      "title": "Pure Heroine",
+      "year": 2013
+    },
+    "purple-rain-prince-and-the-revolution": {
+      "artist": "Prince and the Revolution",
+      "genre": "Pop",
+      "label": "Warner Bros.",
+      "note": "An electrifying soundtrack that fused rock guitar pyrotechnics, synth-pop, and Minneapolis funk into pure spectacle.",
+      "title": "Purple Rain",
+      "year": 1984
+    },
+    "rage-against-the-machine-rage-against-the-machine": {
+      "artist": "Rage Against the Machine",
+      "genre": "Rock",
+      "label": "Epic",
+      "note": "Furious funk-metal riffs colliding with revolutionary rap vocals in an electrifying protest call.",
+      "title": "Rage Against the Machine",
+      "year": 1992
+    },
+    "ramones-ramones": {
+      "artist": "Ramones",
+      "genre": "Rock",
+      "label": "Sire",
+      "note": "Twenty-nine minutes of buzzing, high-speed three-chord fury that ignited punk rock.",
+      "title": "Ramones",
+      "year": 1976
+    },
+    "raw-power-iggy-and-the-stooges": {
+      "artist": "Iggy and the Stooges",
+      "genre": "Rock",
+      "label": "Columbia",
+      "note": "Scorching, high-voltage proto-punk fury mixed to maximum adrenaline.",
+      "title": "Raw Power",
+      "year": 1973
+    },
+    "ready-to-die-the-notorious-b-i-g": {
+      "artist": "The Notorious B.I.G.",
+      "genre": "Hip-Hop",
+      "label": "Bad Boy / Arista",
+      "note": "Biggie's gripping semi-autobiographical debut paired nimble East Coast lyricism with booming Bad Boy production.",
+      "title": "Ready to Die",
+      "year": 1994
+    },
+    "reasonable-doubt-jay-z": {
+      "artist": "Jay-Z",
+      "genre": "Hip-Hop",
+      "label": "Roc-A-Fella / Priority",
+      "note": "Cool, mafioso-noir lyricism establishing Jay-Z's razor-sharp narrative style.",
+      "title": "Reasonable Doubt",
+      "year": 1996
+    },
+    "remain-in-light-talking-heads": {
+      "artist": "Talking Heads",
+      "genre": "Alternative",
+      "label": "Sire",
+      "note": "Polyrhythmic Afrobeat loops meet jittery new-wave art rock in collaboration with producer Brian Eno.",
+      "title": "Remain in Light",
+      "year": 1980
+    },
+    "renaissance-beyonce": {
+      "artist": "Beyoncé",
+      "genre": "Pop",
+      "label": "Parkwood / Columbia",
+      "note": "A joyous, seamless tribute to Black and queer dance-music heritage.",
+      "title": "Renaissance",
+      "year": 2022
+    },
+    "revolver-the-beatles": {
+      "artist": "The Beatles",
+      "genre": "Rock",
+      "label": "Parlophone",
+      "note": "A studio revolution introducing tape loops, sitars, and psychedelic experimentation into tight three-minute pop songs.",
+      "title": "Revolver",
+      "year": 1966
+    },
+    "rubber-soul-the-beatles": {
+      "artist": "The Beatles",
+      "genre": "Rock",
+      "label": "Parlophone",
+      "note": "The pivotal transition from early pop-rock to introspective, folk-tinged songwriting.",
+      "title": "Rubber Soul",
+      "year": 1965
+    },
+    "rumours-fleetwood-mac": {
+      "artist": "Fleetwood Mac",
+      "genre": "Rock",
+      "label": "Warner Bros.",
+      "note": "Born from intense interpersonal heartbreak, yet polished into some of the most effortless pop-rock harmonies ever recorded.",
+      "title": "Rumours",
+      "year": 1977
+    },
+    "screamadelica-primal-scream": {
+      "artist": "Primal Scream",
+      "genre": "Electronic",
+      "label": "Creation",
+      "note": "Psychedelic acid-house, gospel, and indie rock fused into a transcendent rave-era landmark.",
+      "title": "Screamadelica",
+      "year": 1991
+    },
+    "sgt-peppers-lonely-hearts-club-band-the-beatles": {
+      "artist": "The Beatles",
+      "genre": "Rock",
+      "label": "Parlophone / Capitol",
+      "note": "The psychedelic studio landmark that transformed rock albums into cohesive works of art.",
+      "title": "Sgt. Pepper's Lonely Hearts Club Band",
+      "year": 1967
+    },
+    "sign-o-the-times-prince": {
+      "artist": "Prince",
+      "genre": "Pop",
+      "label": "Paisley Park / Warner Bros.",
+      "note": "An astonishingly versatile double album jumping effortlessly from sparse funk to gospel and rock.",
+      "title": "Sign o' the Times",
+      "year": 1987
+    },
+    "silent-alarm-bloc-party": {
+      "artist": "Bloc Party",
+      "genre": "Alternative",
+      "label": "Wichita",
+      "note": "Urgent, angular post-punk revival bursting with kinetic drumming and anxious lyricism.",
+      "title": "Silent Alarm",
+      "year": 2005
+    },
+    "since-i-left-you-the-avalanches": {
+      "artist": "The Avalanches",
+      "genre": "Electronic",
+      "label": "Modular / XL",
+      "note": "A joyous plunderphonics odyssey stitched together from over 3,500 vinyl samples.",
+      "title": "Since I Left You",
+      "year": 2000
+    },
+    "slanted-and-enchanted-pavement": {
+      "artist": "Pavement",
+      "genre": "Alternative",
+      "label": "Matador",
+      "note": "Slack, sun-bleached lo-fi indie rock overflowing with wry humor and effortless melodies.",
+      "title": "Slanted and Enchanted",
+      "year": 1992
+    },
+    "songs-in-the-key-of-life-stevie-wonder": {
+      "artist": "Stevie Wonder",
+      "genre": "R&B/Soul",
+      "label": "Tamla / Motown",
+      "note": "A sprawling double-album celebration of joy, spirituality, and social consciousness at the peak of Wonder's classic period.",
+      "title": "Songs in the Key of Life",
+      "year": 1976
+    },
+    "sos-sza": {
+      "artist": "SZA",
+      "genre": "R&B/Soul",
+      "label": "Top Dawg / RCA",
+      "note": "A sprawling, fiercely vulnerable genre-hopper blending alt-R&B, pop-punk, folk, and hip-hop.",
+      "title": "SOS",
+      "year": 2022
+    },
+    "sound-of-silver-lcd-soundsystem": {
+      "artist": "LCD Soundsystem",
+      "genre": "Electronic",
+      "label": "DFA / Capitol",
+      "note": "Euphoric, bittersweet dance-punk anthem suite exploring aging, friendship, and New York nightlife.",
+      "title": "Sound of Silver",
+      "year": 2007
+    },
+    "stankonia-outkast": {
+      "artist": "Outkast",
+      "genre": "Hip-Hop",
+      "label": "LaFace / Arista",
+      "note": "Hyper-kinetic funk, rock, and Atlanta bass colliding in pure Afrofuturist spectacle.",
+      "title": "Stankonia",
+      "year": 2000
+    },
+    "star-time-james-brown": {
+      "artist": "James Brown",
+      "genre": "R&B/Soul",
+      "label": "Polydor",
+      "note": "A staggering four-disc chronicle of the Godfather of Soul's rhythmic revolution.",
+      "title": "Star Time",
+      "year": 1991
+    },
+    "station-to-station-david-bowie": {
+      "artist": "David Bowie",
+      "genre": "Rock",
+      "label": "RCA",
+      "note": "The Thin White Duke era blending icy krautrock grooves with sweeping plastic soul.",
+      "title": "Station to Station",
+      "year": 1976
+    },
+    "straight-outta-compton-n-w-a": {
+      "artist": "N.W.A",
+      "genre": "Hip-Hop",
+      "label": "Ruthless / Priority",
+      "note": "An uncompromising, explosive report from South Central Los Angeles that changed hip-hop forever.",
+      "title": "Straight Outta Compton",
+      "year": 1988
+    },
+    "supa-dupa-fly-missy-elliott": {
+      "artist": "Missy Elliott",
+      "genre": "Hip-Hop",
+      "label": "The Goldmind / Elektra",
+      "note": "Futuristic, off-kilter hip-hop and R&B crafted alongside Timbaland with boundless imagination.",
+      "title": "Supa Dupa Fly",
+      "year": 1997
+    },
+    "super-fly-curtis-mayfield": {
+      "artist": "Curtis Mayfield",
+      "genre": "R&B/Soul",
+      "label": "Curtom",
+      "note": "Lush, socially incisive funk soundtrack pairing silky falsetto with stinging commentary.",
+      "title": "Super Fly",
+      "year": 1972
+    },
+    "tago-mago-can": {
+      "artist": "Can",
+      "genre": "Alternative",
+      "label": "United Artists",
+      "note": "Hypnotic, endlessly inventive krautrock double album powered by Jaki Liebezeit's motorik pulse.",
+      "title": "Tago Mago",
+      "year": 1971
+    },
+    "take-care-drake": {
+      "artist": "Drake",
+      "genre": "Hip-Hop",
+      "label": "Young Money / Cash Money / Republic",
+      "note": "Moody, atmospheric R&B-infused rap that defined the emotional blueprint of 2010s hip-hop.",
+      "title": "Take Care",
+      "year": 2011
+    },
+    "talking-book-stevie-wonder": {
+      "artist": "Stevie Wonder",
+      "genre": "R&B/Soul",
+      "label": "Tamla / Motown",
+      "note": "Stevie's breakthrough into full creative autonomy, propelled by Clavinet funk and tender ballads.",
+      "title": "Talking Book",
+      "year": 1972
+    },
+    "tapestry-carole-king": {
+      "artist": "Carole King",
+      "genre": "Pop",
+      "label": "Ode / A&M",
+      "note": "Warm, intimate piano songwriting that defined the 1970s singer-songwriter era.",
+      "title": "Tapestry",
+      "year": 1971
+    },
+    "the-band-the-band": {
+      "artist": "The Band",
+      "genre": "Rock",
+      "label": "Capitol",
+      "note": "Timeless Americana steeped in rustic harmonies, folklore, and communal musicianship.",
+      "title": "The Band",
+      "year": 1969
+    },
+    "the-beatles-white-album-the-beatles": {
+      "artist": "The Beatles",
+      "genre": "Rock",
+      "label": "Apple",
+      "note": "A sprawling, eclectic double album spanning folk, hard rock, blues, and avant-garde studio collage.",
+      "title": "The Beatles (White Album)",
+      "year": 1968
+    },
+    "the-bends-radiohead": {
+      "artist": "Radiohead",
+      "genre": "Alternative",
+      "label": "Parlophone",
+      "note": "Soaring, emotionally raw guitar anthems marking Radiohead's leap from alt-rock to art-rock visionaries.",
+      "title": "The Bends",
+      "year": 1995
+    },
+    "the-blueprint-2-jay-z": {
+      "artist": "Jay-Z",
+      "genre": "Hip-Hop",
+      "label": "Roc-A-Fella / Def Jam",
+      "note": "Ambitious double-album follow-up highlighting Jay-Z's stadium-sized production palette.",
+      "title": "The Blueprint 2",
+      "year": 2002
+    },
+    "the-blueprint-jay-z": {
+      "artist": "Jay-Z",
+      "genre": "Hip-Hop",
+      "label": "Roc-A-Fella / Def Jam",
+      "note": "Anchored by warm, sped-up soul samples from Kanye West and Just Blaze, showcasing Jay-Z's razor-sharp command.",
+      "title": "The Blueprint",
+      "year": 2001
+    },
+    "the-chronic-dr-dre": {
+      "artist": "Dr. Dre",
+      "genre": "Hip-Hop",
+      "label": "Death Row / Interscope",
+      "note": "The glossy, P-Funk-laced G-funk blueprint that shifted hip-hop's center of gravity to the West Coast.",
+      "title": "The Chronic",
+      "year": 1992
+    },
+    "the-college-dropout-kanye-west": {
+      "artist": "Kanye West",
+      "genre": "Hip-Hop",
+      "label": "Roc-A-Fella / Def Jam",
+      "note": "Chipmunk-soul production and witty everyday storytelling reshaping mainstream hip-hop.",
+      "title": "The College Dropout",
+      "year": 2004
+    },
+    "the-dark-side-of-the-moon-pink-floyd": {
+      "artist": "Pink Floyd",
+      "genre": "Rock",
+      "label": "Harvest / Capitol",
+      "note": "A seamless sonic journey through greed, time, madness, and mortality, engineered to audiophile perfection.",
+      "title": "The Dark Side of the Moon",
+      "year": 1973
+    },
+    "the-doors-the-doors": {
+      "artist": "The Doors",
+      "genre": "Rock",
+      "label": "Elektra",
+      "note": "Dark, theatrical psychedelic rock driven by organ swirls and Jim Morrison's baritone.",
+      "title": "The Doors",
+      "year": 1967
+    },
+    "the-downward-spiral-nine-inch-nails": {
+      "artist": "Nine Inch Nails",
+      "genre": "Alternative",
+      "label": "Nothing / Interscope",
+      "note": "A harrowing industrial-rock concept album turning raw distortion into cinematic catharsis.",
+      "title": "The Downward Spiral",
+      "year": 1994
+    },
+    "the-fame-monster-lady-gaga": {
+      "artist": "Lady Gaga",
+      "genre": "Pop",
+      "label": "Streamline / Interscope",
+      "note": "Theatrical, gothic-tinged electropop anthems confronting the darker shadows of celebrity.",
+      "title": "The Fame Monster",
+      "year": 2009
+    },
+    "the-freewheelin-bob-dylan-bob-dylan": {
+      "artist": "Bob Dylan",
+      "genre": "Folk",
+      "label": "Columbia",
+      "note": "Timeless acoustic protest songs and tender love ballads from a rising folk icon.",
+      "title": "The Freewheelin' Bob Dylan",
+      "year": 1963
+    },
+    "the-great-twenty-eight-chuck-berry": {
+      "artist": "Chuck Berry",
+      "genre": "Rock",
+      "label": "Chess",
+      "note": "The definitive anthology of the guitarist and songwriter who invented rock 'n' roll grammar.",
+      "title": "The Great Twenty-Eight",
+      "year": 1982
+    },
+    "the-holy-bible-manic-street-preachers": {
+      "artist": "Manic Street Preachers",
+      "genre": "Alternative",
+      "label": "Epic",
+      "note": "A ferocious, uncompromising post-punk examination of history, power, and psychological turmoil.",
+      "title": "The Holy Bible",
+      "year": 1994
+    },
+    "the-joshua-tree-u2": {
+      "artist": "U2",
+      "genre": "Rock",
+      "label": "Island",
+      "note": "Echoing stadium-sized rock inspired by the vast American desert and spiritual longing.",
+      "title": "The Joshua Tree",
+      "year": 1987
+    },
+    "the-libertines-the-libertines": {
+      "artist": "The Libertines",
+      "genre": "Alternative",
+      "label": "Rough Trade",
+      "note": "Scrappy, romantic garage-rock chaos capturing the raw highs and heartbreak of the early 2000s UK scene.",
+      "title": "The Libertines",
+      "year": 2004
+    },
+    "the-low-end-theory-a-tribe-called-quest": {
+      "artist": "A Tribe Called Quest",
+      "genre": "Hip-Hop",
+      "label": "Jive",
+      "note": "Laid-back jazz-rap perfection featuring upright bass grooves, sharp social wit, and effortless chemistry.",
+      "title": "The Low End Theory",
+      "year": 1991
+    },
+    "the-marshall-mathers-lp-eminem": {
+      "artist": "Eminem",
+      "genre": "Hip-Hop",
+      "label": "Aftermath / Interscope",
+      "note": "Relentless technical rhyme schemes and provocative storytelling exploring sudden fame.",
+      "title": "The Marshall Mathers LP",
+      "year": 2000
+    },
+    "the-miseducation-of-lauryn-hill-lauryn-hill": {
+      "artist": "Lauryn Hill",
+      "genre": "R&B/Soul",
+      "label": "Ruffhouse / Columbia",
+      "note": "A monumental solo debut blending neo-soul, hip-hop, and reggae into a deeply personal portrait of love, motherhood, and artistry.",
+      "title": "The Miseducation of Lauryn Hill",
+      "year": 1998
+    },
+    "the-modern-lovers-the-modern-lovers": {
+      "artist": "The Modern Lovers",
+      "genre": "Rock",
+      "label": "Beserkley",
+      "note": "Earnest, Velvets-inspired garage-rock anthems celebrating Massachusetts highways and modern life.",
+      "title": "The Modern Lovers",
+      "year": 1976
+    },
+    "the-queen-is-dead-the-smiths": {
+      "artist": "The Smiths",
+      "genre": "Alternative",
+      "label": "Rough Trade",
+      "note": "Johnny Marr's sparkling jangle-pop guitars framed by Morrissey's sharp, darkly comedic lyricism.",
+      "title": "The Queen Is Dead",
+      "year": 1986
+    },
+    "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars-david-bowie": {
+      "artist": "David Bowie",
+      "genre": "Rock",
+      "label": "RCA",
+      "note": "Bowie's glittering glam-rock concept album following an alien messiah through the spectacle of stardom.",
+      "title": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+      "year": 1972
+    },
+    "the-stone-roses-the-stone-roses": {
+      "artist": "The Stone Roses",
+      "genre": "Alternative",
+      "label": "Silvertone",
+      "note": "Chiming psychedelic jangle guitars locked into shuffling funk beats, defining the Madchester era.",
+      "title": "The Stone Roses",
+      "year": 1989
+    },
+    "the-sun-sessions-elvis-presley": {
+      "artist": "Elvis Presley",
+      "genre": "Rock",
+      "label": "RCA",
+      "note": "The raw, echoing Memphis recordings that sparked the birth of rockabilly and rock 'n' roll.",
+      "title": "The Sun Sessions",
+      "year": 1976
+    },
+    "the-velvet-underground-nico-the-velvet-underground-and-nico": {
+      "artist": "The Velvet Underground and Nico",
+      "genre": "Rock",
+      "label": "Verve",
+      "note": "The gritty, avant-garde blueprint for punk, noise rock, and indie music.",
+      "title": "The Velvet Underground & Nico",
+      "year": 1967
+    },
+    "the-wall-pink-floyd": {
+      "artist": "Pink Floyd",
+      "genre": "Rock",
+      "label": "Harvest / Columbia",
+      "note": "A monumental rock opera exploring isolation, fame, and psychological walls.",
+      "title": "The Wall",
+      "year": 1979
+    },
+    "theres-a-riot-goin-on-sly-and-the-family-stone": {
+      "artist": "Sly and the Family Stone",
+      "genre": "R&B/Soul",
+      "label": "Epic",
+      "note": "Murky, drum-machine-driven psychedelic funk reflecting the disillusionment of the early 1970s.",
+      "title": "There's a Riot Goin' On",
+      "year": 1971
+    },
+    "thriller-michael-jackson": {
+      "artist": "Michael Jackson",
+      "genre": "Pop",
+      "label": "Epic",
+      "note": "The best-selling album in history, uniting pop, funk, rock, and R&B with Quincy Jones's peerless production.",
+      "title": "Thriller",
+      "year": 1982
+    },
+    "to-pimp-a-butterfly-kendrick-lamar": {
+      "artist": "Kendrick Lamar",
+      "genre": "Hip-Hop",
+      "label": "Top Dawg / Aftermath / Interscope",
+      "note": "A monumental jazz-rap, funk, and spoken-word meditation on Black American identity and resilience.",
+      "title": "To Pimp a Butterfly",
+      "year": 2015
+    },
+    "trans-europe-express-kraftwerk": {
+      "artist": "Kraftwerk",
+      "genre": "Electronic",
+      "label": "Kling Klang / Capitol",
+      "note": "Chiseled, hypnotic German synth-pop that laid the rhythmic foundation for hip-hop and techno.",
+      "title": "Trans-Europe Express",
+      "year": 1977
+    },
+    "turn-on-the-bright-lights-interpol": {
+      "artist": "Interpol",
+      "genre": "Alternative",
+      "label": "Matador",
+      "note": "Sleek, nocturnal New York post-punk shimmering with reverb-soaked guitars and deadpan romance.",
+      "title": "Turn on the Bright Lights",
+      "year": 2002
+    },
+    "un-verano-sin-ti-bad-bunny": {
+      "artist": "Bad Bunny",
+      "genre": "Latin",
+      "label": "Rimas",
+      "note": "A sun-drenched Puerto Rican summer epic uniting reggaeton, dembow, mambo, and indie pop.",
+      "title": "Un Verano Sin Ti",
+      "year": 2022
+    },
+    "unknown-pleasures-joy-division": {
+      "artist": "Joy Division",
+      "genre": "Alternative",
+      "label": "Factory",
+      "note": "Cavernous, atmospheric post-punk sculpted by Martin Hannett's visionary production.",
+      "title": "Unknown Pleasures",
+      "year": 1979
+    },
+    "untrue-burial": {
+      "artist": "Burial",
+      "genre": "Electronic",
+      "label": "Hyperdub",
+      "note": "Rain-soaked, ghostly UK garage and dubstep painted with vinyl crackle and yearning pitched vocals.",
+      "title": "Untrue",
+      "year": 2007
+    },
+    "up-the-bracket-the-libertines": {
+      "artist": "The Libertines",
+      "genre": "Alternative",
+      "label": "Rough Trade",
+      "note": "Electric, jittery London indie-punk bristling with poetic street energy and jagged guitars.",
+      "title": "Up the Bracket",
+      "year": 2002
+    },
+    "voodoo-d-angelo": {
+      "artist": "D'Angelo",
+      "genre": "R&B/Soul",
+      "label": "Virgin",
+      "note": "Unquantized, hypnotic neo-soul recorded with the Soulquarians at Electric Lady Studios.",
+      "title": "Voodoo",
+      "year": 2000
+    },
+    "whatever-people-say-i-am-that-s-what-i-m-not-arctic-monkeys": {
+      "artist": "Arctic Monkeys",
+      "genre": "Alternative",
+      "label": "Domino",
+      "note": "Breathless, razor-sharp Sheffield indie-rock chronicle of modern British nightlife.",
+      "title": "Whatever People Say I Am, That's What I'm Not",
+      "year": 2006
+    },
+    "whats-going-on-marvin-gaye": {
+      "artist": "Marvin Gaye",
+      "genre": "R&B/Soul",
+      "label": "Tamla / Motown",
+      "note": "A seamless, lushly orchestrated concept suite addressing war, ecology, and civil rights from a deeply empathetic perspective.",
+      "title": "What's Going On",
+      "year": 1971
+    },
+    "whats-the-story-morning-glory-oasis": {
+      "artist": "Oasis",
+      "genre": "Rock",
+      "label": "Creation",
+      "note": "Towering Britpop sing-alongs brimming with Beatlesque swagger and stadium-shaking choruses.",
+      "title": "(What's the Story) Morning Glory?",
+      "year": 1995
+    },
+    "when-we-all-fall-asleep-where-do-we-go-billie-eilish": {
+      "artist": "Billie Eilish",
+      "genre": "Pop",
+      "label": "Darkroom / Interscope",
+      "note": "Whispered bedroom alt-pop meets cavernous bass drops, reshaping pop minimalism for a new generation.",
+      "title": "When We All Fall Asleep, Where Do We Go?",
+      "year": 2019
+    },
+    "whos-next-the-who": {
+      "artist": "The Who",
+      "genre": "Rock",
+      "label": "Decca / Track",
+      "note": "Power chords meet pioneering synthesizer arpeggios on classic arena-rock anthems.",
+      "title": "Who's Next",
+      "year": 1971
+    }
+  },
+  "title": "bordawax Album Archive",
+  "updated": "2026-12-22"
+}
