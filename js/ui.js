@@ -256,32 +256,57 @@ function renderRankBadges(album) {
 
 /**
  * Updates summary stats, top multi-album artists, and decade filter pills.
+ * When filters are active, the primary stat card reflects the filtered slice
+ * count; when unfiltered, it shows multi-list overlap (Consensus) or average
+ * release year (single lists).
  * @param {object} state
+ * @param {object[]} filteredList
+ * @param {boolean} isFiltered
  * @param {(decade: string) => void} [onDecadeToggle]
  * @returns {void}
  */
-function updateMetadata(state, onDecadeToggle) {
+function updateMetadata(state, filteredList, isFiltered, onDecadeToggle) {
   const active = getActiveListAlbums(state.list);
   const meta = LIST_META[state.list] || LIST_META.consensus;
   el.statBadge.textContent = meta.badge;
   el.statBadge.className = `rounded-full px-2 py-0.5 text-[10px] font-semibold ${meta.color}`;
-  el.statTotal.textContent = active.length;
+
+  if (isFiltered) {
+    el.statLabel.textContent = "Filtered Matches";
+    el.statTotal.textContent = filteredList.length;
+    el.statFiltered.textContent = `of ${active.length} in list`;
+  } else if (state.list === "consensus") {
+    const overlapCount = active.filter((a) => a.listCount >= 2).length;
+    el.statLabel.textContent = "Multi-List Overlap";
+    el.statTotal.textContent = overlapCount;
+    el.statFiltered.textContent = `of ${active.length} in 2+ lists`;
+  } else {
+    const avgYear = active.length
+      ? Math.round(active.reduce((sum, a) => sum + (a.year || 0), 0) / active.length)
+      : 0;
+    el.statLabel.textContent = "Average Year";
+    el.statTotal.textContent = avgYear || "—";
+    el.statFiltered.textContent = `${active.length} ranked albums`;
+  }
 
   const artistCounts = {};
-  active.forEach((a) => {
+  filteredList.forEach((a) => {
     artistCounts[a.artist] = (artistCounts[a.artist] || 0) + 1;
   });
+
   const multiArtists = Object.entries(artistCounts)
     .filter(([, count]) => count > 1)
     .sort((a, b) => b[1] - a[1])
     .slice(0, 6);
 
-  el.statTopArtists.innerHTML = multiArtists
-    .map(
-      ([name, count]) =>
-        `<span class="inline-block mr-2 text-zinc-200">${name} <span class="text-[#fa2d48] font-bold">(${count})</span></span>`
-    )
-    .join("");
+  el.statTopArtists.innerHTML = multiArtists.length
+    ? multiArtists
+        .map(
+          ([name, count]) =>
+            `<span class="inline-block mr-2 text-zinc-200">${name} <span class="text-[#fa2d48] font-bold">(${count})</span></span>`
+        )
+        .join("")
+    : `<span class="text-zinc-500">No repeat artists in view</span>`;
 
   const decadeCounts = {};
   DECADES.forEach((d) => {
@@ -321,10 +346,14 @@ export function renderAll(state, callbacks = {}) {
   const isConsensus = state.list === "consensus";
   el.weightsPanel.classList.toggle("hidden", !isConsensus);
   el.methodologySection?.classList.toggle("hidden", !isConsensus);
-  updateMetadata(state, callbacks.onDecadeToggle);
   syncViewButtons(state);
 
   const list = getFilteredAlbums(state);
+  const isFiltered = Boolean(
+    state.search || state.decade !== "all" || state.genre !== "all" || state.sort !== "rank-asc"
+  );
+
+  updateMetadata(state, list, isFiltered, callbacks.onDecadeToggle);
 
   el.listTabs.forEach((tab) => {
     const isActive = tab.getAttribute("data-list") === state.list;
@@ -333,9 +362,6 @@ export function renderAll(state, callbacks = {}) {
       : "list-tab flex-1 min-w-[140px] rounded-xl bg-transparent px-3.5 py-2.5 text-xs font-bold text-zinc-400 transition hover:bg-zinc-800/70 hover:text-white sm:text-sm";
   });
 
-  el.statFiltered.textContent = `showing ${list.length}`;
-  const isFiltered =
-    state.search || state.decade !== "all" || state.genre !== "all" || state.sort !== "rank-asc";
   el.resetFiltersBtn.classList.toggle("hidden", !isFiltered);
   el.clearSearchBtn.classList.toggle("hidden", !state.search);
 
