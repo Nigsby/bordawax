@@ -1,0 +1,1889 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Top 100 Albums of All Time</title>
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Load Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#09090b',
+            surface: '#121216',
+            card: '#18181d',
+            accent: '#fa2d48',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #09090b;
+      color: #f4f4f5;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #09090b;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272a;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #3f3f46;
+    }
+
+    /* Stylized Vinyl Record Badge */
+    .vinyl-disc {
+      background:
+        repeating-radial-gradient(
+          circle at center,
+          rgba(255, 255, 255, 0.04) 0px,
+          rgba(255, 255, 255, 0.04) 1px,
+          transparent 2px,
+          transparent 4px
+        ),
+        radial-gradient(circle at center, #111114 0%, #18181b 60%, #09090b 100%);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.7), inset 0 0 0 1px rgba(255,255,255,0.08);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .album-card:hover .vinyl-disc {
+      transform: translateX(18%) rotate(28deg);
+    }
+
+    .album-card:hover .cover-art {
+      transform: translateY(-2px);
+    }
+
+    .cover-art {
+      transition: transform 0.3s ease;
+    }
+
+    /* Subtle Fade-In Animation */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+
+    /* Album Cover Art Styling */
+    .album-art-img {
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+    .album-art-img.loaded {
+      opacity: 1;
+    }
+    .sleeve-placeholder {
+      background-image:
+        repeating-radial-gradient(
+          circle at 75% 50%,
+          rgba(255, 255, 255, 0.06) 0px,
+          rgba(255, 255, 255, 0.06) 1px,
+          transparent 2px,
+          transparent 4px
+        );
+    }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-[#fa2d48] selection:text-white">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 border-b border-zinc-800/80 bg-[#09090b]/85 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3.5 sm:px-6 lg:px-8">
+      <!-- Brand -->
+      <div class="flex items-center gap-3">
+        <div class="relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#fa2d48] to-rose-700 shadow-lg shadow-rose-950/50">
+          <!-- Vinyl SVG Icon -->
+          <svg class="h-6 w-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="9"></circle>
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M12 3a9 9 0 0 1 9 9" stroke-opacity="0.5"></path>
+          </svg>
+        </div>
+        <div>
+          <h1 class="text-base font-extrabold tracking-tight text-white sm:text-lg">Top 100 Albums of All Time</h1>
+          <p class="text-[11px] font-medium uppercase tracking-wider text-zinc-400">Multi-List Canonical Archive &middot; AM &middot; RS &middot; CoS &middot; NME</p>
+        </div>
+      </div>
+
+      <!-- Header Actions -->
+      <div class="flex items-center gap-2">
+        <button id="refreshArtBtn" class="inline-flex items-center gap-1.5 rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs font-semibold text-zinc-300 transition hover:border-zinc-600 hover:bg-zinc-800 hover:text-white active:scale-95 sm:text-sm" title="Clear cached album art and refetch original covers">
+          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <polyline points="1 20 1 14 7 14"></polyline>
+            <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+          </svg>
+          <span class="hidden sm:inline">Refresh Art</span>
+        </button>
+        <button id="openExportBtn" class="inline-flex items-center gap-2 rounded-xl bg-zinc-100 px-3.5 py-2 text-xs font-semibold text-zinc-950 transition hover:bg-white active:scale-95 sm:text-sm">
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Export Database</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+
+    <!-- Canonical List Switcher Bar -->
+    <section class="mb-6">
+      <div class="flex flex-wrap items-center gap-2 rounded-2xl border border-zinc-800/80 bg-[#121216] p-2">
+        <button data-list="consensus" class="list-tab flex-1 min-w-[155px] rounded-xl bg-[#fa2d48] px-3.5 py-2.5 text-xs font-bold text-white shadow-lg shadow-rose-950/40 transition sm:text-sm">
+          Unified Consensus
+          <span class="ml-1.5 rounded-full bg-black/25 px-1.5 py-0.5 text-[10px] font-semibold">All Lists</span>
+        </button>
+        <button data-list="apple" class="list-tab flex-1 min-w-[140px] rounded-xl bg-transparent px-3.5 py-2.5 text-xs font-bold text-zinc-400 transition hover:bg-zinc-800/70 hover:text-white sm:text-sm">
+          Apple Music 100
+          <span class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300">2024</span>
+        </button>
+        <button data-list="rs" class="list-tab flex-1 min-w-[140px] rounded-xl bg-transparent px-3.5 py-2.5 text-xs font-bold text-zinc-400 transition hover:bg-zinc-800/70 hover:text-white sm:text-sm">
+          Rolling Stone 100
+          <span class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300">2020/23</span>
+        </button>
+        <button data-list="cos" class="list-tab flex-1 min-w-[140px] rounded-xl bg-transparent px-3.5 py-2.5 text-xs font-bold text-zinc-400 transition hover:bg-zinc-800/70 hover:text-white sm:text-sm">
+          Consequence 100
+          <span class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300">CoS</span>
+        </button>
+        <button data-list="nme" class="list-tab flex-1 min-w-[140px] rounded-xl bg-transparent px-3.5 py-2.5 text-xs font-bold text-zinc-400 transition hover:bg-zinc-800/70 hover:text-white sm:text-sm">
+          NME Top 100
+          <span class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300">2013</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section id="statsSection" class="mb-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4">
+        <div class="flex items-center justify-between">
+          <span id="statLabel" class="text-xs font-medium uppercase tracking-wider text-zinc-400">Albums in View</span>
+          <span id="statBadge" class="rounded-full bg-[#fa2d48]/15 px-2 py-0.5 text-[10px] font-semibold text-[#fa2d48]">Apple Music</span>
+        </div>
+        <div class="mt-2 flex items-baseline gap-2">
+          <span id="statTotal" class="text-3xl font-black tracking-tight text-white">100</span>
+          <span id="statFiltered" class="text-xs text-zinc-500">showing 100</span>
+        </div>
+      </div>
+
+      <div class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4">
+        <div class="text-xs font-medium uppercase tracking-wider text-zinc-400">Top Artists</div>
+        <div id="statTopArtists" class="mt-2 text-sm font-semibold text-zinc-100 leading-snug">
+          Loading...
+        </div>
+      </div>
+
+      <div class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4 sm:col-span-2">
+        <div class="mb-2 flex items-center justify-between">
+          <span class="text-xs font-medium uppercase tracking-wider text-zinc-400">Decade Breakdown</span>
+          <span class="text-[11px] text-zinc-500">1959 &ndash; 2023</span>
+        </div>
+        <div id="decadeBreakdown" class="flex flex-wrap gap-1.5">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Controls Bar: Search, Filters, Sort, View Switcher -->
+    <section class="mb-6 rounded-2xl border border-zinc-800/80 bg-[#121216] p-3.5 sm:p-4">
+      <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+        <!-- Search Input -->
+        <div class="relative flex-1">
+          <svg class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="Search album title, artist, genre, or year..."
+            class="w-full rounded-xl border border-zinc-800 bg-[#09090b] py-2.5 pl-10 pr-9 text-sm text-zinc-100 placeholder-zinc-500 outline-none transition focus:border-[#fa2d48]/70 focus:ring-2 focus:ring-[#fa2d48]/20"
+          />
+          <button id="clearSearchBtn" class="hidden absolute right-3 top-1/2 -translate-y-1/2 rounded-md p-1 text-zinc-500 hover:text-zinc-200" aria-label="Clear search">
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Dropdown Filters & View Switcher -->
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Decade Filter -->
+          <select id="decadeFilter" class="rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2.5 text-xs font-medium text-zinc-200 outline-none transition focus:border-[#fa2d48]/70 sm:text-sm">
+            <option value="all">All Decades</option>
+            <option value="1950s">1950s</option>
+            <option value="1960s">1960s</option>
+            <option value="1970s">1970s</option>
+            <option value="1980s">1980s</option>
+            <option value="1990s">1990s</option>
+            <option value="2000s">2000s</option>
+            <option value="2010s">2010s</option>
+            <option value="2020s">2020s</option>
+          </select>
+
+          <!-- Genre Filter -->
+          <select id="genreFilter" class="rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2.5 text-xs font-medium text-zinc-200 outline-none transition focus:border-[#fa2d48]/70 sm:text-sm">
+            <option value="all">All Genres</option>
+          </select>
+
+          <!-- Sort Select -->
+          <select id="sortSelect" class="rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2.5 text-xs font-medium text-zinc-200 outline-none transition focus:border-[#fa2d48]/70 sm:text-sm">
+            <option value="rank-asc">Rank: 1 &ndash; 100</option>
+            <option value="rank-desc">Rank: 100 &ndash; 1</option>
+            <option value="consensus-desc">Consensus Score</option>
+            <option value="year-desc">Year: Newest First</option>
+            <option value="year-asc">Year: Oldest First</option>
+            <option value="alpha-asc">Title: A &ndash; Z</option>
+            <option value="artist-asc">Artist: A &ndash; Z</option>
+          </select>
+
+          <!-- Reset Button -->
+          <button id="resetFiltersBtn" class="hidden rounded-xl border border-zinc-700 bg-zinc-900 px-3 py-2.5 text-xs font-medium text-zinc-300 transition hover:bg-zinc-800 hover:text-white sm:text-sm">
+            Reset
+          </button>
+
+          <!-- View Switcher -->
+          <div class="inline-flex rounded-xl border border-zinc-800 bg-[#09090b] p-1">
+            <button id="gridViewBtn" class="inline-flex items-center gap-1.5 rounded-lg bg-zinc-800 px-3 py-1.5 text-xs font-semibold text-white transition" title="Grid View">
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+              <span class="hidden sm:inline">Grid</span>
+            </button>
+            <button id="listViewBtn" class="inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-400 transition hover:text-white" title="Table/List View">
+              <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="8" y1="6" x2="21" y2="6"></line>
+                <line x1="8" y1="12" x2="21" y2="12"></line>
+                <line x1="8" y1="18" x2="21" y2="18"></line>
+                <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                <line x1="3" y1="18" x2="3.01" y2="18"></line>
+              </svg>
+              <span class="hidden sm:inline">List</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Container -->
+    <section id="gridView" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></section>
+
+    <section id="listView" class="hidden overflow-hidden rounded-2xl border border-zinc-800/80 bg-[#121216]">
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="border-b border-zinc-800 bg-[#0d0d11] text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
+            <tr>
+              <th class="px-4 py-3.5 w-16">#</th>
+              <th class="px-4 py-3.5">Album</th>
+              <th class="px-4 py-3.5">Artist</th>
+              <th class="px-4 py-3.5 hidden lg:table-cell">Rankings</th>
+              <th class="px-4 py-3.5 hidden sm:table-cell">Genre</th>
+              <th class="px-4 py-3.5 w-20 text-right">Year</th>
+              <th class="px-4 py-3.5 hidden md:table-cell">Label</th>
+            </tr>
+          </thead>
+          <tbody id="listTableBody" class="divide-y divide-zinc-800/60"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="hidden rounded-2xl border border-zinc-800/80 bg-[#121216] px-6 py-16 text-center">
+      <div class="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-zinc-800/70 text-zinc-400">
+        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </div>
+      <h3 class="text-base font-bold text-white">No albums match your search</h3>
+      <p class="mt-1 text-sm text-zinc-400">Try adjusting your keywords, decade, or genre filter.</p>
+      <button id="emptyResetBtn" class="mt-4 rounded-xl bg-zinc-100 px-4 py-2 text-xs font-semibold text-zinc-950 transition hover:bg-white">Clear All Filters</button>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-12 border-t border-zinc-800/80 bg-[#09090b] py-8">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 text-xs text-zinc-500 sm:flex-row sm:px-6 lg:px-8">
+      <p>Top 100 Albums of All Time &middot; Multi-List Archive (Apple Music, Rolling Stone, Consequence of Sound).</p>
+      <p>Click any album card or row to inspect rank comparisons &amp; copy JSON.</p>
+    </div>
+  </footer>
+
+  <!-- Album Detail Modal -->
+  <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
+    <div id="detailModalContent" class="relative w-full max-w-xl overflow-hidden rounded-3xl border border-zinc-800 bg-[#121216] shadow-2xl animate-fade-in">
+      <!-- Close Button -->
+      <button id="closeDetailBtn" class="absolute right-4 top-4 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/50 text-zinc-300 backdrop-blur transition hover:bg-black/80 hover:text-white" aria-label="Close modal">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Modal Banner -->
+      <div id="modalBanner" class="relative flex items-end gap-5 p-6 pb-5 pt-10">
+        <div id="modalVinyl" class="relative flex h-24 w-24 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-white/20 shadow-2xl sm:h-28 sm:w-28">
+          <img id="modalArtImg" src="" alt="" class="album-art-img absolute inset-0 h-full w-full object-cover" />
+          <span id="modalRankBadge" class="relative z-10 rounded-lg bg-black/55 px-2 py-0.5 text-2xl font-black text-white backdrop-blur-sm drop-shadow">#1</span>
+        </div>
+        <div class="min-w-0 flex-1 pb-1">
+          <div id="modalGenrePill" class="mb-2 inline-flex rounded-full px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider"></div>
+          <h2 id="modalTitle" class="text-xl font-black leading-tight text-white sm:text-2xl"></h2>
+          <p id="modalArtist" class="mt-1 text-sm font-medium text-zinc-200"></p>
+        </div>
+      </div>
+
+      <!-- Weighted Borda Count Controls (visible in Unified Consensus mode) -->
+      <div id="weightsPanel" class="hidden mt-3.5 border-t border-zinc-800/80 pt-3.5">
+        <div class="flex flex-col gap-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-zinc-400">Borda Weights (0&ndash;400)</span>
+            <button data-preset="equal" class="weight-preset rounded-lg bg-[#fa2d48]/20 border border-[#fa2d48]/50 px-2.5 py-1 text-[11px] font-semibold text-white transition">Equal (1×)</button>
+            <button data-preset="classic" class="weight-preset rounded-lg bg-zinc-900 border border-zinc-800 px-2.5 py-1 text-[11px] font-semibold text-zinc-400 hover:text-white transition">Classic Focus</button>
+            <button data-preset="modern" class="weight-preset rounded-lg bg-zinc-900 border border-zinc-800 px-2.5 py-1 text-[11px] font-semibold text-zinc-400 hover:text-white transition">Modern Focus</button>
+            <button data-preset="ukindie" class="weight-preset rounded-lg bg-zinc-900 border border-zinc-800 px-2.5 py-1 text-[11px] font-semibold text-zinc-400 hover:text-white transition">UK / Indie Focus</button>
+          </div>
+          <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            <label class="flex flex-col gap-1">
+              <div class="flex items-center justify-between text-[11px] font-semibold">
+                <span class="text-rose-400">Apple Music (2024)</span>
+                <span id="wAMLabel" class="font-mono text-zinc-200">1.0×</span>
+              </div>
+              <input id="wAMSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-[#fa2d48]" />
+            </label>
+            <label class="flex flex-col gap-1">
+              <div class="flex items-center justify-between text-[11px] font-semibold">
+                <span class="text-amber-400">Rolling Stone (20/23)</span>
+                <span id="wRSLabel" class="font-mono text-zinc-200">1.0×</span>
+              </div>
+              <input id="wRSSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-amber-400" />
+            </label>
+            <label class="flex flex-col gap-1">
+              <div class="flex items-center justify-between text-[11px] font-semibold">
+                <span class="text-cyan-400">Consequence (CoS)</span>
+                <span id="wCoSLabel" class="font-mono text-zinc-200">1.0×</span>
+              </div>
+              <input id="wCoSSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-cyan-400" />
+            </label>
+            <label class="flex flex-col gap-1">
+              <div class="flex items-center justify-between text-[11px] font-semibold">
+                <span class="text-violet-400">NME (2013)</span>
+                <span id="wNMELabel" class="font-mono text-zinc-200">1.0×</span>
+              </div>
+              <input id="wNMESlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-violet-400" />
+            </label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Container -->
+      <!-- Modal Body -->
+      <div class="space-y-5 p-6 pt-4">
+        <div class="grid grid-cols-3 gap-3">
+          <div class="rounded-2xl border border-zinc-800/80 bg-[#09090b] p-3">
+            <div class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Consensus</div>
+            <div id="modalMetaRank" class="mt-0.5 text-base font-bold text-white"></div>
+          </div>
+          <div class="rounded-2xl border border-zinc-800/80 bg-[#09090b] p-3">
+            <div class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Release Year</div>
+            <div id="modalMetaYear" class="mt-0.5 text-base font-bold text-white"></div>
+          </div>
+          <div class="rounded-2xl border border-zinc-800/80 bg-[#09090b] p-3">
+            <div class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Decade</div>
+            <div id="modalMetaDecade" class="mt-0.5 text-base font-bold text-white"></div>
+          </div>
+        </div>
+
+        <!-- Rank Comparison Block -->
+        <div class="rounded-2xl border border-zinc-800/80 bg-[#09090b] p-4">
+          <div class="mb-2.5 flex items-center justify-between">
+            <span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Rank Comparison</span>
+            <span id="modalListCount" class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] font-semibold text-zinc-300"></span>
+          </div>
+          <div class="grid grid-cols-2 gap-2 sm:grid-cols-4">
+            <div class="rounded-xl border border-zinc-800/80 bg-[#121216] p-2.5 text-center">
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-rose-400">Apple Music</div>
+              <div id="modalRankAM" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
+              <div id="modalPtsAM" class="mt-0.5 text-[10px] font-mono text-zinc-400">0 pts</div>
+            </div>
+            <div class="rounded-xl border border-zinc-800/80 bg-[#121216] p-2.5 text-center">
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-amber-400">Rolling Stone</div>
+              <div id="modalRankRS" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
+              <div id="modalPtsRS" class="mt-0.5 text-[10px] font-mono text-zinc-400">0 pts</div>
+            </div>
+            <div class="rounded-xl border border-zinc-800/80 bg-[#121216] p-2.5 text-center">
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-cyan-400">Consequence</div>
+              <div id="modalRankCoS" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
+              <div id="modalPtsCoS" class="mt-0.5 text-[10px] font-mono text-zinc-400">0 pts</div>
+            </div>
+            <div class="rounded-xl border border-zinc-800/80 bg-[#121216] p-2.5 text-center">
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-violet-400">NME (2013)</div>
+              <div id="modalRankNME" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
+              <div id="modalPtsNME" class="mt-0.5 text-[10px] font-mono text-zinc-400">0 pts</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-zinc-800/80 bg-[#09090b] p-4">
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Record Label</div>
+          <div id="modalLabel" class="mt-1 text-sm font-semibold text-zinc-100"></div>
+          <div class="mt-3 text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Archive Note</div>
+          <p id="modalNote" class="mt-1 text-sm leading-relaxed text-zinc-300"></p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-end gap-2.5">
+          <button id="refetchCoverBtn" class="inline-flex items-center gap-2 rounded-xl border border-zinc-700 bg-zinc-900 px-3.5 py-2.5 text-xs font-semibold text-zinc-200 transition hover:bg-zinc-800 hover:text-white active:scale-95 sm:text-sm">
+            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="23 4 23 10 17 10"></polyline>
+              <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+            </svg>
+            Refetch Cover
+          </button>
+          <button id="copyAlbumJsonBtn" class="inline-flex items-center gap-2 rounded-xl bg-zinc-100 px-4 py-2.5 text-xs font-semibold text-zinc-950 transition hover:bg-white active:scale-95 sm:text-sm">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            Copy Album JSON
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Export Database Modal -->
+  <div id="exportModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
+    <div class="relative w-full max-w-md rounded-3xl border border-zinc-800 bg-[#121216] p-6 shadow-2xl animate-fade-in">
+      <button id="closeExportBtn" class="absolute right-4 top-4 flex h-8 w-8 items-center justify-center rounded-full bg-zinc-800 text-zinc-300 transition hover:bg-zinc-700 hover:text-white" aria-label="Close export modal">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <h3 class="text-lg font-extrabold text-white">Export Database</h3>
+      <p class="mt-1 text-sm text-zinc-400">Download or copy either the currently selected list or the unified multi-list database.</p>
+
+      <!-- Export Scope Toggle -->
+      <div class="mt-4 flex rounded-xl border border-zinc-800 bg-[#09090b] p-1">
+        <button id="exportScopeCurrent" class="flex-1 rounded-lg bg-zinc-800 px-3 py-1.5 text-xs font-semibold text-white transition">Current List</button>
+        <button id="exportScopeUnified" class="flex-1 rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-400 transition hover:text-white">Unified All-Lists</button>
+      </div>
+
+      <div class="mt-4 space-y-3">
+        <!-- JSON Section -->
+        <div class="rounded-2xl border border-zinc-800 bg-[#09090b] p-4">
+          <div class="mb-2.5 flex items-center justify-between">
+            <span class="text-sm font-bold text-white">JSON Format</span>
+            <span class="rounded-md bg-zinc-800 px-2 py-0.5 text-[10px] font-semibold text-zinc-400">.json</span>
+          </div>
+          <div class="flex gap-2">
+            <button id="downloadJsonBtn" class="flex-1 rounded-xl bg-zinc-100 px-3 py-2 text-xs font-semibold text-zinc-950 transition hover:bg-white">Download JSON</button>
+            <button id="copyJsonBtn" class="flex-1 rounded-xl border border-zinc-700 bg-zinc-900 px-3 py-2 text-xs font-semibold text-zinc-200 transition hover:bg-zinc-800">Copy JSON</button>
+          </div>
+        </div>
+
+        <!-- CSV Section -->
+        <div class="rounded-2xl border border-zinc-800 bg-[#09090b] p-4">
+          <div class="mb-2.5 flex items-center justify-between">
+            <span class="text-sm font-bold text-white">CSV Format</span>
+            <span class="rounded-md bg-zinc-800 px-2 py-0.5 text-[10px] font-semibold text-zinc-400">.csv</span>
+          </div>
+          <div class="flex gap-2">
+            <button id="downloadCsvBtn" class="flex-1 rounded-xl bg-zinc-100 px-3 py-2 text-xs font-semibold text-zinc-950 transition hover:bg-white">Download CSV</button>
+            <button id="copyCsvBtn" class="flex-1 rounded-xl border border-zinc-700 bg-zinc-900 px-3 py-2 text-xs font-semibold text-zinc-200 transition hover:bg-zinc-800">Copy CSV</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="pointer-events-none fixed bottom-6 left-1/2 z-[60] -translate-x-1/2 translate-y-4 rounded-xl border border-zinc-700 bg-zinc-900/95 px-4 py-2.5 text-xs font-semibold text-white opacity-0 shadow-xl backdrop-blur transition-all duration-300 sm:text-sm">
+    Copied to clipboard!
+  </div>
+
+  <script>
+    // =========================================================================
+    // COMPLETE 100-ALBUM DATASET (Apple Music 100 Best Albums, 2024)
+    // Enriched with accurate primary Genre, Record Label, and Archive Note
+    // =========================================================================
+    const ALBUMS = [
+      { rank: 1, title: "The Miseducation of Lauryn Hill", artist: "Lauryn Hill", year: 1998, genre: "R&B/Soul", label: "Ruffhouse / Columbia", note: "A monumental solo debut blending neo-soul, hip-hop, and reggae into a deeply personal portrait of love, motherhood, and artistry." },
+      { rank: 2, title: "Thriller", artist: "Michael Jackson", year: 1982, genre: "Pop", label: "Epic", note: "The best-selling album in history, uniting pop, funk, rock, and R&B with Quincy Jones's peerless production." },
+      { rank: 3, title: "Abbey Road", artist: "The Beatles", year: 1969, genre: "Rock", label: "Apple", note: "The Beatles' swansong in the studio, crowned by the breathtaking side-two medley and lush Moog synthesizer textures." },
+      { rank: 4, title: "Purple Rain", artist: "Prince and the Revolution", year: 1984, genre: "Pop", label: "Warner Bros.", note: "An electrifying soundtrack that fused rock guitar pyrotechnics, synth-pop, and Minneapolis funk into pure spectacle." },
+      { rank: 5, title: "Blonde", artist: "Frank Ocean", year: 2016, genre: "R&B/Soul", label: "Boys Don't Cry", note: "An avant-garde, impressionistic masterpiece exploring memory, longing, and identity with hushed vocal intimacy." },
+      { rank: 6, title: "Songs in the Key of Life", artist: "Stevie Wonder", year: 1976, genre: "R&B/Soul", label: "Tamla / Motown", note: "A sprawling double-album celebration of joy, spirituality, and social consciousness at the peak of Wonder's classic period." },
+      { rank: 7, title: "good kid, m.A.A.d city", artist: "Kendrick Lamar", year: 2012, genre: "Hip-Hop", label: "Top Dawg / Aftermath / Interscope", note: "A cinematic coming-of-age short film set in Compton, cementing Kendrick Lamar as a generational storyteller." },
+      { rank: 8, title: "Back to Black", artist: "Amy Winehouse", year: 2006, genre: "R&B/Soul", label: "Island", note: "Raw, witty songwriting draped in vintage 1960s girl-group and soul arrangements produced by Mark Ronson and Salaam Remi." },
+      { rank: 9, title: "Nevermind", artist: "Nirvana", year: 1991, genre: "Rock", label: "DGC", note: "The visceral grunge landmark that shattered 1980s hair-metal excess and redefined mainstream rock overnight." },
+      { rank: 10, title: "Lemonade", artist: "Beyoncé", year: 2016, genre: "R&B/Soul", label: "Parkwood / Columbia", note: "A fearless visual album weaving rock, country, trap, and soul into an unflinching meditation on betrayal and Black womanhood." },
+      { rank: 11, title: "Rumours", artist: "Fleetwood Mac", year: 1977, genre: "Rock", label: "Warner Bros.", note: "Born from intense interpersonal heartbreak, yet polished into some of the most effortless pop-rock harmonies ever recorded." },
+      { rank: 12, title: "OK Computer", artist: "Radiohead", year: 1997, genre: "Alternative", label: "Parlophone / Capitol", note: "A prophetic, claustrophobic art-rock epic capturing late-20th-century alienation and technological anxiety." },
+      { rank: 13, title: "The Blueprint", artist: "Jay-Z", year: 2001, genre: "Hip-Hop", label: "Roc-A-Fella / Def Jam", note: "Anchored by warm, sped-up soul samples from Kanye West and Just Blaze, showcasing Jay-Z's razor-sharp command." },
+      { rank: 14, title: "Highway 61 Revisited", artist: "Bob Dylan", year: 1965, genre: "Rock", label: "Columbia", note: "Dylan fully embraces electric rock, delivering surreal poetic fire ignited by 'Like a Rolling Stone'." },
+      { rank: 15, title: "21", artist: "Adele", year: 2011, genre: "Pop", label: "XL / Columbia", note: "A towering heartbreak ballad cycle carried by one of the most commanding vocal performances of the 21st century." },
+      { rank: 16, title: "Blue", artist: "Joni Mitchell", year: 1971, genre: "Folk", label: "Reprise", note: "Unvarnished emotional honesty paired with innovative open guitar tunings and crystalline soprano melodies." },
+      { rank: 17, title: "What's Going On", artist: "Marvin Gaye", year: 1971, genre: "R&B/Soul", label: "Tamla / Motown", note: "A seamless, lushly orchestrated concept suite addressing war, ecology, and civil rights from a deeply empathetic perspective." },
+      { rank: 18, title: "1989 (Taylor's Version)", artist: "Taylor Swift", year: 2023, genre: "Pop", label: "Republic", note: "Swift's definitive synth-pop triumph re-recorded with crisp clarity and treasured 'From the Vault' additions." },
+      { rank: 19, title: "The Chronic", artist: "Dr. Dre", year: 1992, genre: "Hip-Hop", label: "Death Row / Interscope", note: "The glossy, P-Funk-laced G-funk blueprint that shifted hip-hop's center of gravity to the West Coast." },
+      { rank: 20, title: "Pet Sounds", artist: "The Beach Boys", year: 1966, genre: "Pop", label: "Capitol", note: "Brian Wilson's symphonic pop miracle, layering harpsichords, theremins, and celestial harmonies into teenage symphonies." },
+      { rank: 21, title: "Revolver", artist: "The Beatles", year: 1966, genre: "Rock", label: "Parlophone", note: "A studio revolution introducing tape loops, sitars, and psychedelic experimentation into tight three-minute pop songs." },
+      { rank: 22, title: "Born to Run", artist: "Bruce Springsteen", year: 1975, genre: "Rock", label: "Columbia", note: "Widescreen, Wall-of-Sound heartland rock brimming with romantic yearning and open-highway escapism." },
+      { rank: 23, title: "Discovery", artist: "Daft Punk", year: 2001, genre: "Electronic", label: "Virgin", note: "A joyous French house odyssey built on disco samples, vocoders, and pure nostalgic euphoria." },
+      { rank: 24, title: "The Rise and Fall of Ziggy Stardust and the Spiders from Mars", artist: "David Bowie", year: 1972, genre: "Rock", label: "RCA", note: "Bowie's glittering glam-rock concept album following an alien messiah through the spectacle of stardom." },
+      { rank: 25, title: "Kind of Blue", artist: "Miles Davis", year: 1959, genre: "Jazz", label: "Columbia", note: "The definitive modal jazz recording—cool, spacious, timeless, and endlessly influential." },
+      { rank: 26, title: "My Beautiful Dark Twisted Fantasy", artist: "Kanye West", year: 2010, genre: "Hip-Hop", label: "Roc-A-Fella / Def Jam", note: "Maximalist hip-hop grandeur fusing progressive rock samples, choir arrangements, and unfiltered self-examination." },
+      { rank: 27, title: "Led Zeppelin II", artist: "Led Zeppelin", year: 1969, genre: "Rock", label: "Atlantic", note: "Thunderous hard-rock riffs and blues-drenched fury recorded on the road between electrifying live shows." },
+      { rank: 28, title: "The Dark Side of the Moon", artist: "Pink Floyd", year: 1973, genre: "Rock", label: "Harvest / Capitol", note: "A seamless sonic journey through greed, time, madness, and mortality, engineered to audiophile perfection." },
+      { rank: 29, title: "The Low End Theory", artist: "A Tribe Called Quest", year: 1991, genre: "Hip-Hop", label: "Jive", note: "Laid-back jazz-rap perfection featuring upright bass grooves, sharp social wit, and effortless chemistry." },
+      { rank: 30, title: "When We All Fall Asleep, Where Do We Go?", artist: "Billie Eilish", year: 2019, genre: "Pop", label: "Darkroom / Interscope", note: "Whispered bedroom alt-pop meets cavernous bass drops, reshaping pop minimalism for a new generation." },
+      { rank: 31, title: "Jagged Little Pill", artist: "Alanis Morissette", year: 1995, genre: "Rock", label: "Maverick / Reprise", note: "Cathartic, fiercely honest alternative rock anthems delivered with unforgettable vocal intensity." },
+      { rank: 32, title: "Ready to Die", artist: "The Notorious B.I.G.", year: 1994, genre: "Hip-Hop", label: "Bad Boy / Arista", note: "Biggie's gripping semi-autobiographical debut paired nimble East Coast lyricism with booming Bad Boy production." },
+      { rank: 33, title: "Kid A", artist: "Radiohead", year: 2000, genre: "Alternative", label: "Parlophone / Capitol", note: "A daring left turn away from guitars into glitchy electronics, krautrock pulses, and haunted ambient brass." },
+      { rank: 34, title: "It Takes a Nation of Millions to Hold Us Back", artist: "Public Enemy", year: 1988, genre: "Hip-Hop", label: "Def Jam / Columbia", note: "Urgent political firestorms layered over the Bomb Squad's chaotic, dense sample collages." },
+      { rank: 35, title: "London Calling", artist: "The Clash", year: 1979, genre: "Rock", label: "CBS / Epic", note: "An explosive double LP expanding punk's borders into reggae, ska, rockabilly, and jazz with fierce urgency." },
+      { rank: 36, title: "Beyoncé", artist: "Beyoncé", year: 2013, genre: "R&B/Soul", label: "Parkwood / Columbia", note: "The surprise visual-album drop that revolutionized music release strategy while pushing R&B into sleek, mature territory." },
+      { rank: 37, title: "Enter the Wu-Tang (36 Chambers)", artist: "Wu-Tang Clan", year: 1993, genre: "Hip-Hop", label: "Loud / RCA", note: "Gritty Staten Island lyricism paired with RZA's stark, martial-arts-sampled beats." },
+      { rank: 38, title: "Tapestry", artist: "Carole King", year: 1971, genre: "Pop", label: "Ode / A&M", note: "Warm, intimate piano songwriting that defined the 1970s singer-songwriter era." },
+      { rank: 39, title: "Illmatic", artist: "Nas", year: 1994, genre: "Hip-Hop", label: "Columbia", note: "Ten tightly woven tracks of vivid Queensbridge street poetry over golden-era production." },
+      { rank: 40, title: "I Never Loved a Man the Way I Love You", artist: "Aretha Franklin", year: 1967, genre: "R&B/Soul", label: "Atlantic", note: "The breakthrough where the Queen of Soul found her unmistakable voice with Muscle Shoals grooves." },
+      { rank: 41, title: "Aquemini", artist: "Outkast", year: 1998, genre: "Hip-Hop", label: "LaFace / Arista", note: "Psychedelic Southern hip-hop bursting with live instrumentation, funk horns, and visionary storytelling." },
+      { rank: 42, title: "Control", artist: "Janet Jackson", year: 1986, genre: "Pop", label: "A&M", note: "Industrial-tinged funk-pop powered by Jam & Lewis as Janet claimed full creative and personal independence." },
+      { rank: 43, title: "Remain in Light", artist: "Talking Heads", year: 1980, genre: "Alternative", label: "Sire", note: "Polyrhythmic Afrobeat loops meet jittery new-wave art rock in collaboration with producer Brian Eno." },
+      { rank: 44, title: "Innervisions", artist: "Stevie Wonder", year: 1973, genre: "R&B/Soul", label: "Tamla / Motown", note: "A razor-sharp funk and soul commentary on urban life, spirituality, and political disillusionment." },
+      { rank: 45, title: "Homogenic", artist: "Björk", year: 1997, genre: "Electronic", label: "One Little Indian", note: "Icelandic string ensembles colliding with volcanic electronic beats and soaring, fearless vocals." },
+      { rank: 46, title: "Exodus", artist: "Bob Marley and the Wailers", year: 1977, genre: "Reggae", label: "Island / Tuff Gong", note: "Recorded in London exile, uniting militant liberation anthems with sublime roots reggae love songs." },
+      { rank: 47, title: "Take Care", artist: "Drake", year: 2011, genre: "Hip-Hop", label: "Young Money / Cash Money / Republic", note: "Moody, atmospheric R&B-infused rap that defined the emotional blueprint of 2010s hip-hop." },
+      { rank: 48, title: "Paul's Boutique", artist: "Beastie Boys", year: 1989, genre: "Hip-Hop", label: "Capitol", note: "A dizzying, encyclopedic sample-collage masterpiece crafted with the Dust Brothers." },
+      { rank: 49, title: "The Joshua Tree", artist: "U2", year: 1987, genre: "Rock", label: "Island", note: "Echoing stadium-sized rock inspired by the vast American desert and spiritual longing." },
+      { rank: 50, title: "Hounds of Love", artist: "Kate Bush", year: 1985, genre: "Pop", label: "EMI", note: "Fairlight CMI art-pop mastery split between dazzling singles and the haunting 'The Ninth Wave' suite." },
+      { rank: 51, title: "Sign o' the Times", artist: "Prince", year: 1987, genre: "Pop", label: "Paisley Park / Warner Bros.", note: "An astonishingly versatile double album jumping effortlessly from sparse funk to gospel and rock." },
+      { rank: 52, title: "Appetite for Destruction", artist: "Guns N' Roses", year: 1987, genre: "Rock", label: "Geffen", note: "Dangerous, riff-heavy Sunset Strip hard rock overflowing with raw adrenaline and classic hooks." },
+      { rank: 53, title: "Exile on Main St.", artist: "The Rolling Stones", year: 1972, genre: "Rock", label: "Rolling Stones", note: "Swampy, glorious rock 'n' roll excess mixing blues, gospel, and country in a French villa basement." },
+      { rank: 54, title: "A Love Supreme", artist: "John Coltrane", year: 1965, genre: "Jazz", label: "Impulse!", note: "A four-part spiritual jazz suite radiating transcendent improvisation and devotion." },
+      { rank: 55, title: "Anti", artist: "Rihanna", year: 2016, genre: "R&B/Soul", label: "Westbury Road / Roc Nation", note: "Rihanna casts aside predictable pop formulas for psychedelic soul, dancehall, and sultry experimentation." },
+      { rank: 56, title: "Disintegration", artist: "The Cure", year: 1989, genre: "Alternative", label: "Fiction / Elektra", note: "Lush, towering gothic-rock soundscapes shimmering with six-string basslines and romantic melancholy." },
+      { rank: 57, title: "Voodoo", artist: "D'Angelo", year: 2000, genre: "R&B/Soul", label: "Virgin", note: "Unquantized, hypnotic neo-soul recorded with the Soulquarians at Electric Lady Studios." },
+      { rank: 58, title: "(What's the Story) Morning Glory?", artist: "Oasis", year: 1995, genre: "Rock", label: "Creation", note: "Towering Britpop sing-alongs brimming with Beatlesque swagger and stadium-shaking choruses." },
+      { rank: 59, title: "AM", artist: "Arctic Monkeys", year: 2013, genre: "Rock", label: "Domino", note: "Sleek, nocturnal desert-rock riffs fused with hip-hop swing and razor-sharp late-night lyricism." },
+      { rank: 60, title: "The Velvet Underground & Nico", artist: "The Velvet Underground and Nico", year: 1967, genre: "Rock", label: "Verve", note: "The gritty, avant-garde blueprint for punk, noise rock, and indie music." },
+      { rank: 61, title: "Love Deluxe", artist: "Sade", year: 1992, genre: "R&B/Soul", label: "Epic", note: "Silky, restrained quiet-storm soul exuding timeless elegance and emotional depth." },
+      { rank: 62, title: "All Eyez on Me", artist: "2Pac", year: 1996, genre: "Hip-Hop", label: "Death Row / Interscope", note: "Hip-hop's first double studio album of original material, bursting with charisma, defiance, and West Coast bounce." },
+      { rank: 63, title: "Are You Experienced", artist: "The Jimi Hendrix Experience", year: 1967, genre: "Rock", label: "Track / Reprise", note: "Hendrix reimagines the electric guitar as an instrument of psychedelic wonder and boundless power." },
+      { rank: 64, title: "Baduizm", artist: "Erykah Badu", year: 1997, genre: "R&B/Soul", label: "Kedar / Universal", note: "A cool, jazzy neo-soul debut establishing Badu as a singular spiritual and rhythmic voice." },
+      { rank: 65, title: "3 Feet High and Rising", artist: "De La Soul", year: 1989, genre: "Hip-Hop", label: "Tommy Boy", note: "Playful, daisy-age hip-hop brimming with eclectic samples from Johnny Cash to Hall & Oates." },
+      { rank: 66, title: "The Queen Is Dead", artist: "The Smiths", year: 1986, genre: "Alternative", label: "Rough Trade", note: "Johnny Marr's sparkling jangle-pop guitars framed by Morrissey's sharp, darkly comedic lyricism." },
+      { rank: 67, title: "Dummy", artist: "Portishead", year: 1994, genre: "Electronic", label: "Go! Beat", note: "Film-noir trip-hop perfection driven by dusty breakbeats, eerie theremins, and Beth Gibbons's haunted alto." },
+      { rank: 68, title: "Is This It", artist: "The Strokes", year: 2001, genre: "Rock", label: "RCA / Rough Trade", note: "Lean, effortlessly cool garage rock that reignited guitar music for the new millennium." },
+      { rank: 69, title: "Master of Puppets", artist: "Metallica", year: 1986, genre: "Metal", label: "Elektra", note: "Complex, thrash-metal architecture tackling control, war, and addiction with ferocious precision." },
+      { rank: 70, title: "Straight Outta Compton", artist: "N.W.A", year: 1988, genre: "Hip-Hop", label: "Ruthless / Priority", note: "An uncompromising, explosive report from South Central Los Angeles that changed hip-hop forever." },
+      { rank: 71, title: "Trans-Europe Express", artist: "Kraftwerk", year: 1977, genre: "Electronic", label: "Kling Klang / Capitol", note: "Chiseled, hypnotic German synth-pop that laid the rhythmic foundation for hip-hop and techno." },
+      { rank: 72, title: "SOS", artist: "SZA", year: 2022, genre: "R&B/Soul", label: "Top Dawg / RCA", note: "A sprawling, fiercely vulnerable genre-hopper blending alt-R&B, pop-punk, folk, and hip-hop." },
+      { rank: 73, title: "Aja", artist: "Steely Dan", year: 1977, genre: "Rock", label: "ABC", note: "Studio-perfectionist jazz-rock featuring elite session musicians and sardonic, literate lyrics." },
+      { rank: 74, title: "The Downward Spiral", artist: "Nine Inch Nails", year: 1994, genre: "Alternative", label: "Nothing / Interscope", note: "A harrowing industrial-rock concept album turning raw distortion into cinematic catharsis." },
+      { rank: 75, title: "Supa Dupa Fly", artist: "Missy Elliott", year: 1997, genre: "Hip-Hop", label: "The Goldmind / Elektra", note: "Futuristic, off-kilter hip-hop and R&B crafted alongside Timbaland with boundless imagination." },
+      { rank: 76, title: "Un Verano Sin Ti", artist: "Bad Bunny", year: 2022, genre: "Latin", label: "Rimas", note: "A sun-drenched Puerto Rican summer epic uniting reggaeton, dembow, mambo, and indie pop." },
+      { rank: 77, title: "Like a Prayer", artist: "Madonna", year: 1989, genre: "Pop", label: "Sire / Warner Bros.", note: "Confessional, gospel-infused pop daringly intertwining faith, family, and rebellion." },
+      { rank: 78, title: "Goodbye Yellow Brick Road", artist: "Elton John", year: 1973, genre: "Pop", label: "DJM / MCA", note: "A dazzling double album bursting with glam-rock hooks, soaring ballads, and Bernie Taupin's vivid stories." },
+      { rank: 79, title: "Norman Fucking Rockwell!", artist: "Lana Del Rey", year: 2019, genre: "Alternative", label: "Polydor / Interscope", note: "Sweeping California baroque-pop examining American mythmaking with lush, poetic grace." },
+      { rank: 80, title: "The Marshall Mathers LP", artist: "Eminem", year: 2000, genre: "Hip-Hop", label: "Aftermath / Interscope", note: "Relentless technical rhyme schemes and provocative storytelling exploring sudden fame." },
+      { rank: 81, title: "After the Gold Rush", artist: "Neil Young", year: 1970, genre: "Rock", label: "Reprise", note: "Intimate piano and acoustic folk-rock meditations on love, nature, and fragile hope." },
+      { rank: 82, title: "Get Rich or Die Tryin'", artist: "50 Cent", year: 2003, genre: "Hip-Hop", label: "Shady / Aftermath / Interscope", note: "A blockbuster gangsta-rap juggernaut propelled by infectious hooks and unstoppable momentum." },
+      { rank: 83, title: "Horses", artist: "Patti Smith", year: 1975, genre: "Rock", label: "Arista", note: "Beat poetry electrified by raw proto-punk energy, opening the door for alternative rock." },
+      { rank: 84, title: "Doggystyle", artist: "Snoop Dogg", year: 1993, genre: "Hip-Hop", label: "Death Row / Interscope", note: "Snoop's silky, laid-back vocal flow gliding effortlessly over Dr. Dre's gleaming G-funk beats." },
+      { rank: 85, title: "Golden Hour", artist: "Kacey Musgraves", year: 2018, genre: "Country", label: "MCA Nashville", note: "Luminous, dreamy country-pop infused with gentle disco warmth and open-hearted optimism." },
+      { rank: 86, title: "My Life", artist: "Mary J. Blige", year: 1994, genre: "R&B/Soul", label: "Uptown / MCA", note: "A deeply cathartic cornerstone of hip-hop soul laid over classic, gritty East Coast beats." },
+      { rank: 87, title: "Blue Lines", artist: "Massive Attack", year: 1991, genre: "Electronic", label: "Wild Bunch / Virgin", note: "Bristol's pioneering trip-hop fusion of dub bass, hip-hop breaks, and velvety soul vocals." },
+      { rank: 88, title: "I Put a Spell on You", artist: "Nina Simone", year: 1965, genre: "Jazz", label: "Philips", note: "Commanding, spellbinding performances jumping effortlessly from smoky jazz to fiery blues and R&B." },
+      { rank: 89, title: "The Fame Monster", artist: "Lady Gaga", year: 2009, genre: "Pop", label: "Streamline / Interscope", note: "Theatrical, gothic-tinged electropop anthems confronting the darker shadows of celebrity." },
+      { rank: 90, title: "Back in Black", artist: "AC/DC", year: 1980, genre: "Rock", label: "Albert / Atlantic", note: "Unstoppable hard-rock riffs and thunderous drums serving as a roaring tribute to Bon Scott." },
+      { rank: 91, title: "Listen Without Prejudice Vol. 1", artist: "George Michael", year: 1990, genre: "Pop", label: "Columbia", note: "A sophisticated, soul-searching pivot spotlighting Michael's craft as a mature songwriter and vocalist." },
+      { rank: 92, title: "Flower Boy", artist: "Tyler, the Creator", year: 2017, genre: "Hip-Hop", label: "Columbia", note: "Lush, jazzy chords and tender self-reflection marking Tyler's stunning artistic evolution." },
+      { rank: 93, title: "A Seat at the Table", artist: "Solange", year: 2016, genre: "R&B/Soul", label: "Saint / Columbia", note: "Poised, silky R&B and spoken-word interludes celebrating Black resilience, healing, and pride." },
+      { rank: 94, title: "Untrue", artist: "Burial", year: 2007, genre: "Electronic", label: "Hyperdub", note: "Rain-soaked, ghostly UK garage and dubstep painted with vinyl crackle and yearning pitched vocals." },
+      { rank: 95, title: "Confessions", artist: "Usher", year: 2004, genre: "R&B/Soul", label: "Arista", note: "Smooth, chart-dominating R&B drama blending silky falsetto ballads with crunk-era club smashes." },
+      { rank: 96, title: "Pure Heroine", artist: "Lorde", year: 2013, genre: "Pop", label: "Universal", note: "Minimalist synth-pop capturing suburban teen restlessness with razor-sharp observational wit." },
+      { rank: 97, title: "Rage Against the Machine", artist: "Rage Against the Machine", year: 1992, genre: "Rock", label: "Epic", note: "Furious funk-metal riffs colliding with revolutionary rap vocals in an electrifying protest call." },
+      { rank: 98, title: "Astroworld", artist: "Travis Scott", year: 2018, genre: "Hip-Hop", label: "Cactus Jack / Grand Hustle / Epic", note: "A psychedelic, roller-coaster trap spectacle packed with sweeping beat switches and cosmic atmosphere." },
+      { rank: 99, title: "Hotel California", artist: "Eagles", year: 1976, genre: "Rock", label: "Asylum", note: "Sun-bleached harmonies wrapping around a dark, allegorical portrait of 1970s California excess." },
+      { rank: 100, title: "Body Talk", artist: "Robyn", year: 2010, genre: "Pop", label: "Konichiwa", note: "Heartbreak transformed into euphoric, crystalline Swedish electropop perfection." }
+    ];
+
+    // =========================================================================
+    // EXTRA CANONICAL ALBUMS (Used in Rolling Stone & Consequence of Sound)
+    // =========================================================================
+    const EXTRA_ALBUMS = [
+      { title: "Blood on the Tracks", artist: "Bob Dylan", year: 1975, genre: "Folk", label: "Columbia", note: "A searing, poetic masterpiece of heartbreak and memory widely hailed as Dylan's emotional peak." },
+      { title: "To Pimp a Butterfly", artist: "Kendrick Lamar", year: 2015, genre: "Hip-Hop", label: "Top Dawg / Aftermath / Interscope", note: "A monumental jazz-rap, funk, and spoken-word meditation on Black American identity and resilience." },
+      { title: "Sgt. Pepper's Lonely Hearts Club Band", artist: "The Beatles", year: 1967, genre: "Rock", label: "Parlophone / Capitol", note: "The psychedelic studio landmark that transformed rock albums into cohesive works of art." },
+      { title: "The Beatles (White Album)", artist: "The Beatles", year: 1968, genre: "Rock", label: "Apple", note: "A sprawling, eclectic double album spanning folk, hard rock, blues, and avant-garde studio collage." },
+      { title: "Rubber Soul", artist: "The Beatles", year: 1965, genre: "Rock", label: "Parlophone", note: "The pivotal transition from early pop-rock to introspective, folk-tinged songwriting." },
+      { title: "Off the Wall", artist: "Michael Jackson", year: 1979, genre: "Pop", label: "Epic", note: "Joyous, disco-funk perfection marking Michael Jackson's thrilling arrival as a solo superstar." },
+      { title: "Blonde on Blonde", artist: "Bob Dylan", year: 1966, genre: "Rock", label: "Columbia", note: "Wild, mercurial double album blending surrealist lyricism with Nashville blues-rock swing." },
+      { title: "Let It Bleed", artist: "The Rolling Stones", year: 1969, genre: "Rock", label: "Decca / London", note: "Dark, gospel-tinged rock classics closing the turbulent 1960s with unforgettable grit." },
+      { title: "Graceland", artist: "Paul Simon", year: 1986, genre: "Pop", label: "Warner Bros.", note: "An exuberant cross-cultural fusion uniting Simon's lyricism with South African mbaqanga rhythms." },
+      { title: "Ramones", artist: "Ramones", year: 1976, genre: "Rock", label: "Sire", note: "Twenty-nine minutes of buzzing, high-speed three-chord fury that ignited punk rock." },
+      { title: "The Great Twenty-Eight", artist: "Chuck Berry", year: 1982, genre: "Rock", label: "Chess", note: "The definitive anthology of the guitarist and songwriter who invented rock 'n' roll grammar." },
+      { title: "Station to Station", artist: "David Bowie", year: 1976, genre: "Rock", label: "RCA", note: "The Thin White Duke era blending icy krautrock grooves with sweeping plastic soul." },
+      { title: "Electric Ladyland", artist: "The Jimi Hendrix Experience", year: 1968, genre: "Rock", label: "Reprise", note: "Hendrix's expansive double-album vision of cosmic blues, funk, and studio wizardry." },
+      { title: "Star Time", artist: "James Brown", year: 1991, genre: "R&B/Soul", label: "Polydor", note: "A staggering four-disc chronicle of the Godfather of Soul's rhythmic revolution." },
+      { title: "Exile in Guyville", artist: "Liz Phair", year: 1993, genre: "Alternative", label: "Matador", note: "A sharp, witty indie-rock song-by-song answer to Exile on Main St." },
+      { title: "The Band", artist: "The Band", year: 1969, genre: "Rock", label: "Capitol", note: "Timeless Americana steeped in rustic harmonies, folklore, and communal musicianship." },
+      { title: "Led Zeppelin IV", artist: "Led Zeppelin", year: 1971, genre: "Rock", label: "Atlantic", note: "Heavy metal thunder meets mystical English folk, crowned by 'Stairway to Heaven'." },
+      { title: "Talking Book", artist: "Stevie Wonder", year: 1972, genre: "R&B/Soul", label: "Tamla / Motown", note: "Stevie's breakthrough into full creative autonomy, propelled by Clavinet funk and tender ballads." },
+      { title: "Astral Weeks", artist: "Van Morrison", year: 1968, genre: "Folk", label: "Warner Bros.", note: "Hypnotic, stream-of-consciousness Celtic soul recorded with acoustic jazz improvisers." },
+      { title: "Paid in Full", artist: "Eric B. & Rakim", year: 1987, genre: "Hip-Hop", label: "4th & B'way / Island", note: "Rakim's cool, complex internal rhymes forever elevated the art of MCing." },
+      { title: "Stankonia", artist: "Outkast", year: 2000, genre: "Hip-Hop", label: "LaFace / Arista", note: "Hyper-kinetic funk, rock, and Atlanta bass colliding in pure Afrofuturist spectacle." },
+      { title: "Live at the Apollo", artist: "James Brown", year: 1963, genre: "R&B/Soul", label: "King", note: "One of the most electrifying live albums ever captured, radiating unstoppable gospel-soul energy." },
+      { title: "Reasonable Doubt", artist: "Jay-Z", year: 1996, genre: "Hip-Hop", label: "Roc-A-Fella / Priority", note: "Cool, mafioso-noir lyricism establishing Jay-Z's razor-sharp narrative style." },
+      { title: "Renaissance", artist: "Beyoncé", year: 2022, genre: "Pop", label: "Parkwood / Columbia", note: "A joyous, seamless tribute to Black and queer dance-music heritage." },
+      { title: "Harvest", artist: "Neil Young", year: 1972, genre: "Rock", label: "Reprise", note: "Warm country-rock comfort paired with stark orchestral reflections." },
+      { title: "Loveless", artist: "My Bloody Valentine", year: 1991, genre: "Alternative", label: "Creation", note: "A swirling, dreamlike cathedral of fuzz-drenched shoegaze guitars and whispered melodies." },
+      { title: "The College Dropout", artist: "Kanye West", year: 2004, genre: "Hip-Hop", label: "Roc-A-Fella / Def Jam", note: "Chipmunk-soul production and witty everyday storytelling reshaping mainstream hip-hop." },
+      { title: "Lady Soul", artist: "Aretha Franklin", year: 1968, genre: "R&B/Soul", label: "Atlantic", note: "Gospel-powered soul perfection featuring 'Chain of Fools' and '(You Make Me Feel Like) A Natural Woman'." },
+      { title: "Super Fly", artist: "Curtis Mayfield", year: 1972, genre: "R&B/Soul", label: "Curtom", note: "Lush, socially incisive funk soundtrack pairing silky falsetto with stinging commentary." },
+      { title: "Who's Next", artist: "The Who", year: 1971, genre: "Rock", label: "Decca / Track", note: "Power chords meet pioneering synthesizer arpeggios on classic arena-rock anthems." },
+      { title: "The Sun Sessions", artist: "Elvis Presley", year: 1976, genre: "Rock", label: "RCA", note: "The raw, echoing Memphis recordings that sparked the birth of rockabilly and rock 'n' roll." },
+      { title: "Never Mind the Bollocks, Here's the Sex Pistols", artist: "Sex Pistols", year: 1977, genre: "Rock", label: "Virgin", note: "Snarling, anarchic UK punk rock that blew open British pop culture." },
+      { title: "There's a Riot Goin' On", artist: "Sly and the Family Stone", year: 1971, genre: "R&B/Soul", label: "Epic", note: "Murky, drum-machine-driven psychedelic funk reflecting the disillusionment of the early 1970s." },
+      { title: "Dusty in Memphis", artist: "Dusty Springfield", year: 1969, genre: "R&B/Soul", label: "Philips / Atlantic", note: "Sultry blue-eyed soul draped in glowing Memphis horns and timeless heartbreak." },
+      { title: "John Lennon/Plastic Ono Band", artist: "John Lennon", year: 1970, genre: "Rock", label: "Apple", note: "Stark, primal-scream emotional honesty stripping rock down to its rawest core." },
+      { title: "The Doors", artist: "The Doors", year: 1967, genre: "Rock", label: "Elektra", note: "Dark, theatrical psychedelic rock driven by organ swirls and Jim Morrison's baritone." },
+      { title: "The Wall", artist: "Pink Floyd", year: 1979, genre: "Rock", label: "Harvest / Columbia", note: "A monumental rock opera exploring isolation, fame, and psychological walls." },
+      { title: "My Aim Is True", artist: "Elvis Costello", year: 1977, genre: "Alternative", label: "Stiff / Columbia", note: "Sharp, furious pub-rock and new-wave wit packed with unforgettable hooks." },
+      { title: "Closer", artist: "Joy Division", year: 1980, genre: "Alternative", label: "Factory", note: "A stark, hypnotic post-punk monument echoing with gothic dread and beauty." },
+      { title: "The Freewheelin' Bob Dylan", artist: "Bob Dylan", year: 1963, genre: "Folk", label: "Columbia", note: "Timeless acoustic protest songs and tender love ballads from a rising folk icon." },
+      { title: "Beggars Banquet", artist: "The Rolling Stones", year: 1968, genre: "Rock", label: "Decca / London", note: "The Stones return to their rootsy blues-rock swagger with 'Sympathy for the Devil'." },
+      { title: "Pink Moon", artist: "Nick Drake", year: 1972, genre: "Folk", label: "Island", note: "Twenty-eight hushed minutes of transcendent solo acoustic guitar and fragile beauty." },
+      { title: "The Blueprint 2", artist: "Jay-Z", year: 2002, genre: "Hip-Hop", label: "Roc-A-Fella / Def Jam", note: "Ambitious double-album follow-up highlighting Jay-Z's stadium-sized production palette." },
+      { title: "American Idiot", artist: "Green Day", year: 2004, genre: "Rock", label: "Reprise", note: "An explosive punk-rock opera critiquing early-2000s media and politics." },
+      { title: "In Rainbows", artist: "Radiohead", year: 2007, genre: "Alternative", label: "XL / TBD", note: "Warm, intimate art-rock perfection famously debuted with a pay-what-you-want release." },
+      { title: "Funeral", artist: "Arcade Fire", year: 2004, genre: "Alternative", label: "Merge", note: "Anthemic, cathartic indie rock exploding with strings, accordions, and communal fervor." },
+      { title: "Channel Orange", artist: "Frank Ocean", year: 2012, genre: "R&B/Soul", label: "Def Jam", note: "Widescreen neo-soul storytelling balancing cinematic nostalgia with razor-sharp wit." },
+      { title: "Melodrama", artist: "Lorde", year: 2017, genre: "Pop", label: "Universal / Lava / Republic", note: "A vivid, ecstatic synth-pop chronicle of a single house party and young heartbreak." },
+      { title: "Folklore", artist: "Taylor Swift", year: 2020, genre: "Alternative", label: "Republic", note: "Hushed, literary indie-folk storytelling crafted in lockdown with Aaron Dessner and Jack Antonoff." },
+      { title: "Paranoid", artist: "Black Sabbath", year: 1970, genre: "Metal", label: "Vertigo / Warner Bros.", note: "Doom-laden riffs and apocalyptic visions that forged the blueprint for heavy metal." },
+      { title: "Bitches Brew", artist: "Miles Davis", year: 1970, genre: "Jazz", label: "Columbia", note: "A swirling, electric jazz-fusion cauldron that shattered genre boundaries forever." },
+      { title: "Doolittle", artist: "Pixies", year: 1989, genre: "Alternative", label: "4AD / Elektra", note: "Surreal, loud-quiet-loud alt-rock gems that directly inspired 1990s grunge." },
+      { title: "Marquee Moon", artist: "Television", year: 1977, genre: "Rock", label: "Elektra", note: "Interlocking, razor-sharp post-punk guitar solos soaring over tense New York rhythms." },
+      { title: "Unknown Pleasures", artist: "Joy Division", year: 1979, genre: "Alternative", label: "Factory", note: "Cavernous, atmospheric post-punk sculpted by Martin Hannett's visionary production." },
+      { title: "Music for the Masses", artist: "Depeche Mode", year: 1987, genre: "Electronic", label: "Mute / Sire", note: "Dark, industrial-tinged synth-pop built for massive stadium sing-alongs." },
+      { title: "Hunky Dory", artist: "David Bowie", year: 1971, genre: "Rock", label: "RCA", note: "Warm, piano-led art-rock classic introducing Bowie's dazzling range as a storyteller and pop chameleon." },
+      { title: "Different Class", artist: "Pulp", year: 1995, genre: "Alternative", label: "Island", note: "Jarvis Cocker's razor-sharp Britpop masterpiece of class, yearning, and disco-tinted indie drama." },
+      { title: "The Stone Roses", artist: "The Stone Roses", year: 1989, genre: "Alternative", label: "Silvertone", note: "Chiming psychedelic jangle guitars locked into shuffling funk beats, defining the Madchester era." },
+      { title: "Definitely Maybe", artist: "Oasis", year: 1994, genre: "Rock", label: "Creation", note: "Roaring, euphoric Britpop debut overflowing with swagger, giant choruses, and working-class ambition." },
+      { title: "Screamadelica", artist: "Primal Scream", year: 1991, genre: "Electronic", label: "Creation", note: "Psychedelic acid-house, gospel, and indie rock fused into a transcendent rave-era landmark." },
+      { title: "Parklife", artist: "Blur", year: 1994, genre: "Alternative", label: "Food / Parlophone", note: "Witty, kaleidoscope portrait of modern British life spanning music-hall pop, punk, and synth ballads." },
+      { title: "The Bends", artist: "Radiohead", year: 1995, genre: "Alternative", label: "Parlophone", note: "Soaring, emotionally raw guitar anthems marking Radiohead's leap from alt-rock to art-rock visionaries." },
+      { title: "Dog Man Star", artist: "Suede", year: 1994, genre: "Alternative", label: "Nude", note: "Lush, cinematic glam-rock melodrama swept up in towering strings and romantic decadence." },
+      { title: "Automatic for the People", artist: "R.E.M.", year: 1992, genre: "Alternative", label: "Warner Bros.", note: "Haunted, baroque acoustic meditations on mortality, nostalgia, and quiet endurance." },
+      { title: "Blue Lines", artist: "Massive Attack", year: 1991, genre: "Electronic", label: "Wild Bunch / Virgin", note: "Bristol's pioneering trip-hop fusion of dub bass, hip-hop breaks, and velvety soul vocals." },
+      { title: "Origin of Symmetry", artist: "Muse", year: 2001, genre: "Rock", label: "Taste / Mushroom", note: "Operatic, fuzz-drenched space rock colliding Rachmaninoff piano runs with towering riffs." },
+      { title: "Whatever People Say I Am, That's What I'm Not", artist: "Arctic Monkeys", year: 2006, genre: "Alternative", label: "Domino", note: "Breathless, razor-sharp Sheffield indie-rock chronicle of modern British nightlife." },
+      { title: "Silent Alarm", artist: "Bloc Party", year: 2005, genre: "Alternative", label: "Wichita", note: "Urgent, angular post-punk revival bursting with kinetic drumming and anxious lyricism." },
+      { title: "The Holy Bible", artist: "Manic Street Preachers", year: 1994, genre: "Alternative", label: "Epic", note: "A ferocious, uncompromising post-punk examination of history, power, and psychological turmoil." },
+      { title: "Mezzanine", artist: "Massive Attack", year: 1998, genre: "Electronic", label: "Circa / Virgin", note: "Nocturnal, bass-heavy trip-hop drenched in industrial guitars and hypnotic tension." },
+      { title: "Dry", artist: "PJ Harvey", year: 1992, genre: "Alternative", label: "Too Pure", note: "Raw, blistering debut trio record bursting with blues grit and fearless lyricism." },
+      { title: "Let England Shake", artist: "PJ Harvey", year: 2011, genre: "Alternative", label: "Island", note: "Ghostly, autoharp-driven folk-rock meditation on war, memory, and national identity." },
+      { title: "Low", artist: "David Bowie", year: 1977, genre: "Rock", label: "RCA", note: "Groundbreaking Berlin-era collaboration with Brian Eno splitting crisp art-rock from ambient synth vistas." },
+      { title: "Turn on the Bright Lights", artist: "Interpol", year: 2002, genre: "Alternative", label: "Matador", note: "Sleek, nocturnal New York post-punk shimmering with reverb-soaked guitars and deadpan romance." },
+      { title: "Cross", artist: "Justice", year: 2007, genre: "Electronic", label: "Ed Banger / Because", note: "Crushing French electro-house fusing slap-bass funk with stadium-metal distortion." },
+      { title: "The Libertines", artist: "The Libertines", year: 2004, genre: "Alternative", label: "Rough Trade", note: "Scrappy, romantic garage-rock chaos capturing the raw highs and heartbreak of the early 2000s UK scene." },
+      { title: "Up the Bracket", artist: "The Libertines", year: 2002, genre: "Alternative", label: "Rough Trade", note: "Electric, jittery London indie-punk bristling with poetic street energy and jagged guitars." },
+      { title: "Franz Ferdinand", artist: "Franz Ferdinand", year: 2004, genre: "Alternative", label: "Domino", note: "Sharp, danceable Glasgow art-rock built for disco floors and guitar-pop hooks." },
+      { title: "In the Aeroplane Over the Sea", artist: "Neutral Milk Hotel", year: 1998, genre: "Alternative", label: "Merge", note: "Fuzzy acoustic indie-folk epic bursting with brass horns, surreal imagery, and ecstatic devotion." },
+      { title: "Daydream Nation", artist: "Sonic Youth", year: 1988, genre: "Alternative", label: "Enigma / Blast First", note: "Sprawling, noise-rock landmark turning alternate guitar tunings into hypnotic downtown symphonies." },
+      { title: "Slanted and Enchanted", artist: "Pavement", year: 1992, genre: "Alternative", label: "Matador", note: "Slack, sun-bleached lo-fi indie rock overflowing with wry humor and effortless melodies." },
+      { title: "Psychocandy", artist: "The Jesus and Mary Chain", year: 1985, genre: "Alternative", label: "Blanco y Negro", note: "Sweet 1960s girl-group pop melodies drowned inside exhilarating walls of howling guitar feedback." },
+      { title: "Hatful of Hollow", artist: "The Smiths", year: 1984, genre: "Alternative", label: "Rough Trade", note: "Essential BBC session compilation spotlighting The Smiths' crystalline jangle and sharp wit." },
+      { title: "Meat Is Murder", artist: "The Smiths", year: 1985, genre: "Alternative", label: "Rough Trade", note: "Fierce, urgent sophomore LP pairing Marr's funk-tinged riffs with Morrissey's most biting commentary." },
+      { title: "Raw Power", artist: "Iggy and the Stooges", year: 1973, genre: "Rock", label: "Columbia", note: "Scorching, high-voltage proto-punk fury mixed to maximum adrenaline." },
+      { title: "Fun House", artist: "The Stooges", year: 1970, genre: "Rock", label: "Elektra", note: "Primal, saxophone-shrieking garage-rock chaos recorded live in the studio." },
+      { title: "The Modern Lovers", artist: "The Modern Lovers", year: 1976, genre: "Rock", label: "Beserkley", note: "Earnest, Velvets-inspired garage-rock anthems celebrating Massachusetts highways and modern life." },
+      { title: "My Life in the Bush of Ghosts", artist: "Brian Eno & David Byrne", year: 1981, genre: "Electronic", label: "Sire / E.G.", note: "Visionary found-sound sampling experiment blending polyrhythmic funk with archival radio voices." },
+      { title: "Tago Mago", artist: "Can", year: 1971, genre: "Alternative", label: "United Artists", note: "Hypnotic, endlessly inventive krautrock double album powered by Jaki Liebezeit's motorik pulse." },
+      { title: "Sound of Silver", artist: "LCD Soundsystem", year: 2007, genre: "Electronic", label: "DFA / Capitol", note: "Euphoric, bittersweet dance-punk anthem suite exploring aging, friendship, and New York nightlife." },
+      { title: "Since I Left You", artist: "The Avalanches", year: 2000, genre: "Electronic", label: "Modular / XL", note: "A joyous plunderphonics odyssey stitched together from over 3,500 vinyl samples." },
+      { title: "Lust for Life", artist: "Iggy Pop", year: 1977, genre: "Rock", label: "RCA", note: "Recharged Berlin classic powered by razor-sharp riffs and Iggy's unmistakable swagger." },
+      { title: "Heroes", artist: "David Bowie", year: 1977, genre: "Rock", label: "RCA", note: "Anthemic Berlin-era triumph uniting roaring Fripp guitars with icy ambient electronics." }
+    ];
+
+    // Build Master Catalog keyed by normalized title
+    const normKey = (title) => title.toLowerCase().replace(/[^a-z0-9]/g, "");
+    const CATALOG = new Map();
+
+    function registerAlbum(obj) {
+      const key = normKey(obj.title);
+      if (!CATALOG.has(key)) {
+        CATALOG.set(key, {
+          key,
+          title: obj.title,
+          artist: obj.artist,
+          year: obj.year,
+          genre: obj.genre,
+          label: obj.label,
+          note: obj.note,
+          ranks: { apple: null, rs: null, cos: null, nme: null }
+        });
+      }
+      return CATALOG.get(key);
+    }
+
+    // 1. Register all 100 Apple Music albums
+    ALBUMS.forEach(a => {
+      const entry = registerAlbum(a);
+      entry.ranks.apple = a.rank;
+    });
+
+    // 2. Register extra canonical albums
+    EXTRA_ALBUMS.forEach(a => registerAlbum(a));
+
+    // =========================================================================
+    // ROLLING STONE TOP 100 (2020/2023) — Ordered List of Titles
+    // =========================================================================
+    const RS_ORDER = [
+      "What's Going On", "Pet Sounds", "Blue", "Songs in the Key of Life", "Abbey Road",
+      "Nevermind", "Rumours", "Purple Rain", "Blood on the Tracks", "The Miseducation of Lauryn Hill",
+      "Revolver", "Thriller", "I Never Loved a Man the Way I Love You", "Exile on Main St.",
+      "It Takes a Nation of Millions to Hold Us Back", "London Calling", "My Beautiful Dark Twisted Fantasy",
+      "Highway 61 Revisited", "To Pimp a Butterfly", "Kid A", "Born to Run", "Ready to Die",
+      "The Velvet Underground & Nico", "Sgt. Pepper's Lonely Hearts Club Band", "Tapestry", "Horses",
+      "Enter the Wu-Tang (36 Chambers)", "Voodoo", "The Beatles (White Album)", "Are You Experienced",
+      "Kind of Blue", "Lemonade", "Back to Black", "Innervisions", "Rubber Soul", "Off the Wall",
+      "The Chronic", "Blonde on Blonde", "Remain in Light",
+      "The Rise and Fall of Ziggy Stardust and the Spiders from Mars", "Let It Bleed", "OK Computer",
+      "The Low End Theory", "Illmatic", "Sign o' the Times", "Graceland", "Ramones", "Exodus",
+      "Aquemini", "The Blueprint", "The Great Twenty-Eight", "Station to Station", "Electric Ladyland",
+      "Star Time", "The Dark Side of the Moon", "Exile in Guyville", "The Band", "Led Zeppelin IV",
+      "Talking Book", "Astral Weeks", "Paid in Full", "Appetite for Destruction", "Aja", "Stankonia",
+      "Live at the Apollo", "A Love Supreme", "Reasonable Doubt", "Hounds of Love", "Jagged Little Pill",
+      "Straight Outta Compton", "Renaissance", "Harvest", "Loveless", "The College Dropout", "Lady Soul",
+      "Super Fly", "Who's Next", "The Sun Sessions", "Blonde",
+      "Never Mind the Bollocks, Here's the Sex Pistols", "Beyoncé", "There's a Riot Goin' On",
+      "Dusty in Memphis", "Back in Black", "John Lennon/Plastic Ono Band",
+      "The Doors", "The Wall", "My Aim Is True", "Closer", "The Freewheelin' Bob Dylan",
+      "Beggars Banquet", "Pink Moon", "In Rainbows", "Funeral", "Channel Orange",
+      "Melodrama", "Folklore", "Paranoid", "Bitches Brew", "Doolittle"
+    ];
+
+    RS_ORDER.forEach((title, idx) => {
+      const entry = CATALOG.get(normKey(title));
+      if (entry) entry.ranks.rs = idx + 1;
+    });
+
+    // =========================================================================
+    // CONSEQUENCE OF SOUND TOP 100 — Ordered List of Titles
+    // =========================================================================
+    const COS_ORDER = [
+      "Abbey Road", "Pet Sounds", "Thriller", "The Velvet Underground & Nico", "Born to Run",
+      "The Dark Side of the Moon", "Sgt. Pepper's Lonely Hearts Club Band", "Blonde on Blonde",
+      "Let It Bleed", "Led Zeppelin IV", "Who's Next", "Hounds of Love", "OK Computer",
+      "What's Going On", "Blue", "Songs in the Key of Life", "Purple Rain", "Rumours",
+      "Nevermind", "Revolver", "Highway 61 Revisited", "Blood on the Tracks", "Kid A",
+      "To Pimp a Butterfly", "The Miseducation of Lauryn Hill", "London Calling",
+      "The Rise and Fall of Ziggy Stardust and the Spiders from Mars", "Exile on Main St.",
+      "Remain in Light", "Kind of Blue", "A Love Supreme", "It Takes a Nation of Millions to Hold Us Back",
+      "Illmatic", "Ready to Die", "My Beautiful Dark Twisted Fantasy", "good kid, m.A.A.d city",
+      "Blonde", "Lemonade", "In Rainbows", "Loveless", "Disintegration", "The Queen Is Dead",
+      "Paul's Boutique", "The Low End Theory", "Enter the Wu-Tang (36 Chambers)", "Voodoo",
+      "Tapestry", "Horses", "Astral Weeks", "Pink Moon", "Marquee Moon", "Unknown Pleasures",
+      "Closer", "Doolittle", "Is This It", "Funeral", "Discovery", "Dummy", "Homogenic",
+      "Trans-Europe Express", "Blue Lines", "Untrue", "Back to Black", "21", "Sign o' the Times",
+      "Off the Wall", "The Beatles (White Album)", "Rubber Soul", "Are You Experienced",
+      "Electric Ladyland", "Station to Station", "Graceland", "Ramones",
+      "Never Mind the Bollocks, Here's the Sex Pistols", "Appetite for Destruction",
+      "Master of Puppets", "Paranoid", "Back in Black", "Exodus", "Aja", "Harvest",
+      "After the Gold Rush", "Innervisions", "Talking Book", "Lady Soul",
+      "I Never Loved a Man the Way I Love You", "Live at the Apollo", "Super Fly",
+      "There's a Riot Goin' On", "Dusty in Memphis", "The Chronic", "The Blueprint",
+      "Aquemini", "Stankonia", "Control", "Like a Prayer", "The Joshua Tree",
+      "Norman Fucking Rockwell!", "Channel Orange", "When We All Fall Asleep, Where Do We Go?"
+    ];
+
+    COS_ORDER.forEach((title, idx) => {
+      const entry = CATALOG.get(normKey(title));
+      if (entry) entry.ranks.cos = idx + 1;
+    });
+
+    // =========================================================================
+    // NME TOP 100 GREATEST ALBUMS OF ALL TIME (2013) — Ordered List of Titles
+    // =========================================================================
+    const NME_ORDER = [
+      "The Queen Is Dead", "Revolver", "Hunky Dory", "Is This It", "The Velvet Underground & Nico",
+      "Different Class", "The Stone Roses", "Doolittle", "The Beatles (White Album)", "Definitely Maybe",
+      "Nevermind", "The Rise and Fall of Ziggy Stardust and the Spiders from Mars", "Loveless",
+      "London Calling", "Rubber Soul", "Blood on the Tracks", "OK Computer", "Blonde on Blonde",
+      "Screamadelica", "Kid A", "Parklife", "The Bends", "Exile on Main St.", "Unknown Pleasures",
+      "What's Going On", "Pet Sounds", "Disintegration", "Forever Changes", "Low", "Raw Power",
+      "Closer", "The Dark Side of the Moon", "Fun House", "Abbey Road", "Dog Man Star",
+      "Automatic for the People", "Blue", "The Holy Bible", "Whatever People Say I Am, That's What I'm Not",
+      "Marquee Moon", "Remain in Light", "Horses", "Astral Weeks", "Dummy", "Mezzanine",
+      "Dry", "Let England Shake", "Heroes", "Station to Station", "Turn on the Bright Lights",
+      "In the Aeroplane Over the Sea", "Funeral", "In Rainbows", "Silent Alarm",
+      "Daydream Nation", "Slanted and Enchanted", "Psychocandy", "Hatful of Hollow",
+      "Meat Is Murder", "Highway 61 Revisited", "The Freewheelin' Bob Dylan", "Born to Run",
+      "Rumours", "Purple Rain", "Thriller", "Sign o' the Times", "Songs in the Key of Life",
+      "Innervisions", "Are You Experienced", "Electric Ladyland", "Sgt. Pepper's Lonely Hearts Club Band",
+      "Led Zeppelin IV", "Beggars Banquet", "Let It Bleed", "The Doors", "Pink Moon",
+      "Harvest", "After the Gold Rush", "Ramones", "Never Mind the Bollocks, Here's the Sex Pistols",
+      "The Modern Lovers", "My Aim Is True", "Tago Mago", "Trans-Europe Express", "Homogenic",
+      "Discovery", "Sound of Silver", "Since I Left You", "The Miseducation of Lauryn Hill",
+      "It Takes a Nation of Millions to Hold Us Back", "Enter the Wu-Tang (36 Chambers)",
+      "Illmatic", "The Low End Theory", "Stankonia", "My Beautiful Dark Twisted Fantasy",
+      "good kid, m.A.A.d city", "Channel Orange", "Back to Black", "Origin of Symmetry", "Lust for Life"
+    ];
+
+    NME_ORDER.forEach((title, idx) => {
+      const entry = CATALOG.get(normKey(title));
+      if (entry) entry.ranks.nme = idx + 1;
+    });
+
+    // Compute Borda Count Consensus Score for every album in CATALOG (4 Lists)
+    // For each list: points = (101 - rank), unranked = 0
+    // Weighted formula: ((wAM * ptsAM) + (wRS * ptsRS) + (wCoS * ptsCoS) + (wNME * ptsNME)) / (wAM + wRS + wCoS + wNME) * 4 (out of 400)
+    function recomputeConsensus(weights = state.weights) {
+      const wAM = Number(weights.am);
+      const wRS = Number(weights.rs);
+      const wCoS = Number(weights.cos);
+      const wNME = Number(weights.nme);
+      const wSum = wAM + wRS + wCoS + wNME || 1;
+
+      CATALOG.forEach(entry => {
+        const ptsAM = entry.ranks.apple !== null ? (101 - entry.ranks.apple) : 0;
+        const ptsRS = entry.ranks.rs !== null ? (101 - entry.ranks.rs) : 0;
+        const ptsCoS = entry.ranks.cos !== null ? (101 - entry.ranks.cos) : 0;
+        const ptsNME = entry.ranks.nme !== null ? (101 - entry.ranks.nme) : 0;
+
+        const rList = [entry.ranks.apple, entry.ranks.rs, entry.ranks.cos, entry.ranks.nme].filter(v => v !== null);
+        entry.listCount = rList.length;
+        entry.bordaRaw = { apple: ptsAM, rs: ptsRS, cos: ptsCoS, nme: ptsNME };
+        entry.bordaSum = ptsAM + ptsRS + ptsCoS + ptsNME; // Max 400 when equal 1x
+        entry.consensusScore = Math.round(((wAM * ptsAM + wRS * ptsRS + wCoS * ptsCoS + wNME * ptsNME) / wSum) * 4 * 10) / 10;
+        entry.avgRank = rList.length ? Math.round((rList.reduce((a, b) => a + b, 0) / rList.length) * 10) / 10 : null;
+      });
+    }
+
+    const ALL_CATALOG = Array.from(CATALOG.values());
+
+    // Genre Visual Theme Mapping
+    const GENRE_STYLES = {
+      "Hip-Hop":     { gradient: "from-amber-500 to-orange-700",   pill: "bg-amber-500/15 text-amber-300 border border-amber-500/30" },
+      "R&B/Soul":    { gradient: "from-rose-500 to-purple-700",    pill: "bg-rose-500/15 text-rose-300 border border-rose-500/30" },
+      "Rock":        { gradient: "from-red-600 to-zinc-800",       pill: "bg-red-500/15 text-red-300 border border-red-500/30" },
+      "Pop":         { gradient: "from-pink-500 to-fuchsia-700",   pill: "bg-pink-500/15 text-pink-300 border border-pink-500/30" },
+      "Alternative": { gradient: "from-indigo-500 to-slate-800",   pill: "bg-indigo-500/15 text-indigo-300 border border-indigo-500/30" },
+      "Electronic":  { gradient: "from-cyan-500 to-blue-700",      pill: "bg-cyan-500/15 text-cyan-300 border border-cyan-500/30" },
+      "Jazz":        { gradient: "from-emerald-500 to-teal-800",   pill: "bg-emerald-500/15 text-emerald-300 border border-emerald-500/30" },
+      "Folk":        { gradient: "from-lime-500 to-emerald-800",   pill: "bg-lime-500/15 text-lime-300 border border-lime-500/30" },
+      "Reggae":      { gradient: "from-yellow-500 to-green-700",   pill: "bg-yellow-500/15 text-yellow-300 border border-yellow-500/30" },
+      "Metal":       { gradient: "from-zinc-500 to-neutral-900",   pill: "bg-zinc-500/20 text-zinc-200 border border-zinc-500/30" },
+      "Latin":       { gradient: "from-orange-500 to-rose-700",    pill: "bg-orange-500/15 text-orange-300 border border-orange-500/30" },
+      "Country":     { gradient: "from-amber-400 to-yellow-700",   pill: "bg-amber-400/15 text-amber-200 border border-amber-400/30" }
+    };
+
+    const getGenreStyle = (genre) => GENRE_STYLES[genre] || { gradient: "from-zinc-500 to-zinc-800", pill: "bg-zinc-500/15 text-zinc-300 border border-zinc-500/30" };
+    const getDecade = (year) => `${Math.floor(year / 10) * 10}s`;
+
+    // App State
+    let state = {
+      list: "consensus", // Default to Unified Consensus so consensus leaders sit at #1
+      search: "",
+      decade: "all",
+      genre: "all",
+      sort: "rank-asc",
+      view: "grid",
+      selectedAlbum: null,
+      exportScope: "current", // 'current' | 'unified'
+      weights: { am: 1.0, rs: 1.0, cos: 1.0, nme: 1.0 }
+    };
+
+    recomputeConsensus(state.weights);
+
+    // =========================================================================
+    // ALBUM COVER ART FETCHER (Verified Originals + Filtered iTunes Fallback)
+    // =========================================================================
+    const OLD_ART_CACHE_KEY = "top100_album_art_cache_v1";
+    const ART_CACHE_KEY = "top100_album_art_cache_v2";
+    try {
+      localStorage.removeItem(OLD_ART_CACHE_KEY);
+    } catch (e) {}
+
+    // Direct verified original studio cover URLs (Cover Art Archive / Wikimedia Commons)
+    const VERIFIED_ORIGINAL_COVERS = {
+      [normKey("Nevermind")]: "https://upload.wikimedia.org/wikipedia/en/b/b7/NirvanaNevermindalbumcover.jpg",
+      [normKey("The Queen Is Dead")]: "https://upload.wikimedia.org/wikipedia/en/e/ed/The-Queen-is-Dead-cover.png",
+      [normKey("Revolver")]: "https://upload.wikimedia.org/wikipedia/en/e/ec/Revolver_%28album_cover%29.jpg",
+      [normKey("Abbey Road")]: "https://upload.wikimedia.org/wikipedia/en/4/42/Beatles_-_Abbey_Road.jpg",
+      [normKey("Pet Sounds")]: "https://upload.wikimedia.org/wikipedia/en/b/bb/PetSoundsCover.jpg",
+      [normKey("What's Going On")]: "https://upload.wikimedia.org/wikipedia/en/8/84/MarvinGayeWhat%27sGoingOnalbumcover.jpg",
+      [normKey("Songs in the Key of Life")]: "https://upload.wikimedia.org/wikipedia/en/e/e2/Songs_in_the_key_of_life.jpg",
+      [normKey("Hunky Dory")]: "https://upload.wikimedia.org/wikipedia/en/4/40/David_Bowie_-_Hunky_Dory.jpg",
+      [normKey("Is This It")]: "https://upload.wikimedia.org/wikipedia/en/0/09/The_Strokes_-_Is_This_It_cover.png",
+      [normKey("The Stone Roses")]: "https://upload.wikimedia.org/wikipedia/en/f/ff/The_Stone_Roses_album_cover.jpg",
+      [normKey("Different Class")]: "https://upload.wikimedia.org/wikipedia/en/c/c8/Pulp_-_Different_Class.png",
+      [normKey("Definitely Maybe")]: "https://upload.wikimedia.org/wikipedia/en/d/d4/OasisDefinitelyMaybealbumcover.jpg",
+      [normKey("Thriller")]: "https://upload.wikimedia.org/wikipedia/en/5/55/Michael_Jackson_-_Thriller.png",
+      [normKey("Purple Rain")]: "https://upload.wikimedia.org/wikipedia/en/9/9c/Princepurplerain.jpg",
+      [normKey("Rumours")]: "https://upload.wikimedia.org/wikipedia/en/f/fb/FMacRumours.PNG",
+      [normKey("The Miseducation of Lauryn Hill")]: "https://upload.wikimedia.org/wikipedia/en/5/55/LaurynHillTheMiseducationofLaurynHillalbumcover.jpg",
+      [normKey("OK Computer")]: "https://upload.wikimedia.org/wikipedia/en/b/ba/Radioheadokcomputer.png",
+      [normKey("Kid A")]: "https://upload.wikimedia.org/wikipedia/en/0/02/Radioheadkida.png",
+      [normKey("To Pimp a Butterfly")]: "https://upload.wikimedia.org/wikipedia/en/f/f6/Kendrick_Lamar_-_To_Pimp_a_Butterfly.png",
+      [normKey("Blonde")]: "https://upload.wikimedia.org/wikipedia/en/a/a0/Blonde_-_Frank_Ocean.jpeg",
+      [normKey("London Calling")]: "https://upload.wikimedia.org/wikipedia/en/0/00/TheClashLondonCallingalbumcover.jpg",
+      [normKey("The Dark Side of the Moon")]: "https://upload.wikimedia.org/wikipedia/en/3/3b/Dark_Side_of_the_Moon.png",
+      [normKey("Sgt. Pepper's Lonely Hearts Club Band")]: "https://upload.wikimedia.org/wikipedia/en/5/50/Sgt._Pepper%27s_Lonely_Hearts_Club_Band_album_painting.jpg",
+      [normKey("The Beatles (White Album)")]: "https://upload.wikimedia.org/wikipedia/en/2/20/TheBeatles68albumcover.jpg",
+      [normKey("Rubber Soul")]: "https://upload.wikimedia.org/wikipedia/en/7/74/Rubber_Soul.jpg",
+      [normKey("Highway 61 Revisited")]: "https://upload.wikimedia.org/wikipedia/en/9/95/Bob_Dylan_-_Highway_61_Revisited.jpg",
+      [normKey("Blonde on Blonde")]: "https://upload.wikimedia.org/wikipedia/en/0/0b/Bob_Dylan_-_Blonde_on_Blonde.jpg",
+      [normKey("Blood on the Tracks")]: "https://upload.wikimedia.org/wikipedia/en/6/63/Blood_on_the_Tracks.jpg",
+      [normKey("Blue")]: "https://upload.wikimedia.org/wikipedia/en/e/e1/Joni_Mitchell_-_Blue.jpg",
+      [normKey("Born to Run")]: "https://upload.wikimedia.org/wikipedia/en/7/7a/Bruce_springsteen_born_to_run.jpg",
+      [normKey("The Rise and Fall of Ziggy Stardust and the Spiders from Mars")]: "https://upload.wikimedia.org/wikipedia/en/0/01/ZiggyStardust.jpg",
+      [normKey("Kind of Blue")]: "https://upload.wikimedia.org/wikipedia/en/9/9c/Miles_Davis_-_Kind_of_Blue.jpg",
+      [normKey("A Love Supreme")]: "https://upload.wikimedia.org/wikipedia/en/9/9a/John_Coltrane_-_A_Love_Supreme.jpg",
+      [normKey("My Beautiful Dark Twisted Fantasy")]: "https://upload.wikimedia.org/wikipedia/en/b/be/MBDTF_ALT.jpg",
+      [normKey("good kid, m.A.A.d city")]: "https://upload.wikimedia.org/wikipedia/en/9/93/Kendrick_-_good_kid%2C_m.A.A.d_city_%28Deluxe_album_cover%29.jpg",
+      [normKey("Illmatic")]: "https://upload.wikimedia.org/wikipedia/en/2/27/IllmaticNas.jpg",
+      [normKey("Ready to Die")]: "https://upload.wikimedia.org/wikipedia/en/7/72/Ready_To_Die.jpg",
+      [normKey("Enter the Wu-Tang (36 Chambers)")]: "https://upload.wikimedia.org/wikipedia/en/5/53/Wu-Tang_Clan_Enter_the_Wu-Tang_album_cover.jpg",
+      [normKey("The Low End Theory")]: "https://upload.wikimedia.org/wikipedia/en/4/42/ATribeCalledQuestTheLowEndTheory.jpg",
+      [normKey("It Takes a Nation of Millions to Hold Us Back")]: "https://upload.wikimedia.org/wikipedia/en/4/4e/Public_Enemy_-_It_Takes_a_Nation_of_Millions_to_Hold_Us_Back.jpg",
+      [normKey("The Velvet Underground & Nico")]: "https://upload.wikimedia.org/wikipedia/en/0/0f/Velvet_underground_and_nico_banana.jpg",
+      [normKey("Are You Experienced")]: "https://upload.wikimedia.org/wikipedia/en/3/3a/Are_You_Experienced_-_US_cover-2.jpg",
+      [normKey("Electric Ladyland")]: "https://upload.wikimedia.org/wikipedia/en/f/f3/Electric_Ladyland.jpg",
+      [normKey("Exile on Main St.")]: "https://upload.wikimedia.org/wikipedia/en/c/ca/Exile_on_Main_St..jpg",
+      [normKey("Let It Bleed")]: "https://upload.wikimedia.org/wikipedia/en/c/c0/Let_It_Bleed.jpg",
+      [normKey("Led Zeppelin IV")]: "https://upload.wikimedia.org/wikipedia/en/2/26/Led_Zeppelin_-_Led_Zeppelin_IV.jpg",
+      [normKey("Who's Next")]: "https://upload.wikimedia.org/wikipedia/en/4/44/Whos_next.jpg",
+      [normKey("Hounds of Love")]: "https://upload.wikimedia.org/wikipedia/en/3/3f/Kate_Bush_-_Hounds_of_Love.jpg",
+      [normKey("Tapestry")]: "https://upload.wikimedia.org/wikipedia/en/5/51/Carole_King_-_Tapestry.jpg",
+      [normKey("Horses")]: "https://upload.wikimedia.org/wikipedia/en/0/08/Patti_Smith_-_Horses.jpg",
+      [normKey("Remain in Light")]: "https://upload.wikimedia.org/wikipedia/en/2/2d/Talking_Heads_-_Remain_in_Light.jpg",
+      [normKey("Innervisions")]: "https://upload.wikimedia.org/wikipedia/en/0/06/Innervisions.jpg",
+      [normKey("Homogenic")]: "https://upload.wikimedia.org/wikipedia/en/2/2e/Bj%C3%B6rk_-_Homogenic_album_cover.png",
+      [normKey("Sign o' the Times")]: "https://upload.wikimedia.org/wikipedia/en/2/26/Sign_%27o%27_the_Times.jpg",
+      [normKey("Disintegration")]: "https://upload.wikimedia.org/wikipedia/en/b/b8/Disintegration_album_cover.jpg",
+      [normKey("In Rainbows")]: "https://upload.wikimedia.org/wikipedia/en/1/14/In_rainbows.png",
+      [normKey("Loveless")]: "https://upload.wikimedia.org/wikipedia/en/4/4b/My_Bloody_Valentine_-_Loveless.png",
+      [normKey("Doolittle")]: "https://upload.wikimedia.org/wikipedia/en/4/47/Pixies_-_Doolittle.jpg",
+      [normKey("Unknown Pleasures")]: "https://upload.wikimedia.org/wikipedia/en/9/90/Unknown_Pleasures_Joy_Division_LP_cover.jpg",
+      [normKey("Closer")]: "https://upload.wikimedia.org/wikipedia/en/7/79/Joy_Division_-_Closer.jpg",
+      [normKey("Marquee Moon")]: "https://upload.wikimedia.org/wikipedia/en/6/64/Television_-_Marquee_Moon.jpg",
+      [normKey("Discovery")]: "https://upload.wikimedia.org/wikipedia/en/a/ae/Daft_Punk_-_Discovery.jpg",
+      [normKey("Dummy")]: "https://upload.wikimedia.org/wikipedia/en/9/9d/Portishead_-_Dummy.png",
+      [normKey("Back to Black")]: "https://upload.wikimedia.org/wikipedia/en/6/67/Amy_Winehouse_-_Back_to_Black_%28album%29.png",
+      [normKey("Lemonade")]: "https://upload.wikimedia.org/wikipedia/en/5/53/Beyonce_-_Lemonade_%28Official_Album_Cover%29.png",
+      [normKey("21")]: "https://upload.wikimedia.org/wikipedia/en/1/1b/Adele_-_21.png",
+      [normKey("Aquemini")]: "https://upload.wikimedia.org/wikipedia/en/7/7a/OutKast_-_Aquemini.jpg",
+      [normKey("The Blueprint")]: "https://upload.wikimedia.org/wikipedia/en/2/2c/Jay-Z_-_The_Blueprint.jpg",
+      [normKey("Voodoo")]: "https://upload.wikimedia.org/wikipedia/en/3/3c/D%27Angelo_-_Voodoo.jpg",
+      [normKey("Graceland")]: "https://upload.wikimedia.org/wikipedia/en/7/78/Paul_Simon_-_Graceland.jpg",
+      [normKey("Ramones")]: "https://upload.wikimedia.org/wikipedia/en/b/bb/Ramones_album_cover.jpg",
+      [normKey("Appetite for Destruction")]: "https://upload.wikimedia.org/wikipedia/en/6/60/Guns_N%27_Roses_-_Appetite_for_Destruction_album_cover.jpg",
+      [normKey("Master of Puppets")]: "https://upload.wikimedia.org/wikipedia/en/b/b2/Metallica_-_Master_of_Puppets_cover.jpg",
+      [normKey("Paranoid")]: "https://upload.wikimedia.org/wikipedia/en/6/64/Black_Sabbath_-_Paranoid.jpg",
+      [normKey("Back in Black")]: "https://upload.wikimedia.org/wikipedia/en/3/3e/ACDC_Back_in_Black_cover.jpg",
+      [normKey("Exodus")]: "https://upload.wikimedia.org/wikipedia/en/3/38/Bob_Marley_-_Exodus.jpg",
+      [normKey("Aja")]: "https://upload.wikimedia.org/wikipedia/en/4/49/Aja_album_cover.jpg",
+      [normKey("Harvest")]: "https://upload.wikimedia.org/wikipedia/en/5/53/Neil_Young_-_Harvest.jpg",
+      [normKey("After the Gold Rush")]: "https://upload.wikimedia.org/wikipedia/en/7/76/Neil_Young_-_After_the_Gold_Rush.jpg",
+      [normKey("The Joshua Tree")]: "https://upload.wikimedia.org/wikipedia/en/6/6b/The_Joshua_Tree.png",
+      [normKey("Like a Prayer")]: "https://upload.wikimedia.org/wikipedia/en/2/2f/Madonna_-_Like_a_Prayer_%28album_cover%29.png",
+      [normKey("Jagged Little Pill")]: "https://upload.wikimedia.org/wikipedia/en/6/69/Alanis_Morissette_-_Jagged_Little_Pill.jpg",
+      [normKey("Control")]: "https://upload.wikimedia.org/wikipedia/en/2/25/Janet_Jackson_-_Control.png",
+      [normKey("Straight Outta Compton")]: "https://upload.wikimedia.org/wikipedia/en/1/17/Straight_Outta_Compton_album_cover.jpg",
+      [normKey("I Never Loved a Man the Way I Love You")]: "https://upload.wikimedia.org/wikipedia/en/8/87/INeverLovedAMan.jpg",
+      [normKey("Off the Wall")]: "https://upload.wikimedia.org/wikipedia/en/7/7b/Michael_Jackson_-_Off_the_Wall.png",
+      [normKey("Station to Station")]: "https://upload.wikimedia.org/wikipedia/en/e/e5/Station_to_Station_%28album_cover%29.jpg",
+      [normKey("Low")]: "https://upload.wikimedia.org/wikipedia/en/7/76/David_Bowie_-_Low.jpg",
+      [normKey("Screamadelica")]: "https://upload.wikimedia.org/wikipedia/en/5/5b/Primal_Scream_-_Screamadelica.jpg",
+      [normKey("Parklife")]: "https://upload.wikimedia.org/wikipedia/en/7/7b/BlurParklife.jpg",
+      [normKey("The Bends")]: "https://upload.wikimedia.org/wikipedia/en/8/8d/Radioheadthebends.jpg",
+      [normKey("Automatic for the People")]: "https://upload.wikimedia.org/wikipedia/en/4/48/REM_Automatic_for_the_People.jpg",
+      [normKey("Mezzanine")]: "https://upload.wikimedia.org/wikipedia/en/a/a1/Massive_Attack_-_Mezzanine.png",
+      [normKey("Turn on the Bright Lights")]: "https://upload.wikimedia.org/wikipedia/en/c/c8/Interpol_-_Turn_on_the_Bright_Lights.jpg",
+      [normKey("Funeral")]: "https://upload.wikimedia.org/wikipedia/en/2/2d/Arcade_Fire_-_Funeral.jpg",
+      [normKey("Channel Orange")]: "https://upload.wikimedia.org/wikipedia/en/2/28/Channel_ORANGE.jpg",
+      [normKey("Norman Fucking Rockwell!")]: "https://upload.wikimedia.org/wikipedia/en/1/1d/Lana_Del_Rey_-_Norman_Fucking_Rockwell.png",
+      [normKey("When We All Fall Asleep, Where Do We Go?")]: "https://upload.wikimedia.org/wikipedia/en/3/38/Billie_Eilish_-_When_We_All_Fall_Asleep%2C_Where_Do_We_Go%3F.png",
+      [normKey("Folklore")]: "https://upload.wikimedia.org/wikipedia/en/f/f8/Taylor_Swift_-_Folklore.png",
+      [normKey("Renaissance")]: "https://upload.wikimedia.org/wikipedia/en/a/ad/Beyonc%C3%A9_-_Renaissance.png",
+      [normKey("SOS")]: "https://upload.wikimedia.org/wikipedia/en/2/27/SZA_-_SOS.png",
+      [normKey("Un Verano Sin Ti")]: "https://upload.wikimedia.org/wikipedia/en/6/60/Bad_Bunny_-_Un_Verano_Sin_Ti.png"
+    };
+
+    let artCache = {};
+    try {
+      artCache = JSON.parse(localStorage.getItem(ART_CACHE_KEY) || "{}");
+    } catch (e) {
+      artCache = {};
+    }
+
+    function saveArtCache() {
+      try {
+        localStorage.setItem(ART_CACHE_KEY, JSON.stringify(artCache));
+      } catch (e) {
+        // Ignore storage quota errors gracefully
+      }
+    }
+
+    function getCoverUrl(album) {
+      if (!album) return "";
+      if (VERIFIED_ORIGINAL_COVERS[album.key]) return VERIFIED_ORIGINAL_COVERS[album.key];
+      return artCache[album.key] || "";
+    }
+
+    function getInitials(title, artist) {
+      const words = (title || artist || "A").replace(/[^a-zA-Z0-9\s]/g, "").trim().split(/\s+/);
+      if (words.length >= 2) return (words[0][0] + words[1][0]).toUpperCase();
+      return (words[0] || "A").slice(0, 2).toUpperCase();
+    }
+
+    const fetchQueue = [];
+    const queuedKeys = new Set();
+    let isFetchingArt = false;
+
+    function applyArtToDOM(key, url) {
+      if (!url) return;
+      document.querySelectorAll(`img[data-art-key="${key}"]`).forEach(img => {
+        if (img.getAttribute("src") !== url) {
+          img.onerror = () => img.classList.remove("loaded");
+          img.onload = () => img.classList.add("loaded");
+          img.src = url;
+        } else {
+          img.onerror = () => img.classList.remove("loaded");
+          img.onload = () => img.classList.add("loaded");
+          if (img.complete && img.naturalWidth > 0) img.classList.add("loaded");
+        }
+      });
+      if (state.selectedAlbum && state.selectedAlbum.key === key) {
+        el.modalArtImg.onerror = () => el.modalArtImg.classList.remove("loaded");
+        el.modalArtImg.onload = () => el.modalArtImg.classList.add("loaded");
+        el.modalArtImg.src = url;
+        el.modalArtImg.classList.add("loaded");
+      }
+    }
+
+    const EXCLUDE_ART_TERMS = [
+      "tribute", "karaoke", "deluxe", "remaster", "remastered",
+      "anniversary", "live", "cover", "piano", "instrumental",
+      "soundtrack", "expanded", "edition", "versions", "box set"
+    ];
+
+    function scoreItunesCandidate(item, album) {
+      if (!item || !item.artworkUrl100) return -1;
+      const titleLower = String(item.collectionName || "").toLowerCase();
+      const artistLower = String(item.artistName || "").toLowerCase();
+      const albumLower = album.title.toLowerCase();
+      const targetArtistLower = album.artist.toLowerCase();
+
+      let score = 0;
+      if (normKey(item.collectionName || "") === album.key) score += 50;
+      else if (titleLower.includes(albumLower)) score += 25;
+
+      if (artistLower.includes(targetArtistLower) || targetArtistLower.includes(artistLower)) {
+        score += 30;
+      }
+
+      for (const term of EXCLUDE_ART_TERMS) {
+        if (titleLower.includes(term) && !albumLower.includes(term)) {
+          score -= 35;
+        }
+      }
+
+      const releaseYear = item.releaseDate ? new Date(item.releaseDate).getUTCFullYear() : null;
+      if (releaseYear && Math.abs(releaseYear - album.year) <= 2) {
+        score += 15;
+      }
+
+      return score;
+    }
+
+    function queueArtFetch(album, prioritize = false, force = false) {
+      if (!album || VERIFIED_ORIGINAL_COVERS[album.key]) return;
+      if (!force && Object.prototype.hasOwnProperty.call(artCache, album.key)) {
+        if (artCache[album.key]) applyArtToDOM(album.key, artCache[album.key]);
+        return;
+      }
+      if (queuedKeys.has(album.key)) return;
+      queuedKeys.add(album.key);
+      if (prioritize) {
+        fetchQueue.unshift(album);
+      } else {
+        fetchQueue.push(album);
+      }
+      processArtQueue();
+    }
+
+    function fetchItunesJsonp(term) {
+      return new Promise((resolve) => {
+        const cbName = `__itunesArtCb_${Date.now()}_${Math.floor(Math.random() * 1e6)}`;
+        const script = document.createElement("script");
+        const timeout = setTimeout(() => {
+          cleanup();
+          resolve(null);
+        }, 4500);
+
+        function cleanup() {
+          clearTimeout(timeout);
+          delete window[cbName];
+          if (script.parentNode) script.parentNode.removeChild(script);
+        }
+
+        window[cbName] = (data) => {
+          cleanup();
+          resolve(data);
+        };
+
+        script.onerror = () => {
+          cleanup();
+          resolve(null);
+        };
+
+        script.src = `https://itunes.apple.com/search?term=${encodeURIComponent(term)}&entity=album&limit=5&callback=${cbName}`;
+        document.body.appendChild(script);
+      });
+    }
+
+    async function processArtQueue() {
+      if (isFetchingArt || fetchQueue.length === 0) return;
+      isFetchingArt = true;
+
+      while (fetchQueue.length > 0) {
+        const album = fetchQueue.shift();
+        try {
+          const term = `${album.artist} ${album.title}`;
+          let results = [];
+          try {
+            const res = await fetch(`https://itunes.apple.com/search?term=${encodeURIComponent(term)}&entity=album&limit=5`);
+            if (res.ok) {
+              const data = await res.json();
+              results = Array.isArray(data.results) ? data.results : [];
+            }
+          } catch (_) {
+            const jsonpData = await fetchItunesJsonp(term);
+            results = (jsonpData && Array.isArray(jsonpData.results)) ? jsonpData.results : [];
+          }
+
+          let bestItem = null;
+          let bestScore = -1;
+          for (const item of results) {
+            const s = scoreItunesCandidate(item, album);
+            if (s > bestScore) {
+              bestScore = s;
+              bestItem = item;
+            }
+          }
+          const rawUrl = bestItem && bestItem.artworkUrl100;
+          const hiResUrl = rawUrl ? rawUrl.replace("100x100bb", "600x600bb") : null;
+          if (hiResUrl) {
+            artCache[album.key] = hiResUrl;
+            saveArtCache();
+            applyArtToDOM(album.key, hiResUrl);
+          } else {
+            artCache[album.key] = null;
+          }
+        } catch (err) {
+          artCache[album.key] = null;
+        }
+        // Gentle throttle to avoid iTunes API rate limits
+        await new Promise(r => setTimeout(r, 90));
+      }
+
+      isFetchingArt = false;
+    }
+
+    const LIST_META = {
+      apple:     { name: "Apple Music 100", badge: "Apple Music", color: "bg-[#fa2d48]/15 text-[#fa2d48]" },
+      rs:        { name: "Rolling Stone 100", badge: "Rolling Stone", color: "bg-amber-500/15 text-amber-400" },
+      cos:       { name: "Consequence 100", badge: "Consequence", color: "bg-cyan-500/15 text-cyan-400" },
+      nme:       { name: "NME Top 100 (2013)", badge: "NME 2013", color: "bg-violet-500/15 text-violet-400" },
+      consensus: { name: "Unified Consensus", badge: "All 4 Lists", color: "bg-emerald-500/15 text-emerald-400" }
+    };
+
+    // DOM Elements
+    const el = {
+      listTabs: document.querySelectorAll(".list-tab"),
+      statLabel: document.getElementById("statLabel"),
+      statBadge: document.getElementById("statBadge"),
+      statTotal: document.getElementById("statTotal"),
+      searchInput: document.getElementById("searchInput"),
+      clearSearchBtn: document.getElementById("clearSearchBtn"),
+      decadeFilter: document.getElementById("decadeFilter"),
+      genreFilter: document.getElementById("genreFilter"),
+      sortSelect: document.getElementById("sortSelect"),
+      resetFiltersBtn: document.getElementById("resetFiltersBtn"),
+      emptyResetBtn: document.getElementById("emptyResetBtn"),
+      gridViewBtn: document.getElementById("gridViewBtn"),
+      listViewBtn: document.getElementById("listViewBtn"),
+      gridView: document.getElementById("gridView"),
+      listView: document.getElementById("listView"),
+      listTableBody: document.getElementById("listTableBody"),
+      emptyState: document.getElementById("emptyState"),
+      statFiltered: document.getElementById("statFiltered"),
+      statTopArtists: document.getElementById("statTopArtists"),
+      decadeBreakdown: document.getElementById("decadeBreakdown"),
+      // Detail Modal
+      detailModal: document.getElementById("detailModal"),
+      closeDetailBtn: document.getElementById("closeDetailBtn"),
+      modalBanner: document.getElementById("modalBanner"),
+      modalVinyl: document.getElementById("modalVinyl"),
+      modalArtImg: document.getElementById("modalArtImg"),
+      modalRankBadge: document.getElementById("modalRankBadge"),
+      modalGenrePill: document.getElementById("modalGenrePill"),
+      modalTitle: document.getElementById("modalTitle"),
+      modalArtist: document.getElementById("modalArtist"),
+      modalMetaRank: document.getElementById("modalMetaRank"),
+      modalMetaYear: document.getElementById("modalMetaYear"),
+      modalMetaDecade: document.getElementById("modalMetaDecade"),
+      modalListCount: document.getElementById("modalListCount"),
+      modalRankAM: document.getElementById("modalRankAM"),
+      modalRankRS: document.getElementById("modalRankRS"),
+      modalRankCoS: document.getElementById("modalRankCoS"),
+      modalRankNME: document.getElementById("modalRankNME"),
+      modalPtsAM: document.getElementById("modalPtsAM"),
+      modalPtsRS: document.getElementById("modalPtsRS"),
+      modalPtsCoS: document.getElementById("modalPtsCoS"),
+      modalPtsNME: document.getElementById("modalPtsNME"),
+      modalLabel: document.getElementById("modalLabel"),
+      modalNote: document.getElementById("modalNote"),
+      refetchCoverBtn: document.getElementById("refetchCoverBtn"),
+      copyAlbumJsonBtn: document.getElementById("copyAlbumJsonBtn"),
+      refreshArtBtn: document.getElementById("refreshArtBtn"),
+      // Weights Controls
+      weightsPanel: document.getElementById("weightsPanel"),
+      weightPresets: document.querySelectorAll(".weight-preset"),
+      wAMSlider: document.getElementById("wAMSlider"),
+      wRSSlider: document.getElementById("wRSSlider"),
+      wCoSSlider: document.getElementById("wCoSSlider"),
+      wNMESlider: document.getElementById("wNMESlider"),
+      wAMLabel: document.getElementById("wAMLabel"),
+      wRSLabel: document.getElementById("wRSLabel"),
+      wCoSLabel: document.getElementById("wCoSLabel"),
+      wNMELabel: document.getElementById("wNMELabel"),
+      // Export Modal
+      openExportBtn: document.getElementById("openExportBtn"),
+      exportModal: document.getElementById("exportModal"),
+      closeExportBtn: document.getElementById("closeExportBtn"),
+      exportScopeCurrent: document.getElementById("exportScopeCurrent"),
+      exportScopeUnified: document.getElementById("exportScopeUnified"),
+      downloadJsonBtn: document.getElementById("downloadJsonBtn"),
+      copyJsonBtn: document.getElementById("copyJsonBtn"),
+      downloadCsvBtn: document.getElementById("downloadCsvBtn"),
+      copyCsvBtn: document.getElementById("copyCsvBtn"),
+      toast: document.getElementById("toast")
+    };
+
+    // Toast Utility
+    let toastTimeout;
+    function showToast(message) {
+      el.toast.textContent = message;
+      el.toast.classList.remove("opacity-0", "translate-y-4");
+      el.toast.classList.add("opacity-100", "translate-y-0");
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        el.toast.classList.add("opacity-0", "translate-y-4");
+        el.toast.classList.remove("opacity-100", "translate-y-0");
+      }, 2400);
+    }
+
+    // Safe Clipboard Copy (execCommand fallback for iframe compatibility)
+    function copyText(text, successMsg) {
+      try {
+        const textarea = document.createElement("textarea");
+        textarea.value = text;
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.focus();
+        textarea.select();
+        document.execCommand("copy");
+        document.body.removeChild(textarea);
+        showToast(successMsg || "Copied to clipboard!");
+      } catch (err) {
+        showToast("Unable to copy automatically.");
+      }
+    }
+
+    // Download File Utility
+    function downloadFile(content, filename, mimeType) {
+      const blob = new Blob([content], { type: mimeType });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast(`Downloaded ${filename}`);
+    }
+
+    // Get Dataset for Active List
+    function getActiveListAlbums(listKey = state.list) {
+      if (listKey === "apple") {
+        return ALL_CATALOG.filter(a => a.ranks.apple !== null).sort((a, b) => a.ranks.apple - b.ranks.apple);
+      }
+      if (listKey === "rs") {
+        return ALL_CATALOG.filter(a => a.ranks.rs !== null).sort((a, b) => a.ranks.rs - b.ranks.rs);
+      }
+      if (listKey === "cos") {
+        return ALL_CATALOG.filter(a => a.ranks.cos !== null).sort((a, b) => a.ranks.cos - b.ranks.cos);
+      }
+      if (listKey === "nme") {
+        return ALL_CATALOG.filter(a => a.ranks.nme !== null).sort((a, b) => a.ranks.nme - b.ranks.nme);
+      }
+      // Unified consensus: multi-list albums ALWAYS rank above single-list albums,
+      // then by weighted Borda score desc, then avg_rank asc.
+      return [...ALL_CATALOG].sort((a, b) =>
+        b.listCount - a.listCount ||
+        b.consensusScore - a.consensusScore ||
+        (a.avgRank || 999) - (b.avgRank || 999)
+      );
+    }
+
+    function getDisplayRank(album) {
+      if (state.list === "apple") return album.ranks.apple;
+      if (state.list === "rs") return album.ranks.rs;
+      if (state.list === "cos") return album.ranks.cos;
+      if (state.list === "nme") return album.ranks.nme;
+      return album.consensusScore;
+    }
+
+    function formatExportRecords(listKey) {
+      const source = listKey === "unified" ? getActiveListAlbums("consensus") : getActiveListAlbums(listKey);
+      return source.map((a, idx) => ({
+        position: idx + 1,
+        title: a.title,
+        artist: a.artist,
+        year: a.year,
+        decade: getDecade(a.year),
+        genre: a.genre,
+        label: a.label,
+        apple_music_rank: a.ranks.apple ?? "",
+        rolling_stone_rank: a.ranks.rs ?? "",
+        cos_rank: a.ranks.cos ?? "",
+        nme_rank: a.ranks.nme ?? "",
+        list_count: a.listCount,
+        avg_rank: a.avgRank ?? "",
+        consensus_score: a.consensusScore,
+        note: a.note
+      }));
+    }
+
+    // Convert Dataset to CSV
+    function generateCSV(listKey = state.exportScope === "unified" ? "unified" : state.list) {
+      const records = formatExportRecords(listKey);
+      const headers = ["position", "title", "artist", "year", "decade", "genre", "label", "apple_music_rank", "rolling_stone_rank", "cos_rank", "nme_rank", "list_count", "avg_rank", "consensus_score", "note"];
+      const escapeCell = (val) => `"${String(val).replace(/"/g, '""')}"`;
+      const rows = records.map(r => headers.map(h => escapeCell(r[h])).join(","));
+      return [headers.join(","), ...rows].join("\n");
+    }
+
+    // Build Per-Source Rank Badges HTML
+    function renderRankBadges(album) {
+      const badges = [];
+      if (album.ranks.apple !== null) badges.push(`<span class="rounded-md bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-bold text-rose-300 border border-rose-500/25">AM #${album.ranks.apple}</span>`);
+      if (album.ranks.rs !== null) badges.push(`<span class="rounded-md bg-amber-500/15 px-1.5 py-0.5 text-[10px] font-bold text-amber-300 border border-amber-500/25">RS #${album.ranks.rs}</span>`);
+      if (album.ranks.cos !== null) badges.push(`<span class="rounded-md bg-cyan-500/15 px-1.5 py-0.5 text-[10px] font-bold text-cyan-300 border border-cyan-500/25">CoS #${album.ranks.cos}</span>`);
+      if (album.ranks.nme !== null) badges.push(`<span class="rounded-md bg-violet-500/15 px-1.5 py-0.5 text-[10px] font-bold text-violet-300 border border-violet-500/25">NME #${album.ranks.nme}</span>`);
+      return badges.join("");
+    }
+
+    // Populate Stats Bar & Genre Dropdown for Active List
+    function updateMetadata() {
+      const active = getActiveListAlbums();
+      const meta = LIST_META[state.list];
+      el.statBadge.textContent = meta.badge;
+      el.statBadge.className = `rounded-full px-2 py-0.5 text-[10px] font-semibold ${meta.color}`;
+      el.statTotal.textContent = active.length;
+
+      // Top Artists (count >= 2)
+      const artistCounts = {};
+      active.forEach(a => { artistCounts[a.artist] = (artistCounts[a.artist] || 0) + 1; });
+      const multiArtists = Object.entries(artistCounts)
+        .filter(([, count]) => count > 1)
+        .sort((a, b) => b[1] - a[1])
+        .slice(0, 6);
+      el.statTopArtists.innerHTML = multiArtists
+        .map(([name, count]) => `<span class="inline-block mr-2 text-zinc-200">${name} <span class="text-[#fa2d48] font-bold">(${count})</span></span>`)
+        .join("");
+
+      // Decade Breakdown
+      const decades = ["1950s", "1960s", "1970s", "1980s", "1990s", "2000s", "2010s", "2020s"];
+      const decadeCounts = {};
+      decades.forEach(d => decadeCounts[d] = 0);
+      active.forEach(a => {
+        const d = getDecade(a.year);
+        if (decadeCounts[d] !== undefined) decadeCounts[d]++;
+      });
+
+      el.decadeBreakdown.innerHTML = decades.map(d => `
+        <button data-decade="${d}" class="decade-pill inline-flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-[#09090b] px-2.5 py-1 text-xs transition hover:border-[#fa2d48]/60 hover:text-white">
+          <span class="font-semibold text-zinc-300">${d}</span>
+          <span class="rounded bg-zinc-800 px-1.5 py-0.5 text-[10px] font-bold text-[#fa2d48]">${decadeCounts[d]}</span>
+        </button>
+      `).join("");
+
+      document.querySelectorAll(".decade-pill").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const dec = btn.getAttribute("data-decade");
+          state.decade = state.decade === dec ? "all" : dec;
+          el.decadeFilter.value = state.decade;
+          render();
+        });
+      });
+    }
+
+    function initGenres() {
+      const genres = [...new Set(ALL_CATALOG.map(a => a.genre))].sort();
+      genres.forEach(g => {
+        const opt = document.createElement("option");
+        opt.value = g;
+        opt.textContent = g;
+        el.genreFilter.appendChild(opt);
+      });
+    }
+
+    // Filter & Sort Logic
+    function getFilteredAlbums() {
+      const q = state.search.trim().toLowerCase();
+      let list = getActiveListAlbums().filter(a => {
+        if (state.decade !== "all" && getDecade(a.year) !== state.decade) return false;
+        if (state.genre !== "all" && a.genre !== state.genre) return false;
+        if (q) {
+          const hay = `${a.title} ${a.artist} ${a.genre} ${a.year} ${a.label} ${a.ranks.apple || ""} ${a.ranks.rs || ""} ${a.ranks.cos || ""} ${a.ranks.nme || ""}`.toLowerCase();
+          return hay.includes(q);
+        }
+        return true;
+      });
+
+      switch (state.sort) {
+        case "rank-desc":
+          if (state.list === "consensus") list.sort((a, b) => a.listCount - b.listCount || a.consensusScore - b.consensusScore || (b.avgRank || 0) - (a.avgRank || 0));
+          else list.sort((a, b) => (getDisplayRank(b) || 999) - (getDisplayRank(a) || 999));
+          break;
+        case "consensus-desc":
+          list.sort((a, b) => b.listCount - a.listCount || b.consensusScore - a.consensusScore || (a.avgRank || 999) - (b.avgRank || 999));
+          break;
+        case "year-desc": list.sort((a, b) => b.year - a.year || b.listCount - a.listCount || b.consensusScore - a.consensusScore); break;
+        case "year-asc":  list.sort((a, b) => a.year - b.year || b.listCount - a.listCount || b.consensusScore - a.consensusScore); break;
+        case "alpha-asc": list.sort((a, b) => a.title.localeCompare(b.title)); break;
+        case "artist-asc": list.sort((a, b) => a.artist.localeCompare(b.artist) || a.year - b.year); break;
+        default:
+          if (state.list === "consensus") list.sort((a, b) => b.listCount - a.listCount || b.consensusScore - a.consensusScore || (a.avgRank || 999) - (b.avgRank || 999));
+          else list.sort((a, b) => (getDisplayRank(a) || 999) - (getDisplayRank(b) || 999));
+          break;
+      }
+      return list;
+    }
+
+    // Render Grid & List
+    function render() {
+      recomputeConsensus(state.weights);
+      el.weightsPanel.classList.toggle("hidden", state.list !== "consensus");
+      updateMetadata();
+      const list = getFilteredAlbums();
+
+      // Update active list tab styling
+      el.listTabs.forEach(tab => {
+        const isActive = tab.getAttribute("data-list") === state.list;
+        if (isActive) {
+          tab.className = "list-tab flex-1 min-w-[140px] rounded-xl bg-[#fa2d48] px-3.5 py-2.5 text-xs font-bold text-white shadow-lg shadow-rose-950/40 transition sm:text-sm";
+        } else {
+          tab.className = "list-tab flex-1 min-w-[140px] rounded-xl bg-transparent px-3.5 py-2.5 text-xs font-bold text-zinc-400 transition hover:bg-zinc-800/70 hover:text-white sm:text-sm";
+        }
+      });
+
+      // Update counters & reset button visibility
+      el.statFiltered.textContent = `showing ${list.length}`;
+      const isFiltered = state.search || state.decade !== "all" || state.genre !== "all" || state.sort !== "rank-asc";
+      el.resetFiltersBtn.classList.toggle("hidden", !isFiltered);
+      el.clearSearchBtn.classList.toggle("hidden", !state.search);
+
+      // Highlight active decade pill
+      document.querySelectorAll(".decade-pill").forEach(btn => {
+        const active = btn.getAttribute("data-decade") === state.decade;
+        btn.classList.toggle("border-[#fa2d48]", active);
+        btn.classList.toggle("bg-[#fa2d48]/10", active);
+      });
+
+      if (list.length === 0) {
+        el.gridView.classList.add("hidden");
+        el.listView.classList.add("hidden");
+        el.emptyState.classList.remove("hidden");
+        return;
+      }
+
+      el.emptyState.classList.add("hidden");
+      const isConsensus = state.list === "consensus";
+
+      if (state.view === "grid") {
+        el.gridView.classList.remove("hidden");
+        el.listView.classList.add("hidden");
+        el.gridView.innerHTML = list.map((a, idx) => {
+          const style = getGenreStyle(a.genre);
+          const badgeLabel = isConsensus ? "Score" : "No.";
+          const badgeVal = getDisplayRank(a);
+          const displayPos = isConsensus ? `#${idx + 1}` : `#${badgeVal}`;
+          const safeKey = a.key.replace(/'/g, "\\'");
+          const cachedUrl = getCoverUrl(a);
+          const initials = getInitials(a.title, a.artist);
+          return `
+            <article onclick="openDetail('${safeKey}')" class="album-card group relative flex cursor-pointer flex-col rounded-2xl border border-zinc-800/80 bg-[#121216] p-4 transition duration-200 hover:border-zinc-600/80 hover:bg-[#17171c]">
+              <div class="mb-4 flex items-center justify-between gap-2">
+                <!-- Stylized Cover with Real Album Art + Sliding Vinyl Disc -->
+                <div class="relative flex h-20 w-20 shrink-0 items-center">
+                  <div class="vinyl-disc absolute left-3 h-16 w-16 rounded-full">
+                    <div class="absolute inset-0 m-auto h-5 w-5 rounded-full bg-gradient-to-br ${style.gradient} opacity-90"></div>
+                    <div class="absolute inset-0 m-auto h-1.5 w-1.5 rounded-full bg-[#09090b]"></div>
+                  </div>
+                  <div class="cover-art sleeve-placeholder relative z-10 flex h-20 w-20 flex-col justify-between overflow-hidden rounded-xl bg-gradient-to-br ${style.gradient} p-2 shadow-lg">
+                    <img data-art-key="${a.key}" src="${cachedUrl}" alt="${a.title} cover" onerror="this.classList.remove('loaded')" class="album-art-img ${cachedUrl ? "loaded" : ""} absolute inset-0 h-full w-full object-cover" loading="lazy" />
+                    <span class="relative z-10 self-start rounded bg-black/60 px-1.5 py-0.5 text-[10px] font-black leading-none text-white backdrop-blur-sm">${displayPos}</span>
+                    <span class="relative z-10 self-end text-[11px] font-black tracking-wider text-white/75 drop-shadow">${cachedUrl ? "" : initials}</span>
+                  </div>
+                </div>
+                <div class="flex flex-col items-end gap-1 self-start">
+                  <span class="rounded-full px-2.5 py-0.5 text-[10px] font-semibold ${style.pill}">${a.genre}</span>
+                  ${isConsensus ? `<span class="text-[10px] font-mono font-semibold text-zinc-400">${badgeVal} pts</span>` : ""}
+                </div>
+              </div>
+
+              <h3 class="line-clamp-2 text-base font-bold leading-snug text-white group-hover:text-[#fa2d48] transition">${a.title}</h3>
+              <p class="mt-1 line-clamp-1 text-sm text-zinc-400">${a.artist}</p>
+
+              <!-- Per-Source Rank Badges -->
+              <div class="mt-3 flex flex-wrap gap-1.5">
+                ${renderRankBadges(a)}
+              </div>
+
+              <div class="mt-auto flex items-center justify-between pt-3.5 text-xs text-zinc-500">
+                <span class="font-semibold text-zinc-300">${a.year}</span>
+                <span class="truncate pl-2">${a.label}</span>
+              </div>
+            </article>
+          `;
+        }).join("");
+        list.forEach(a => queueArtFetch(a));
+      } else {
+        el.gridView.classList.add("hidden");
+        el.listView.classList.remove("hidden");
+        el.listTableBody.innerHTML = list.map((a, idx) => {
+          const style = getGenreStyle(a.genre);
+          const badgeVal = getDisplayRank(a);
+          const safeKey = a.key.replace(/'/g, "\\'");
+          const cachedUrl = getCoverUrl(a);
+          const initials = getInitials(a.title, a.artist);
+          return `
+            <tr onclick="openDetail('${safeKey}')" class="cursor-pointer transition hover:bg-zinc-800/40">
+              <td class="px-4 py-3 font-black text-zinc-300">${isConsensus ? `#${idx + 1}` : badgeVal}</td>
+              <td class="px-4 py-3 font-semibold text-white">
+                <div class="flex items-center gap-3">
+                  <div class="sleeve-placeholder relative h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-gradient-to-br ${style.gradient} flex items-center justify-center shadow">
+                    <span class="text-[10px] font-black text-white/80">${initials}</span>
+                    <img data-art-key="${a.key}" src="${cachedUrl}" alt="${a.title}" onerror="this.classList.remove('loaded')" class="album-art-img ${cachedUrl ? "loaded" : ""} absolute inset-0 h-full w-full object-cover" loading="lazy" />
+                  </div>
+                  <div class="min-w-0">
+                    <div class="truncate font-semibold text-white">${a.title}</div>
+                    ${isConsensus ? `<div class="text-[10px] font-mono text-zinc-500">${badgeVal} Borda pts</div>` : ""}
+                  </div>
+                </div>
+              </td>
+              <td class="px-4 py-3 text-zinc-300">${a.artist}</td>
+              <td class="hidden px-4 py-3 lg:table-cell">
+                <div class="flex flex-wrap gap-1">${renderRankBadges(a)}</div>
+              </td>
+              <td class="hidden px-4 py-3 sm:table-cell">
+                <span class="inline-flex rounded-full px-2.5 py-0.5 text-[10px] font-semibold ${style.pill}">${a.genre}</span>
+              </td>
+              <td class="px-4 py-3 text-right font-mono text-xs text-zinc-300">${a.year}</td>
+              <td class="hidden px-4 py-3 text-xs text-zinc-500 md:table-cell">${a.label}</td>
+            </tr>
+          `;
+        }).join("");
+        list.forEach(a => queueArtFetch(a));
+      }
+    }
+
+    // Open Album Detail Modal
+    window.openDetail = function(key) {
+      const album = CATALOG.get(key);
+      if (!album) return;
+      state.selectedAlbum = album;
+
+      const style = getGenreStyle(album.genre);
+      const displayRank = state.list === "consensus" ? `${album.consensusScore}` : `#${getDisplayRank(album)}`;
+      el.modalBanner.className = `relative flex items-end gap-5 p-6 pb-5 pt-10 bg-gradient-to-br ${style.gradient}`;
+      el.modalVinyl.className = `sleeve-placeholder relative flex h-24 w-24 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-white/20 bg-black/30 backdrop-blur-md shadow-2xl sm:h-28 sm:w-28`;
+
+      // Load high-res cover art in modal
+      const cachedUrl = getCoverUrl(album);
+      el.modalArtImg.classList.remove("loaded");
+      if (cachedUrl) {
+        el.modalArtImg.onerror = () => el.modalArtImg.classList.remove("loaded");
+        el.modalArtImg.onload = () => el.modalArtImg.classList.add("loaded");
+        el.modalArtImg.src = cachedUrl;
+        el.modalArtImg.classList.add("loaded");
+      } else {
+        el.modalArtImg.src = "";
+        queueArtFetch(album, true);
+      }
+
+      el.modalRankBadge.textContent = displayRank;
+      el.modalGenrePill.className = `mb-2 inline-flex rounded-full bg-black/35 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white border border-white/20`;
+      el.modalGenrePill.textContent = album.genre;
+      el.modalTitle.textContent = album.title;
+      el.modalArtist.textContent = album.artist;
+      el.modalMetaRank.textContent = `${album.consensusScore} pts`;
+      el.modalMetaYear.textContent = album.year;
+      el.modalMetaDecade.textContent = getDecade(album.year);
+      el.modalListCount.textContent = `${album.listCount} of 4 lists · avg #${album.avgRank ?? "—"}`;
+      el.modalRankAM.textContent = album.ranks.apple ? `#${album.ranks.apple}` : "Not in Top 100";
+      el.modalRankRS.textContent = album.ranks.rs ? `#${album.ranks.rs}` : "Not in Top 100";
+      el.modalRankCoS.textContent = album.ranks.cos ? `#${album.ranks.cos}` : "Not in Top 100";
+      el.modalRankNME.textContent = album.ranks.nme ? `#${album.ranks.nme}` : "Not in Top 100";
+      el.modalPtsAM.textContent = `${album.bordaRaw.apple} Borda pts`;
+      el.modalPtsRS.textContent = `${album.bordaRaw.rs} Borda pts`;
+      el.modalPtsCoS.textContent = `${album.bordaRaw.cos} Borda pts`;
+      el.modalPtsNME.textContent = `${album.bordaRaw.nme} Borda pts`;
+      el.modalLabel.textContent = album.label;
+      el.modalNote.textContent = album.note;
+
+      el.detailModal.classList.remove("hidden");
+      el.detailModal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+    };
+
+    function closeDetail() {
+      el.detailModal.classList.add("hidden");
+      el.detailModal.classList.remove("flex");
+      document.body.style.overflow = "";
+    }
+
+    function openExport() {
+      el.exportModal.classList.remove("hidden");
+      el.exportModal.classList.add("flex");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeExport() {
+      el.exportModal.classList.add("hidden");
+      el.exportModal.classList.remove("flex");
+      document.body.style.overflow = "";
+    }
+
+    function resetFilters() {
+      state.search = "";
+      state.decade = "all";
+      state.genre = "all";
+      state.sort = "rank-asc";
+      el.searchInput.value = "";
+      el.decadeFilter.value = "all";
+      el.genreFilter.value = "all";
+      el.sortSelect.value = "rank-asc";
+      render();
+    }
+
+    // Event Listeners
+    el.listTabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        state.list = tab.getAttribute("data-list");
+        state.decade = "all";
+        el.decadeFilter.value = "all";
+        render();
+      });
+    });
+
+    el.searchInput.addEventListener("input", (e) => {
+      state.search = e.target.value;
+      render();
+    });
+
+    el.clearSearchBtn.addEventListener("click", () => {
+      state.search = "";
+      el.searchInput.value = "";
+      el.searchInput.focus();
+      render();
+    });
+
+    el.decadeFilter.addEventListener("change", (e) => {
+      state.decade = e.target.value;
+      render();
+    });
+
+    el.genreFilter.addEventListener("change", (e) => {
+      state.genre = e.target.value;
+      render();
+    });
+
+    el.sortSelect.addEventListener("change", (e) => {
+      state.sort = e.target.value;
+      render();
+    });
+
+    el.resetFiltersBtn.addEventListener("click", resetFilters);
+    el.emptyResetBtn.addEventListener("click", resetFilters);
+
+    // Weighted Borda Controls
+    function syncWeightUI() {
+      el.wAMSlider.value = state.weights.am;
+      el.wRSSlider.value = state.weights.rs;
+      el.wCoSSlider.value = state.weights.cos;
+      el.wNMESlider.value = state.weights.nme;
+      el.wAMLabel.textContent = `${Number(state.weights.am).toFixed(1)}×`;
+      el.wRSLabel.textContent = `${Number(state.weights.rs).toFixed(1)}×`;
+      el.wCoSLabel.textContent = `${Number(state.weights.cos).toFixed(1)}×`;
+      el.wNMELabel.textContent = `${Number(state.weights.nme).toFixed(1)}×`;
+    }
+
+    const WEIGHT_PRESETS = {
+      equal:   { am: 1.0, rs: 1.0, cos: 1.0, nme: 1.0 },
+      classic: { am: 0.6, rs: 1.6, cos: 1.1, nme: 1.0 },
+      modern:  { am: 1.8, rs: 0.9, cos: 0.8, nme: 0.7 },
+      ukindie: { am: 0.5, rs: 0.8, cos: 1.3, nme: 1.8 }
+    };
+
+    el.weightPresets.forEach(btn => {
+      btn.addEventListener("click", () => {
+        const key = btn.getAttribute("data-preset");
+        if (!WEIGHT_PRESETS[key]) return;
+        state.weights = { ...WEIGHT_PRESETS[key] };
+        el.weightPresets.forEach(b => {
+          const active = b === btn;
+          b.className = active
+            ? "weight-preset rounded-lg bg-[#fa2d48]/20 border border-[#fa2d48]/50 px-2.5 py-1 text-[11px] font-semibold text-white transition"
+            : "weight-preset rounded-lg bg-zinc-900 border border-zinc-800 px-2.5 py-1 text-[11px] font-semibold text-zinc-400 hover:text-white transition";
+        });
+        syncWeightUI();
+        render();
+      });
+    });
+
+    [
+      [el.wAMSlider, "am"],
+      [el.wRSSlider, "rs"],
+      [el.wCoSSlider, "cos"],
+      [el.wNMESlider, "nme"]
+    ].forEach(([slider, key]) => {
+      slider.addEventListener("input", (e) => {
+        state.weights[key] = parseFloat(e.target.value);
+        syncWeightUI();
+        render();
+      });
+    });
+
+    el.refreshArtBtn.addEventListener("click", () => {
+      artCache = {};
+      queuedKeys.clear();
+      fetchQueue.length = 0;
+      try {
+        localStorage.removeItem(ART_CACHE_KEY);
+      } catch (e) {}
+      showToast("Cleared cached covers — refetching originals...");
+      render();
+    });
+
+    el.refetchCoverBtn.addEventListener("click", () => {
+      if (!state.selectedAlbum) return;
+      const key = state.selectedAlbum.key;
+      delete artCache[key];
+      queuedKeys.delete(key);
+      saveArtCache();
+      if (VERIFIED_ORIGINAL_COVERS[key]) {
+        applyArtToDOM(key, VERIFIED_ORIGINAL_COVERS[key]);
+        showToast(`Verified original cover restored for ${state.selectedAlbum.title}`);
+      } else {
+        queueArtFetch(state.selectedAlbum, true, true);
+        showToast(`Refetching cover for ${state.selectedAlbum.title}...`);
+      }
+    });
+
+    el.openExportBtn.addEventListener("click", openExport);
+    el.closeExportBtn.addEventListener("click", closeExport);
+    el.exportModal.addEventListener("click", (e) => { if (e.target === el.exportModal) closeExport(); });
+
+    el.exportScopeCurrent.addEventListener("click", () => {
+      state.exportScope = "current";
+      el.exportScopeCurrent.className = "flex-1 rounded-lg bg-zinc-800 px-3 py-1.5 text-xs font-semibold text-white transition";
+      el.exportScopeUnified.className = "flex-1 rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-400 transition hover:text-white";
+    });
+
+    el.exportScopeUnified.addEventListener("click", () => {
+      state.exportScope = "unified";
+      el.exportScopeUnified.className = "flex-1 rounded-lg bg-zinc-800 px-3 py-1.5 text-xs font-semibold text-white transition";
+      el.exportScopeCurrent.className = "flex-1 rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-400 transition hover:text-white";
+    });
+
+    el.downloadJsonBtn.addEventListener("click", () => {
+      const scope = state.exportScope === "unified" ? "unified" : state.list;
+      const records = formatExportRecords(scope);
+      downloadFile(JSON.stringify(records, null, 2), `top-albums-${scope}.json`, "application/json");
+    });
+    el.copyJsonBtn.addEventListener("click", () => {
+      const scope = state.exportScope === "unified" ? "unified" : state.list;
+      const records = formatExportRecords(scope);
+      copyText(JSON.stringify(records, null, 2), `Copied ${records.length}-album JSON (${scope})!`);
+    });
+    el.downloadCsvBtn.addEventListener("click", () => {
+      const scope = state.exportScope === "unified" ? "unified" : state.list;
+      downloadFile(generateCSV(scope), `top-albums-${scope}.csv`, "text/csv;charset=utf-8;");
+    });
+    el.copyCsvBtn.addEventListener("click", () => {
+      const scope = state.exportScope === "unified" ? "unified" : state.list;
+      copyText(generateCSV(scope), `Copied CSV database (${scope})!`);
+    });
+
+    // Escape key closes modals
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeDetail();
+        closeExport();
+      }
+    });
+
+    // Initialize
+    initGenres();
+    syncWeightUI();
+    render();
+  </script>
+</body>
+</html>
