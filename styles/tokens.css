@@ -1,0 +1,10 @@
+:root {
+  --font-sans: 'Inter', sans-serif;
+  --color-obsidian: #09090b;
+  --color-surface: #121216;
+  --color-card: #18181d;
+  --color-accent: #fa2d48;
+  --color-border: #27272a;
+  --color-border-hover: #3f3f46;
+  --color-text: #f4f4f5;
+}
