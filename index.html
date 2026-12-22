@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Top 100 Albums of All Time</title>
-  <!-- Load Inter Font -->
+  <!-- Typography & Styles -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -13,7 +13,7 @@
 </head>
 <body class="min-h-screen antialiased selection:bg-[#fa2d48] selection:text-white">
 
-  <!-- Sticky Header -->
+  <!-- Sticky Top Navigation & Global Actions -->
   <header class="sticky top-0 z-40 border-b border-zinc-800/80 bg-[#09090b]/85 backdrop-blur-xl">
     <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3.5 sm:px-6 lg:px-8">
       <!-- Brand -->
@@ -54,7 +54,7 @@
     </div>
   </header>
 
-  <!-- Main Content -->
+  <!-- Main Workspace -->
   <main class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
 
     <!-- Canonical List Switcher Bar -->
@@ -83,7 +83,7 @@
       </div>
     </section>
 
-    <!-- Stats Bar -->
+    <!-- Summary Stats Bar -->
     <section id="statsSection" class="mb-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
       <div class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4">
         <div class="flex items-center justify-between">
@@ -109,12 +109,28 @@
           <span class="text-[11px] text-zinc-500">1959 &ndash; 2023</span>
         </div>
         <div id="decadeBreakdown" class="flex flex-wrap gap-1.5">
-          <!-- Populated dynamically -->
+          <!-- Populated dynamically by js/ui.js -->
         </div>
       </div>
     </section>
 
-    <!-- Controls Bar: Search, Filters, Sort, View Switcher -->
+    <!-- Consensus Methodology Section (shown only on Unified Consensus tab) -->
+    <section id="methodologySection" class="mb-6 rounded-2xl border border-zinc-800/80 bg-[#121216] p-4 sm:p-5">
+      <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-[#fa2d48]">Methodology</span>
+          <h2 class="mt-0.5 text-base font-extrabold text-white">How the Consensus Top 100 Is Calculated</h2>
+        </div>
+        <span class="self-start rounded-full border border-zinc-700 bg-zinc-900 px-2.5 py-0.5 text-[11px] font-semibold text-zinc-300">
+          Capped at Top 100
+        </span>
+      </div>
+      <p class="mt-2.5 text-sm leading-relaxed text-zinc-300">
+        The Unified Consensus ranking uses a <strong class="text-white">weighted Borda count</strong> across the four source lists (Apple Music, Rolling Stone, Consequence, and NME). Each #1 placement earns 100 base points, #2 earns 99, down to #100 earning 1 point (unranked albums score 0 on that list). Each list&rsquo;s points are multiplied by your active weight (0.0&times;&ndash;2.0&times;), summed into a consensus score, sorted descending, and truncated to the <strong class="text-white">Top 100 albums</strong>. Ties break by higher list count, then lower average rank, then alphabetical title.
+      </p>
+    </section>
+
+    <!-- Search, Filters, Sort & View Switcher -->
     <section class="mb-6 rounded-2xl border border-zinc-800/80 bg-[#121216] p-3.5 sm:p-4">
       <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
         <!-- Search Input -->
@@ -152,7 +168,7 @@
             <option value="2020s">2020s</option>
           </select>
 
-          <!-- Genre Filter -->
+          <!-- Genre Filter (populated by js/ui.js) -->
           <select id="genreFilter" class="rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2.5 text-xs font-medium text-zinc-200 outline-none transition focus:border-[#fa2d48]/70 sm:text-sm">
             <option value="all">All Genres</option>
           </select>
@@ -168,7 +184,7 @@
             <option value="artist-asc">Artist: A &ndash; Z</option>
           </select>
 
-          <!-- Reset Button -->
+          <!-- Reset Filters -->
           <button id="resetFiltersBtn" class="hidden rounded-xl border border-zinc-700 bg-zinc-900 px-3 py-2.5 text-xs font-medium text-zinc-300 transition hover:bg-zinc-800 hover:text-white sm:text-sm">
             Reset
           </button>
@@ -200,7 +216,7 @@
       </div>
     </section>
 
-    <!-- Results Container -->
+    <!-- Results: Grid & Table Views -->
     <section id="gridView" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></section>
 
     <section id="listView" class="hidden overflow-hidden rounded-2xl border border-zinc-800/80 bg-[#121216]">
@@ -222,7 +238,32 @@
       </div>
     </section>
 
-    <!-- Empty State -->
+    <!-- Pagination Controls -->
+    <section id="paginationBar" class="mb-6 mt-6 flex flex-col gap-3 rounded-2xl border border-zinc-800/80 bg-[#121216] px-4 py-3 sm:flex-row sm:items-center sm:justify-between">
+      <div class="flex flex-wrap items-center gap-3 text-xs text-zinc-400">
+        <span id="paginationSummary">Showing 0&ndash;0 of 0</span>
+        <label class="inline-flex items-center gap-1.5">
+          <span>Per page:</span>
+          <select id="pageSizeSelect" class="rounded-lg border border-zinc-800 bg-[#09090b] px-2.5 py-1.5 text-xs font-semibold text-zinc-200 outline-none focus:border-[#fa2d48]/70">
+            <option value="20" selected>20</option>
+            <option value="50">50</option>
+            <option value="100">100</option>
+            <option value="all">All</option>
+          </select>
+        </label>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="prevPageBtn" class="rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-1.5 text-xs font-semibold text-zinc-200 transition hover:bg-zinc-800 disabled:cursor-not-allowed disabled:opacity-40">
+          Previous
+        </button>
+        <span id="pageIndicator" class="min-w-[84px] text-center font-mono text-xs font-semibold text-zinc-300">Page 1 of 1</span>
+        <button id="nextPageBtn" class="rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-1.5 text-xs font-semibold text-zinc-200 transition hover:bg-zinc-800 disabled:cursor-not-allowed disabled:opacity-40">
+          Next
+        </button>
+      </div>
+    </section>
+
+    <!-- Empty Filter State -->
     <div id="emptyState" class="hidden rounded-2xl border border-zinc-800/80 bg-[#121216] px-6 py-16 text-center">
       <div class="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-zinc-800/70 text-zinc-400">
         <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -438,6 +479,7 @@
     Copied to clipboard!
   </div>
 
+  <!-- Application Entry Point -->
   <script type="module" src="./js/app.js"></script>
 </body>
 </html>

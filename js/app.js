@@ -1,3 +1,8 @@
+/**
+ * @fileoverview Application entry point, shared UI/filter state, and event wiring
+ * for the Top 100 Albums of All Time archive.
+ */
+
 import { WEIGHT_PRESETS } from "./config.js";
 import {
   formatExportRecords,
@@ -27,6 +32,23 @@ import {
   syncWeightUI,
 } from "./ui.js";
 
+/**
+ * Shared client-side state for the active list, filters, pagination,
+ * consensus weighting, exports, and modal selection.
+ * @type {{
+ *   list: string,
+ *   search: string,
+ *   decade: string,
+ *   genre: string,
+ *   sort: string,
+ *   view: "grid" | "list",
+ *   page: number,
+ *   pageSize: number | "all",
+ *   selectedAlbum: object | null,
+ *   exportScope: "current" | "unified",
+ *   weights: { am: number, rs: number, cos: number, nme: number }
+ * }}
+ */
 export const state = {
   list: "consensus",
   search: "",
@@ -34,27 +56,39 @@ export const state = {
   genre: "all",
   sort: "rank-asc",
   view: "grid",
+  page: 1,
+  pageSize: 20,
   selectedAlbum: null,
   exportScope: "current",
   weights: { am: 1.0, rs: 1.0, cos: 1.0, nme: 1.0 },
 };
 
+/**
+ * Recomputes Borda consensus scores using current weights and renders the view.
+ * @returns {void}
+ */
 function rerender() {
   recomputeConsensus(state.weights);
   renderAll(state, {
     onDecadeToggle: (dec) => {
       state.decade = state.decade === dec ? "all" : dec;
+      state.page = 1;
       el.decadeFilter.value = state.decade;
       rerender();
     },
   });
 }
 
+/**
+ * Resets search, decade, genre, sort, and pagination back to defaults.
+ * @returns {void}
+ */
 function resetFilters() {
   state.search = "";
   state.decade = "all";
   state.genre = "all";
   state.sort = "rank-asc";
+  state.page = 1;
   el.searchInput.value = "";
   el.decadeFilter.value = "all";
   el.genreFilter.value = "all";
@@ -62,11 +96,17 @@ function resetFilters() {
   rerender();
 }
 
+/**
+ * Attaches DOM event listeners for navigation, filtering, pagination,
+ * consensus weights, artwork caching, exports, and modals.
+ * @returns {void}
+ */
 function bindEvents() {
   el.listTabs.forEach((tab) => {
     tab.addEventListener("click", () => {
       state.list = tab.getAttribute("data-list");
       state.decade = "all";
+      state.page = 1;
       el.decadeFilter.value = "all";
       rerender();
     });
@@ -74,11 +114,13 @@ function bindEvents() {
 
   el.searchInput.addEventListener("input", (e) => {
     state.search = e.target.value;
+    state.page = 1;
     rerender();
   });
 
   el.clearSearchBtn.addEventListener("click", () => {
     state.search = "";
+    state.page = 1;
     el.searchInput.value = "";
     el.searchInput.focus();
     rerender();
@@ -86,16 +128,19 @@ function bindEvents() {
 
   el.decadeFilter.addEventListener("change", (e) => {
     state.decade = e.target.value;
+    state.page = 1;
     rerender();
   });
 
   el.genreFilter.addEventListener("change", (e) => {
     state.genre = e.target.value;
+    state.page = 1;
     rerender();
   });
 
   el.sortSelect.addEventListener("change", (e) => {
     state.sort = e.target.value;
+    state.page = 1;
     rerender();
   });
 
@@ -110,6 +155,26 @@ function bindEvents() {
   el.listViewBtn.addEventListener("click", () => {
     state.view = "list";
     rerender();
+  });
+
+  el.pageSizeSelect?.addEventListener("change", (e) => {
+    state.pageSize = e.target.value === "all" ? "all" : Number(e.target.value);
+    state.page = 1;
+    rerender();
+  });
+
+  el.prevPageBtn?.addEventListener("click", () => {
+    if (state.page > 1) {
+      state.page -= 1;
+      rerender();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  });
+
+  el.nextPageBtn?.addEventListener("click", () => {
+    state.page += 1;
+    rerender();
+    window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
   const handleCardClick = (e) => {
@@ -138,6 +203,7 @@ function bindEvents() {
       const key = btn.getAttribute("data-preset");
       if (!WEIGHT_PRESETS[key]) return;
       state.weights = { ...WEIGHT_PRESETS[key] };
+      state.page = 1;
       el.weightPresets.forEach((b) => {
         const active = b === btn;
         b.className = active
@@ -157,6 +223,7 @@ function bindEvents() {
   ].forEach(([slider, key]) => {
     slider.addEventListener("input", (e) => {
       state.weights[key] = parseFloat(e.target.value);
+      state.page = 1;
       syncWeightUI(state);
       rerender();
     });
@@ -225,6 +292,10 @@ function bindEvents() {
   });
 }
 
+/**
+ * Initializes callbacks, DOM bindings, initial UI sync, and catalog loading.
+ * @returns {Promise<void>}
+ */
 async function init() {
   setArtResolvedCallback((key, url) => {
     applyArtToDOM(key, url, el.modalArtImg, state.selectedAlbum?.key);

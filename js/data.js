@@ -35,6 +35,16 @@ function createEntry(slug, album = {}) {
   };
 }
 
+function compareConsensus(a, b, descending = false) {
+  const dir = descending ? -1 : 1;
+  return (
+    dir * (b.consensusScore - a.consensusScore) ||
+    dir * (b.listCount - a.listCount) ||
+    dir * ((a.avgRank ?? 999) - (b.avgRank ?? 999)) ||
+    a.title.localeCompare(b.title)
+  );
+}
+
 export async function loadCatalog() {
   const [albumsRes, listsRes] = await Promise.all([
     fetch(DATA_PATHS.albums),
@@ -109,19 +119,14 @@ export function recomputeConsensus(weights = { am: 1, rs: 1, cos: 1, nme: 1 }) {
   }
 }
 
-export function getActiveListAlbums(listKey = "consensus") {
-  if (listKey === "apple" || listKey === "rs" || listKey === "cos" || listKey === "nme") {
-    return ALL_CATALOG
-      .filter((a) => a.ranks[listKey] !== null)
-      .sort((a, b) => a.ranks[listKey] - b.ranks[listKey]);
+export function getActiveListAlbums(listKey) {
+  if (listKey === "consensus") {
+    return [...ALL_CATALOG]
+      .sort((a, b) => compareConsensus(a, b, false))
+      .slice(0, 100);
   }
-
-  return [...ALL_CATALOG].sort(
-    (a, b) =>
-      b.listCount - a.listCount ||
-      b.consensusScore - a.consensusScore ||
-      (a.avgRank || 999) - (b.avgRank || 999)
-  );
+  const mapKey = listKey === "apple" ? "apple" : listKey;
+  return ALL_CATALOG.filter((a) => a.ranks[mapKey] !== null);
 }
 
 export function getDisplayRank(album, listKey = "consensus") {
@@ -147,29 +152,19 @@ export function getFilteredAlbums(state) {
   switch (state.sort) {
     case "rank-desc":
       if (state.list === "consensus") {
-        list.sort(
-          (a, b) =>
-            a.listCount - b.listCount ||
-            a.consensusScore - b.consensusScore ||
-            (b.avgRank || 0) - (a.avgRank || 0)
-        );
+        list.sort((a, b) => compareConsensus(a, b, true));
       } else {
         list.sort((a, b) => (getDisplayRank(b, state.list) || 999) - (getDisplayRank(a, state.list) || 999));
       }
       break;
     case "consensus-desc":
-      list.sort(
-        (a, b) =>
-          b.listCount - a.listCount ||
-          b.consensusScore - a.consensusScore ||
-          (a.avgRank || 999) - (b.avgRank || 999)
-      );
+      list.sort((a, b) => compareConsensus(a, b, false));
       break;
     case "year-desc":
-      list.sort((a, b) => b.year - a.year || b.listCount - a.listCount || b.consensusScore - a.consensusScore);
+      list.sort((a, b) => b.year - a.year || compareConsensus(a, b, false));
       break;
     case "year-asc":
-      list.sort((a, b) => a.year - b.year || b.listCount - a.listCount || b.consensusScore - a.consensusScore);
+      list.sort((a, b) => a.year - b.year || compareConsensus(a, b, false));
       break;
     case "alpha-asc":
       list.sort((a, b) => a.title.localeCompare(b.title));
@@ -179,12 +174,7 @@ export function getFilteredAlbums(state) {
       break;
     default:
       if (state.list === "consensus") {
-        list.sort(
-          (a, b) =>
-            b.listCount - a.listCount ||
-            b.consensusScore - a.consensusScore ||
-            (a.avgRank || 999) - (b.avgRank || 999)
-        );
+        list.sort((a, b) => compareConsensus(a, b, false));
       } else {
         list.sort((a, b) => (getDisplayRank(a, state.list) || 999) - (getDisplayRank(b, state.list) || 999));
       }

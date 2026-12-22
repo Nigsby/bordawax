@@ -1,3 +1,8 @@
+/**
+ * @fileoverview DOM element references, rendering helpers, modals, and
+ * export/notification utilities for the Top 100 Albums archive.
+ */
+
 import { DECADES, LIST_META, getDecade, getGenreStyle, getInitials } from "./config.js";
 import {
   CATALOG,
@@ -8,6 +13,7 @@ import {
 } from "./data.js";
 import { applyArtToDOM, getCoverUrl, queueArtFetch } from "./art.js";
 
+/** Cached DOM element handles used across UI rendering and event binding. */
 export const el = {
   listTabs: document.querySelectorAll(".list-tab"),
   statLabel: document.getElementById("statLabel"),
@@ -78,10 +84,23 @@ export const el = {
   downloadCsvBtn: document.getElementById("downloadCsvBtn"),
   copyCsvBtn: document.getElementById("copyCsvBtn"),
   toast: document.getElementById("toast"),
+  // Methodology & Pagination
+  methodologySection: document.getElementById("methodologySection"),
+  paginationBar: document.getElementById("paginationBar"),
+  paginationSummary: document.getElementById("paginationSummary"),
+  pageSizeSelect: document.getElementById("pageSizeSelect"),
+  prevPageBtn: document.getElementById("prevPageBtn"),
+  nextPageBtn: document.getElementById("nextPageBtn"),
+  pageIndicator: document.getElementById("pageIndicator"),
 };
 
 let toastTimeout;
 
+/**
+ * Displays a transient toast notification at the bottom of the viewport.
+ * @param {string} message
+ * @returns {void}
+ */
 export function showToast(message) {
   el.toast.textContent = message;
   el.toast.classList.remove("opacity-0", "translate-y-4");
@@ -93,6 +112,12 @@ export function showToast(message) {
   }, 2400);
 }
 
+/**
+ * Copies plain text to the clipboard using a temporary textarea fallback.
+ * @param {string} text
+ * @param {string} [successMsg]
+ * @returns {void}
+ */
 export function copyText(text, successMsg) {
   try {
     const textarea = document.createElement("textarea");
@@ -110,6 +135,13 @@ export function copyText(text, successMsg) {
   }
 }
 
+/**
+ * Triggers a browser download for generated export content.
+ * @param {string} content
+ * @param {string} filename
+ * @param {string} mimeType
+ * @returns {void}
+ */
 export function downloadFile(content, filename, mimeType) {
   const blob = new Blob([content], { type: mimeType });
   const url = URL.createObjectURL(blob);
@@ -123,6 +155,10 @@ export function downloadFile(content, filename, mimeType) {
   showToast(`Downloaded ${filename}`);
 }
 
+/**
+ * Populates the genre filter dropdown from the loaded catalog.
+ * @returns {void}
+ */
 export function initGenres() {
   const genres = [...new Set(ALL_CATALOG.map((a) => a.genre))].sort();
   el.genreFilter.innerHTML = `<option value="all">All Genres</option>`;
@@ -134,6 +170,11 @@ export function initGenres() {
   });
 }
 
+/**
+ * Syncs weight sliders and multiplier labels with current state.
+ * @param {object} state
+ * @returns {void}
+ */
 export function syncWeightUI(state) {
   el.wAMSlider.value = state.weights.am;
   el.wRSSlider.value = state.weights.rs;
@@ -145,6 +186,11 @@ export function syncWeightUI(state) {
   el.wNMELabel.textContent = `${Number(state.weights.nme).toFixed(1)}×`;
 }
 
+/**
+ * Updates active styling between Grid and List view toggle buttons.
+ * @param {object} state
+ * @returns {void}
+ */
 export function syncViewButtons(state) {
   if (state.view === "grid") {
     el.gridViewBtn.className =
@@ -159,6 +205,11 @@ export function syncViewButtons(state) {
   }
 }
 
+/**
+ * Updates active styling for the export modal scope toggle.
+ * @param {object} state
+ * @returns {void}
+ */
 export function syncExportScopeUI(state) {
   if (state.exportScope === "unified") {
     el.exportScopeUnified.className =
@@ -173,6 +224,11 @@ export function syncExportScopeUI(state) {
   }
 }
 
+/**
+ * Renders compact rank pills for whichever source lists include the album.
+ * @param {object} album
+ * @returns {string}
+ */
 function renderRankBadges(album) {
   const badges = [];
   if (album.ranks.apple !== null) {
@@ -198,6 +254,12 @@ function renderRankBadges(album) {
   return badges.join("");
 }
 
+/**
+ * Updates summary stats, top multi-album artists, and decade filter pills.
+ * @param {object} state
+ * @param {(decade: string) => void} [onDecadeToggle]
+ * @returns {void}
+ */
 function updateMetadata(state, onDecadeToggle) {
   const active = getActiveListAlbums(state.list);
   const meta = LIST_META[state.list] || LIST_META.consensus;
@@ -248,8 +310,17 @@ function updateMetadata(state, onDecadeToggle) {
   });
 }
 
+/**
+ * Renders tabs, metadata, methodology visibility, pagination controls,
+ * and the active grid or list view for the current page slice.
+ * @param {object} state
+ * @param {{ onDecadeToggle?: (decade: string) => void }} [callbacks]
+ * @returns {void}
+ */
 export function renderAll(state, callbacks = {}) {
-  el.weightsPanel.classList.toggle("hidden", state.list !== "consensus");
+  const isConsensus = state.list === "consensus";
+  el.weightsPanel.classList.toggle("hidden", !isConsensus);
+  el.methodologySection?.classList.toggle("hidden", !isConsensus);
   updateMetadata(state, callbacks.onDecadeToggle);
   syncViewButtons(state);
 
@@ -271,21 +342,40 @@ export function renderAll(state, callbacks = {}) {
   if (list.length === 0) {
     el.gridView.classList.add("hidden");
     el.listView.classList.add("hidden");
+    el.paginationBar?.classList.add("hidden");
     el.emptyState.classList.remove("hidden");
     return;
   }
 
   el.emptyState.classList.add("hidden");
-  const isConsensus = state.list === "consensus";
+  el.paginationBar?.classList.remove("hidden");
+
+  const perPage = state.pageSize === "all" ? list.length : Number(state.pageSize) || 20;
+  const totalPages = Math.max(1, Math.ceil(list.length / perPage));
+  const currentPage = Math.min(Math.max(1, state.page), totalPages);
+  state.page = currentPage;
+
+  const startIdx = (currentPage - 1) * perPage;
+  const pageItems = list.slice(startIdx, startIdx + perPage);
+
+  if (el.paginationSummary) {
+    el.paginationSummary.textContent = `Showing ${startIdx + 1}–${startIdx + pageItems.length} of ${list.length}`;
+  }
+  if (el.pageIndicator) {
+    el.pageIndicator.textContent = `Page ${currentPage} of ${totalPages}`;
+  }
+  if (el.prevPageBtn) el.prevPageBtn.disabled = currentPage <= 1;
+  if (el.nextPageBtn) el.nextPageBtn.disabled = currentPage >= totalPages;
 
   if (state.view === "grid") {
     el.gridView.classList.remove("hidden");
     el.listView.classList.add("hidden");
-    el.gridView.innerHTML = list
+    el.gridView.innerHTML = pageItems
       .map((a, idx) => {
+        const absIdx = startIdx + idx;
         const style = getGenreStyle(a.genre);
         const badgeVal = getDisplayRank(a, state.list);
-        const displayPos = isConsensus ? `#${idx + 1}` : `#${badgeVal}`;
+        const displayPos = isConsensus ? `#${absIdx + 1}` : `#${badgeVal}`;
         const cachedUrl = getCoverUrl(a);
         const initials = getInitials(a.title, a.artist);
         return `
@@ -326,15 +416,16 @@ export function renderAll(state, callbacks = {}) {
   } else {
     el.gridView.classList.add("hidden");
     el.listView.classList.remove("hidden");
-    el.listTableBody.innerHTML = list
+    el.listTableBody.innerHTML = pageItems
       .map((a, idx) => {
+        const absIdx = startIdx + idx;
         const style = getGenreStyle(a.genre);
         const badgeVal = getDisplayRank(a, state.list);
         const cachedUrl = getCoverUrl(a);
         const initials = getInitials(a.title, a.artist);
         return `
           <tr data-album-key="${a.key}" class="cursor-pointer transition hover:bg-zinc-800/40">
-            <td class="px-4 py-3 font-black text-zinc-300">${isConsensus ? `#${idx + 1}` : badgeVal}</td>
+            <td class="px-4 py-3 font-black text-zinc-300">${isConsensus ? `#${absIdx + 1}` : badgeVal}</td>
             <td class="px-4 py-3 font-semibold text-white">
               <div class="flex items-center gap-3">
                 <div class="sleeve-placeholder relative h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-gradient-to-br ${style.gradient} flex items-center justify-center shadow">
@@ -362,9 +453,15 @@ export function renderAll(state, callbacks = {}) {
       .join("");
   }
 
-  list.forEach((a) => queueArtFetch(a));
+  pageItems.forEach((a) => queueArtFetch(a));
 }
 
+/**
+ * Opens the album detail modal and populates rank comparisons and metadata.
+ * @param {string} key
+ * @param {object} state
+ * @returns {void}
+ */
 export function openDetailModal(key, state) {
   const album = CATALOG.get(key);
   if (!album) return;
@@ -413,24 +510,40 @@ export function openDetailModal(key, state) {
   document.body.style.overflow = "hidden";
 }
 
+/**
+ * Closes the album detail modal.
+ * @returns {void}
+ */
 export function closeDetailModal() {
   el.detailModal.classList.add("hidden");
   el.detailModal.classList.remove("flex");
   document.body.style.overflow = "";
 }
 
+/**
+ * Opens the database export modal.
+ * @returns {void}
+ */
 export function openExportModal() {
   el.exportModal.classList.remove("hidden");
   el.exportModal.classList.add("flex");
   document.body.style.overflow = "hidden";
 }
 
+/**
+ * Closes the database export modal.
+ * @returns {void}
+ */
 export function closeExportModal() {
   el.exportModal.classList.add("hidden");
   el.exportModal.classList.remove("flex");
   document.body.style.overflow = "";
 }
 
+/**
+ * Closes both detail and export modals.
+ * @returns {void}
+ */
 export function closeAllModals() {
   closeDetailModal();
   closeExportModal();
