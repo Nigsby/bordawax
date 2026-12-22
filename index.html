@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles/main.css" />
-    
+  <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="min-h-screen antialiased selection:bg-[#fa2d48] selection:text-white">
 
@@ -240,7 +240,7 @@
   <!-- Footer -->
   <footer class="mt-12 border-t border-zinc-800/80 bg-[#09090b] py-8">
     <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 text-xs text-zinc-500 sm:flex-row sm:px-6 lg:px-8">
-      <p>Top 100 Albums of All Time &middot; Multi-List Archive (Apple Music, Rolling Stone, Consequence of Sound).</p>
+      <p>Top 100 Albums of All Time &middot; Multi-List Archive (Apple Music, Rolling Stone, Consequence, NME).</p>
       <p>Click any album card or row to inspect rank comparisons &amp; copy JSON.</p>
     </div>
   </footer>
@@ -270,7 +270,7 @@
       </div>
 
       <!-- Weighted Borda Count Controls (visible in Unified Consensus mode) -->
-      <div id="weightsPanel" class="hidden mt-3.5 border-t border-zinc-800/80 pt-3.5">
+      <div id="weightsPanel" class="hidden mt-3.5 border-t border-zinc-800/80 pt-3.5 px-6">
         <div class="flex flex-col gap-3">
           <div class="flex flex-wrap items-center gap-2">
             <span class="text-[11px] font-bold uppercase tracking-wider text-zinc-400">Borda Weights (0&ndash;400)</span>
@@ -311,9 +311,7 @@
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- Results Container -->
       <!-- Modal Body -->
       <div class="space-y-5 p-6 pt-4">
         <div class="grid grid-cols-3 gap-3">
@@ -440,7 +438,6 @@
     Copied to clipboard!
   </div>
 
- 
- 
+  <script type="module" src="./js/app.js"></script>
 </body>
 </html>
