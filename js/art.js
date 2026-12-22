@@ -1,5 +1,11 @@
+/**
+ * @fileoverview Cover art resolution, iTunes lookup queue, localStorage caching,
+ * and pilot album detail (tracklist + personnel) loader.
+ */
+
 import { ART_CACHE_KEY, OLD_ART_CACHE_KEY, normKey } from "./config.js";
 
+/** Terms that indicate reissues, tributes, or non-standard editions during search scoring. */
 const EXCLUDE_ART_TERMS = [
   "tribute",
   "karaoke",
@@ -18,7 +24,8 @@ const EXCLUDE_ART_TERMS = [
   "box set",
 ];
 
-// Direct verified original studio cover URLs (keyed by normalized title)
+// Direct verified original studio cover URLs (keyed by normalized title;
+// composite title+artist lookups are checked first in getVerifiedCoverUrl).
 export const VERIFIED_ORIGINAL_COVERS = {
   [normKey("Nevermind")]: "https://upload.wikimedia.org/wikipedia/en/b/b7/NirvanaNevermindalbumcover.jpg",
   [normKey("The Queen Is Dead")]: "https://upload.wikimedia.org/wikipedia/en/e/ed/The-Queen-is-Dead-cover.png",
@@ -124,14 +131,16 @@ export const VERIFIED_ORIGINAL_COVERS = {
   [normKey("Un Verano Sin Ti")]: "https://upload.wikimedia.org/wikipedia/en/6/60/Bad_Bunny_-_Un_Verano_Sin_Ti.png",
 };
 
+// Purge legacy art cache key on module load
 try {
   localStorage.removeItem(OLD_ART_CACHE_KEY);
-} catch (e) {}
+} catch (_) {}
 
+/** In-memory mirror of persisted cover URLs keyed by album key. */
 let artCache = {};
 try {
   artCache = JSON.parse(localStorage.getItem(ART_CACHE_KEY) || "{}");
-} catch (e) {
+} catch (_) {
   artCache = {};
 }
 
@@ -140,27 +149,56 @@ const queuedKeys = new Set();
 let isFetchingArt = false;
 let onArtResolved = null;
 
+/**
+ * Registers a callback invoked when an async artwork lookup resolves.
+ * @param {((key: string, url: string) => void) | null} cb
+ * @returns {void}
+ */
 export function setArtResolvedCallback(cb) {
   onArtResolved = cb;
 }
 
+/**
+ * Persists the cover URL cache to localStorage, ignoring quota errors.
+ * @returns {void}
+ */
 function saveArtCache() {
   try {
     localStorage.setItem(ART_CACHE_KEY, JSON.stringify(artCache));
-  } catch (e) {
+  } catch (_) {
     // Ignore storage quota errors gracefully
   }
 }
 
+/**
+ * Returns the normalized title lookup key for an album.
+ * @param {object} album
+ * @returns {string}
+ */
 function getTitleKey(album) {
   return album?.titleKey || normKey(album?.title || "");
 }
 
+/**
+ * Returns a verified cover URL if present, preferring composite title+artist
+ * matches before falling back to title-only keys.
+ * @param {object} album
+ * @returns {string}
+ */
 export function getVerifiedCoverUrl(album) {
   if (!album) return "";
+  const compositeKey = normKey(`${album.title || ""} ${album.artist || ""}`);
+  if (compositeKey && VERIFIED_ORIGINAL_COVERS[compositeKey]) {
+    return VERIFIED_ORIGINAL_COVERS[compositeKey];
+  }
   return VERIFIED_ORIGINAL_COVERS[getTitleKey(album)] || "";
 }
 
+/**
+ * Returns the best available cover URL from verified overrides or artCache.
+ * @param {object} album
+ * @returns {string}
+ */
 export function getCoverUrl(album) {
   if (!album) return "";
   const verified = getVerifiedCoverUrl(album);
@@ -168,6 +206,14 @@ export function getCoverUrl(album) {
   return artCache[album.key] || "";
 }
 
+/**
+ * Applies a resolved cover URL to matching grid/list sleeves and optional modal image.
+ * @param {string} key
+ * @param {string} url
+ * @param {HTMLImageElement | null} [modalArtImg]
+ * @param {string | null} [selectedKey]
+ * @returns {void}
+ */
 export function applyArtToDOM(key, url, modalArtImg = null, selectedKey = null) {
   if (!url) return;
   document.querySelectorAll(`img[data-art-key="${key}"]`).forEach((img) => {
@@ -192,6 +238,12 @@ export function applyArtToDOM(key, url, modalArtImg = null, selectedKey = null) 
   }
 }
 
+/**
+ * Scores an iTunes search candidate against the target album metadata.
+ * @param {object} item
+ * @param {object} album
+ * @returns {number}
+ */
 function scoreItunesCandidate(item, album) {
   if (!item || !item.artworkUrl100) return -1;
   const titleLower = String(item.collectionName || "").toLowerCase();
@@ -222,6 +274,11 @@ function scoreItunesCandidate(item, album) {
   return score;
 }
 
+/**
+ * JSONP fallback for iTunes album search when fetch/CORS is blocked.
+ * @param {string} term
+ * @returns {Promise<object | null>}
+ */
 function fetchItunesJsonp(term) {
   return new Promise((resolve) => {
     const cbName = `__itunesArtCb_${Date.now()}_${Math.floor(Math.random() * 1e6)}`;
@@ -233,7 +290,7 @@ function fetchItunesJsonp(term) {
 
     function cleanup() {
       clearTimeout(timeout);
-      delete window[cbName];
+      if (cbName in window) delete window[cbName];
       if (script.parentNode) script.parentNode.removeChild(script);
     }
 
@@ -252,58 +309,75 @@ function fetchItunesJsonp(term) {
   });
 }
 
+/**
+ * Drains the artwork lookup queue sequentially with a short rate-limit delay.
+ * @returns {Promise<void>}
+ */
 async function processArtQueue() {
   if (isFetchingArt || fetchQueue.length === 0) return;
   isFetchingArt = true;
 
-  while (fetchQueue.length > 0) {
-    const album = fetchQueue.shift();
-    try {
-      const term = `${album.artist} ${album.title}`;
-      let results = [];
+  try {
+    while (fetchQueue.length > 0) {
+      const album = fetchQueue.shift();
+      queuedKeys.delete(album.key);
+
       try {
-        const res = await fetch(
-          `https://itunes.apple.com/search?term=${encodeURIComponent(term)}&entity=album&limit=5`
-        );
-        if (res.ok) {
-          const data = await res.json();
-          results = Array.isArray(data.results) ? data.results : [];
+        const term = `${album.artist} ${album.title}`;
+        let results = [];
+        try {
+          const res = await fetch(
+            `https://itunes.apple.com/search?term=${encodeURIComponent(term)}&entity=album&limit=5`
+          );
+          if (res.ok) {
+            const data = await res.json();
+            results = Array.isArray(data.results) ? data.results : [];
+          }
+        } catch (_) {
+          const jsonpData = await fetchItunesJsonp(term);
+          results = Array.isArray(jsonpData?.results) ? jsonpData.results : [];
+        }
+
+        let bestItem = null;
+        let bestScore = -1;
+        for (const item of results) {
+          const s = scoreItunesCandidate(item, album);
+          if (s > bestScore) {
+            bestScore = s;
+            bestItem = item;
+          }
+        }
+
+        const rawUrl = bestItem?.artworkUrl100;
+        const hiResUrl = rawUrl ? rawUrl.replace("100x100bb", "600x600bb") : null;
+        if (hiResUrl) {
+          artCache[album.key] = hiResUrl;
+          saveArtCache();
+          applyArtToDOM(album.key, hiResUrl);
+          onArtResolved?.(album.key, hiResUrl);
+        } else {
+          artCache[album.key] = null;
+          saveArtCache();
         }
       } catch (_) {
-        const jsonpData = await fetchItunesJsonp(term);
-        results = Array.isArray(jsonpData?.results) ? jsonpData.results : [];
-      }
-
-      let bestItem = null;
-      let bestScore = -1;
-      for (const item of results) {
-        const s = scoreItunesCandidate(item, album);
-        if (s > bestScore) {
-          bestScore = s;
-          bestItem = item;
-        }
-      }
-
-      const rawUrl = bestItem?.artworkUrl100;
-      const hiResUrl = rawUrl ? rawUrl.replace("100x100bb", "600x600bb") : null;
-      if (hiResUrl) {
-        artCache[album.key] = hiResUrl;
-        saveArtCache();
-        applyArtToDOM(album.key, hiResUrl);
-        onArtResolved?.(album.key, hiResUrl);
-      } else {
         artCache[album.key] = null;
+        saveArtCache();
       }
-    } catch (_) {
-      artCache[album.key] = null;
+
+      await new Promise((r) => setTimeout(r, 90));
     }
-
-    await new Promise((r) => setTimeout(r, 90));
+  } finally {
+    isFetchingArt = false;
   }
-
-  isFetchingArt = false;
 }
 
+/**
+ * Enqueues an album for cover lookup if no verified cover is already mapped.
+ * @param {object} album
+ * @param {boolean} [prioritize=false]
+ * @param {boolean} [force=false]
+ * @returns {void}
+ */
 export function queueArtFetch(album, prioritize = false, force = false) {
   if (!album || getVerifiedCoverUrl(album)) return;
   if (!force && Object.prototype.hasOwnProperty.call(artCache, album.key)) {
@@ -320,6 +394,10 @@ export function queueArtFetch(album, prioritize = false, force = false) {
   processArtQueue();
 }
 
+/**
+ * Clears in-memory and persisted cover lookup caches and pending queue entries.
+ * @returns {void}
+ */
 export function clearArtCache() {
   artCache = {};
   queuedKeys.clear();
@@ -329,6 +407,11 @@ export function clearArtCache() {
   } catch (_) {}
 }
 
+/**
+ * Invalidates cached artwork for a single album and restores verified or refetched art.
+ * @param {object} album
+ * @returns {{ verified: boolean, url: string }}
+ */
 export function refetchAlbumArt(album) {
   if (!album) return { verified: false, url: "" };
   delete artCache[album.key];
@@ -342,4 +425,85 @@ export function refetchAlbumArt(album) {
   }
   queueArtFetch(album, true, true);
   return { verified: false, url: "" };
+}
+
+const TRACK_CACHE_PREFIX = "bordawax_album_details_v1_";
+const TRACK_PILOT_SLUGS = new Set(["abbey-road-the-beatles"]);
+const TRACK_SLUG_ALIASES = {
+  "abbey-road": "abbey-road-the-beatles",
+};
+
+/**
+ * Resolves a catalog slug to its canonical track-detail filename slug.
+ * @param {string} slug
+ * @returns {string}
+ */
+function resolveTrackSlug(slug) {
+  if (!slug) return "";
+  return TRACK_SLUG_ALIASES[slug] || slug;
+}
+
+/**
+ * Loads tracklist and personnel credits for pilot albums (currently Abbey Road).
+ * Caches results in memory and localStorage, and remains safe if older array
+ * entries exist in cache.
+ * @param {object} album
+ * @returns {Promise<{ tracks: Array, personnel: { musicians: Array, production: Array } | null }>}
+ */
+export async function getAlbumDetails(album) {
+  if (!album) return { tracks: [], personnel: null };
+
+  if (Array.isArray(album.tracks) && album.tracks.length > 0) {
+    return { tracks: album.tracks, personnel: album.personnel || null };
+  }
+
+  const resolvedSlug = resolveTrackSlug(album.slug);
+  if (!TRACK_PILOT_SLUGS.has(resolvedSlug)) {
+    return { tracks: [], personnel: null };
+  }
+
+  const cacheKey = `${TRACK_CACHE_PREFIX}${resolvedSlug}`;
+  try {
+    const cached = localStorage.getItem(cacheKey);
+    if (cached) {
+      const parsed = JSON.parse(cached);
+      if (parsed && Array.isArray(parsed.tracks)) {
+        const personnel = parsed.personnel || null;
+        album.tracks = parsed.tracks;
+        album.personnel = personnel;
+        return { tracks: parsed.tracks, personnel };
+      }
+      if (Array.isArray(parsed)) {
+        const personnel = album.personnel || null;
+        album.tracks = parsed;
+        return { tracks: parsed, personnel };
+      }
+    }
+  } catch (_) {
+    // Ignore storage read errors
+  }
+
+  try {
+    const res = await fetch(`./data/tracks/${resolvedSlug}.json`);
+    if (!res.ok) return { tracks: [], personnel: null };
+
+    const payload = await res.json();
+    const details = {
+      tracks: Array.isArray(payload?.tracks) ? payload.tracks : [],
+      personnel: payload?.personnel || null,
+    };
+
+    album.tracks = details.tracks;
+    album.personnel = details.personnel;
+
+    try {
+      localStorage.setItem(cacheKey, JSON.stringify(details));
+    } catch (_) {
+      // Ignore quota errors
+    }
+
+    return details;
+  } catch (_) {
+    return { tracks: [], personnel: null };
+  }
 }

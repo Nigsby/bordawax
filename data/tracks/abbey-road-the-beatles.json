@@ -1,0 +1,40 @@
+{
+  "slug": "abbey-road-the-beatles",
+  "source": "canonical",
+  "tracks": [
+    { "number": 1, "title": "Come Together", "duration": "4:20", "writer": "John Lennon", "credit": "Lennon–McCartney" },
+    { "number": 2, "title": "Something", "duration": "3:03", "writer": "George Harrison", "credit": "Harrison" },
+    { "number": 3, "title": "Maxwell's Silver Hammer", "duration": "3:27", "writer": "Paul McCartney", "credit": "Lennon–McCartney" },
+    { "number": 4, "title": "Oh! Darling", "duration": "3:26", "writer": "Paul McCartney", "credit": "Lennon–McCartney" },
+    { "number": 5, "title": "Octopus's Garden", "duration": "2:51", "writer": "Richard Starkey", "credit": "Starkey" },
+    { "number": 6, "title": "I Want You (She's So Heavy)", "duration": "7:47", "writer": "John Lennon", "credit": "Lennon–McCartney" },
+    { "number": 7, "title": "Here Comes the Sun", "duration": "3:05", "writer": "George Harrison", "credit": "Harrison" },
+    { "number": 8, "title": "Because", "duration": "2:45", "writer": "John Lennon", "credit": "Lennon–McCartney" },
+    { "number": 9, "title": "You Never Give Me Your Money", "duration": "4:02", "writer": "Paul McCartney", "credit": "Lennon–McCartney" },
+    { "number": 10, "title": "Sun King", "duration": "2:26", "writer": "John Lennon", "credit": "Lennon–McCartney" },
+    { "number": 11, "title": "Mean Mr. Mustard", "duration": "1:06", "writer": "John Lennon", "credit": "Lennon–McCartney" },
+    { "number": 12, "title": "Polythene Pam", "duration": "1:12", "writer": "John Lennon", "credit": "Lennon–McCartney" },
+    { "number": 13, "title": "She Came in Through the Bathroom Window", "duration": "1:57", "writer": "Paul McCartney", "credit": "Lennon–McCartney" },
+    { "number": 14, "title": "Golden Slumbers", "duration": "1:31", "writer": "Paul McCartney", "credit": "Lennon–McCartney" },
+    { "number": 15, "title": "Carry That Weight", "duration": "1:36", "writer": "Paul McCartney", "credit": "Lennon–McCartney" },
+    { "number": 16, "title": "The End", "duration": "2:19", "writer": "Paul McCartney", "credit": "Lennon–McCartney" },
+    { "number": 17, "title": "Her Majesty", "duration": "0:23", "writer": "Paul McCartney", "credit": "Lennon–McCartney" }
+  ],
+  "personnel": {
+    "musicians": [
+      { "name": "John Lennon", "roles": "Lead, harmony & backing vocals; guitars; keyboards; Moog synthesizer" },
+      { "name": "Paul McCartney", "roles": "Lead, harmony & backing vocals; bass; guitars; keyboards; Moog synthesizer" },
+      { "name": "George Harrison", "roles": "Lead, harmony & backing vocals; guitars; bass; Moog synthesizer" },
+      { "name": "Ringo Starr", "roles": "Drums, percussion, piano, anvil" },
+      { "name": "Billy Preston", "roles": "Hammond organ" },
+      { "name": "Mike Vickers", "roles": "Synthesizer" },
+      { "name": "Mal Evans", "roles": "Anvil" }
+    ],
+    "production": [
+      { "name": "George Martin", "roles": "Producer, arranger, conductor, Lowrey organ, electric harpsichord" },
+      { "name": "Geoff Emerick", "roles": "Recording & mixing engineer" },
+      { "name": "Phil McDonald", "roles": "Recording engineer" },
+      { "name": "Alan Parsons", "roles": "Assistant engineer" }
+    ]
+  }
+}

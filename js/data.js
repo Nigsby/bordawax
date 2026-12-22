@@ -1,8 +1,17 @@
+/**
+ * @fileoverview Catalog loading, weighted Borda consensus calculation,
+ * filtering/sorting, and JSON/CSV export helpers for the archive.
+ */
+
 import { DATA_PATHS, getDecade, normKey } from "./config.js";
 
+/** Lookup map of album entries keyed by slug. */
 export const CATALOG = new Map();
+
+/** Flat array mirror of CATALOG for iteration and sorting. */
 export let ALL_CATALOG = [];
 
+/** Maps external list identifiers in lists.json to internal rank slots. */
 const LIST_SLOT_MAP = {
   "bordawax-top-100": "apple",
   apple: "apple",
@@ -13,9 +22,16 @@ const LIST_SLOT_MAP = {
   nme: "nme",
 };
 
+/**
+ * Builds a normalized catalog entry with default consensus/rank fields.
+ * @param {string} slug
+ * @param {object} [album]
+ * @returns {object}
+ */
 function createEntry(slug, album = {}) {
   const title = album.title || slug;
   const artist = album.artist || "Unknown Artist";
+
   return {
     key: slug,
     slug,
@@ -26,6 +42,8 @@ function createEntry(slug, album = {}) {
     genre: album.genre || "Uncategorized",
     label: album.label || "Independent",
     note: album.note || "",
+    tracks: Array.isArray(album.tracks) ? album.tracks : null,
+    personnel: album.personnel || null,
     ranks: { apple: null, rs: null, cos: null, nme: null },
     listCount: 0,
     bordaRaw: { apple: 0, rs: 0, cos: 0, nme: 0 },
@@ -35,6 +53,14 @@ function createEntry(slug, album = {}) {
   };
 }
 
+/**
+ * Comparator for consensus rankings with tie-breakers:
+ * consensusScore -> listCount -> avgRank -> title.
+ * @param {object} a
+ * @param {object} b
+ * @param {boolean} [descending=false]
+ * @returns {number}
+ */
 function compareConsensus(a, b, descending = false) {
   const dir = descending ? -1 : 1;
   return (
@@ -45,6 +71,10 @@ function compareConsensus(a, b, descending = false) {
   );
 }
 
+/**
+ * Fetches album metadata and source list rankings, hydrating CATALOG and ALL_CATALOG.
+ * @returns {Promise<object[]>}
+ */
 export async function loadCatalog() {
   const [albumsRes, listsRes] = await Promise.all([
     fetch(DATA_PATHS.albums),
@@ -88,6 +118,11 @@ export async function loadCatalog() {
   return ALL_CATALOG;
 }
 
+/**
+ * Recomputes Borda points, list counts, average ranks, and weighted consensus scores.
+ * @param {{ am?: number, rs?: number, cos?: number, nme?: number }} [weights]
+ * @returns {void}
+ */
 export function recomputeConsensus(weights = { am: 1, rs: 1, cos: 1, nme: 1 }) {
   const wAM = Number(weights.am ?? 1);
   const wRS = Number(weights.rs ?? 1);
@@ -119,6 +154,11 @@ export function recomputeConsensus(weights = { am: 1, rs: 1, cos: 1, nme: 1 }) {
   }
 }
 
+/**
+ * Returns albums for the selected list, capping Unified Consensus to the Top 100.
+ * @param {string} listKey
+ * @returns {object[]}
+ */
 export function getActiveListAlbums(listKey) {
   if (listKey === "consensus") {
     return [...ALL_CATALOG]
@@ -129,6 +169,12 @@ export function getActiveListAlbums(listKey) {
   return ALL_CATALOG.filter((a) => a.ranks[mapKey] !== null);
 }
 
+/**
+ * Returns the rank or consensus score to display for an album in a given list context.
+ * @param {object} album
+ * @param {string} [listKey="consensus"]
+ * @returns {number | null}
+ */
 export function getDisplayRank(album, listKey = "consensus") {
   if (listKey === "apple") return album.ranks.apple;
   if (listKey === "rs") return album.ranks.rs;
@@ -137,6 +183,11 @@ export function getDisplayRank(album, listKey = "consensus") {
   return album.consensusScore;
 }
 
+/**
+ * Filters and sorts the active list according to current UI state.
+ * @param {object} state
+ * @returns {object[]}
+ */
 export function getFilteredAlbums(state) {
   const q = state.search.trim().toLowerCase();
   const list = getActiveListAlbums(state.list).filter((a) => {
@@ -184,6 +235,11 @@ export function getFilteredAlbums(state) {
   return list;
 }
 
+/**
+ * Formats records for JSON/CSV export from either a single list or the unified consensus.
+ * @param {string} listKey
+ * @returns {object[]}
+ */
 export function formatExportRecords(listKey) {
   const source = listKey === "unified" ? getActiveListAlbums("consensus") : getActiveListAlbums(listKey);
   return source.map((a, idx) => ({
@@ -206,6 +262,11 @@ export function formatExportRecords(listKey) {
   }));
 }
 
+/**
+ * Serializes export records into RFC-4180-style CSV text.
+ * @param {string} listKey
+ * @returns {string}
+ */
 export function generateCSV(listKey) {
   const records = formatExportRecords(listKey);
   const headers = [

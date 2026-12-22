@@ -87,13 +87,13 @@
     <section id="statsSection" class="mb-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
       <div class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4">
         <div class="flex items-center justify-between">
-		  <span id="statLabel" class="text-xs font-medium uppercase tracking-wider text-zinc-400">Multi-List Overlap</span>
-		  <span id="statBadge" class="rounded-full bg-[#fa2d48]/15 px-2 py-0.5 text-[10px] font-semibold text-[#fa2d48]">Consensus</span>
-		</div>
-		<div class="mt-2 flex items-baseline gap-2">
-		  <span id="statTotal" class="text-3xl font-black tracking-tight text-white">0</span>
-		  <span id="statFiltered" class="text-xs text-zinc-500">in 2+ lists</span>
-		</div>
+          <span id="statLabel" class="text-xs font-medium uppercase tracking-wider text-zinc-400">Multi-List Overlap</span>
+          <span id="statBadge" class="rounded-full bg-[#fa2d48]/15 px-2 py-0.5 text-[10px] font-semibold text-[#fa2d48]">Consensus</span>
+        </div>
+        <div class="mt-2 flex items-baseline gap-2">
+          <span id="statTotal" class="text-3xl font-black tracking-tight text-white">0</span>
+          <span id="statFiltered" class="text-xs text-zinc-500">in 2+ lists</span>
+        </div>
       </div>
 
       <div class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4">
@@ -286,9 +286,9 @@
     </div>
   </footer>
 
-  <!-- Album Detail Modal -->
-  <div id="detailModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
-    <div id="detailModalContent" class="relative w-full max-w-xl overflow-hidden rounded-3xl border border-zinc-800 bg-[#121216] shadow-2xl animate-fade-in">
+  <!-- Album Detail Modal (tracks & personnel populated asynchronously by js/ui.js) -->
+  <div id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
+    <div id="detailModalContent" class="relative max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-3xl border border-zinc-800 bg-[#121216] shadow-2xl animate-fade-in">
       <!-- Close Button -->
       <button id="closeDetailBtn" class="absolute right-4 top-4 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/50 text-zinc-300 backdrop-blur transition hover:bg-black/80 hover:text-white" aria-label="Close modal">
         <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
@@ -400,6 +400,7 @@
           </div>
         </div>
 
+        <!-- Label & Archive Note -->
         <div class="rounded-2xl border border-zinc-800/80 bg-[#09090b] p-4">
           <div class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Record Label</div>
           <div id="modalLabel" class="mt-1 text-sm font-semibold text-zinc-100"></div>
@@ -407,6 +408,36 @@
           <p id="modalNote" class="mt-1 text-sm leading-relaxed text-zinc-300"></p>
         </div>
 
+        <!-- Track Listing -->
+        <div class="rounded-2xl border border-zinc-800/80 bg-[#09090b] p-4">
+          <div class="mb-2.5 flex items-center justify-between">
+            <span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Track Listing</span>
+            <span id="modalTrackCount" class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] font-semibold text-zinc-300">&mdash;</span>
+          </div>
+          <ol id="modalTrackList" class="max-h-56 space-y-1 overflow-y-auto pr-1 text-xs text-zinc-300">
+            <li class="text-zinc-500">Select an album to view tracks.</li>
+          </ol>
+        </div>
+
+        <!-- Personnel Credits (hidden when an album has no musician/production data) -->
+        <div id="modalPersonnelSection" class="hidden rounded-2xl border border-zinc-800/80 bg-[#09090b] p-4">
+          <div class="mb-3 flex items-center justify-between">
+            <span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Personnel</span>
+            <span class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] font-semibold text-zinc-300">Credits</span>
+          </div>
+          <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div>
+              <div class="mb-1.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-400">Musicians</div>
+              <ul id="modalMusiciansList" class="space-y-1.5 text-xs text-zinc-300"></ul>
+            </div>
+            <div>
+              <div class="mb-1.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-400">Production</div>
+              <ul id="modalProductionList" class="space-y-1.5 text-xs text-zinc-300"></ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modal Actions -->
         <div class="flex flex-wrap items-center justify-end gap-2.5">
           <button id="refetchCoverBtn" class="inline-flex items-center gap-2 rounded-xl border border-zinc-700 bg-zinc-900 px-3.5 py-2.5 text-xs font-semibold text-zinc-200 transition hover:bg-zinc-800 hover:text-white active:scale-95 sm:text-sm">
             <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -428,7 +459,7 @@
   </div>
 
   <!-- Export Database Modal -->
-  <div id="exportModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
+  <div id="exportModal" role="dialog" aria-modal="true" aria-labelledby="exportModalTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
     <div class="relative w-full max-w-md rounded-3xl border border-zinc-800 bg-[#121216] p-6 shadow-2xl animate-fade-in">
       <button id="closeExportBtn" class="absolute right-4 top-4 flex h-8 w-8 items-center justify-center rounded-full bg-zinc-800 text-zinc-300 transition hover:bg-zinc-700 hover:text-white" aria-label="Close export modal">
         <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
@@ -437,7 +468,7 @@
         </svg>
       </button>
 
-      <h3 class="text-lg font-extrabold text-white">Export Database</h3>
+      <h3 id="exportModalTitle" class="text-lg font-extrabold text-white">Export Database</h3>
       <p class="mt-1 text-sm text-zinc-400">Download or copy either the currently selected list or the unified multi-list database.</p>
 
       <!-- Export Scope Toggle -->
@@ -475,7 +506,7 @@
   </div>
 
   <!-- Toast Notification -->
-  <div id="toast" class="pointer-events-none fixed bottom-6 left-1/2 z-[60] -translate-x-1/2 translate-y-4 rounded-xl border border-zinc-700 bg-zinc-900/95 px-4 py-2.5 text-xs font-semibold text-white opacity-0 shadow-xl backdrop-blur transition-all duration-300 sm:text-sm">
+  <div id="toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-6 left-1/2 z-[60] -translate-x-1/2 translate-y-4 rounded-xl border border-zinc-700 bg-zinc-900/95 px-4 py-2.5 text-xs font-semibold text-white opacity-0 shadow-xl backdrop-blur transition-all duration-300 sm:text-sm">
     Copied to clipboard!
   </div>
 

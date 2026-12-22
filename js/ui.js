@@ -11,7 +11,7 @@ import {
   getDisplayRank,
   getFilteredAlbums,
 } from "./data.js";
-import { applyArtToDOM, getCoverUrl, queueArtFetch } from "./art.js";
+import { applyArtToDOM, getAlbumDetails, getCoverUrl, queueArtFetch } from "./art.js";
 
 /** Cached DOM element handles used across UI rendering and event binding. */
 export const el = {
@@ -59,6 +59,11 @@ export const el = {
   modalPtsNME: document.getElementById("modalPtsNME"),
   modalLabel: document.getElementById("modalLabel"),
   modalNote: document.getElementById("modalNote"),
+  modalTrackCount: document.getElementById("modalTrackCount"),
+  modalTrackList: document.getElementById("modalTrackList"),
+  modalPersonnelSection: document.getElementById("modalPersonnelSection"),
+  modalMusiciansList: document.getElementById("modalMusiciansList"),
+  modalProductionList: document.getElementById("modalProductionList"),
   refetchCoverBtn: document.getElementById("refetchCoverBtn"),
   copyAlbumJsonBtn: document.getElementById("copyAlbumJsonBtn"),
   refreshArtBtn: document.getElementById("refreshArtBtn"),
@@ -95,6 +100,44 @@ export const el = {
 };
 
 let toastTimeout;
+
+/**
+ * Escapes HTML special characters before interpolating JSON metadata into DOM strings.
+ * @param {unknown} value
+ * @returns {string}
+ */
+function escapeHtml(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+/**
+ * Renders a personnel credit list (musicians or production) into a target <ul>.
+ * @param {HTMLElement | null} listEl
+ * @param {Array<{ name?: string, roles?: string }> | null | undefined} items
+ * @returns {void}
+ */
+function renderPersonnelGroup(listEl, items) {
+  if (!listEl) return;
+  if (!Array.isArray(items) || items.length === 0) {
+    listEl.innerHTML = `<li class="text-zinc-500">&mdash;</li>`;
+    return;
+  }
+  listEl.innerHTML = items
+    .map(
+      (person) => `
+        <li class="rounded-lg bg-zinc-900/70 px-2.5 py-1.5">
+          <div class="font-semibold text-zinc-100">${escapeHtml(person.name)}</div>
+          <div class="text-[11px] text-zinc-400">${escapeHtml(person.roles)}</div>
+        </li>
+      `
+    )
+    .join("");
+}
 
 /**
  * Displays a transient toast notification at the bottom of the viewport.
@@ -303,7 +346,7 @@ function updateMetadata(state, filteredList, isFiltered, onDecadeToggle) {
     ? multiArtists
         .map(
           ([name, count]) =>
-            `<span class="inline-block mr-2 text-zinc-200">${name} <span class="text-[#fa2d48] font-bold">(${count})</span></span>`
+            `<span class="inline-block mr-2 text-zinc-200">${escapeHtml(name)} <span class="text-[#fa2d48] font-bold">(${count})</span></span>`
         )
         .join("")
     : `<span class="text-zinc-500">No repeat artists in view</span>`;
@@ -413,19 +456,19 @@ export function renderAll(state, callbacks = {}) {
                   <div class="absolute inset-0 m-auto h-1.5 w-1.5 rounded-full bg-[#09090b]"></div>
                 </div>
                 <div class="cover-art sleeve-placeholder relative z-10 flex h-20 w-20 flex-col justify-between overflow-hidden rounded-xl bg-gradient-to-br ${style.gradient} p-2 shadow-lg">
-                  <img data-art-key="${a.key}" src="${cachedUrl}" alt="${a.title} cover" onerror="this.classList.remove('loaded')" class="album-art-img ${cachedUrl ? "loaded" : ""} absolute inset-0 h-full w-full object-cover" loading="lazy" />
+                  <img data-art-key="${a.key}" src="${cachedUrl}" alt="${escapeHtml(a.title)} cover" onerror="this.classList.remove('loaded')" class="album-art-img ${cachedUrl ? "loaded" : ""} absolute inset-0 h-full w-full object-cover" loading="lazy" />
                   <span class="relative z-10 self-start rounded bg-black/60 px-1.5 py-0.5 text-[10px] font-black leading-none text-white backdrop-blur-sm">${displayPos}</span>
                   <span class="relative z-10 self-end text-[11px] font-black tracking-wider text-white/75 drop-shadow">${cachedUrl ? "" : initials}</span>
                 </div>
               </div>
               <div class="flex flex-col items-end gap-1 self-start">
-                <span class="rounded-full px-2.5 py-0.5 text-[10px] font-semibold ${style.pill}">${a.genre}</span>
+                <span class="rounded-full px-2.5 py-0.5 text-[10px] font-semibold ${style.pill}">${escapeHtml(a.genre)}</span>
                 ${isConsensus ? `<span class="text-[10px] font-mono font-semibold text-zinc-400">${badgeVal} pts</span>` : ""}
               </div>
             </div>
 
-            <h3 class="line-clamp-2 text-base font-bold leading-snug text-white group-hover:text-[#fa2d48] transition">${a.title}</h3>
-            <p class="mt-1 line-clamp-1 text-sm text-zinc-400">${a.artist}</p>
+            <h3 class="line-clamp-2 text-base font-bold leading-snug text-white group-hover:text-[#fa2d48] transition">${escapeHtml(a.title)}</h3>
+            <p class="mt-1 line-clamp-1 text-sm text-zinc-400">${escapeHtml(a.artist)}</p>
 
             <div class="mt-3 flex flex-wrap gap-1.5">
               ${renderRankBadges(a)}
@@ -433,7 +476,7 @@ export function renderAll(state, callbacks = {}) {
 
             <div class="mt-auto flex items-center justify-between pt-3.5 text-xs text-zinc-500">
               <span class="font-semibold text-zinc-300">${a.year}</span>
-              <span class="truncate pl-2">${a.label}</span>
+              <span class="truncate pl-2">${escapeHtml(a.label)}</span>
             </div>
           </article>
         `;
@@ -456,23 +499,23 @@ export function renderAll(state, callbacks = {}) {
               <div class="flex items-center gap-3">
                 <div class="sleeve-placeholder relative h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-gradient-to-br ${style.gradient} flex items-center justify-center shadow">
                   <span class="text-[10px] font-black text-white/80">${initials}</span>
-                  <img data-art-key="${a.key}" src="${cachedUrl}" alt="${a.title}" onerror="this.classList.remove('loaded')" class="album-art-img ${cachedUrl ? "loaded" : ""} absolute inset-0 h-full w-full object-cover" loading="lazy" />
+                  <img data-art-key="${a.key}" src="${cachedUrl}" alt="${escapeHtml(a.title)}" onerror="this.classList.remove('loaded')" class="album-art-img ${cachedUrl ? "loaded" : ""} absolute inset-0 h-full w-full object-cover" loading="lazy" />
                 </div>
                 <div class="min-w-0">
-                  <div class="truncate font-semibold text-white">${a.title}</div>
+                  <div class="truncate font-semibold text-white">${escapeHtml(a.title)}</div>
                   ${isConsensus ? `<div class="text-[10px] font-mono text-zinc-500">${badgeVal} Borda pts</div>` : ""}
                 </div>
               </div>
             </td>
-            <td class="px-4 py-3 text-zinc-300">${a.artist}</td>
+            <td class="px-4 py-3 text-zinc-300">${escapeHtml(a.artist)}</td>
             <td class="hidden px-4 py-3 lg:table-cell">
               <div class="flex flex-wrap gap-1">${renderRankBadges(a)}</div>
             </td>
             <td class="hidden px-4 py-3 sm:table-cell">
-              <span class="inline-flex rounded-full px-2.5 py-0.5 text-[10px] font-semibold ${style.pill}">${a.genre}</span>
+              <span class="inline-flex rounded-full px-2.5 py-0.5 text-[10px] font-semibold ${style.pill}">${escapeHtml(a.genre)}</span>
             </td>
             <td class="px-4 py-3 text-right font-mono text-xs text-zinc-300">${a.year}</td>
-            <td class="hidden px-4 py-3 text-xs text-zinc-500 md:table-cell">${a.label}</td>
+            <td class="hidden px-4 py-3 text-xs text-zinc-500 md:table-cell">${escapeHtml(a.label)}</td>
           </tr>
         `;
       })
@@ -483,7 +526,8 @@ export function renderAll(state, callbacks = {}) {
 }
 
 /**
- * Opens the album detail modal and populates rank comparisons and metadata.
+ * Opens the album detail modal, populates rank comparisons and metadata,
+ * and asynchronously loads track listings and personnel credits.
  * @param {string} key
  * @param {object} state
  * @returns {void}
@@ -531,16 +575,65 @@ export function openDetailModal(key, state) {
   el.modalLabel.textContent = album.label;
   el.modalNote.textContent = album.note;
 
+  // Reset tracklist & personnel sections before async fetch
+  if (el.modalTrackCount) el.modalTrackCount.textContent = "Loading...";
+  if (el.modalTrackList) {
+    el.modalTrackList.innerHTML = `<li class="text-zinc-500">Loading track listing...</li>`;
+  }
+  el.modalPersonnelSection?.classList.add("hidden");
+  if (el.modalMusiciansList) el.modalMusiciansList.innerHTML = "";
+  if (el.modalProductionList) el.modalProductionList.innerHTML = "";
+
   el.detailModal.classList.remove("hidden");
   el.detailModal.classList.add("flex");
   document.body.style.overflow = "hidden";
+
+  getAlbumDetails(album).then(({ tracks, personnel }) => {
+    if (state.selectedAlbum?.key !== album.key) return;
+
+    if (el.modalTrackCount && el.modalTrackList) {
+      if (!tracks.length) {
+        el.modalTrackCount.textContent = "Pilot only";
+        el.modalTrackList.innerHTML = `<li class="text-zinc-500">Track listings are currently enabled for Abbey Road.</li>`;
+      } else {
+        el.modalTrackCount.textContent = `${tracks.length} tracks`;
+        el.modalTrackList.innerHTML = tracks
+          .map((t, idx) => {
+            const num = String(t.number ?? idx + 1).padStart(2, "0");
+            const writerPart = t.writer ? ` &middot; ${escapeHtml(t.writer)}` : "";
+            const creditTitle = t.credit ? ` title="Publishing: ${escapeHtml(t.credit)}"` : "";
+            return `
+              <li class="flex items-baseline justify-between gap-3 rounded-lg px-2 py-1 hover:bg-zinc-800/50">
+                <span class="min-w-0 truncate"${creditTitle}>
+                  <span class="mr-2 font-mono text-[11px] text-zinc-500">${num}</span>
+                  <span class="text-zinc-100">${escapeHtml(t.title)}</span>
+                  <span class="text-[11px] text-zinc-400">${writerPart}</span>
+                </span>
+                <span class="shrink-0 font-mono text-[11px] text-zinc-500">${escapeHtml(t.duration || "")}</span>
+              </li>
+            `;
+          })
+          .join("");
+      }
+    }
+
+    const musicians = personnel?.musicians || [];
+    const production = personnel?.production || [];
+    if (el.modalPersonnelSection && (musicians.length || production.length)) {
+      renderPersonnelGroup(el.modalMusiciansList, musicians);
+      renderPersonnelGroup(el.modalProductionList, production);
+      el.modalPersonnelSection.classList.remove("hidden");
+    }
+  });
 }
 
 /**
- * Closes the album detail modal.
+ * Closes the album detail modal and clears the selected album guard.
+ * @param {object} [state]
  * @returns {void}
  */
-export function closeDetailModal() {
+export function closeDetailModal(state) {
+  if (state) state.selectedAlbum = null;
   el.detailModal.classList.add("hidden");
   el.detailModal.classList.remove("flex");
   document.body.style.overflow = "";
@@ -568,9 +661,10 @@ export function closeExportModal() {
 
 /**
  * Closes both detail and export modals.
+ * @param {object} [state]
  * @returns {void}
  */
-export function closeAllModals() {
-  closeDetailModal();
+export function closeAllModals(state) {
+  closeDetailModal(state);
   closeExportModal();
 }
