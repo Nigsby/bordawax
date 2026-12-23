@@ -6,50 +6,50 @@
       "number": 1,
       "title": "Hotel California",
       "duration": "6:30",
-      "writer": "* Don Felder * Don Henley * Glenn Frey",
-      "credit": "Frey"
+      "writer": "Don Felder, Don Henley, Glenn Frey",
+      "credit": "Felder, Henley, Frey"
     },
     {
       "number": 2,
       "title": "New Kid in Town",
       "duration": "5:04",
-      "writer": "* Henley * Frey * JD Souther",
-      "credit": "Souther"
+      "writer": "Don Henley, Glenn Frey, JD Souther",
+      "credit": "Henley, Frey, Souther"
     },
     {
       "number": 3,
       "title": "Life in the Fast Lane",
       "duration": "4:46",
-      "writer": "* Henley * Frey * Joe Walsh",
-      "credit": "Walsh"
+      "writer": "Don Henley, Glenn Frey, Joe Walsh",
+      "credit": "Henley, Frey, Walsh"
     },
     {
       "number": 4,
       "title": "Wasted Time",
       "duration": "4:55",
-      "writer": "* Henley * Frey",
-      "credit": "Frey"
+      "writer": "Don Henley, Glenn Frey",
+      "credit": "Henley–Frey"
     },
     {
       "number": 5,
       "title": "Wasted Time",
       "duration": "1:22",
-      "writer": "* Henley * Frey * Jim Ed Norman",
-      "credit": "Norman"
+      "writer": "Don Henley, Glenn Frey, Jim Ed Norman",
+      "credit": "Henley, Frey, Norman"
     },
     {
       "number": 6,
       "title": "Victim of Love",
       "duration": "4:11",
-      "writer": "* Felder * Henley * Frey * Souther",
-      "credit": "Souther"
+      "writer": "Don Felder, Don Henley, Glenn Frey, JD Souther",
+      "credit": "Felder, Henley, Frey, Souther"
     },
     {
       "number": 7,
       "title": "Pretty Maids All in a Row",
       "duration": "4:05",
-      "writer": "* Walsh * Joe Vitale",
-      "credit": "Vitale"
+      "writer": "Joe Walsh, Joe Vitale",
+      "credit": "Walsh–Vitale"
     },
     {
       "number": 8,
@@ -62,8 +62,8 @@
       "number": 9,
       "title": "The Last Resort",
       "duration": "7:25",
-      "writer": "* Henley * Frey",
-      "credit": "Frey"
+      "writer": "Don Henley, Glenn Frey",
+      "credit": "Henley–Frey"
     }
   ],
   "personnel": {

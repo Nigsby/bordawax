@@ -70,6 +70,26 @@ All 193 albums in `albums.json` have a track file in `data/tracks/`. 17 are hand
 ### Fix known data errors
 
 - [ ] Blue (Joni Mitchell): track 9 is a placeholder ("California (alt / Side B opener check)"); "Carey" is missing and the running order needs correcting.
+- [ ] Daydream Nation (Sonic Youth): the "Trilogy" medley title contains its sub-parts as bulleted wiki markup.
+- [ ] Paul's Boutique (Beastie Boys): the "B-Boy Bouillabaisse" title contains its sections as bulleted wiki markup.
+- [ ] Enter the Wu-Tang (36 Chambers) (Wu-Tang Clan): production roles for "Da Mystery of Chessboxin'" contain a leftover `{{' "}}` template.
+
+### Check writer exceptions
+
+These albums use one blanket writer credit for every track, but their Wikipedia "All songs written by …" line lists exceptions that the importer doesn't apply. Check the excepted tracks against the sleeve or Wikipedia and correct their `writer` / `credit`.
+
+- [ ] Marquee Moon (Television): "Guiding Light" is by Tom Verlaine and Richard Lloyd.
+- [ ] Remain in Light (Talking Heads): "Houses in Motion" and "The Overload" add Jerry Harrison.
+- [ ] Sgt. Pepper's Lonely Hearts Club Band (The Beatles): "Within You Without You" is by George Harrison.
+- [ ] Station to Station (David Bowie): "Wild Is the Wind" is by Ned Washington and Dimitri Tiomkin.
+- [ ] After the Gold Rush (Neil Young): "except where noted"
+- [ ] American Idiot (Green Day): "except where noted" (lyrics)
+- [ ] Electric Ladyland (The Jimi Hendrix Experience): "except where noted"
+- [ ] The Beatles (White Album) (The Beatles): "except where noted"
+- [ ] The Modern Lovers (The Modern Lovers): "except where noted"
+- [ ] Pure Heroine (Lorde): "except where noted"
+- [ ] Enter the Wu-Tang (36 Chambers) (Wu-Tang Clan): "except where noted"
+- [ ] Importer: teach `scripts/bordawax_import/wikipedia.py` to apply the "except …" clause, then re-check all `wikipedia` track files for regressions.
 
 ### Fill in missing writers
 
