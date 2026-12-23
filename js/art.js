@@ -27,8 +27,9 @@ const EXCLUDE_ART_TERMS = [
 // Direct verified original studio cover URLs (keyed by normalized title;
 // composite title+artist lookups are checked first in getVerifiedCoverUrl).
 export const VERIFIED_ORIGINAL_COVERS = {
+  [normKey("Abbey Road The Beatles")]: "./assets/covers/abbey-road-the-beatles.jpg",	
   [normKey("Nevermind Nirvana")]: "./assets/covers/nevermind-nirvana.jpg",
-  [normKey("The Queen Is Dead")]: "https://upload.wikimedia.org/wikipedia/en/e/ed/The-Queen-is-Dead-cover.png",
+  [normKey("The Queen Is Dead The Smiths")]: "./assets/covers/the-queen-is-dead-the-smiths.png",
   [normKey("Revolver")]: "https://upload.wikimedia.org/wikipedia/en/e/ec/Revolver_%28album_cover%29.jpg",
   [normKey("Abbey Road")]: "https://upload.wikimedia.org/wikipedia/en/4/42/Beatles_-_Abbey_Road.jpg",
   [normKey("Pet Sounds")]: "https://upload.wikimedia.org/wikipedia/en/b/bb/PetSoundsCover.jpg",
@@ -431,11 +432,13 @@ const TRACK_CACHE_PREFIX = "bordawax_album_details_v1_";
 const TRACK_PILOT_SLUGS = new Set([
 	"abbey-road-the-beatles",
 	"nevermind-nirvana",
+	"the-queen-is-dead-the-smiths",
 ]);
 
 const TRACK_SLUG_ALIASES = {
   "abbey-road": "abbey-road-the-beatles",
   "nevermind": "nevermind-nirvana",
+  "the-queen-is-dead": "the-queen-is-dead-the-smiths",
 };
 
 /**

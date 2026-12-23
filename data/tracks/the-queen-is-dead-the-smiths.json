@@ -1,0 +1,33 @@
+{
+  "slug": "the-queen-is-dead-the-smiths",
+  "source": "canonical",
+  "tracks": [
+    { "number": 1, "title": "The Queen Is Dead", "duration": "6:24", "writer": "Morrissey / Johnny Marr", "credit": "Morrissey / Marr (medley incl. Take Me Back to Dear Old Blighty: Mills / Scott / Godfrey)" },
+    { "number": 2, "title": "Frankly, Mr. Shankly", "duration": "2:17", "writer": "Morrissey / Johnny Marr", "credit": "Morrissey / Marr" },
+    { "number": 3, "title": "I Know It's Over", "duration": "5:47", "writer": "Morrissey / Johnny Marr", "credit": "Morrissey / Marr" },
+    { "number": 4, "title": "Never Had No One Ever", "duration": "3:36", "writer": "Morrissey / Johnny Marr", "credit": "Morrissey / Marr" },
+    { "number": 5, "title": "Cemetry Gates", "duration": "2:38", "writer": "Morrissey / Johnny Marr", "credit": "Morrissey / Marr" },
+    { "number": 6, "title": "Bigmouth Strikes Again", "duration": "3:11", "writer": "Morrissey / Johnny Marr", "credit": "Morrissey / Marr" },
+    { "number": 7, "title": "The Boy with the Thorn in His Side", "duration": "3:15", "writer": "Morrissey / Johnny Marr", "credit": "Morrissey / Marr" },
+    { "number": 8, "title": "Vicar in a Tutu", "duration": "2:22", "writer": "Morrissey / Johnny Marr", "credit": "Morrissey / Marr" },
+    { "number": 9, "title": "There Is a Light That Never Goes Out", "duration": "4:02", "writer": "Morrissey / Johnny Marr", "credit": "Morrissey / Marr" },
+    { "number": 10, "title": "Some Girls Are Bigger Than Others", "duration": "3:14", "writer": "Morrissey / Johnny Marr", "credit": "Morrissey / Marr" }
+  ],
+  "personnel": {
+    "musicians": [
+      { "name": "Morrissey", "roles": "Lead vocals; backing vocals (\"Bigmouth Strikes Again\", credited as Ann Coates)" },
+      { "name": "Johnny Marr", "roles": "Guitars, harmonium, sampler, marimba (\"The Boy with the Thorn in His Side\"), string arrangements" },
+      { "name": "Andy Rourke", "roles": "Bass guitar" },
+      { "name": "Mike Joyce", "roles": "Drums" },
+      { "name": "The Hated Salford Ensemble", "roles": "Orchestration" }
+    ],
+    "production": [
+      { "name": "Morrissey", "roles": "Producer, sleeve design" },
+      { "name": "Johnny Marr", "roles": "Producer" },
+      { "name": "Stephen Street", "roles": "Engineer (except \"Frankly, Mr. Shankly\"); drum sampling (\"The Queen Is Dead\")" },
+      { "name": "John Porter", "roles": "Engineer (\"Frankly, Mr. Shankly\")" },
+      { "name": "Caryn Gough", "roles": "Layout" },
+      { "name": "Stephen Wright", "roles": "Group photography" }
+    ]
+  }
+}
