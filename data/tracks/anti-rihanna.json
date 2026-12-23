@@ -1,0 +1,363 @@
+{
+  "slug": "anti-rihanna",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Consideration",
+      "duration": "2:41",
+      "writer": "Solána Rowe, Tyran Donaldson, Robyn Fenty",
+      "credit": "Rowe, Donaldson, Fenty"
+    },
+    {
+      "number": 2,
+      "title": "James Joint",
+      "duration": "1:12",
+      "writer": "Robert Taylor, James Fauntleroy, Robyn Fenty",
+      "credit": "Taylor, Fauntleroy, Fenty"
+    },
+    {
+      "number": 3,
+      "title": "Kiss It Better",
+      "duration": "4:13",
+      "writer": "Jeff Bhasker, John Glass, Teddy Sinclair, Robyn Fenty",
+      "credit": "Bhasker, Glass, Sinclair, Fenty"
+    },
+    {
+      "number": 4,
+      "title": "Work",
+      "duration": "3:39",
+      "writer": "Jahron Braithwaite, Matthew Samuels, Allen Ritter, Rupert Thomas, Aubrey Graham, Robyn Fenty, Monte Moir",
+      "credit": "Braithwaite, Samuels, Ritter, Thomas, Graham, Fenty, Moir"
+    },
+    {
+      "number": 5,
+      "title": "Desperado",
+      "duration": "3:06",
+      "writer": "Krystin \"Rook Monroe\" Watkins, Mick Schultz, Robyn Fenty, James Fauntleroy, Derrus Rachel",
+      "credit": "Watkins, Schultz, Fenty, Fauntleroy, Rachel"
+    },
+    {
+      "number": 6,
+      "title": "Woo",
+      "duration": "3:55",
+      "writer": "Chauncey Hollis, Jacques Webster, Jeremy Felton, Abel Tesfaye, Robyn Fenty, Terius Nash, Derrus Rachel, Jean Baptiste",
+      "credit": "Hollis, Webster, Felton, Tesfaye, Fenty, Nash, Rachel, Baptiste"
+    },
+    {
+      "number": 7,
+      "title": "Needed Me",
+      "duration": "3:11",
+      "writer": "Dijon McFarlane, Robyn Fenty, Nick Audino, Lewis Hughes, Khaled Rohaim, Te Warbrick, Adam Feeney, Brittany Hazzard, Charles Hinshaw, Derrus Rachel",
+      "credit": "McFarlane, Fenty, Audino, Hughes, Rohaim, Warbrick, Feeney, Hazzard, Hinshaw, Rachel"
+    },
+    {
+      "number": 8,
+      "title": "Yeah, I Said It",
+      "duration": "2:13",
+      "writer": "Timothy Mosley, Bibi Bourelly, Evon Barnes, Daniel Jones, Chris Godbey, Jean-Paul Bourelly, Robyn Fenty",
+      "credit": "Mosley, Bourelly, Barnes, Jones, Godbey, Bourelly, Fenty"
+    },
+    {
+      "number": 9,
+      "title": "Same Ol' Mistakes",
+      "duration": "6:37",
+      "writer": "Kevin Parker",
+      "credit": "Parker"
+    },
+    {
+      "number": 10,
+      "title": "Never Ending",
+      "duration": "3:22",
+      "writer": "Paul Herman, Chad Sabo, Robyn Fenty, Dido Armstrong",
+      "credit": "Herman, Sabo, Fenty, Armstrong"
+    },
+    {
+      "number": 11,
+      "title": "Love on the Brain",
+      "duration": "3:44",
+      "writer": "Fred Ball, Joseph Angel, Robyn Fenty",
+      "credit": "Ball, Angel, Fenty"
+    },
+    {
+      "number": 12,
+      "title": "Higher",
+      "duration": "2:00",
+      "writer": "Ernest Wilson, Bibi Bourelly, Robyn Fenty, James Fauntleroy, Jerry Butler, Kenny Gamble, Leon Huff",
+      "credit": "Wilson, Bourelly, Fenty, Fauntleroy, Butler, Gamble, Huff"
+    },
+    {
+      "number": 13,
+      "title": "Close to You",
+      "duration": "3:43",
+      "writer": "Brian Seals, James Fauntleroy, Robyn Fenty",
+      "credit": "Seals, Fauntleroy, Fenty"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Rihanna",
+        "roles": "Vocals and songwriting"
+      },
+      {
+        "name": "SZA",
+        "roles": "Vocals (track 1)"
+      },
+      {
+        "name": "Drake",
+        "roles": "Vocals (track 4)"
+      },
+      {
+        "name": "Joseph Angel",
+        "roles": "Keyboards (track 11), drums (track 11)"
+      },
+      {
+        "name": "Fred Ball",
+        "roles": "Keyboards (track 11), drums (track 11)"
+      },
+      {
+        "name": "Nuno Bettencourt",
+        "roles": "Guitar (track 3)"
+      },
+      {
+        "name": "James Fauntleroy",
+        "roles": "Additional backing vocals (track 5)"
+      },
+      {
+        "name": "Brian Kennedy",
+        "roles": "Keyboards (track 13)"
+      },
+      {
+        "name": "Carter Lang",
+        "roles": "Organ (track 1), synth bass (track 1)"
+      },
+      {
+        "name": "No I.D.",
+        "roles": "Keyboards (track 12)"
+      },
+      {
+        "name": "Kevin Parker",
+        "roles": "All instruments (track 9)"
+      },
+      {
+        "name": "PartyNextDoor",
+        "roles": "Additional vocals (track 4)"
+      },
+      {
+        "name": "Brian Schultz",
+        "roles": "Bass guitar (track 5)"
+      },
+      {
+        "name": "Mick Schultz",
+        "roles": "Guitar (track 5)"
+      },
+      {
+        "name": "Travis Scott",
+        "roles": "Additional vocals (track 6)"
+      },
+      {
+        "name": "Shea Taylor",
+        "roles": "Keyboards (tracks 1–2)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Nathaniel Alford",
+        "roles": "Additional engineering (track 6)"
+      },
+      {
+        "name": "Joseph Angel",
+        "roles": "Arrangements (track 11)"
+      },
+      {
+        "name": "Fred Ball",
+        "roles": "Production (track 11)"
+      },
+      {
+        "name": "Jeff Bhasker",
+        "roles": "Production (track 3)"
+      },
+      {
+        "name": "Ray C. Brown Jr.",
+        "roles": "Assistant (tracks 6, 8, 10, 12–13)"
+      },
+      {
+        "name": "Boi-1da",
+        "roles": "Production (tracks 4, 16)"
+      },
+      {
+        "name": "Noel Cadastre",
+        "roles": "Recording (track 4), mixing (track 4)"
+      },
+      {
+        "name": "Frank Dukes",
+        "roles": "Co-production (tracks 7, 16)"
+      },
+      {
+        "name": "DJ Mustard",
+        "roles": "Production (track 7)"
+      },
+      {
+        "name": "James Fauntleroy",
+        "roles": "Additional vocal arrangement (track 5)"
+      },
+      {
+        "name": "Chris Galland",
+        "roles": "Assistant mixing (tracks 1, 3, 5–7, 9–16)"
+      },
+      {
+        "name": "Chris Gehringer",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Chris Godbey",
+        "roles": "Additional recording (track 8), mixing (track 8)"
+      },
+      {
+        "name": "Stan Greene",
+        "roles": "Music recording (track 10), music mixing (track 10)"
+      },
+      {
+        "name": "Kuk Harrell",
+        "roles": "Vocal production, recording (tracks 1–6)"
+      },
+      {
+        "name": "Hit-Boy",
+        "roles": "Production (tracks 6, 15)"
+      },
+      {
+        "name": "Jeff Jackson",
+        "roles": "Assistant mixing (track 11)"
+      },
+      {
+        "name": "Glass John",
+        "roles": "Additional production (track 3)"
+      },
+      {
+        "name": "Daniel Jones",
+        "roles": "Production (track 8)"
+      },
+      {
+        "name": "Brian Kennedy",
+        "roles": "Production (track 13)"
+      },
+      {
+        "name": "Etienne Macor",
+        "roles": "Assistant (track 9)"
+      },
+      {
+        "name": "Fade Majah",
+        "roles": "Production (track 8)"
+      },
+      {
+        "name": "Blake Mares",
+        "roles": "Assistant (tracks 2–3, 14), additional recording (tracks 7, 16)"
+      },
+      {
+        "name": "Manny Marroquin",
+        "roles": "Mixing (tracks 1–7, 9, 11–16)"
+      },
+      {
+        "name": "Mitus",
+        "roles": "Production (track 14)"
+      },
+      {
+        "name": "Brendan Morawski",
+        "roles": "Assistant (tracks 1, 3)"
+      },
+      {
+        "name": "No I.D.",
+        "roles": "Production (track 12)"
+      },
+      {
+        "name": "Kevin Parker",
+        "roles": "Production (track 9), music mixing (track 9)"
+      },
+      {
+        "name": "Rihanna",
+        "roles": "Executive production"
+      },
+      {
+        "name": "Daniela Rivera",
+        "roles": "Additional engineering (track 10)"
+      },
+      {
+        "name": "Chad Sabo",
+        "roles": "Production (track 10), music recording (track 10), music mixing (track 10)"
+      },
+      {
+        "name": "Ike Schultz",
+        "roles": "Assistant mixing (tracks 3, 5–7, 9–16)"
+      },
+      {
+        "name": "Mick Schultz",
+        "roles": "Production (track 5)"
+      },
+      {
+        "name": "Travis Scott",
+        "roles": "Additional production (tracks 6, 15)"
+      },
+      {
+        "name": "Scum",
+        "roles": "Production (track 1)"
+      },
+      {
+        "name": "Noah \"40\" Shebib",
+        "roles": "Vocal production (track 4), recording (track 4), mixing (track 4)"
+      },
+      {
+        "name": "Phil Tan",
+        "roles": "Mixing (track 10)"
+      },
+      {
+        "name": "Shea Taylor",
+        "roles": "Production (track 2)"
+      },
+      {
+        "name": "Timbaland",
+        "roles": "Production (track 8)"
+      },
+      {
+        "name": "Marcos Tovar",
+        "roles": "Recording"
+      },
+      {
+        "name": "Twice As Nice",
+        "roles": "Co-production (track 7)"
+      },
+      {
+        "name": "Vinylz",
+        "roles": "Additional production (track 16)"
+      },
+      {
+        "name": "Thomas Warren",
+        "roles": "Assistant (tracks 4–5, 7, 15–16)"
+      },
+      {
+        "name": "Krystin \"Rook Monroe\" Watkins",
+        "roles": "Additional vocal arrangement (track 5)"
+      },
+      {
+        "name": "Chad Wilson",
+        "roles": "Assistant (tracks 10, 16)"
+      },
+      {
+        "name": "Chloe Mitchell",
+        "roles": "Poetry"
+      },
+      {
+        "name": "Roy Nachum",
+        "roles": "Artwork, poetry"
+      },
+      {
+        "name": "Ciara Parrdo",
+        "roles": "Creative direction"
+      },
+      {
+        "name": "Rihanna",
+        "roles": "Creative direction, poetry"
+      }
+    ]
+  }
+}

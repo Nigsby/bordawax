@@ -1,0 +1,135 @@
+{
+  "slug": "sgt-peppers-lonely-hearts-club-band-the-beatles",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Sgt. Pepper's Lonely Hearts Club Band",
+      "duration": "2:00",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 2,
+      "title": "With a Little Help from My Friends",
+      "duration": "2:42",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 3,
+      "title": "Lucy in the Sky with Diamonds",
+      "duration": "3:28",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 4,
+      "title": "Getting Better",
+      "duration": "2:48",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 5,
+      "title": "Fixing a Hole",
+      "duration": "2:36",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 6,
+      "title": "She's Leaving Home",
+      "duration": "3:25",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 7,
+      "title": "Being for the Benefit of Mr. Kite!",
+      "duration": "2:37",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 8,
+      "title": "Within You Without You",
+      "duration": "5:05",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 9,
+      "title": "When I'm Sixty-Four",
+      "duration": "2:37",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 10,
+      "title": "Lovely Rita",
+      "duration": "2:42",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 11,
+      "title": "Good Morning Good Morning",
+      "duration": "2:42",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 12,
+      "title": "Sgt. Pepper's Lonely Hearts Club Band (Reprise)",
+      "duration": "1:18",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 13,
+      "title": "A Day in the Life",
+      "duration": "5:38",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "John Lennon",
+        "roles": "Lead, harmony and background vocals; rhythm, acoustic and lead guitars; Hammond organ, final piano E chord; harmonica, tape loops, sound effects, comb and tissue paper; handclaps, tambourine, maracas, bass guitar on \"Fixing a Hole\""
+      },
+      {
+        "name": "Paul McCartney",
+        "roles": "Lead, harmony and background vocals; bass and lead guitars; piano, grand piano, Lowrey and Hammond organs; handclaps; vocalisations, sound effects, comb and tissue paper"
+      },
+      {
+        "name": "George Harrison",
+        "roles": "Harmony and background vocals; lead, rhythm and acoustic guitars; sitar, tambura, swarmandal; harmonica, comb and tissue paper; handclaps, tambourine, maracas; lead vocals on \"Within You Without You\""
+      },
+      {
+        "name": "Ringo Starr",
+        "roles": "Drums, congas, tambourine, maracas, handclaps, tubular bells; lead vocals on \"With a Little Help from My Friends\" and \"Sgt. Pepper's Lonely Hearts Club Band (Reprise)\"; harmonica, comb and tissue paper; final piano E chord"
+      }
+    ],
+    "production": [
+      {
+        "name": "Neil Aspinall",
+        "roles": "Tambura, harmonica"
+      },
+      {
+        "name": "Geoff Emerick",
+        "roles": "Audio engineering; tape loops, sound effects"
+      },
+      {
+        "name": "Mal Evans",
+        "roles": "Counting, harmonica, alarm clock, final piano E chord"
+      },
+      {
+        "name": "George Martin",
+        "roles": "Producer, mixer; tape loops, sound effects; harpsichord on \"Fixing a Hole\", harmonium, Lowrey organ, glockenspiel and Mellotron on \"Being for the Benefit of Mr. Kite!\", Hammond organ on \"With a Little Help from My Friends\", piano on \"Getting Better\", piano solo on \"Lovely Rita\"; final harmonium chord."
+      }
+    ]
+  }
+}

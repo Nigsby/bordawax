@@ -1,0 +1,210 @@
+{
+  "slug": "off-the-wall-michael-jackson",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Don't Stop 'Til You Get Enough",
+      "duration": "6:05",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 2,
+      "title": "Rock with You",
+      "duration": "3:40",
+      "writer": "Rod Temperton",
+      "credit": "Temperton"
+    },
+    {
+      "number": 3,
+      "title": "Workin' Day and Night",
+      "duration": "5:14",
+      "writer": "Michael Jackson",
+      "credit": "Jackson"
+    },
+    {
+      "number": 4,
+      "title": "Get on the Floor",
+      "duration": "4:50",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 5,
+      "title": "Off the Wall",
+      "duration": "4:06",
+      "writer": "Rod Temperton",
+      "credit": "Temperton"
+    },
+    {
+      "number": 6,
+      "title": "Girlfriend",
+      "duration": "3:04",
+      "writer": "Paul McCartney",
+      "credit": "McCartney"
+    },
+    {
+      "number": 7,
+      "title": "She's Out of My Life",
+      "duration": "3:38",
+      "writer": "Tom Bahler",
+      "credit": "Bahler"
+    },
+    {
+      "number": 8,
+      "title": "I Can't Help It",
+      "duration": "4:30",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 9,
+      "title": "It's the Falling in Love",
+      "duration": "3:48",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 10,
+      "title": "Burn This Disco Out",
+      "duration": "3:42",
+      "writer": "Rod Temperton",
+      "credit": "Temperton"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Michael Jackson",
+        "roles": "Lead vocals (all tracks), background vocals (1–6, 9, 10), co-producer (1, 3, 4), percussion (1, 3), vocal arrangements (1, 3, 4, 6), rhythm and percussion arrangements (1, 3)"
+      },
+      {
+        "name": "Quincy Jones",
+        "roles": "Producer (all tracks), rhythm arrangements (4, 6, 9), vocal arrangements (6, 9)"
+      },
+      {
+        "name": "Patti Austin",
+        "roles": "Lead and backing vocals (track 9)"
+      },
+      {
+        "name": "Michael Boddicker",
+        "roles": "Synthesizer (track 2), programming (5, 8)"
+      },
+      {
+        "name": "George Duke",
+        "roles": "Synthesizer and synthesizer programming (tracks 5, 6)"
+      },
+      {
+        "name": "David Foster",
+        "roles": "Synthesizer (tracks 6, 9), rhythm arrangement (9)"
+      },
+      {
+        "name": "Greg Phillinganes",
+        "roles": "Rhodes piano (tracks 1, 3, 5–10), synthesizer (1, 2, 5, 8), clavinet (4), rhythm arrangements (1, 3, 6, 8)"
+      },
+      {
+        "name": "Steve Porcaro",
+        "roles": "Synthesizer programming (tracks 6, 9)"
+      },
+      {
+        "name": "Hawk Wolinski",
+        "roles": "Fender Rhodes (track 2)"
+      },
+      {
+        "name": "Larry Carlton",
+        "roles": "Guitar (track 7)"
+      },
+      {
+        "name": "Marlo Henderson",
+        "roles": "Guitar (tracks 1, 2, 5, 6, 9, 10)"
+      },
+      {
+        "name": "Phil Upchurch",
+        "roles": "Guitar (track 3)"
+      },
+      {
+        "name": "Wah Wah Watson",
+        "roles": "Guitar (tracks 4, 6, 9)"
+      },
+      {
+        "name": "David Williams",
+        "roles": "Guitar (tracks 1–3, 5, 10)"
+      },
+      {
+        "name": "Louis Johnson",
+        "roles": "Bass guitar (tracks 1, 3–10), rhythm arrangement (4)"
+      },
+      {
+        "name": "Bobby Watson",
+        "roles": "Bass guitar (track 2)"
+      },
+      {
+        "name": "John Robinson",
+        "roles": "Drums (tracks 1–6, 8–10), percussion (3)"
+      },
+      {
+        "name": "Paulinho Da Costa",
+        "roles": "Percussion (tracks 1, 3–5, 8, 10)"
+      },
+      {
+        "name": "Richard Heath",
+        "roles": "Percussion (track 1)"
+      },
+      {
+        "name": "Randy Jackson",
+        "roles": "Percussion (track 1)"
+      },
+      {
+        "name": "Gary Grant",
+        "roles": "Trumpet (tracks 1–6, 8–10)"
+      },
+      {
+        "name": "Jerry Hey",
+        "roles": "Horn arrangements, trumpet, and flugelhorn (tracks 1–6, 8–10)"
+      },
+      {
+        "name": "Kim Hutchcroft",
+        "roles": "Baritone saxophone, tenor saxophone, and flute (tracks 1–6, 8–10)"
+      },
+      {
+        "name": "Bill Reichenbach Jr.",
+        "roles": "Trombone (tracks 1–6, 8–10)"
+      },
+      {
+        "name": "Larry Williams",
+        "roles": "Tenor saxophone, alto saxophone, and flute (tracks 1–6, 8–10), alto saxophone solo (6)"
+      },
+      {
+        "name": "Johnny Mandel",
+        "roles": "Strings arrangement (tracks 7, 8)"
+      },
+      {
+        "name": "Ben Wright",
+        "roles": "Strings arrangements (tracks 1, 2, 4)"
+      },
+      {
+        "name": "Rod Temperton",
+        "roles": "Rhythm and vocal arrangements (tracks 2, 5, 10)"
+      },
+      {
+        "name": "Tom Bahler",
+        "roles": "Rhythm arrangement (track 6), vocal arrangement (9)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Bruce Swedien",
+        "roles": "Recording engineer and audio mixer (all tracks)"
+      },
+      {
+        "name": "Gerald Vinci",
+        "roles": "Concertmaster (tracks 1, 2, 4, 7, 8)"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Rhythm arrangement (track 8)"
+      }
+    ]
+  }
+}

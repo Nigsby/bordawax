@@ -1,0 +1,145 @@
+{
+  "slug": "screamadelica-primal-scream",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Movin' On Up",
+      "duration": "3:51",
+      "writer": "Bobby Gillespie, Andrew Innes, Robert Young",
+      "credit": "Gillespie, Innes, Young"
+    },
+    {
+      "number": 2,
+      "title": "Slip Inside This House",
+      "duration": "5:16",
+      "writer": "Bobby Gillespie, Andrew Innes, Robert Young",
+      "credit": "Gillespie, Innes, Young"
+    },
+    {
+      "number": 3,
+      "title": "Don't Fight It, Feel It",
+      "duration": "6:53",
+      "writer": "Bobby Gillespie, Andrew Innes, Robert Young",
+      "credit": "Gillespie, Innes, Young"
+    },
+    {
+      "number": 4,
+      "title": "Higher than the Sun",
+      "duration": "3:38",
+      "writer": "Bobby Gillespie, Andrew Innes, Robert Young",
+      "credit": "Gillespie, Innes, Young"
+    },
+    {
+      "number": 5,
+      "title": "Inner Flight",
+      "duration": "5:01",
+      "writer": "Bobby Gillespie, Andrew Innes, Robert Young",
+      "credit": "Gillespie, Innes, Young"
+    },
+    {
+      "number": 6,
+      "title": "Come Together",
+      "duration": "10:21",
+      "writer": "Bobby Gillespie, Andrew Innes, Robert Young",
+      "credit": "Gillespie, Innes, Young"
+    },
+    {
+      "number": 7,
+      "title": "Loaded",
+      "duration": "7:02",
+      "writer": "Bobby Gillespie, Andrew Innes, Robert Young",
+      "credit": "Gillespie, Innes, Young"
+    },
+    {
+      "number": 8,
+      "title": "Damaged",
+      "duration": "5:39",
+      "writer": "Bobby Gillespie, Andrew Innes, Robert Young",
+      "credit": "Gillespie, Innes, Young"
+    },
+    {
+      "number": 9,
+      "title": "I'm Comin' Down",
+      "duration": "6:00",
+      "writer": "Bobby Gillespie, Andrew Innes, Robert Young",
+      "credit": "Gillespie, Innes, Young"
+    },
+    {
+      "number": 10,
+      "title": "Higher than the Sun (A Dub Symphony in Two Parts)",
+      "duration": "7:38",
+      "writer": "Bobby Gillespie, Andrew Innes, Robert Young",
+      "credit": "Gillespie, Innes, Young"
+    },
+    {
+      "number": 11,
+      "title": "Shine Like Stars",
+      "duration": "3:45",
+      "writer": "Bobby Gillespie, Andrew Innes, Robert Young",
+      "credit": "Gillespie, Innes, Young"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Bobby Gillespie",
+        "roles": "Lead vocals"
+      },
+      {
+        "name": "Andrew Innes",
+        "roles": "Guitar"
+      },
+      {
+        "name": "Robert Young",
+        "roles": "Guitar, lead vocals on \"Slip Inside This House\""
+      },
+      {
+        "name": "Martin Duffy",
+        "roles": "Keyboards, piano"
+      },
+      {
+        "name": "Henry Olsen",
+        "roles": "Bass, guitar solo on \"Damaged\""
+      },
+      {
+        "name": "Phillip \"Toby\" Tomanov",
+        "roles": "Drums, percussion"
+      },
+      {
+        "name": "Denise Johnson",
+        "roles": "Lead vocals on track 3"
+      },
+      {
+        "name": "Jah Wobble",
+        "roles": "Bass on track 10"
+      },
+      {
+        "name": "Kris Weston",
+        "roles": "Guitar / keyboard on \"Higher than the Sun\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Paul Anthony Taylor",
+        "roles": "Programming"
+      },
+      {
+        "name": "Dave Burnham",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Les Field",
+        "roles": "Piano"
+      },
+      {
+        "name": "Jimmy Miller",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Crispin Murray",
+        "roles": "Editing"
+      }
+    ]
+  }
+}

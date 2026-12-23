@@ -1,0 +1,174 @@
+{
+  "slug": "ramones-ramones",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Blitzkrieg Bop",
+      "duration": "2:12",
+      "writer": "Tommy Ramone, Dee Dee Ramone",
+      "credit": "Ramone–Ramone"
+    },
+    {
+      "number": 2,
+      "title": "Beat on the Brat",
+      "duration": "2:30",
+      "writer": "Joey Ramone",
+      "credit": "Ramone"
+    },
+    {
+      "number": 3,
+      "title": "Judy Is a Punk",
+      "duration": "1:30",
+      "writer": "Joey Ramone",
+      "credit": "Ramone"
+    },
+    {
+      "number": 4,
+      "title": "I Wanna Be Your Boyfriend",
+      "duration": "2:24",
+      "writer": "Tommy Ramone",
+      "credit": "Ramone"
+    },
+    {
+      "number": 5,
+      "title": "Chain Saw",
+      "duration": "1:55",
+      "writer": "Joey Ramone",
+      "credit": "Ramone"
+    },
+    {
+      "number": 6,
+      "title": "Now I Wanna Sniff Some Glue",
+      "duration": "1:34",
+      "writer": "Dee Dee Ramone",
+      "credit": "Ramone"
+    },
+    {
+      "number": 7,
+      "title": "I Don't Wanna Go Down to the Basement",
+      "duration": "2:35",
+      "writer": "Dee Dee Ramone, Johnny Ramone",
+      "credit": "Ramone–Ramone"
+    },
+    {
+      "number": 8,
+      "title": "Loudmouth",
+      "duration": "2:14",
+      "writer": "Dee Dee Ramone, Johnny Ramone",
+      "credit": "Ramone–Ramone"
+    },
+    {
+      "number": 9,
+      "title": "Havana Affair",
+      "duration": "2:00",
+      "writer": "Dee Dee Ramone, Johnny Ramone",
+      "credit": "Ramone–Ramone"
+    },
+    {
+      "number": 10,
+      "title": "Listen to My Heart",
+      "duration": "1:56",
+      "writer": "Dee Dee Ramone",
+      "credit": "Ramone"
+    },
+    {
+      "number": 11,
+      "title": "53rd & 3rd",
+      "duration": "2:19",
+      "writer": "Dee Dee Ramone",
+      "credit": "Ramone"
+    },
+    {
+      "number": 12,
+      "title": "Let's Dance",
+      "duration": "1:51",
+      "writer": "Jim Lee",
+      "credit": "Lee"
+    },
+    {
+      "number": 13,
+      "title": "I Don't Wanna Walk Around with You",
+      "duration": "1:43",
+      "writer": "Dee Dee Ramone",
+      "credit": "Ramone"
+    },
+    {
+      "number": 14,
+      "title": "Today Your Love, Tomorrow the World",
+      "duration": "2:09",
+      "writer": "Dee Dee Ramone",
+      "credit": "Ramone"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Joey Ramone",
+        "roles": "Lead vocals"
+      },
+      {
+        "name": "Johnny Ramone",
+        "roles": "Guitar"
+      },
+      {
+        "name": "Dee Dee Ramone",
+        "roles": "Bass, backing vocals, co-lead vocals on \"53rd & 3rd\""
+      },
+      {
+        "name": "Tommy Ramone",
+        "roles": "Drums, backing vocals, hand claps"
+      },
+      {
+        "name": "Craig Leon",
+        "roles": "Pipe organ on \"Let's Dance\", additional guitar, backing vocals"
+      },
+      {
+        "name": "Mickey Leigh",
+        "roles": "Backing vocals, hand claps"
+      },
+      {
+        "name": "Rob Freeman",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Arturo Vega",
+        "roles": "Hand claps"
+      },
+      {
+        "name": "Danny Fields",
+        "roles": "Hand claps"
+      }
+    ],
+    "production": [
+      {
+        "name": "Craig Leon",
+        "roles": "Producer, mixing"
+      },
+      {
+        "name": "Tommy Ramone",
+        "roles": "Associate producer (credited as T. Erdelyi)"
+      },
+      {
+        "name": "Rob Freeman",
+        "roles": "Engineer, mixing"
+      },
+      {
+        "name": "Don Hünerberg",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Greg Calbi",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Roberta Bayley",
+        "roles": "Photography, cover photo"
+      },
+      {
+        "name": "Arturo Vega",
+        "roles": "Photography, back cover"
+      }
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "slug": "forever-changes-love",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Alone Again Or",
+      "duration": "3:18",
+      "writer": "[[Arthur Lee",
+      "credit": "Lee"
+    },
+    {
+      "number": 2,
+      "title": "A House Is Not a Motel",
+      "duration": "3:32",
+      "writer": "[[Arthur Lee",
+      "credit": "Lee"
+    },
+    {
+      "number": 3,
+      "title": "Andmoreagain",
+      "duration": "3:22",
+      "writer": "[[Arthur Lee",
+      "credit": "Lee"
+    },
+    {
+      "number": 4,
+      "title": "The Daily Planet",
+      "duration": "3:31",
+      "writer": "[[Arthur Lee",
+      "credit": "Lee"
+    },
+    {
+      "number": 5,
+      "title": "Old Man",
+      "duration": "3:03",
+      "writer": "[[Arthur Lee",
+      "credit": "Lee"
+    },
+    {
+      "number": 6,
+      "title": "The Red Telephone",
+      "duration": "4:46",
+      "writer": "[[Arthur Lee",
+      "credit": "Lee"
+    },
+    {
+      "number": 7,
+      "title": "Maybe the People Would Be the Times or Between Clark and Hilldale",
+      "duration": "3:35",
+      "writer": "[[Arthur Lee",
+      "credit": "Lee"
+    },
+    {
+      "number": 8,
+      "title": "Live and Let Live",
+      "duration": "5:28",
+      "writer": "[[Arthur Lee",
+      "credit": "Lee"
+    },
+    {
+      "number": 9,
+      "title": "The Good Humor Man He Sees Everything Like This",
+      "duration": "3:09",
+      "writer": "[[Arthur Lee",
+      "credit": "Lee"
+    },
+    {
+      "number": 10,
+      "title": "Bummer in the Summer",
+      "duration": "2:25",
+      "writer": "[[Arthur Lee",
+      "credit": "Lee"
+    },
+    {
+      "number": 11,
+      "title": "You Set the Scene",
+      "duration": "6:50",
+      "writer": "[[Arthur Lee",
+      "credit": "Lee"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Arthur Lee",
+        "roles": "Guitar, vocals"
+      },
+      {
+        "name": "Bryan MacLean",
+        "roles": "Guitar, vocals"
+      },
+      {
+        "name": "Johnny Echols",
+        "roles": "Guitar"
+      },
+      {
+        "name": "Ken Forssi",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Michael Stuart-Ware",
+        "roles": "Drums, percussion"
+      },
+      {
+        "name": "Carol Kaye",
+        "roles": "Bass guitar on \"Andmoreagain\" and \"The Daily Planet\""
+      },
+      {
+        "name": "Don Randi",
+        "roles": "Keyboards on \"Andmoreagain\" and \"The Daily Planet\"; piano on \"Old Man\" and \"Bummer in the Summer\"; harpsichord on \"The Red Telephone\""
+      },
+      {
+        "name": "Billy Strange",
+        "roles": "Electric guitar on \"Andmoreagain\" and \"The Daily Planet\""
+      },
+      {
+        "name": "Hal Blaine",
+        "roles": "Drums on \"Andmoreagain\" and \"The Daily Planet\""
+      },
+      {
+        "name": "Norman Botnick",
+        "roles": "Viola"
+      },
+      {
+        "name": "Jesse Ehrlich",
+        "roles": "Cello"
+      },
+      {
+        "name": "Chuck Berghofer",
+        "roles": "Double bass"
+      },
+      {
+        "name": "Bud Brisbois, Roy Caton, Ollie Mitchell",
+        "roles": "Trumpet"
+      },
+      {
+        "name": "Richard Leith",
+        "roles": "Trombone"
+      }
+    ],
+    "production": [
+      {
+        "name": "Neil Young",
+        "roles": "Arranger on \"The Daily Planet\""
+      },
+      {
+        "name": "David Angel",
+        "roles": "Arranger"
+      },
+      {
+        "name": "Bruce Botnick and Arthur Lee",
+        "roles": "Producers"
+      },
+      {
+        "name": "Bruce Botnick",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Jac Holzman",
+        "roles": "Production supervisor"
+      },
+      {
+        "name": "Zal Schreiber",
+        "roles": "Mastering"
+      },
+      {
+        "name": "William S. Harvey",
+        "roles": "Cover design"
+      },
+      {
+        "name": "Bob Pepper",
+        "roles": "Cover art"
+      },
+      {
+        "name": "Ronnie Haran",
+        "roles": "Back cover photo"
+      },
+      {
+        "name": "Andrew Sandoval",
+        "roles": "Project producer"
+      },
+      {
+        "name": "Andrew Sandoval, Dan Hersch, Bill Inglot",
+        "roles": "Remastering (disc 1)"
+      },
+      {
+        "name": "Steve Hoffman",
+        "roles": "Remastering (disc 2, tracks 1–11)"
+      },
+      {
+        "name": "Dan Hersch and Andrew Sandoval",
+        "roles": "Remastering (disc 2, tracks 12–21)"
+      },
+      {
+        "name": "Michael Kachko",
+        "roles": "Product manager"
+      },
+      {
+        "name": "Andrew Sandoval",
+        "roles": "Liner notes"
+      },
+      {
+        "name": "Amanda Smith",
+        "roles": "Art supervision"
+      },
+      {
+        "name": "Vanessa Atkins and Cory Frye",
+        "roles": "Editorial supervision"
+      }
+    ]
+  }
+}

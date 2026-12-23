@@ -1,0 +1,89 @@
+{
+  "slug": "tago-mago-can",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Paperhouse",
+      "duration": "7:28",
+      "writer": "Can (Holger Czukay, Michael Karoli, Jaki Liebezeit, Irmin Schmidt, Damo Suzuki).",
+      "credit": "Czukay, Karoli, Liebezeit, Schmidt, Suzuki)."
+    },
+    {
+      "number": 2,
+      "title": "Mushroom",
+      "duration": "4:03",
+      "writer": "Can (Holger Czukay, Michael Karoli, Jaki Liebezeit, Irmin Schmidt, Damo Suzuki).",
+      "credit": "Czukay, Karoli, Liebezeit, Schmidt, Suzuki)."
+    },
+    {
+      "number": 3,
+      "title": "Oh Yeah",
+      "duration": "7:23",
+      "writer": "Can (Holger Czukay, Michael Karoli, Jaki Liebezeit, Irmin Schmidt, Damo Suzuki).",
+      "credit": "Czukay, Karoli, Liebezeit, Schmidt, Suzuki)."
+    },
+    {
+      "number": 4,
+      "title": "Halleluhwah",
+      "duration": "18:32",
+      "writer": "Can (Holger Czukay, Michael Karoli, Jaki Liebezeit, Irmin Schmidt, Damo Suzuki).",
+      "credit": "Czukay, Karoli, Liebezeit, Schmidt, Suzuki)."
+    },
+    {
+      "number": 5,
+      "title": "Aumgn",
+      "duration": "17:37",
+      "writer": "Can (Holger Czukay, Michael Karoli, Jaki Liebezeit, Irmin Schmidt, Damo Suzuki).",
+      "credit": "Czukay, Karoli, Liebezeit, Schmidt, Suzuki)."
+    },
+    {
+      "number": 6,
+      "title": "Peking O",
+      "duration": "11:37",
+      "writer": "Can (Holger Czukay, Michael Karoli, Jaki Liebezeit, Irmin Schmidt, Damo Suzuki).",
+      "credit": "Czukay, Karoli, Liebezeit, Schmidt, Suzuki)."
+    },
+    {
+      "number": 7,
+      "title": "Bring Me Coffee or Tea",
+      "duration": "6:47",
+      "writer": "Can (Holger Czukay, Michael Karoli, Jaki Liebezeit, Irmin Schmidt, Damo Suzuki).",
+      "credit": "Czukay, Karoli, Liebezeit, Schmidt, Suzuki)."
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Damo Suzuki",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Holger Czukay",
+        "roles": "Bass guitar, engineering, editing"
+      },
+      {
+        "name": "Michael Karoli",
+        "roles": "Electric guitar, acoustic guitar, violin"
+      },
+      {
+        "name": "Jaki Liebezeit",
+        "roles": "Drums, double bass, piano"
+      },
+      {
+        "name": "Irmin Schmidt",
+        "roles": "Farfisa organ and electric piano, electronics, vocals (5)"
+      }
+    ],
+    "production": [
+      {
+        "name": "U. Eichberger",
+        "roles": "Original artwork & design"
+      },
+      {
+        "name": "Andreas Torkler",
+        "roles": "Design (2004 rerelease)"
+      }
+    ]
+  }
+}

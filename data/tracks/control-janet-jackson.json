@@ -1,0 +1,171 @@
+{
+  "slug": "control-janet-jackson",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Control",
+      "duration": "5:53",
+      "writer": "Janet Jackson, Jimmy Jam, Terry Lewis",
+      "credit": "Jackson, Jam, Lewis"
+    },
+    {
+      "number": 2,
+      "title": "Nasty",
+      "duration": "4:03",
+      "writer": "Janet Jackson, Jimmy Jam, Terry Lewis",
+      "credit": "Jackson, Jam, Lewis"
+    },
+    {
+      "number": 3,
+      "title": "What Have You Done for Me Lately",
+      "duration": "4:59",
+      "writer": "Janet Jackson, Jimmy Jam, Terry Lewis",
+      "credit": "Jackson, Jam, Lewis"
+    },
+    {
+      "number": 4,
+      "title": "You Can Be Mine",
+      "duration": "5:16",
+      "writer": "Janet Jackson, Jimmy Jam, Terry Lewis",
+      "credit": "Jackson, Jam, Lewis"
+    },
+    {
+      "number": 5,
+      "title": "The Pleasure Principle",
+      "duration": "4:58",
+      "writer": "Monte Moir",
+      "credit": "Moir"
+    },
+    {
+      "number": 6,
+      "title": "When I Think of You",
+      "duration": "3:56",
+      "writer": "Janet Jackson, Jimmy Jam, Terry Lewis",
+      "credit": "Jackson, Jam, Lewis"
+    },
+    {
+      "number": 7,
+      "title": "He Doesn't Know I'm Alive",
+      "duration": "3:30",
+      "writer": "Spencer Bernard",
+      "credit": "Bernard"
+    },
+    {
+      "number": 8,
+      "title": "Let's Wait Awhile",
+      "duration": "4:37",
+      "writer": "Harris, Terry Lewis, Janet Jackson, Melanie Andrews",
+      "credit": "Harris, Lewis, Jackson, Andrews"
+    },
+    {
+      "number": 9,
+      "title": "Funny How Time Flies (When You're Having Fun)",
+      "duration": "4:29",
+      "writer": "Janet Jackson, Jimmy Jam, Terry Lewis",
+      "credit": "Jackson, Jam, Lewis"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Janet Jackson",
+        "roles": "Background vocals, bells, co-producer, keyboards, lead vocals, piano, producer, rhythm arrangements, synthesizers, vocal arrangements"
+      },
+      {
+        "name": "Melanie Andrews",
+        "roles": "Background vocals, vocal arrangements"
+      },
+      {
+        "name": "Troy Anthony",
+        "roles": "Saxophone"
+      },
+      {
+        "name": "Jerome Benton",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Spencer Bernard",
+        "roles": "Co-producer, guitar, rhythm arrangements, synthesizers, vocal arrangements"
+      },
+      {
+        "name": "Geoff Bouchieiz",
+        "roles": "Guitar"
+      },
+      {
+        "name": "Mark Cardenas",
+        "roles": "Synthesizers"
+      },
+      {
+        "name": "Roger Dumas",
+        "roles": "Drums, programming"
+      },
+      {
+        "name": "Jimmy Jam",
+        "roles": "Assistant engineer, background vocals, drums, keyboards, percussion, piano, producer, programming, rhythm arrangements, sampling, synthesizers, vocal arrangements, vocals"
+      },
+      {
+        "name": "Jellybean Johnson",
+        "roles": "Co-producer, guitar, rhythm arrangements, vocals"
+      },
+      {
+        "name": "Lisa Keith",
+        "roles": "Background vocals, vocal arrangements"
+      },
+      {
+        "name": "Terry Lewis",
+        "roles": "Assistant engineer, background vocals, bass, drums, guitar, percussion, producer, programming, recording engineer, rhythm arrangements, vocal arrangements, vocals"
+      },
+      {
+        "name": "Monte Moir",
+        "roles": "Assistant engineer, drums, guitar, producer, programming, rhythm arrangements, synthesizers, vocal arrangements"
+      },
+      {
+        "name": "O'Nicholas Raths",
+        "roles": "Acoustic and 12-string guitar"
+      },
+      {
+        "name": "Gwendolyn Traylor",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Tony Viramontes",
+        "roles": "Photography"
+      },
+      {
+        "name": "Hami Wave",
+        "roles": "Background vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "Lyle Baker",
+        "roles": "Project coordinator"
+      },
+      {
+        "name": "Chuck Beeson",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Steve Hodge",
+        "roles": "Assistant engineer, mixing, recording engineer"
+      },
+      {
+        "name": "John McClain",
+        "roles": "Executive producer"
+      },
+      {
+        "name": "Melanie Nissen",
+        "roles": "Art direction, design"
+      },
+      {
+        "name": "David Rivkin",
+        "roles": "Recording engineer"
+      },
+      {
+        "name": "Steve Weise",
+        "roles": "Assistant engineer, co-producer, mixing, recording engineer"
+      }
+    ]
+  }
+}

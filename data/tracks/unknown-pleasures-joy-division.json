@@ -1,0 +1,114 @@
+{
+  "slug": "unknown-pleasures-joy-division",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Disorder",
+      "duration": "3:36",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 2,
+      "title": "Day of the Lords",
+      "duration": "4:48",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 3,
+      "title": "Candidate",
+      "duration": "3:05",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 4,
+      "title": "Insight",
+      "duration": "4:30",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 5,
+      "title": "New Dawn Fades",
+      "duration": "4:48",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 6,
+      "title": "She's Lost Control",
+      "duration": "3:56",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 7,
+      "title": "Shadowplay",
+      "duration": "3:54",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 8,
+      "title": "Wilderness",
+      "duration": "2:38",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 9,
+      "title": "Interzone",
+      "duration": "2:16",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 10,
+      "title": "I Remember Nothing",
+      "duration": "5:53",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Ian Curtis",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Bernard Sumner",
+        "roles": "Guitar, keyboards"
+      },
+      {
+        "name": "Peter Hook",
+        "roles": "Bass guitar, lead vocals on 'Interzone'"
+      },
+      {
+        "name": "Stephen Morris",
+        "roles": "Drums, percussion"
+      }
+    ],
+    "production": [
+      {
+        "name": "Martin Hannett",
+        "roles": "Producer, sound effects, synthesisers"
+      },
+      {
+        "name": "Chris Nagle",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Peter Saville",
+        "roles": "Design"
+      },
+      {
+        "name": "Chris Mathan",
+        "roles": "Design"
+      }
+    ]
+  }
+}

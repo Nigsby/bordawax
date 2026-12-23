@@ -1,0 +1,96 @@
+{
+  "slug": "raw-power-iggy-and-the-stooges",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Search and Destroy",
+      "duration": "3:29",
+      "writer": "Iggy Pop, James Williamson",
+      "credit": "Pop–Williamson"
+    },
+    {
+      "number": 2,
+      "title": "Gimme Danger",
+      "duration": "3:33",
+      "writer": "Iggy Pop, James Williamson",
+      "credit": "Pop–Williamson"
+    },
+    {
+      "number": 3,
+      "title": "Your Pretty Face Is Going to Hell",
+      "duration": "4:54",
+      "writer": "Iggy Pop, James Williamson",
+      "credit": "Pop–Williamson"
+    },
+    {
+      "number": 4,
+      "title": "Penetration",
+      "duration": "3:41",
+      "writer": "Iggy Pop, James Williamson",
+      "credit": "Pop–Williamson"
+    },
+    {
+      "number": 5,
+      "title": "Raw Power",
+      "duration": "4:16",
+      "writer": "Iggy Pop, James Williamson",
+      "credit": "Pop–Williamson"
+    },
+    {
+      "number": 6,
+      "title": "I Need Somebody",
+      "duration": "4:53",
+      "writer": "Iggy Pop, James Williamson",
+      "credit": "Pop–Williamson"
+    },
+    {
+      "number": 7,
+      "title": "Shake Appeal",
+      "duration": "3:04",
+      "writer": "Iggy Pop, James Williamson",
+      "credit": "Pop–Williamson"
+    },
+    {
+      "number": 8,
+      "title": "Death Trip",
+      "duration": "6:07",
+      "writer": "Iggy Pop, James Williamson",
+      "credit": "Pop–Williamson"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Iggy Pop",
+        "roles": "Vocals, celesta on \"Penetration\",, piano on \"Gimme Danger\" and \"Raw Power\", tambourine on \"Your Pretty Face Is Going To Hell\" and \"Raw Power\", backing vocals on \"Penetration\" and \"Raw Power\", production and mixing for 1997 reissue"
+      },
+      {
+        "name": "James Williamson",
+        "roles": "Electric guitar, acoustic guitar on \"Gimme Danger\" and \"I Need Somebody\", backing vocals on \"Penetration\""
+      },
+      {
+        "name": "Ron Asheton",
+        "roles": "Bass guitar, backing vocals on \"Penetration\" and \"Raw Power\""
+      },
+      {
+        "name": "Scott Asheton",
+        "roles": "Drums"
+      },
+      {
+        "name": "Mick Rock",
+        "roles": "Photography"
+      }
+    ],
+    "production": [
+      {
+        "name": "David Bowie",
+        "roles": "Mixing (1973 version)"
+      },
+      {
+        "name": "Bruce Dickinson",
+        "roles": "Executive production on 1997 reissue"
+      }
+    ]
+  }
+}

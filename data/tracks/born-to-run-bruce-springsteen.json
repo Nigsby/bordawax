@@ -1,0 +1,172 @@
+{
+  "slug": "born-to-run-bruce-springsteen",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Thunder Road",
+      "duration": "4:49",
+      "writer": "Bruce Springsteen.",
+      "credit": "Springsteen."
+    },
+    {
+      "number": 2,
+      "title": "Tenth Avenue Freeze-Out",
+      "duration": "3:11",
+      "writer": "Bruce Springsteen.",
+      "credit": "Springsteen."
+    },
+    {
+      "number": 3,
+      "title": "Night",
+      "duration": "3:00",
+      "writer": "Bruce Springsteen.",
+      "credit": "Springsteen."
+    },
+    {
+      "number": 4,
+      "title": "Backstreets",
+      "duration": "6:30",
+      "writer": "Bruce Springsteen.",
+      "credit": "Springsteen."
+    },
+    {
+      "number": 5,
+      "title": "Born to Run",
+      "duration": "4:30",
+      "writer": "Bruce Springsteen.",
+      "credit": "Springsteen."
+    },
+    {
+      "number": 6,
+      "title": "She's the One",
+      "duration": "4:30",
+      "writer": "Bruce Springsteen.",
+      "credit": "Springsteen."
+    },
+    {
+      "number": 7,
+      "title": "Meeting Across the River",
+      "duration": "3:18",
+      "writer": "Bruce Springsteen.",
+      "credit": "Springsteen."
+    },
+    {
+      "number": 8,
+      "title": "Jungleland",
+      "duration": "9:34",
+      "writer": "Bruce Springsteen.",
+      "credit": "Springsteen."
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Bruce Springsteen",
+        "roles": "Vocals, guitar (1–6, 8), harmonica (1), horn arrangement (2)"
+      },
+      {
+        "name": "Roy Bittan",
+        "roles": "Piano (tracks 1–4, 6–8), organ (4, 6, 8), glockenspiel (1, 3), harpsichord (3, 6), backing vocals (1)"
+      },
+      {
+        "name": "Clarence Clemons",
+        "roles": "Saxophones (1–3, 5, 6, 8)"
+      },
+      {
+        "name": "Garry Tallent",
+        "roles": "Bass guitar (1–6, 8)"
+      },
+      {
+        "name": "Max Weinberg",
+        "roles": "Drums (1–4, 6, 8)"
+      },
+      {
+        "name": "Ernest Carter",
+        "roles": "Drums (5)"
+      },
+      {
+        "name": "Danny Federici",
+        "roles": "Organ (5), glockenspiel (5)"
+      },
+      {
+        "name": "David Sancious",
+        "roles": "Piano (5), Fender Rhodes piano (5)"
+      },
+      {
+        "name": "Mike Appel",
+        "roles": "Backing vocals (1)"
+      },
+      {
+        "name": "Steven Van Zandt",
+        "roles": "Backing vocals (1), horn arrangement (2)"
+      },
+      {
+        "name": "Randy Brecker",
+        "roles": "Trumpet (2, 7), flugel horn (2)"
+      },
+      {
+        "name": "Michael Brecker",
+        "roles": "Tenor saxophone (2)"
+      },
+      {
+        "name": "David Sanborn",
+        "roles": "Baritone saxophone (2)"
+      },
+      {
+        "name": "Wayne Andre",
+        "roles": "Trombone (2)"
+      },
+      {
+        "name": "Richard Davis",
+        "roles": "Double bass (7)"
+      },
+      {
+        "name": "Suki Lahav",
+        "roles": "Violin (8)"
+      },
+      {
+        "name": "Charles Calello",
+        "roles": "String arrangements and conductor (8)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Bruce Springsteen",
+        "roles": "Production"
+      },
+      {
+        "name": "Mike Appel",
+        "roles": "Production"
+      },
+      {
+        "name": "Jon Landau",
+        "roles": "Production (1–4, 6–8)"
+      },
+      {
+        "name": "Jimmy Iovine",
+        "roles": "Engineering and mixing"
+      },
+      {
+        "name": "Louis Lahav",
+        "roles": "Engineering (5)"
+      },
+      {
+        "name": "Greg Calbi",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Paul Prestopino",
+        "roles": "Maintenance"
+      },
+      {
+        "name": "John Berg, Andy Engel",
+        "roles": "Album design"
+      },
+      {
+        "name": "Eric Meola",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "loveless-my-bloody-valentine",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Only Shallow",
+      "duration": "4:17",
+      "writer": "Bilinda Butcher",
+      "credit": "Butcher"
+    },
+    {
+      "number": 2,
+      "title": "Loomer",
+      "duration": "2:38",
+      "writer": "Bilinda Butcher",
+      "credit": "Butcher"
+    },
+    {
+      "number": 3,
+      "title": "Touched",
+      "duration": "0:56",
+      "writer": "instrumental",
+      "credit": "instrumental"
+    },
+    {
+      "number": 4,
+      "title": "To Here Knows When",
+      "duration": "5:31",
+      "writer": "Bilinda Butcher, Kevin Shields",
+      "credit": "Butcher–Shields"
+    },
+    {
+      "number": 5,
+      "title": "When You Sleep",
+      "duration": "4:11",
+      "writer": "Kevin Shields",
+      "credit": "Shields"
+    },
+    {
+      "number": 6,
+      "title": "I Only Said",
+      "duration": "5:34",
+      "writer": "Kevin Shields",
+      "credit": "Shields"
+    },
+    {
+      "number": 7,
+      "title": "Come in Alone",
+      "duration": "3:58",
+      "writer": "Kevin Shields",
+      "credit": "Shields"
+    },
+    {
+      "number": 8,
+      "title": "Sometimes",
+      "duration": "5:19",
+      "writer": "Kevin Shields",
+      "credit": "Shields"
+    },
+    {
+      "number": 9,
+      "title": "Blown a Wish",
+      "duration": "3:36",
+      "writer": "Bilinda Butcher",
+      "credit": "Butcher"
+    },
+    {
+      "number": 10,
+      "title": "What You Want",
+      "duration": "5:33",
+      "writer": "Kevin Shields",
+      "credit": "Shields"
+    },
+    {
+      "number": 11,
+      "title": "Soon",
+      "duration": "6:58",
+      "writer": "Kevin Shields",
+      "credit": "Shields"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Colm Ó Cíosóig",
+        "roles": "Drums, sampler"
+      },
+      {
+        "name": "Bilinda Butcher",
+        "roles": "Vocals; guitar (credited, does not perform)"
+      },
+      {
+        "name": "Debbie Googe",
+        "roles": "Bass (credited, does not perform)"
+      },
+      {
+        "name": "Kevin Shields",
+        "roles": "Guitar, vocals, sampler; bass (uncredited)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Kevin Shields",
+        "roles": "(except on \"Touched\")"
+      },
+      {
+        "name": "Colm Ó Cíosóig",
+        "roles": "(on \"Touched\")"
+      },
+      {
+        "name": "My Bloody Valentine",
+        "roles": "Cover concept"
+      },
+      {
+        "name": "Angus Cameron",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

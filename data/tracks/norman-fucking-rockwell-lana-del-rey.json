@@ -1,0 +1,326 @@
+{
+  "slug": "norman-fucking-rockwell-lana-del-rey",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Norman Fucking Rockwell",
+      "duration": "4:08",
+      "writer": "Lana Del Rey, Jack Antonoff",
+      "credit": "Rey–Antonoff"
+    },
+    {
+      "number": 2,
+      "title": "Mariners Apartment Complex",
+      "duration": "4:06",
+      "writer": "Del Rey, Jack Antonoff",
+      "credit": "Rey–Antonoff"
+    },
+    {
+      "number": 3,
+      "title": "Venice Bitch",
+      "duration": "9:38",
+      "writer": "Del Rey, Jack Antonoff",
+      "credit": "Rey–Antonoff"
+    },
+    {
+      "number": 4,
+      "title": "Fuck It I Love You",
+      "duration": "3:38",
+      "writer": "Del Rey, Jack Antonoff, Andrew Watt, Louis Bell",
+      "credit": "Rey, Antonoff, Watt, Bell"
+    },
+    {
+      "number": 5,
+      "title": "Doin' Time",
+      "duration": "3:22",
+      "writer": "Bradley Nowell, Rick Rubin, Adam Horovitz, Adam Yauch, Marshall Goodman, Ira Gershwin, DuBose Heyward, Dorothy Heyward, George Gershwin",
+      "credit": "Nowell, Rubin, Horovitz, Yauch, Goodman, Gershwin, Heyward, Heyward, Gershwin"
+    },
+    {
+      "number": 6,
+      "title": "Love Song",
+      "duration": "3:49",
+      "writer": "Del Rey, Jack Antonoff",
+      "credit": "Rey–Antonoff"
+    },
+    {
+      "number": 7,
+      "title": "Cinnamon Girl",
+      "duration": "5:00",
+      "writer": "Del Rey, Jack Antonoff",
+      "credit": "Rey–Antonoff"
+    },
+    {
+      "number": 8,
+      "title": "How to Disappear",
+      "duration": "3:48",
+      "writer": "Del Rey, Jack Antonoff",
+      "credit": "Rey–Antonoff"
+    },
+    {
+      "number": 9,
+      "title": "California",
+      "duration": "5:05",
+      "writer": "Del Rey, Zachary Dawes",
+      "credit": "Rey–Dawes"
+    },
+    {
+      "number": 10,
+      "title": "The Next Best American Record",
+      "duration": "5:49",
+      "writer": "Del Rey, Rick Nowels",
+      "credit": "Rey–Nowels"
+    },
+    {
+      "number": 11,
+      "title": "The Greatest",
+      "duration": "5:00",
+      "writer": "Del Rey, Jack Antonoff",
+      "credit": "Rey–Antonoff"
+    },
+    {
+      "number": 12,
+      "title": "Bartender",
+      "duration": "4:23",
+      "writer": "Del Rey, Rick Nowels",
+      "credit": "Rey–Nowels"
+    },
+    {
+      "number": 13,
+      "title": "Happiness Is a Butterfly",
+      "duration": "4:32",
+      "writer": "Del Rey, Jack Antonoff, Rick Nowels",
+      "credit": "Rey, Antonoff, Nowels"
+    },
+    {
+      "number": 14,
+      "title": "Hope Is a Dangerous Thing for a Woman Like Me to Have – but I Have It",
+      "duration": "5:24",
+      "writer": "Del Rey, Jack Antonoff",
+      "credit": "Rey–Antonoff"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Lana Del Rey",
+        "roles": "Vocals (all tracks), horns (9)"
+      },
+      {
+        "name": "Jack Antonoff",
+        "roles": "Keyboards (1–4, 6–8, 11, 13), piano (1–4, 6–8, 11–14), drums (2–4, 8, 11), programming (2–4, 6–8, 11, 13), acoustic guitar (2–4, 8, 11), electric guitar (2–4, 6–8, 11), synthesizers (3), guitar (7, 13), percussion (8), vibraphone (8)"
+      },
+      {
+        "name": "Evan Smith",
+        "roles": "Saxophone (1, 11), flute (11)"
+      },
+      {
+        "name": "Phillip Peterson",
+        "roles": "Cello (1, 6, 11), baritone (1), flugelhorn (1)"
+      },
+      {
+        "name": "Victoria Parker",
+        "roles": "Violin (1, 6, 11)"
+      },
+      {
+        "name": "Laura Sisk",
+        "roles": "Additional programming (2)"
+      },
+      {
+        "name": "Josh Klinghoffer",
+        "roles": "Guitar (4)"
+      },
+      {
+        "name": "Chad Smith",
+        "roles": "Drums (4)"
+      },
+      {
+        "name": "Mikey Freedom Hart",
+        "roles": "Keyboards (4), Mellotron (9), piano (9), drums (10), programming (10)"
+      },
+      {
+        "name": "Andrew Watt",
+        "roles": "Instrumentation (5), programming (5), guitar (5)"
+      },
+      {
+        "name": "Eric Wilson",
+        "roles": "Bass guitar (5)"
+      },
+      {
+        "name": "Josh Freese",
+        "roles": "Drums (5)"
+      },
+      {
+        "name": "Bud Gaugh",
+        "roles": "Drums (5)"
+      },
+      {
+        "name": "Gayle Levant",
+        "roles": "Harp (5)"
+      },
+      {
+        "name": "Woozy Biff",
+        "roles": "Harp (9)"
+      },
+      {
+        "name": "Zachary Dawes",
+        "roles": "Piano (9)"
+      },
+      {
+        "name": "Loren Humphrey",
+        "roles": "Drums (9)"
+      },
+      {
+        "name": "Darren Weiss",
+        "roles": "Drums (9)"
+      },
+      {
+        "name": "Mike Riddleberger",
+        "roles": "Drums (9)"
+      },
+      {
+        "name": "Sean Hutchinson",
+        "roles": "Drums (9)"
+      },
+      {
+        "name": "Evan Weiss",
+        "roles": "Guitar (9)"
+      },
+      {
+        "name": "Benji Lysaght",
+        "roles": "Guitar (9)"
+      },
+      {
+        "name": "Dean Reid",
+        "roles": "Bass guitar (9), keyboards (10), guitar (10), effects (10), programming (10)"
+      },
+      {
+        "name": "Kieron Menzies",
+        "roles": "Mellotron (9), drums (10), effects (10), programming (10)"
+      },
+      {
+        "name": "Rick Nowels",
+        "roles": "Keyboards (10), acoustic guitar (10), piano (12)"
+      },
+      {
+        "name": "Mighty Mike",
+        "roles": "Drums (10), programming (10)"
+      },
+      {
+        "name": "Zac Rae",
+        "roles": "Keyboards (10)"
+      },
+      {
+        "name": "David Levita",
+        "roles": "Guitar (10)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Laura Sisk",
+        "roles": "Recording engineering (1–4, 6–9, 11, 13, 14), mixing (1–4, 6–9, 11, 13, 14)"
+      },
+      {
+        "name": "Jack Antonoff",
+        "roles": "Recording engineering (1–4, 6–9, 11, 13, 14), mixing (1–4, 6–9, 11, 13, 14)"
+      },
+      {
+        "name": "Paul LaMalfa",
+        "roles": "Recording engineering (5), mixing (5)"
+      },
+      {
+        "name": "John Congleton",
+        "roles": "Recording engineering (9)"
+      },
+      {
+        "name": "Dean Reid",
+        "roles": "Recording engineering (9, 10), mixing (10, 12)"
+      },
+      {
+        "name": "Kieron Menzies",
+        "roles": "Recording engineering (9, 10, 12), mixing (10, 12)"
+      },
+      {
+        "name": "Trevor Yasuda",
+        "roles": "Recording engineering (10, 12)"
+      },
+      {
+        "name": "Jon Sher",
+        "roles": "Assistant recording engineering (1–4, 6–9, 11, 13)"
+      },
+      {
+        "name": "Derrick Stockwell",
+        "roles": "Assistant recording engineering (3)"
+      },
+      {
+        "name": "Greg Eliason",
+        "roles": "Assistant recording engineering (3)"
+      },
+      {
+        "name": "John Rooney",
+        "roles": "Assistant recording engineering (4, 9)"
+      },
+      {
+        "name": "Ben Fletcher",
+        "roles": "Assistant recording engineering (4)"
+      },
+      {
+        "name": "Billy Cumella",
+        "roles": "Assistant recording engineering (4)"
+      },
+      {
+        "name": "Tate McDowell",
+        "roles": "Assistant recording engineering (8, 11)"
+      },
+      {
+        "name": "Nicolas Jodoin",
+        "roles": "Assistant recording engineering (9)"
+      },
+      {
+        "name": "Travis Pavur",
+        "roles": "Assistant recording engineering (9)"
+      },
+      {
+        "name": "John Christopher Fee",
+        "roles": "Assistant recording engineering (10)"
+      },
+      {
+        "name": "Chris Rockwell",
+        "roles": "Assistant recording engineering (10)"
+      },
+      {
+        "name": "Ryan Hendrickson",
+        "roles": "Assistant recording engineering (1, 6, 11)"
+      },
+      {
+        "name": "Serban Ghenea",
+        "roles": "Mixing (2)"
+      },
+      {
+        "name": "John Hanes",
+        "roles": "Mix engineering (2)"
+      },
+      {
+        "name": "Andrew Watt",
+        "roles": "Mixing (5)"
+      },
+      {
+        "name": "Chris Gehringer",
+        "roles": "Mastering (1–4, 6–14)"
+      },
+      {
+        "name": "Will Quinnell",
+        "roles": "Assistant mastering engineering (1–4, 6–9, 11, 13, 14)"
+      },
+      {
+        "name": "Dave Kutch",
+        "roles": "Mastering (5)"
+      },
+      {
+        "name": "Tyler Parkford",
+        "roles": "Hammond B3 (9)"
+      }
+    ]
+  }
+}

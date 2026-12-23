@@ -1,0 +1,143 @@
+{
+  "slug": "the-freewheelin-bob-dylan-bob-dylan",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Blowin' in the Wind",
+      "duration": "2:48",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 2,
+      "title": "Girl from the North Country",
+      "duration": "3:22",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 3,
+      "title": "Masters of War",
+      "duration": "4:34",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 4,
+      "title": "Down the Highway",
+      "duration": "3:27",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 5,
+      "title": "Bob Dylan's Blues",
+      "duration": "2:23",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 6,
+      "title": "A Hard Rain's a-Gonna Fall",
+      "duration": "6:55",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 7,
+      "title": "Don't Think Twice, It's All Right",
+      "duration": "3:40",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 8,
+      "title": "Bob Dylan's Dream",
+      "duration": "5:03",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 9,
+      "title": "Oxford Town",
+      "duration": "1:50",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 10,
+      "title": "Talkin' World War III Blues",
+      "duration": "6:28",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 11,
+      "title": "Corrina, Corrina",
+      "duration": "2:44",
+      "writer": "traditional",
+      "credit": "traditional"
+    },
+    {
+      "number": 12,
+      "title": "Honey, Just Allow Me One More Chance",
+      "duration": "2:01",
+      "writer": "Bob Dylan, Henry Thomas",
+      "credit": "Dylan–Thomas"
+    },
+    {
+      "number": 13,
+      "title": "I Shall Be Free",
+      "duration": "4:49",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Bob Dylan",
+        "roles": "Acoustic guitar, harmonica, vocals"
+      },
+      {
+        "name": "Howie Collins",
+        "roles": "Guitar on \"Corrina, Corrina\""
+      },
+      {
+        "name": "Leonard Gaskin",
+        "roles": "Double bass on \"Corrina, Corrina\""
+      },
+      {
+        "name": "Bruce Langhorne",
+        "roles": "Guitar on \"Corrina, Corrina\""
+      },
+      {
+        "name": "Herbie Lovelle",
+        "roles": "Drums on \"Corrina, Corrina\""
+      },
+      {
+        "name": "Dick Wellstood",
+        "roles": "Piano on \"Corrina, Corrina\""
+      }
+    ],
+    "production": [
+      {
+        "name": "John H. Hammond",
+        "roles": "Production"
+      },
+      {
+        "name": "Nat Hentoff",
+        "roles": "Liner notes"
+      },
+      {
+        "name": "Don Hunstein",
+        "roles": "Album cover photographer"
+      },
+      {
+        "name": "Tom Wilson",
+        "roles": "Production"
+      }
+    ]
+  }
+}

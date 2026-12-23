@@ -1,0 +1,143 @@
+{
+  "slug": "the-sun-sessions-elvis-presley",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "That's All Right (Mama)",
+      "duration": "1:57",
+      "writer": "Arthur Crudup",
+      "credit": "Crudup"
+    },
+    {
+      "number": 2,
+      "title": "Blue Moon of Kentucky",
+      "duration": "2:04",
+      "writer": "Bill Monroe",
+      "credit": "Monroe"
+    },
+    {
+      "number": 3,
+      "title": "I Don't Care if the Sun Don't Shine",
+      "duration": "2:28",
+      "writer": "Mack David",
+      "credit": "David"
+    },
+    {
+      "number": 4,
+      "title": "Good Rockin' Tonight",
+      "duration": "2:14",
+      "writer": "Roy Brown",
+      "credit": "Brown"
+    },
+    {
+      "number": 5,
+      "title": "Milk Cow Blues Boogie",
+      "duration": "2:39",
+      "writer": "Kokomo Arnold",
+      "credit": "Arnold"
+    },
+    {
+      "number": 6,
+      "title": "You're a Heartbreaker",
+      "duration": "2:12",
+      "writer": "Jack Sallee",
+      "credit": "Sallee"
+    },
+    {
+      "number": 7,
+      "title": "I'm Left, You're Right, She's Gone",
+      "duration": "2:37",
+      "writer": "Stan Kesler, William Taylor",
+      "credit": "Kesler–Taylor"
+    },
+    {
+      "number": 8,
+      "title": "Baby Let's Play House",
+      "duration": "2:17",
+      "writer": "Arthur Gunter",
+      "credit": "Gunter"
+    },
+    {
+      "number": 9,
+      "title": "Mystery Train",
+      "duration": "2:26",
+      "writer": "Junior Parker, Sam Phillips",
+      "credit": "Parker–Phillips"
+    },
+    {
+      "number": 10,
+      "title": "I Forgot to Remember to Forget",
+      "duration": "2:30",
+      "writer": "Stan Kesler, Charlie Feathers",
+      "credit": "Kesler–Feathers"
+    },
+    {
+      "number": 11,
+      "title": "I'll Never Let You Go (Little Darlin')",
+      "duration": "2:26",
+      "writer": "Jimmy Wakely",
+      "credit": "Wakely"
+    },
+    {
+      "number": 12,
+      "title": "I Love You Because",
+      "duration": "2:43",
+      "writer": "Leon Payne",
+      "credit": "Payne"
+    },
+    {
+      "number": 13,
+      "title": "Tryin' to Get to You",
+      "duration": "2:33",
+      "writer": "Rose Marie McCoy, Charles Singleton",
+      "credit": "McCoy–Singleton"
+    },
+    {
+      "number": 14,
+      "title": "Blue Moon",
+      "duration": "2:41",
+      "writer": "Richard Rodgers, Lorenz Hart",
+      "credit": "Rodgers–Hart"
+    },
+    {
+      "number": 15,
+      "title": "Just Because",
+      "duration": "2:34",
+      "writer": "Sydney Robin, Bob Shelton, Joe Shelton",
+      "credit": "Robin, Shelton, Shelton"
+    },
+    {
+      "number": 16,
+      "title": "I Love You Because",
+      "duration": "3:25",
+      "writer": "Leon Payne",
+      "credit": "Payne"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Elvis Presley",
+        "roles": "Vocals, acoustic guitar, piano on \"Trying to Get to You\""
+      },
+      {
+        "name": "Scotty Moore",
+        "roles": "Electric guitar"
+      },
+      {
+        "name": "Bill Black",
+        "roles": "Double bass"
+      },
+      {
+        "name": "Jimmie Lott",
+        "roles": "Drums on \"I'm Left, You're Right, She's Gone\" (erroneously attributed to D.J. Fontana)"
+      },
+      {
+        "name": "Johnny Bernero",
+        "roles": "Drums on \"I Forgot to Remember to Forget\" and \"Trying to Get to You\" (erroneously attributed to D.J. Fontana)"
+      }
+    ],
+    "production": []
+  }
+}

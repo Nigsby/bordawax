@@ -1,0 +1,365 @@
+{
+  "slug": "back-to-black-amy-winehouse",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Rehab",
+      "duration": "3:34",
+      "writer": "Amy Winehouse",
+      "credit": "Winehouse"
+    },
+    {
+      "number": 2,
+      "title": "You Know I'm No Good",
+      "duration": "4:17",
+      "writer": "Amy Winehouse",
+      "credit": "Winehouse"
+    },
+    {
+      "number": 3,
+      "title": "Me & Mr. Jones",
+      "duration": "2:33",
+      "writer": "Amy Winehouse",
+      "credit": "Winehouse"
+    },
+    {
+      "number": 4,
+      "title": "Just Friends",
+      "duration": "3:13",
+      "writer": "Amy Winehouse",
+      "credit": "Winehouse"
+    },
+    {
+      "number": 5,
+      "title": "Back to Black",
+      "duration": "4:01",
+      "writer": "Amy Winehouse, Mark Ronson",
+      "credit": "Winehouse–Ronson"
+    },
+    {
+      "number": 6,
+      "title": "Love Is a Losing Game",
+      "duration": "2:35",
+      "writer": "Amy Winehouse",
+      "credit": "Winehouse"
+    },
+    {
+      "number": 7,
+      "title": "Tears Dry on Their Own",
+      "duration": "3:06",
+      "writer": "Amy Winehouse, Nickolas Ashford, Valerie Simpson",
+      "credit": "Winehouse, Ashford, Simpson"
+    },
+    {
+      "number": 8,
+      "title": "Wake Up Alone",
+      "duration": "3:42",
+      "writer": "Amy Winehouse, Paul O'Duffy",
+      "credit": "Winehouse–O'Duffy"
+    },
+    {
+      "number": 9,
+      "title": "Some Unholy War",
+      "duration": "2:22",
+      "writer": "Amy Winehouse",
+      "credit": "Winehouse"
+    },
+    {
+      "number": 10,
+      "title": "He Can Only Hold Her",
+      "duration": "2:46",
+      "writer": "Amy Winehouse, Richard Poindexter, Robert Poindexter",
+      "credit": "Winehouse, Poindexter, Poindexter"
+    },
+    {
+      "number": 11,
+      "title": "Addicted",
+      "duration": "2:45",
+      "writer": "Amy Winehouse",
+      "credit": "Winehouse"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Amy Winehouse",
+        "roles": "Vocals (all tracks); guitar (tracks 3, 4, 9, 11); background vocals (tracks 3, 7, 9, 11)"
+      },
+      {
+        "name": "Nick Movshon",
+        "roles": "Bass guitar (tracks 1, 2, 5, 6, 8, 10)"
+      },
+      {
+        "name": "Homer Steinweiss",
+        "roles": "Drums (tracks 1, 2, 5, 6, 8, 10)"
+      },
+      {
+        "name": "Thomas Brenneck",
+        "roles": "Guitar (tracks 1, 2, 5, 6, 8, 10)"
+      },
+      {
+        "name": "Binky Griptite",
+        "roles": "Guitar (tracks 1, 2, 5, 6, 8, 10)"
+      },
+      {
+        "name": "Victor Axelrod",
+        "roles": "Piano (tracks 1, 2, 5, 6, 8, 10); Wurlitzer, claps (tracks 1, 2)"
+      },
+      {
+        "name": "Dave Guy",
+        "roles": "Trumpet (tracks 1, 2, 10)"
+      },
+      {
+        "name": "Neal Sugarman",
+        "roles": "Tenor saxophone (tracks 1, 2, 10, 11)"
+      },
+      {
+        "name": "Ian Hendrickson-Smith",
+        "roles": "Baritone saxophone (tracks 1, 2)"
+      },
+      {
+        "name": "Mark Ronson",
+        "roles": "Claps (track 1); band arrangements (tracks 1, 2, 5, 6, 8); tambourine (track 5); snaps (track 10)"
+      },
+      {
+        "name": "Vaughan Merrick",
+        "roles": "Claps (tracks 1, 2, 5, 6, 8, 10)"
+      },
+      {
+        "name": "Perry Montague-Mason",
+        "roles": "Violin, orchestra leader (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Chris Tombling",
+        "roles": "Violin (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Mark Berrow",
+        "roles": "Violin (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Warren Zielinski",
+        "roles": "Violin (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Liz Edwards",
+        "roles": "Violin (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Boguslaw Kostecki",
+        "roles": "Violin (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Peter Hanson",
+        "roles": "Violin (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Jonathan Rees",
+        "roles": "Violin (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Tom Pigott-Smith",
+        "roles": "Violin (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Everton Nelson",
+        "roles": "Violin (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Bruce White",
+        "roles": "Viola (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Jon Thorne",
+        "roles": "Viola (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Katie Wilkinson",
+        "roles": "Viola (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Rachel Bolt",
+        "roles": "Viola (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Anthony Pleeth",
+        "roles": "Cello (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Joely Koos",
+        "roles": "Cello (tracks 1, 5, 6)"
+      },
+      {
+        "name": "John Heley",
+        "roles": "Cello (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Helen Tunstall",
+        "roles": "Harp (tracks 1, 6)"
+      },
+      {
+        "name": "Steve Sidwell",
+        "roles": "Trumpet (tracks 1, 6)"
+      },
+      {
+        "name": "Richard Edwards",
+        "roles": "Tenor trombone (tracks 1, 6)"
+      },
+      {
+        "name": "Andy Mackintosh",
+        "roles": "Alto saxophone (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Chris Davies",
+        "roles": "Alto saxophone (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Jamie Talbot",
+        "roles": "Tenor saxophone (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Mike Smith",
+        "roles": "Tenor saxophone (tracks 1, 6)"
+      },
+      {
+        "name": "Dave Bishop",
+        "roles": "Baritone saxophone (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Frank Ricotti",
+        "roles": "Percussion (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Salaam Remi",
+        "roles": "Upright bass (track 3); drums (tracks 3, 9, 11); piano (tracks 3, 7); bass (tracks 4, 7, 9, 11); guitar (tracks 7, 9)"
+      },
+      {
+        "name": "Vincent Henry",
+        "roles": "Baritone saxophone, tenor saxophone (tracks 3, 7); guitar (tracks 3, 4, 7, 9, 11); clarinet (tracks 4, 7); bass clarinet (track 4); alto saxophone, flute, piano, celeste (track 7); saxophone (track 11)"
+      },
+      {
+        "name": "Bruce Purse",
+        "roles": "Bass trumpet, flugelhorn (tracks 3, 4, 7, 11); trumpet (tracks 4, 7, 11)"
+      },
+      {
+        "name": "Troy Auxilly-Wilson",
+        "roles": "Drums (tracks 4, 7, 11); tambourine (track 7)"
+      },
+      {
+        "name": "John Adams",
+        "roles": "Rhodes (tracks 4, 11); organ (tracks 4, 9, 11)"
+      },
+      {
+        "name": "Sam Koppelman",
+        "roles": "Percussion (track 10)"
+      },
+      {
+        "name": "Cochemea Gastelum",
+        "roles": "Baritone saxophone (track 10)"
+      },
+      {
+        "name": "Zalon",
+        "roles": "Background vocals (track 10)"
+      },
+      {
+        "name": "Ade",
+        "roles": "Background vocals (track 10)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Gabriel Roth",
+        "roles": "Band arrangements (tracks 1, 2, 5, 6, 8)"
+      },
+      {
+        "name": "Chris Elliott",
+        "roles": "Orchestra arrangements, orchestra conducting (tracks 1, 5, 6)"
+      },
+      {
+        "name": "Isobel Griffiths",
+        "roles": "Orchestra contractor (tracks 1, 5, 6)"
+      },
+      {
+        "name": "P*Nut",
+        "roles": "Original demo production (track 10)"
+      },
+      {
+        "name": "Mark Ronson",
+        "roles": "Production (tracks 1, 2, 5, 6, 8, 10); recording (tracks 1, 2, 5, 6, 8)"
+      },
+      {
+        "name": "Tom Elmhirst",
+        "roles": "Mixing (tracks 1, 2, 5–8, 10)"
+      },
+      {
+        "name": "Matt Paul",
+        "roles": "Mixing assistance (tracks 1, 2, 5–8, 10); recording (track 10)"
+      },
+      {
+        "name": "Salaam Remi",
+        "roles": "Production (tracks 3, 4, 7, 9, 11)"
+      },
+      {
+        "name": "Franklin Socorro",
+        "roles": "Recording (tracks 3, 4, 7, 9, 11)"
+      },
+      {
+        "name": "Gleyder \"Gee\" Disla",
+        "roles": "Recording assistance (tracks 3, 4, 7, 9, 11)"
+      },
+      {
+        "name": "Shomari \"Sho\" Dillon",
+        "roles": "Recording assistance (tracks 3, 4, 7, 9, 11)"
+      },
+      {
+        "name": "Gary \"G Major\" Noble",
+        "roles": "Mixing (tracks 3, 4, 9, 11)"
+      },
+      {
+        "name": "James Wisner",
+        "roles": "Mixing assistance (tracks 3, 4, 9, 11)"
+      },
+      {
+        "name": "Dom Morley",
+        "roles": "Recording engineering assistance (tracks 1, 5, 6, 10); recording (track 10)"
+      },
+      {
+        "name": "Vaughan Merrick",
+        "roles": "Recording (tracks 1, 2, 5, 6, 8, 10)"
+      },
+      {
+        "name": "Jesse Gladstone",
+        "roles": "Recording assistance (tracks 1, 2, 5, 6, 8)"
+      },
+      {
+        "name": "Mike Makowski",
+        "roles": "Recording assistance (tracks 1, 2, 5, 6, 8)"
+      },
+      {
+        "name": "Gabriel Roth",
+        "roles": "Recording (track 10)"
+      },
+      {
+        "name": "Derek Pacuk",
+        "roles": "Recording (track 10)"
+      },
+      {
+        "name": "Stuart Hawkes",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Mischa Richter",
+        "roles": "Photography"
+      },
+      {
+        "name": "Harry Benson",
+        "roles": "Centre page photography"
+      },
+      {
+        "name": "Alex Hutchinson",
+        "roles": "Design"
+      }
+    ]
+  }
+}

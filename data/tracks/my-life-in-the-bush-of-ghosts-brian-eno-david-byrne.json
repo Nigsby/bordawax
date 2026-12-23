@@ -1,0 +1,141 @@
+{
+  "slug": "my-life-in-the-bush-of-ghosts-brian-eno-david-byrne",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "America Is Waiting",
+      "duration": "3:36",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 2,
+      "title": "Mea Culpa",
+      "duration": "3:35",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 3,
+      "title": "Regiment",
+      "duration": "3:56",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 4,
+      "title": "Help Me Somebody",
+      "duration": "4:18",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 5,
+      "title": "The Jezebel Spirit",
+      "duration": "4:55",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 6,
+      "title": "Qu'ran",
+      "duration": "3:46",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 7,
+      "title": "Moonlight in Glory",
+      "duration": "4:19",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 8,
+      "title": "The Carrier",
+      "duration": "3:30",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 9,
+      "title": "A Secret Life",
+      "duration": "2:20",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 10,
+      "title": "Come with Us",
+      "duration": "2:38",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 11,
+      "title": "Mountain of Needles",
+      "duration": "2:35",
+      "writer": "",
+      "credit": ""
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "David Byrne and Brian Eno",
+        "roles": "Guitars, bass guitars, synthesizers, drums, percussion, found objects (Eno plays the synthesizer solo on \"Regiment\")"
+      },
+      {
+        "name": "John Cooksey",
+        "roles": "Drums on \"Help Me Somebody\" and \"Qu'ran\""
+      },
+      {
+        "name": "Chris Frantz",
+        "roles": "Drums on \"Regiment\""
+      },
+      {
+        "name": "Michael \"Busta Cherry\" Jones",
+        "roles": "Bass guitar on \"Regiment\""
+      },
+      {
+        "name": "Bill Laswell",
+        "roles": "Bass guitar on \"America Is Waiting\""
+      },
+      {
+        "name": "Prairie Prince",
+        "roles": "Can, bass drum on \"The Jezebel Spirit\" and \"The Carrier\""
+      },
+      {
+        "name": "José Rossy",
+        "roles": "Congas, agong-gong on \"Moonlight in Glory\""
+      },
+      {
+        "name": "Steve Scales",
+        "roles": "Congas, metals on \"Help Me Somebody\""
+      },
+      {
+        "name": "David Van Tieghem",
+        "roles": "Drums, percussion (scrap metal, found objects) on \"America Is Waiting\" and \"Regiment\""
+      },
+      {
+        "name": "Tim Wright",
+        "roles": "Click bass on \"America Is Waiting\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Robert Fripp",
+        "roles": "Frippertronics on \"Regiment\""
+      },
+      {
+        "name": "Dennis Keeley",
+        "roles": "Bodhrán on \"Mea Culpa\""
+      },
+      {
+        "name": "Mingo Lewis",
+        "roles": "Batá, sticks on \"The Jezebel Spirit\" and \"The Carrier\""
+      }
+    ]
+  }
+}

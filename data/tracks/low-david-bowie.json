@@ -1,0 +1,149 @@
+{
+  "slug": "low-david-bowie",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Speed of Life",
+      "duration": "2:46",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 2,
+      "title": "Breaking Glass",
+      "duration": "1:51",
+      "writer": "David Bowie, Dennis Davis, George Murray",
+      "credit": "Bowie, Davis, Murray"
+    },
+    {
+      "number": 3,
+      "title": "What in the World",
+      "duration": "2:23",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 4,
+      "title": "Sound and Vision",
+      "duration": "3:03",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 5,
+      "title": "Always Crashing in the Same Car",
+      "duration": "3:29",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 6,
+      "title": "Be My Wife",
+      "duration": "2:55",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 7,
+      "title": "A New Career in a New Town",
+      "duration": "2:51",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 8,
+      "title": "Warszawa",
+      "duration": "6:20",
+      "writer": "David Bowie, Brian Eno",
+      "credit": "Bowie–Eno"
+    },
+    {
+      "number": 9,
+      "title": "Art Decade",
+      "duration": "3:43",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 10,
+      "title": "Weeping Wall",
+      "duration": "3:26",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 11,
+      "title": "Subterraneans",
+      "duration": "5:39",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "David Bowie",
+        "roles": "Vocals (2–6, 8, 10–11), saxophones (4, 11), guitar (6, 9–11), pump bass (6), harmonica (7), vibraphone (9–10), xylophone (10), pre-arranged percussion (9), keyboards: ARP synthesiser (1, 10–11), Chamberlin: Credited as \"tape horn and brass\" (1), \"synthetic strings\" (1, 4, 9–10), \"tape cellos\" (5) and \"tape sax section\" (7), piano (7, 9–11)"
+      },
+      {
+        "name": "Brian Eno",
+        "roles": "Keyboards: Minimoog (2, 8–9), ARP (3, 11), EMS Synthi AKS (listed as \"E.M.I.\") (3, 5), piano (7–9, 11), Chamberlin (8–9), other synthesisers, vocals (4), guitar treatments (5), synthetics (7)"
+      },
+      {
+        "name": "Carlos Alomar",
+        "roles": "Rhythm guitars (1, 3–7), lead guitar (1, 2), guitar (11)"
+      },
+      {
+        "name": "Dennis Davis",
+        "roles": "Percussion (1–7)"
+      },
+      {
+        "name": "George Murray",
+        "roles": "Bass (1–7, 11)"
+      },
+      {
+        "name": "Ricky Gardiner",
+        "roles": "Rhythm guitar (2), lead guitar (3–7)"
+      },
+      {
+        "name": "Roy Young",
+        "roles": "Piano (1, 3–7), Farfisa organ (3, 5)"
+      },
+      {
+        "name": "Iggy Pop",
+        "roles": "Backing vocals (3)"
+      },
+      {
+        "name": "Mary Visconti",
+        "roles": "Backing vocals (4)"
+      },
+      {
+        "name": "Eduard Meyer",
+        "roles": "Cellos (9)"
+      }
+    ],
+    "production": [
+      {
+        "name": "pianos and ARP (11)",
+        "roles": "Peter and Paul ( J. Peter Robinson and Paul Buckmaster, who had worked with Bowie on The Man Who Fell to Earth soundtrack)"
+      },
+      {
+        "name": "David Bowie",
+        "roles": "Producer"
+      },
+      {
+        "name": "Tony Visconti",
+        "roles": "Producer"
+      },
+      {
+        "name": "David Richards",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Jonathan Wyner",
+        "roles": "Assistant engineer"
+      }
+    ]
+  }
+}

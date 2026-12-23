@@ -1,0 +1,146 @@
+{
+  "slug": "back-in-black-ac-dc",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Hells Bells",
+      "duration": "5:10",
+      "writer": "Angus Young, Malcolm Young, Brian Johnson.",
+      "credit": "Young, Young, Johnson."
+    },
+    {
+      "number": 2,
+      "title": "Shoot to Thrill",
+      "duration": "5:17",
+      "writer": "Angus Young, Malcolm Young, Brian Johnson.",
+      "credit": "Young, Young, Johnson."
+    },
+    {
+      "number": 3,
+      "title": "What Do You Do for Money Honey",
+      "duration": "3:33",
+      "writer": "Angus Young, Malcolm Young, Brian Johnson.",
+      "credit": "Young, Young, Johnson."
+    },
+    {
+      "number": 4,
+      "title": "Givin the Dog a Bone",
+      "duration": "3:30",
+      "writer": "Angus Young, Malcolm Young, Brian Johnson.",
+      "credit": "Young, Young, Johnson."
+    },
+    {
+      "number": 5,
+      "title": "Let Me Put My Love into You",
+      "duration": "4:16",
+      "writer": "Angus Young, Malcolm Young, Brian Johnson.",
+      "credit": "Young, Young, Johnson."
+    },
+    {
+      "number": 6,
+      "title": "Back in Black",
+      "duration": "4:15",
+      "writer": "Angus Young, Malcolm Young, Brian Johnson.",
+      "credit": "Young, Young, Johnson."
+    },
+    {
+      "number": 7,
+      "title": "You Shook Me All Night Long",
+      "duration": "3:30",
+      "writer": "Angus Young, Malcolm Young, Brian Johnson.",
+      "credit": "Young, Young, Johnson."
+    },
+    {
+      "number": 8,
+      "title": "Have a Drink on Me",
+      "duration": "3:57",
+      "writer": "Angus Young, Malcolm Young, Brian Johnson.",
+      "credit": "Young, Young, Johnson."
+    },
+    {
+      "number": 9,
+      "title": "Shake a Leg",
+      "duration": "4:06",
+      "writer": "Angus Young, Malcolm Young, Brian Johnson.",
+      "credit": "Young, Young, Johnson."
+    },
+    {
+      "number": 10,
+      "title": "Rock and Roll Ain't Noise Pollution",
+      "duration": "4:15",
+      "writer": "Angus Young, Malcolm Young, Brian Johnson.",
+      "credit": "Young, Young, Johnson."
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Brian Johnson",
+        "roles": "Lead vocals"
+      },
+      {
+        "name": "Angus Young",
+        "roles": "Lead guitar"
+      },
+      {
+        "name": "Malcolm Young",
+        "roles": "Rhythm guitar, backing vocals"
+      },
+      {
+        "name": "Cliff Williams",
+        "roles": "Bass guitar, backing vocals"
+      },
+      {
+        "name": "Phil Rudd",
+        "roles": "Drums"
+      }
+    ],
+    "production": [
+      {
+        "name": "Robert John \"Mutt\" Lange",
+        "roles": "Production, backing vocals"
+      },
+      {
+        "name": "Tony Platt",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Benji Armbrister",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Jack Newber",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Brad Samuelsohn",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Bob Ludwig",
+        "roles": "Mastering (original LP release)"
+      },
+      {
+        "name": "Barry Diament",
+        "roles": "Mastering (original CD release)"
+      },
+      {
+        "name": "Ted Jensen",
+        "roles": "Remastering (EMI/Atco reissue)"
+      },
+      {
+        "name": "George Marino",
+        "roles": "Remastering (Epic reissue)"
+      },
+      {
+        "name": "Bob Defrin",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Robert Ellis",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

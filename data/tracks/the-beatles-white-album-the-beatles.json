@@ -1,0 +1,366 @@
+{
+  "slug": "the-beatles-white-album-the-beatles",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Back in the U.S.S.R.",
+      "duration": "2:43",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 2,
+      "title": "Dear Prudence",
+      "duration": "3:56",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 3,
+      "title": "Glass Onion",
+      "duration": "2:18",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 4,
+      "title": "Ob-La-Di, Ob-La-Da",
+      "duration": "3:08",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 5,
+      "title": "Wild Honey Pie",
+      "duration": "0:52",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 6,
+      "title": "The Continuing Story of Bungalow Bill",
+      "duration": "3:14",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 7,
+      "title": "While My Guitar Gently Weeps",
+      "duration": "4:45",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 8,
+      "title": "Happiness Is a Warm Gun",
+      "duration": "2:47",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 9,
+      "title": "Martha My Dear",
+      "duration": "2:28",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 10,
+      "title": "I'm So Tired",
+      "duration": "2:03",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 11,
+      "title": "Blackbird",
+      "duration": "2:18",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 12,
+      "title": "Piggies",
+      "duration": "2:04",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 13,
+      "title": "Rocky Raccoon",
+      "duration": "3:33",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 14,
+      "title": "Don't Pass Me By",
+      "duration": "3:51",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 15,
+      "title": "Why Don't We Do It in the Road?",
+      "duration": "1:41",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 16,
+      "title": "I Will",
+      "duration": "1:46",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 17,
+      "title": "Julia",
+      "duration": "2:57",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 18,
+      "title": "Birthday",
+      "duration": "2:42",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 19,
+      "title": "Yer Blues",
+      "duration": "4:01",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 20,
+      "title": "Mother Nature's Son",
+      "duration": "2:48",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 21,
+      "title": "Everybody's Got Something to Hide Except Me and My Monkey",
+      "duration": "2:24",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 22,
+      "title": "Sexy Sadie",
+      "duration": "3:15",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 23,
+      "title": "Helter Skelter",
+      "duration": "4:30",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 24,
+      "title": "Long, Long, Long",
+      "duration": "3:08",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 25,
+      "title": "Revolution 1",
+      "duration": "4:15",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 26,
+      "title": "Honey Pie",
+      "duration": "2:41",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 27,
+      "title": "Savoy Truffle",
+      "duration": "2:54",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 28,
+      "title": "Cry Baby Cry",
+      "duration": "3:02",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 29,
+      "title": "Revolution 9",
+      "duration": "8:22",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 30,
+      "title": "Good Night",
+      "duration": "3:14",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "John Lennon",
+        "roles": "Lead, harmony and background vocals; acoustic, lead, rhythm and bass guitars; piano, Hammond organ, harmonium, Mellotron; harmonica, saxophone mouthpiece; extra drums (on \"Back in the U.S.S.R.\") and assorted percussion (tambourine, handclaps and vocal percussion), tapes, tape loops and sound effects (electronic and home-made)"
+      },
+      {
+        "name": "Paul McCartney",
+        "roles": "Lead, harmony and background vocals; bass, acoustic, lead and rhythm guitars; acoustic and electric pianos, Hammond organ; assorted percussion (timpani, tambourine, cowbell, hand shake bell, handclaps, foot taps and vocal percussion); drums (on \"Back in the U.S.S.R.\", \"Dear Prudence\", \"Wild Honey Pie\" and \"Martha My Dear\"); recorder"
+      },
+      {
+        "name": "George Harrison",
+        "roles": "Lead, harmony and background vocals; lead, rhythm, acoustic and bass guitars; Hammond organ (on \"While My Guitar Gently Weeps\" and \"Savoy Truffle\"); extra drums (on \"Back in the U.S.S.R.\") and assorted percussion (tambourine, handclaps and vocal percussion) and sound effects"
+      },
+      {
+        "name": "Ringo Starr",
+        "roles": "Drums and assorted percussion (tambourine, bongos, cymbals, maracas and vocal percussion); piano and sleigh bell (on \"Don't Pass Me By\"); lead vocals (on \"Don't Pass Me By\" and \"Good Night\") and backing vocals (on \"The Continuing Story of Bungalow Bill\")"
+      },
+      {
+        "name": "Yoko Ono",
+        "roles": "Backing vocals, lead vocals and handclaps on \"The Continuing Story of Bungalow Bill\", backing vocals on \"Birthday\", speech, tapes and sound effects on \"Revolution 9\""
+      },
+      {
+        "name": "Mal Evans",
+        "roles": "Backing vocals and handclaps on \"Dear Prudence\", handclaps on \"Birthday\", trumpet on \"Helter Skelter\""
+      },
+      {
+        "name": "Eric Clapton",
+        "roles": "Lead guitar on \"While My Guitar Gently Weeps\""
+      },
+      {
+        "name": "Jack Fallon",
+        "roles": "Violin on \"Don't Pass Me By\""
+      },
+      {
+        "name": "Pattie Harrison",
+        "roles": "Backing vocals on \"Birthday\""
+      },
+      {
+        "name": "Jackie Lomax",
+        "roles": "Backing vocals and handclaps on \"Dear Prudence\""
+      },
+      {
+        "name": "John McCartney",
+        "roles": "Backing vocals and handclaps on \"Dear Prudence\""
+      },
+      {
+        "name": "Maureen Starkey",
+        "roles": "Backing vocals on \"The Continuing Story of Bungalow Bill\""
+      },
+      {
+        "name": "Ted Barker",
+        "roles": "Trombone on \"Martha My Dear\""
+      },
+      {
+        "name": "Leon Calvert",
+        "roles": "Trumpet and flugelhorn on \"Martha My Dear\""
+      },
+      {
+        "name": "Henry Datyner, Eric Bowie, Norman Lederman and Ronald Thomas",
+        "roles": "Violin on \"Glass Onion\""
+      },
+      {
+        "name": "Bernard Miller, Dennis McConnell, Lou Soufier and Les Maddox",
+        "roles": "Violin on \"Martha My Dear\""
+      },
+      {
+        "name": "Reginald Kilby",
+        "roles": "Cello on \"Glass Onion\" and \"Martha My Dear\""
+      },
+      {
+        "name": "Eldon Fox",
+        "roles": "Cello on \"Glass Onion\""
+      },
+      {
+        "name": "Frederick Alexander",
+        "roles": "Cello on \"Martha My Dear\""
+      },
+      {
+        "name": "Harry Klein",
+        "roles": "Saxophone on \"Savoy Truffle\" and \"Honey Pie\""
+      },
+      {
+        "name": "Dennis Walton, Ronald Chamberlain, Jim Chest and Rex Morris",
+        "roles": "Saxophone on \"Honey Pie\""
+      },
+      {
+        "name": "Raymond Newman and David Smith",
+        "roles": "Clarinet on \"Honey Pie\""
+      },
+      {
+        "name": "Art Ellefson, Danny Moss and Derek Collins",
+        "roles": "Tenor sax on \"Savoy Truffle\""
+      },
+      {
+        "name": "Ronnie Ross and Bernard George",
+        "roles": "Baritone sax on \"Savoy Truffle\""
+      },
+      {
+        "name": "The Mike Sammes Singers",
+        "roles": "Backing vocals on \"Good Night\""
+      },
+      {
+        "name": "Stanley Reynolds and Ronnie Hughes",
+        "roles": "Trumpet on \"Martha My Dear\""
+      },
+      {
+        "name": "Chris Shepard",
+        "roles": "Stumpf fiddle on \"The Continuing Story of Bungalow Bill\""
+      },
+      {
+        "name": "Tony Tunstall",
+        "roles": "French horn on \"Martha My Dear\""
+      },
+      {
+        "name": "John Underwood and Keith Cummings",
+        "roles": "Viola on \"Glass Onion\""
+      },
+      {
+        "name": "Leo Birnbaum and Henry Myerscough",
+        "roles": "Viola on \"Martha My Dear\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Alf Reece",
+        "roles": "Tuba on \"Martha My Dear\""
+      },
+      {
+        "name": "George Martin",
+        "roles": "Producer, executive producer; string, brass, clarinet, orchestral arrangements and conducting; piano on \"Rocky Raccoon\""
+      },
+      {
+        "name": "Chris Thomas",
+        "roles": "Producer; Mellotron on \"The Continuing Story of Bungalow Bill\", harpsichord on \"Piggies\", piano on \"Long, Long, Long\", electric piano, organ and saxophone arrangement on \"Savoy Truffle\""
+      },
+      {
+        "name": "Ken Scott",
+        "roles": "Engineer and mixer"
+      },
+      {
+        "name": "Geoff Emerick",
+        "roles": "Engineer, speech on \"Revolution 9\""
+      },
+      {
+        "name": "Barry Sheffield",
+        "roles": "Engineer (Trident Studio)"
+      }
+    ]
+  }
+}

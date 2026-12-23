@@ -1,0 +1,501 @@
+{
+  "slug": "sos-sza",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "SOS",
+      "duration": "1:57",
+      "writer": "Solána Rowe, Jahlil Gunter, Rob Bisel, Gabriel Hardeman",
+      "credit": "Rowe, Gunter, Bisel, Hardeman"
+    },
+    {
+      "number": 2,
+      "title": "Kill Bill",
+      "duration": "2:33",
+      "writer": "Solána Rowe, Rob Bisel, Carter Lang",
+      "credit": "Rowe, Bisel, Lang"
+    },
+    {
+      "number": 3,
+      "title": "Seek & Destroy",
+      "duration": "3:23",
+      "writer": "Solána Rowe, Rob Bisel, Carter Lang, Tyran Donaldson, Cody Fayne",
+      "credit": "Rowe, Bisel, Lang, Donaldson, Fayne"
+    },
+    {
+      "number": 4,
+      "title": "Low",
+      "duration": "3:01",
+      "writer": "Solána Rowe, Jocelyn Donald, Rob Bisel, Alessandro Buccellati, Joseph Pincus, Rashad Johnson",
+      "credit": "Rowe, Donald, Bisel, Buccellati, Pincus, Johnson"
+    },
+    {
+      "number": 5,
+      "title": "Love Language",
+      "duration": "3:03",
+      "writer": "Solána Rowe, Carter Lang, Cody Fayne, Jakob Rabitsch, Rob Bisel, Tyrone Griffin, Jr., Anthony Clemons, Pharrell Williams, Chad Hugo, Jazzaé De Waal",
+      "credit": "Rowe, Lang, Fayne, Rabitsch, Bisel, Griffin, Jr., Clemons, Williams, Hugo, Waal"
+    },
+    {
+      "number": 6,
+      "title": "Blind",
+      "duration": "2:30",
+      "writer": "Solána Rowe, Rob Bisel, Carter Lang, Will Miller, Margaux Whitney",
+      "credit": "Rowe, Bisel, Lang, Miller, Whitney"
+    },
+    {
+      "number": 7,
+      "title": "Used",
+      "duration": "2:26",
+      "writer": "Solána Rowe, Caleb Toliver, John Hill, Dacoury Natche, Danny McKinnon, John Key, Ely Rise",
+      "credit": "Rowe, Toliver, Hill, Natche, McKinnon, Key, Rise"
+    },
+    {
+      "number": 8,
+      "title": "Snooze",
+      "duration": "3:21",
+      "writer": "Solána Rowe, Kenneth Edmonds, Khristopher Riddick-Tynes, Leon Thomas III, Blair Ferguson",
+      "credit": "Rowe, Edmonds, Riddick-Tynes, III, Ferguson"
+    },
+    {
+      "number": 9,
+      "title": "Notice Me",
+      "duration": "2:40",
+      "writer": "Solána Rowe, Rob Bisel, Carter Lang, Cody Fayne, Teo Halm, Michael Uzowuru",
+      "credit": "Rowe, Bisel, Lang, Fayne, Halm, Uzowuru"
+    },
+    {
+      "number": 10,
+      "title": "Gone Girl",
+      "duration": "4:04",
+      "writer": "Solána Rowe, Rob Bisel, Carter Lang, Cody Fayne, Jeff Bhasker, Emile Haynie",
+      "credit": "Rowe, Bisel, Lang, Fayne, Bhasker, Haynie"
+    },
+    {
+      "number": 11,
+      "title": "Smoking on My Ex Pack",
+      "duration": "1:23",
+      "writer": "Solána Rowe, Jahlil Gunter, Clarence Scarborough, Raina Taylor",
+      "credit": "Rowe, Gunter, Scarborough, Taylor"
+    },
+    {
+      "number": 12,
+      "title": "Ghost in the Machine",
+      "duration": "3:38",
+      "writer": "Solána Rowe, Phoebe Bridgers, Rob Bisel, Carter Lang, Matt Cohn, Marshall Vore",
+      "credit": "Rowe, Bridgers, Bisel, Lang, Cohn, Vore"
+    },
+    {
+      "number": 13,
+      "title": "F2F",
+      "duration": "3:05",
+      "writer": "Solána Rowe, Rob Bisel, Carter Lang, Melissa Jefferson",
+      "credit": "Rowe, Bisel, Lang, Jefferson"
+    },
+    {
+      "number": 14,
+      "title": "Nobody Gets Me",
+      "duration": "3:00",
+      "writer": "Solána Rowe, Rob Bisel, Carter Lang, Benjamin Levin",
+      "credit": "Rowe, Bisel, Lang, Levin"
+    },
+    {
+      "number": 15,
+      "title": "Conceited",
+      "duration": "2:31",
+      "writer": "Solána Rowe, Cody Fayne, Rob Bisel",
+      "credit": "Rowe, Fayne, Bisel"
+    },
+    {
+      "number": 16,
+      "title": "Special",
+      "duration": "2:38",
+      "writer": "Solána Rowe, Rob Bisel, Benjamin Levin, Johan Schuster, Blake Slatkin, Omer Fedi",
+      "credit": "Rowe, Bisel, Levin, Schuster, Slatkin, Fedi"
+    },
+    {
+      "number": 17,
+      "title": "Too Late",
+      "duration": "2:44",
+      "writer": "Solána Rowe, Rob Bisel, Carter Lang, Cody Fayne, Sven Gamsky, Samuel Witte",
+      "credit": "Rowe, Bisel, Lang, Fayne, Gamsky, Witte"
+    },
+    {
+      "number": 18,
+      "title": "Far",
+      "duration": "3:00",
+      "writer": "Solána Rowe, Rob Bisel, Carter Lang, Tyran Donaldson, Eliot Dubock, Carlos Muñoz",
+      "credit": "Rowe, Bisel, Lang, Donaldson, Dubock, Muñoz"
+    },
+    {
+      "number": 19,
+      "title": "Shirt",
+      "duration": "3:01",
+      "writer": "Solána Rowe, Rodney Jerkins, Robert Gueringer",
+      "credit": "Rowe, Jerkins, Gueringer"
+    },
+    {
+      "number": 20,
+      "title": "Open Arms",
+      "duration": "3:59",
+      "writer": "Solána Rowe, Jacques Webster II, Rob Bisel, Teo Halm, Michael Uzowuru, Douglas Ford",
+      "credit": "Rowe, II, Bisel, Halm, Uzowuru, Ford"
+    },
+    {
+      "number": 21,
+      "title": "I Hate U",
+      "duration": "2:54",
+      "writer": "Solána Rowe, Rob Bisel, Carter Lang, Cody Fayne, Dylan Patrice",
+      "credit": "Rowe, Bisel, Lang, Fayne, Patrice"
+    },
+    {
+      "number": 22,
+      "title": "Good Days",
+      "duration": "4:39",
+      "writer": "Solána Rowe, Jacob Collier, Carter Lang, Carlos Muñoz, Christopher Ruelas",
+      "credit": "Rowe, Collier, Lang, Muñoz, Ruelas"
+    },
+    {
+      "number": 23,
+      "title": "Forgiveless",
+      "duration": "2:21",
+      "writer": "Solána Rowe, Russell Jones, Guy Sigsworth, Björk Guðmundsdóttir, Rodney Jerkins",
+      "credit": "Rowe, Jones, Sigsworth, Guðmundsdóttir, Jerkins"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "SZA lead vocals",
+        "roles": "All tracks); background vocals (tracks 14, 16, 20"
+      },
+      {
+        "name": "Travis Scott additional vocals",
+        "roles": "4); lead vocals (20"
+      },
+      {
+        "name": "7",
+        "roles": "Don Toliver lead vocals"
+      },
+      {
+        "name": "12",
+        "roles": "Phoebe Bridgers lead vocals"
+      },
+      {
+        "name": "13",
+        "roles": "Lizzo background vocals"
+      },
+      {
+        "name": "4",
+        "roles": "Aire Atlantica programmed drums"
+      },
+      {
+        "name": "Rob Bisel guitars",
+        "roles": "2, 13); bass (2, 13, 17); Mellotron (2); choir (2, 12); keyboards (3, 4, 6, 12, 13, 17); additional vocals (4); acoustic guitar (6); drums, piano (12); background vocals (14, 16, 20"
+      },
+      {
+        "name": "16",
+        "roles": "Benny Blanco keyboards, background vocals"
+      },
+      {
+        "name": "4",
+        "roles": "Alessandro Buccellati keyboards, accordion"
+      },
+      {
+        "name": "12",
+        "roles": "Matt Cohn drums"
+      },
+      {
+        "name": "22",
+        "roles": "Jacob Collierbackground vocals"
+      },
+      {
+        "name": "16",
+        "roles": "Omer Fedi keyboards"
+      },
+      {
+        "name": "20",
+        "roles": "Teo Halm guitar, drums, keyboards"
+      },
+      {
+        "name": "Carter Lang guitars",
+        "roles": "2, 13); bass (2, 13, 17); drums (2, 12, 13); choir (2, 12); keyboards (3, 6, 12, 13, 17); piano (12"
+      },
+      {
+        "name": "6",
+        "roles": "Will Miller keyboards"
+      },
+      {
+        "name": "3",
+        "roles": "Scum keyboards"
+      },
+      {
+        "name": "16",
+        "roles": "Blake Slatkin keyboards, guitar"
+      },
+      {
+        "name": "17",
+        "roles": "Still Woozy guitars"
+      },
+      {
+        "name": "10",
+        "roles": "Stix drums"
+      },
+      {
+        "name": "ThankGod4Cody keyboards, programmed drums",
+        "roles": "3); choir (10); drums (17"
+      },
+      {
+        "name": "17",
+        "roles": "Sammy Witte guitars"
+      }
+    ],
+    "production": [
+      {
+        "name": "Granny skit",
+        "roles": "7, 20"
+      },
+      {
+        "name": "Sadhguru skit",
+        "roles": "12, 18"
+      },
+      {
+        "name": "Alexandria Arowora choir",
+        "roles": "10"
+      },
+      {
+        "name": "Erik Brooks choir",
+        "roles": "10"
+      },
+      {
+        "name": "Jewchelle Brown choir",
+        "roles": "10"
+      },
+      {
+        "name": "Imani Carolyn choir",
+        "roles": "10"
+      },
+      {
+        "name": "Storm Chapman choir",
+        "roles": "10"
+      },
+      {
+        "name": "Roman Collins choir",
+        "roles": "10"
+      },
+      {
+        "name": "Charles Harmon choir",
+        "roles": "10"
+      },
+      {
+        "name": "Joslynn James choir",
+        "roles": "10"
+      },
+      {
+        "name": "Anthony Johnson choir",
+        "roles": "10"
+      },
+      {
+        "name": "Chelsea Miller choir",
+        "roles": "10"
+      },
+      {
+        "name": "Dylan Neustadter choir",
+        "roles": "10"
+      },
+      {
+        "name": "Syd Tagle choir",
+        "roles": "10"
+      },
+      {
+        "name": "Yuli viola",
+        "roles": "6"
+      },
+      {
+        "name": "4, 7, 20",
+        "roles": "Derek \"206derek\" Anderson vocal engineering, vocal mixing"
+      },
+      {
+        "name": "all tracks",
+        "roles": "Dale Becker mastering"
+      },
+      {
+        "name": "Benny Blanco programming",
+        "roles": "14, 16); engineering (16"
+      },
+      {
+        "name": "3, 17, 23",
+        "roles": "Rachel Blum assistant mixing"
+      },
+      {
+        "name": "14, 16",
+        "roles": "Bryce Bordone engineering for mix"
+      },
+      {
+        "name": "4, 7, 11, 15",
+        "roles": "Jon Castelli mixing"
+      },
+      {
+        "name": "9, 15, 19, 21",
+        "roles": "Hector Castro engineering"
+      },
+      {
+        "name": "15",
+        "roles": "Austin Christy assistant engineering"
+      },
+      {
+        "name": "4, 7, 11, 15",
+        "roles": "Josh Deguzman engineering for mix"
+      },
+      {
+        "name": "16, 18",
+        "roles": "Jeremy Dilli assistant engineering"
+      },
+      {
+        "name": "3, 17, 23",
+        "roles": "DJ Riggins assistant mixing"
+      },
+      {
+        "name": "3, 10, 12, 15, 16",
+        "roles": "Hayden Duncan assistant engineering"
+      },
+      {
+        "name": "20",
+        "roles": "Shelby Epstine assistant engineering"
+      },
+      {
+        "name": "Shawn Everett mixing",
+        "roles": "1, 22); mastering (22"
+      },
+      {
+        "name": "16",
+        "roles": "Omer Fedi programming"
+      },
+      {
+        "name": "14",
+        "roles": "Patrick Gardner assistant engineering"
+      },
+      {
+        "name": "14, 16",
+        "roles": "Serban Ghenea mixing"
+      },
+      {
+        "name": "1, 5, 6, 9, 10, 17, 18",
+        "roles": "Carson Graham sound effects engineering"
+      },
+      {
+        "name": "all tracks",
+        "roles": "Katie Harvey assistant mastering"
+      },
+      {
+        "name": "7, 13",
+        "roles": "Noah Hashimoto assistant engineering"
+      },
+      {
+        "name": "6, 9, 12–15, 17–21)",
+        "roles": "Robert N. Johnson assistant engineering (2, 4"
+      },
+      {
+        "name": "3, 17, 23",
+        "roles": "Jaycen Joshua mixing"
+      },
+      {
+        "name": "19, 23",
+        "roles": "Derek Keota engineering"
+      },
+      {
+        "name": "14",
+        "roles": "Carter Lang programming"
+      },
+      {
+        "name": "8, 14",
+        "roles": "Jonathan Lopez assistant engineering"
+      },
+      {
+        "name": "12",
+        "roles": "Will Maclellan vocal engineering"
+      },
+      {
+        "name": "5, 18",
+        "roles": "Manny Marroquin mixing"
+      },
+      {
+        "name": "all tracks",
+        "roles": "Noah McCorkle assistant mastering"
+      },
+      {
+        "name": "10, 11",
+        "roles": "Dylan Neustadter engineering"
+      },
+      {
+        "name": "9, 10, 13",
+        "roles": "Dana Nielsen mixing"
+      },
+      {
+        "name": "2, 9, 17",
+        "roles": "Trey Pearce assistant engineering"
+      },
+      {
+        "name": "5, 18",
+        "roles": "Zach Pereyra assistant mixing"
+      },
+      {
+        "name": "19, 23",
+        "roles": "Micah Pettit engineering"
+      },
+      {
+        "name": "7",
+        "roles": "Kaushlesh \"Garry\" Purohit assistant engineering"
+      },
+      {
+        "name": "3, 17, 23",
+        "roles": "Jacob Richards assistant mixing"
+      },
+      {
+        "name": "16",
+        "roles": "Dave \"Spanks\" Schwerkolt engineering"
+      },
+      {
+        "name": "3, 17, 23",
+        "roles": "Mike Seaberg assistant mixing"
+      },
+      {
+        "name": "5, 7, 19",
+        "roles": "Ben Sedano assistant engineering"
+      },
+      {
+        "name": "16",
+        "roles": "Shellback programming"
+      },
+      {
+        "name": "5",
+        "roles": "Jon Sher assistant engineering"
+      },
+      {
+        "name": "16",
+        "roles": "Blake Slatkin programming"
+      },
+      {
+        "name": "5, 18",
+        "roles": "Trey Station assistant mixing"
+      },
+      {
+        "name": "12, 15–17)",
+        "roles": "Syd Tagle assistant engineering (2, 8, 10"
+      },
+      {
+        "name": "7",
+        "roles": "Ryan \"Mellow\" Venable vocal engineering"
+      },
+      {
+        "name": "5, 18",
+        "roles": "Anthony Vilchis assistant mixing"
+      },
+      {
+        "name": "22",
+        "roles": "Joe Visciano vocal mixing"
+      }
+    ]
+  }
+}

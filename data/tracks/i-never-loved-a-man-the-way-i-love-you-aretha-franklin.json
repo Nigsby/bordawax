@@ -1,0 +1,149 @@
+{
+  "slug": "i-never-loved-a-man-the-way-i-love-you-aretha-franklin",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Respect",
+      "duration": "2:29",
+      "writer": "Otis Redding",
+      "credit": "Redding"
+    },
+    {
+      "number": 2,
+      "title": "Drown in My Own Tears",
+      "duration": "4:07",
+      "writer": "Henry Glover",
+      "credit": "Glover"
+    },
+    {
+      "number": 3,
+      "title": "I Never Loved a Man (The Way I Love You)",
+      "duration": "2:51",
+      "writer": "Ronnie Shannon",
+      "credit": "Shannon"
+    },
+    {
+      "number": 4,
+      "title": "Soul Serenade",
+      "duration": "2:39",
+      "writer": "Curtis Ousley, Luther Dixon",
+      "credit": "Ousley–Dixon"
+    },
+    {
+      "number": 5,
+      "title": "Don't Let Me Lose This Dream",
+      "duration": "2:23",
+      "writer": "Aretha Franklin, Ted White",
+      "credit": "Franklin–White"
+    },
+    {
+      "number": 6,
+      "title": "Baby, Baby, Baby",
+      "duration": "2:54",
+      "writer": "Aretha Franklin, Carolyn Franklin",
+      "credit": "Franklin–Franklin"
+    },
+    {
+      "number": 7,
+      "title": "Dr. Feelgood (Love Is a Serious Business)",
+      "duration": "3:23",
+      "writer": "Aretha Franklin, Ted White",
+      "credit": "Franklin–White"
+    },
+    {
+      "number": 8,
+      "title": "Good Times",
+      "duration": "2:10",
+      "writer": "Sam Cooke",
+      "credit": "Cooke"
+    },
+    {
+      "number": 9,
+      "title": "Do Right Woman, Do Right Man",
+      "duration": "3:16",
+      "writer": "Dan Penn, Chips Moman",
+      "credit": "Penn–Moman"
+    },
+    {
+      "number": 10,
+      "title": "Save Me",
+      "duration": "2:21",
+      "writer": "Aretha Franklin, Carolyn Franklin, Curtis Ousley",
+      "credit": "Franklin, Franklin, Ousley"
+    },
+    {
+      "number": 11,
+      "title": "A Change Is Gonna Come",
+      "duration": "4:20",
+      "writer": "Sam Cooke",
+      "credit": "Cooke"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Aretha Franklin",
+        "roles": "Piano, vocals"
+      },
+      {
+        "name": "Spooner Oldham",
+        "roles": "Keyboards"
+      },
+      {
+        "name": "Jimmy Johnson, Chips Moman",
+        "roles": "Guitar"
+      },
+      {
+        "name": "Tommy Cogbill",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Gene Chrisman, Roger Hawkins",
+        "roles": "Drums"
+      },
+      {
+        "name": "Melvin Lastie",
+        "roles": "Trumpet"
+      },
+      {
+        "name": "Charles Chalmers, King Curtis",
+        "roles": "Tenor saxophone"
+      },
+      {
+        "name": "Willie Bridges",
+        "roles": "Baritone saxophone"
+      },
+      {
+        "name": "Carolyn Franklin",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Erma Franklin",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Cissy Houston",
+        "roles": "Background vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "Tom Dowd",
+        "roles": "Arranger, recording engineer"
+      },
+      {
+        "name": "Arif Mardin",
+        "roles": "Recording engineer"
+      },
+      {
+        "name": "Loring Eutemey",
+        "roles": "Cover design"
+      },
+      {
+        "name": "Jerry Schatzberg",
+        "roles": "Cover photography"
+      }
+    ]
+  }
+}

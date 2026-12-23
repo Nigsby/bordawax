@@ -1,0 +1,151 @@
+{
+  "slug": "love-deluxe-sade",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "No Ordinary Love",
+      "duration": "7:20",
+      "writer": "Sade Adu, Stuart Matthewman",
+      "credit": "Adu–Matthewman"
+    },
+    {
+      "number": 2,
+      "title": "Feel No Pain",
+      "duration": "5:08",
+      "writer": "Sade Adu, Andrew Hale, Stuart Matthewman",
+      "credit": "Adu, Hale, Matthewman"
+    },
+    {
+      "number": 3,
+      "title": "I Couldn't Love You More",
+      "duration": "3:49",
+      "writer": "Sade Adu, Andrew Hale, Stuart Matthewman, Paul S. Denman",
+      "credit": "Adu, Hale, Matthewman, Denman"
+    },
+    {
+      "number": 4,
+      "title": "Like a Tattoo",
+      "duration": "3:38",
+      "writer": "Sade Adu, Andrew Hale, Stuart Matthewman",
+      "credit": "Adu, Hale, Matthewman"
+    },
+    {
+      "number": 5,
+      "title": "Kiss of Life",
+      "duration": "5:50",
+      "writer": "Sade Adu, Stuart Matthewman, Andrew Hale, Paul S. Denman",
+      "credit": "Adu, Matthewman, Hale, Denman"
+    },
+    {
+      "number": 6,
+      "title": "Cherish the Day",
+      "duration": "5:34",
+      "writer": "Sade Adu, Andrew Hale, Stuart Matthewman",
+      "credit": "Adu, Hale, Matthewman"
+    },
+    {
+      "number": 7,
+      "title": "Pearls",
+      "duration": "4:34",
+      "writer": "Sade Adu, Andrew Hale",
+      "credit": "Adu–Hale"
+    },
+    {
+      "number": 8,
+      "title": "Bullet Proof Soul",
+      "duration": "5:26",
+      "writer": "Sade Adu, Stuart Matthewman, Andrew Hale",
+      "credit": "Adu, Matthewman, Hale"
+    },
+    {
+      "number": 9,
+      "title": "Mermaid",
+      "duration": "4:23",
+      "writer": "Andrew Hale, Sade Adu, Stuart Matthewman, Paul S. Denman",
+      "credit": "Hale, Adu, Matthewman, Denman"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Paul S. Denman",
+        "roles": "Bass"
+      },
+      {
+        "name": "Sade Adu",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Andrew Hale",
+        "roles": "Keyboards"
+      },
+      {
+        "name": "Stuart Matthewman",
+        "roles": "Guitars, saxophone"
+      },
+      {
+        "name": "Leroy Osbourne",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Martin Ditcham",
+        "roles": "Drums (track 5); percussion (tracks 1, 5)"
+      },
+      {
+        "name": "Nick Ingman",
+        "roles": "String arrangements (tracks 5, 7)"
+      },
+      {
+        "name": "Gavyn Wright",
+        "roles": "Orchestra leader"
+      },
+      {
+        "name": "Tony Pleeth",
+        "roles": "Solo cello (track 7)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Sade",
+        "roles": "Production, arrangements"
+      },
+      {
+        "name": "Mike Pela",
+        "roles": "Co-production, engineering"
+      },
+      {
+        "name": "Chris Lord-Alge",
+        "roles": "Engineering, mixing (track 9)"
+      },
+      {
+        "name": "Sandro Franchin",
+        "roles": "Engineering assistance"
+      },
+      {
+        "name": "Adrian Moore",
+        "roles": "Engineering assistance"
+      },
+      {
+        "name": "Marc Williams",
+        "roles": "Engineering assistance"
+      },
+      {
+        "name": "Stephen Marcussen",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Albert Watson",
+        "roles": "Photography"
+      },
+      {
+        "name": "Peter Brawne",
+        "roles": "Design"
+      },
+      {
+        "name": "Quest Typesetting",
+        "roles": "Production"
+      }
+    ]
+  }
+}

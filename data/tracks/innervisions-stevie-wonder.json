@@ -1,0 +1,183 @@
+{
+  "slug": "innervisions-stevie-wonder",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Too High",
+      "duration": "4:36",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    },
+    {
+      "number": 2,
+      "title": "Visions",
+      "duration": "5:23",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    },
+    {
+      "number": 3,
+      "title": "Living for the City",
+      "duration": "7:22",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    },
+    {
+      "number": 4,
+      "title": "Golden Lady",
+      "duration": "4:58",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    },
+    {
+      "number": 5,
+      "title": "Higher Ground",
+      "duration": "3:42",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    },
+    {
+      "number": 6,
+      "title": "Jesus Children of America",
+      "duration": "4:10",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    },
+    {
+      "number": 7,
+      "title": "All in Love Is Fair",
+      "duration": "3:41",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    },
+    {
+      "number": 8,
+      "title": "Don't You Worry 'Bout a Thing",
+      "duration": "4:44",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    },
+    {
+      "number": 9,
+      "title": "He's Misstra Know-It-All",
+      "duration": "5:35",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, Fender Rhodes electric piano, harmonica, drums, Moog bass"
+      },
+      {
+        "name": "Lani Groves, Tasha Thomas, Jim Gilstrap",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, Fender Rhodes electric piano"
+      },
+      {
+        "name": "Malcolm Cecil",
+        "roles": "Upright bass"
+      },
+      {
+        "name": "Dean Parks",
+        "roles": "Acoustic guitar"
+      },
+      {
+        "name": "David T. Walker",
+        "roles": "Electric guitar"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, background vocals, Fender Rhodes electric piano, drums, Moog bass, T.O.N.T.O. synthesizer, handclaps"
+      },
+      {
+        "name": "Calvin Hardaway, Ira Tucker Jr., Jonathan Vigoda",
+        "roles": "Additional voices"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, acoustic piano, Fender Rhodes electric piano, drums, Moog bass, T.O.N.T.O. synthesizer"
+      },
+      {
+        "name": "Clarence Bell",
+        "roles": "Hammond organ"
+      },
+      {
+        "name": "Ralph Hammer",
+        "roles": "Acoustic guitar"
+      },
+      {
+        "name": "Larry \"Nastyee\" Latimer",
+        "roles": "Congas"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, Hohner clavinet, drums, Moog bass, tambourine, handclaps"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, background vocal, Fender Rhodes electric piano, Hohner clavinet, drums, Moog bass, handclaps, tambourine"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, acoustic piano, Fender Rhodes electric piano, drums"
+      },
+      {
+        "name": "Scott Edwards",
+        "roles": "Electric bass"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, background vocal, piano, drums, Moog bass"
+      },
+      {
+        "name": "Sheila Wilkerson",
+        "roles": "Bongos, Latin gourd"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, background vocal, piano, drums, handclaps, T.O.N.T.O. synthesizer, congas"
+      },
+      {
+        "name": "Willie Weeks",
+        "roles": "Electric bass"
+      }
+    ],
+    "production": [
+      {
+        "name": "Yusuf Roahman",
+        "roles": "Shaker"
+      },
+      {
+        "name": "Robert Margouleff and Malcolm Cecil",
+        "roles": "Associate producers, programming of T.O.N.T.O. system containing ARP, Moog and other synthesizers, and engineering of electronic music"
+      },
+      {
+        "name": "Recordists",
+        "roles": "Dan Barbiero, Austin Godsey"
+      },
+      {
+        "name": "Tape operator",
+        "roles": "Gary Olazabal"
+      },
+      {
+        "name": "George Marino",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Recording coordinators",
+        "roles": "John Harris, Ira Tucker Jr."
+      },
+      {
+        "name": "Album art",
+        "roles": "Efram Wolff"
+      }
+    ]
+  }
+}

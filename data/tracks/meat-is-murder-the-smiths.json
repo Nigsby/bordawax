@@ -1,0 +1,122 @@
+{
+  "slug": "meat-is-murder-the-smiths",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "The Headmaster Ritual",
+      "duration": "4:52",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 2,
+      "title": "Rusholme Ruffians",
+      "duration": "4:20",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 3,
+      "title": "I Want the One I Can't Have",
+      "duration": "3:14",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 4,
+      "title": "What She Said",
+      "duration": "2:42",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 5,
+      "title": "That Joke Isn't Funny Anymore",
+      "duration": "4:59",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 6,
+      "title": "Nowhere Fast",
+      "duration": "2:37",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 7,
+      "title": "Well I Wonder",
+      "duration": "4:00",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 8,
+      "title": "Barbarism Begins at Home",
+      "duration": "6:57",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 9,
+      "title": "Meat Is Murder",
+      "duration": "6:06",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 10,
+      "title": "How Soon Is Now?",
+      "duration": "6:44",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Morrissey",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Johnny Marr",
+        "roles": "Guitars, piano, slide guitar (\"That Joke Isn't Funny Anymore\"), sound effects (\"Well I Wonder\")"
+      },
+      {
+        "name": "Andy Rourke",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Mike Joyce",
+        "roles": "Drums, tambourine"
+      }
+    ],
+    "production": [
+      {
+        "name": "The Smiths",
+        "roles": "Production"
+      },
+      {
+        "name": "Stephen Street",
+        "roles": "Engineering, sound effects (\"Rusholme Ruffians\", \"I Want the One I Can't Have\", and \"Meat Is Murder\")"
+      },
+      {
+        "name": "Tim Young",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Caryn Gough",
+        "roles": "Package layout"
+      },
+      {
+        "name": "Paul Slattery",
+        "roles": "Group photo"
+      },
+      {
+        "name": "Toshi Yajima",
+        "roles": "Morrissey solo-shot"
+      }
+    ]
+  }
+}

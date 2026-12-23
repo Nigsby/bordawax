@@ -1,0 +1,105 @@
+{
+  "slug": "music-for-the-masses-depeche-mode",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Never Let Me Down Again",
+      "duration": "4:47",
+      "writer": "Martin L. Gore. All lead vocals by Dave Gahan",
+      "credit": "Gahan"
+    },
+    {
+      "number": 2,
+      "title": "The Things You Said",
+      "duration": "4:02",
+      "writer": "Martin L. Gore. All lead vocals by Dave Gahan",
+      "credit": "Gahan"
+    },
+    {
+      "number": 3,
+      "title": "Strangelove",
+      "duration": "4:56",
+      "writer": "Martin L. Gore. All lead vocals by Dave Gahan",
+      "credit": "Gahan"
+    },
+    {
+      "number": 4,
+      "title": "Sacred",
+      "duration": "4:47",
+      "writer": "Martin L. Gore. All lead vocals by Dave Gahan",
+      "credit": "Gahan"
+    },
+    {
+      "number": 5,
+      "title": "Little 15",
+      "duration": "4:18",
+      "writer": "Martin L. Gore. All lead vocals by Dave Gahan",
+      "credit": "Gahan"
+    },
+    {
+      "number": 6,
+      "title": "Behind the Wheel",
+      "duration": "5:18",
+      "writer": "Martin L. Gore. All lead vocals by Dave Gahan",
+      "credit": "Gahan"
+    },
+    {
+      "number": 7,
+      "title": "I Want You Now",
+      "duration": "3:44",
+      "writer": "Martin L. Gore. All lead vocals by Dave Gahan",
+      "credit": "Gahan"
+    },
+    {
+      "number": 8,
+      "title": "To Have and to Hold",
+      "duration": "2:51",
+      "writer": "Martin L. Gore. All lead vocals by Dave Gahan",
+      "credit": "Gahan"
+    },
+    {
+      "number": 9,
+      "title": "Nothing",
+      "duration": "4:18",
+      "writer": "Martin L. Gore. All lead vocals by Dave Gahan",
+      "credit": "Gahan"
+    },
+    {
+      "number": 10,
+      "title": "Pimpf",
+      "duration": "4:55",
+      "writer": "Martin L. Gore. All lead vocals by Dave Gahan",
+      "credit": "Gahan"
+    }
+  ],
+  "personnel": {
+    "musicians": [],
+    "production": [
+      {
+        "name": "Depeche Mode",
+        "roles": "Production"
+      },
+      {
+        "name": "David Bascombe",
+        "roles": "Production, engineering"
+      },
+      {
+        "name": "Daniel Miller",
+        "roles": "Additional production, help"
+      },
+      {
+        "name": "Martyn Atkins",
+        "roles": "Design, photography"
+      },
+      {
+        "name": "David Jones",
+        "roles": "Design, photography"
+      },
+      {
+        "name": "Mark Higenbottam",
+        "roles": "Design, photography"
+      }
+    ]
+  }
+}

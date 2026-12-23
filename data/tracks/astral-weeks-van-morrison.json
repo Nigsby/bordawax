@@ -1,0 +1,132 @@
+{
+  "slug": "astral-weeks-van-morrison",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Astral Weeks",
+      "duration": "7:06",
+      "writer": "Van Morrison",
+      "credit": "Morrison"
+    },
+    {
+      "number": 2,
+      "title": "Beside You",
+      "duration": "5:16",
+      "writer": "Van Morrison",
+      "credit": "Morrison"
+    },
+    {
+      "number": 3,
+      "title": "Sweet Thing",
+      "duration": "4:25",
+      "writer": "Van Morrison",
+      "credit": "Morrison"
+    },
+    {
+      "number": 4,
+      "title": "Cyprus Avenue",
+      "duration": "7:00",
+      "writer": "Van Morrison",
+      "credit": "Morrison"
+    },
+    {
+      "number": 5,
+      "title": "The Way Young Lovers Do",
+      "duration": "3:18",
+      "writer": "Van Morrison",
+      "credit": "Morrison"
+    },
+    {
+      "number": 6,
+      "title": "Madame George",
+      "duration": "9:45",
+      "writer": "Van Morrison",
+      "credit": "Morrison"
+    },
+    {
+      "number": 7,
+      "title": "Ballerina",
+      "duration": "7:03",
+      "writer": "Van Morrison",
+      "credit": "Morrison"
+    },
+    {
+      "number": 8,
+      "title": "Slim Slow Slider",
+      "duration": "3:17",
+      "writer": "Van Morrison",
+      "credit": "Morrison"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Van Morrison",
+        "roles": "Vocals, acoustic guitar"
+      },
+      {
+        "name": "Jay Berliner",
+        "roles": "Classical and steel-string acoustic guitars"
+      },
+      {
+        "name": "Richard Davis",
+        "roles": "Double bass"
+      },
+      {
+        "name": "John Payne",
+        "roles": "Flute; soprano saxophone on \"Slim Slow Slider\""
+      },
+      {
+        "name": "Warren Smith Jr.",
+        "roles": "Percussion, vibraphone"
+      },
+      {
+        "name": "Connie Kay",
+        "roles": "Drums"
+      },
+      {
+        "name": "Larry Fallon",
+        "roles": "String arrangements and conductor; harpsichord on \"Cyprus Avenue\""
+      },
+      {
+        "name": "Unknown",
+        "roles": "Flute on \"Beside You\" and \"Cyprus Avenue\""
+      },
+      {
+        "name": "Barry Kornfeld",
+        "roles": "Acoustic guitar on \"The Way Young Lovers Do\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Lewis Merenstein",
+        "roles": "Producer"
+      },
+      {
+        "name": "Brooks Arthur",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Ed Thrasher",
+        "roles": "Art director"
+      },
+      {
+        "name": "Joel Brodsky",
+        "roles": "Photography"
+      },
+      {
+        "name": "Steve Woolard",
+        "roles": "Reissue production"
+      },
+      {
+        "name": "Kevin Gray",
+        "roles": "Reissue remastering"
+      },
+      {
+        "name": "Neil Schwartz",
+        "roles": "Audio engineer"
+      }
+    ]
+  }
+}

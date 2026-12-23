@@ -1,0 +1,178 @@
+{
+  "slug": "psychocandy-the-jesus-and-mary-chain",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Just Like Honey",
+      "duration": "3:03",
+      "writer": "Jim Reid, William Reid",
+      "credit": "Reid–Reid"
+    },
+    {
+      "number": 2,
+      "title": "The Living End",
+      "duration": "2:16",
+      "writer": "Jim Reid, William Reid",
+      "credit": "Reid–Reid"
+    },
+    {
+      "number": 3,
+      "title": "Taste the Floor",
+      "duration": "2:56",
+      "writer": "Jim Reid, William Reid",
+      "credit": "Reid–Reid"
+    },
+    {
+      "number": 4,
+      "title": "The Hardest Walk",
+      "duration": "2:40",
+      "writer": "Jim Reid, William Reid",
+      "credit": "Reid–Reid"
+    },
+    {
+      "number": 5,
+      "title": "Cut Dead",
+      "duration": "2:47",
+      "writer": "Jim Reid, William Reid",
+      "credit": "Reid–Reid"
+    },
+    {
+      "number": 6,
+      "title": "In a Hole",
+      "duration": "3:02",
+      "writer": "Jim Reid, William Reid",
+      "credit": "Reid–Reid"
+    },
+    {
+      "number": 7,
+      "title": "Taste of Cindy",
+      "duration": "1:42",
+      "writer": "Jim Reid, William Reid",
+      "credit": "Reid–Reid"
+    },
+    {
+      "number": 8,
+      "title": "Never Understand",
+      "duration": "2:57",
+      "writer": "Jim Reid, William Reid",
+      "credit": "Reid–Reid"
+    },
+    {
+      "number": 9,
+      "title": "Inside Me",
+      "duration": "3:09",
+      "writer": "Jim Reid, William Reid",
+      "credit": "Reid–Reid"
+    },
+    {
+      "number": 10,
+      "title": "Sowing Seeds",
+      "duration": "2:50",
+      "writer": "Jim Reid, William Reid",
+      "credit": "Reid–Reid"
+    },
+    {
+      "number": 11,
+      "title": "My Little Underground",
+      "duration": "2:31",
+      "writer": "Jim Reid, William Reid",
+      "credit": "Reid–Reid"
+    },
+    {
+      "number": 12,
+      "title": "You Trip Me Up",
+      "duration": "2:26",
+      "writer": "Jim Reid, William Reid",
+      "credit": "Reid–Reid"
+    },
+    {
+      "number": 13,
+      "title": "Something's Wrong",
+      "duration": "4:01",
+      "writer": "Jim Reid, William Reid",
+      "credit": "Reid–Reid"
+    },
+    {
+      "number": 14,
+      "title": "It's So Hard",
+      "duration": "2:37",
+      "writer": "Jim Reid, William Reid",
+      "credit": "Reid–Reid"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Jim Reid",
+        "roles": "Vocals (1–13), guitar"
+      },
+      {
+        "name": "William Reid",
+        "roles": "Vocals (15), guitar"
+      },
+      {
+        "name": "Douglas Hart",
+        "roles": "Bass"
+      },
+      {
+        "name": "Bobby Gillespie",
+        "roles": "Drums"
+      },
+      {
+        "name": "Karen Parker",
+        "roles": "Backing vocals (1)"
+      },
+      {
+        "name": "Laurence Verfaillie",
+        "roles": "Backing vocals (7)"
+      }
+    ],
+    "production": [
+      {
+        "name": "The Jesus and Mary Chain",
+        "roles": "Production"
+      },
+      {
+        "name": "John Loder",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Flood",
+        "roles": "Engineer (8)"
+      },
+      {
+        "name": "Alan Moulder",
+        "roles": "Assistant engineer (8)"
+      },
+      {
+        "name": "Greg Allen",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Alastair Indge",
+        "roles": "Sleeve photography"
+      },
+      {
+        "name": "Bleddyn Butcher",
+        "roles": "Sleeve photography"
+      },
+      {
+        "name": "Chris Clown",
+        "roles": "Sleeve photography"
+      },
+      {
+        "name": "Mike Laye",
+        "roles": "Sleeve photography"
+      },
+      {
+        "name": "Rona McIntosh",
+        "roles": "Sleeve photography"
+      },
+      {
+        "name": "Stuart Cassidy",
+        "roles": "Sleeve photography"
+      }
+    ]
+  }
+}

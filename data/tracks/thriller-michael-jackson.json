@@ -1,0 +1,287 @@
+{
+  "slug": "thriller-michael-jackson",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Wanna Be Startin' Somethin'",
+      "duration": "6:03",
+      "writer": "Michael Jackson",
+      "credit": "Jackson"
+    },
+    {
+      "number": 2,
+      "title": "Baby Be Mine",
+      "duration": "4:20",
+      "writer": "Rod Temperton",
+      "credit": "Temperton"
+    },
+    {
+      "number": 3,
+      "title": "The Girl Is Mine",
+      "duration": "3:42",
+      "writer": "Michael Jackson",
+      "credit": "Jackson"
+    },
+    {
+      "number": 4,
+      "title": "Thriller",
+      "duration": "5:58",
+      "writer": "Rod Temperton",
+      "credit": "Temperton"
+    },
+    {
+      "number": 5,
+      "title": "Beat It",
+      "duration": "4:17",
+      "writer": "Michael Jackson",
+      "credit": "Jackson"
+    },
+    {
+      "number": 6,
+      "title": "Billie Jean",
+      "duration": "4:57",
+      "writer": "Michael Jackson",
+      "credit": "Jackson"
+    },
+    {
+      "number": 7,
+      "title": "Human Nature",
+      "duration": "4:06",
+      "writer": "Steve Porcaro, John Bettis",
+      "credit": "Porcaro–Bettis"
+    },
+    {
+      "number": 8,
+      "title": "P.Y.T. (Pretty Young Thing)",
+      "duration": "3:58",
+      "writer": "James Ingram, Quincy Jones",
+      "credit": "Ingram–Jones"
+    },
+    {
+      "number": 9,
+      "title": "The Lady in My Life",
+      "duration": "5:00",
+      "writer": "Rod Temperton",
+      "credit": "Temperton"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Michael Jackson",
+        "roles": "Lead vocals, background vocals (1–7, 9), drum programming (1, 4), drum case beater (5), handclaps (8), bathroom stomp board (1), vocal arrangements (1, 3, 5, 6), rhythm arrangements (1, 5, 6), horn arrangements (1), synthesizer arrangements (6)"
+      },
+      {
+        "name": "Quincy Jones",
+        "roles": "Rhythm arrangements (1, 3, 5), vocal arrangements (3), arrangements (8)"
+      },
+      {
+        "name": "Paul McCartney",
+        "roles": "Lead vocals (3)"
+      },
+      {
+        "name": "Vincent Price",
+        "roles": "Voice-over (4)"
+      },
+      {
+        "name": "Paul Jackson Jr.",
+        "roles": "Guitar (5, 8, 9)"
+      },
+      {
+        "name": "Steve Lukather",
+        "roles": "Guitars (3, 5, 7), bass guitar (5), arrangements (7)"
+      },
+      {
+        "name": "Dean Parks",
+        "roles": "Guitar (3)"
+      },
+      {
+        "name": "Eddie Van Halen",
+        "roles": "Guitar solo (5)"
+      },
+      {
+        "name": "David Williams",
+        "roles": "Guitar (1, 2, 4, 6)"
+      },
+      {
+        "name": "Louis Johnson",
+        "roles": "Bass guitar (1, 3, 6, 8, 9), handclaps (8)"
+      },
+      {
+        "name": "Brian Banks",
+        "roles": "Synthesizer (4), synthesizer programming (2)"
+      },
+      {
+        "name": "Michael Boddicker",
+        "roles": "Synthesizers (1, 2), Emulator (6–9), Vocoder (8), background vocals (1)"
+      },
+      {
+        "name": "David Foster",
+        "roles": "Synthesizer (3), synthesizer arrangements (3)"
+      },
+      {
+        "name": "James Ingram",
+        "roles": "Background vocals (1, 8), keyboards (8), handclaps (8), arrangements (8)"
+      },
+      {
+        "name": "Anthony Marinelli",
+        "roles": "Synthesizer programming (2, 4)"
+      },
+      {
+        "name": "David Paich",
+        "roles": "Synthesizers (2, 7, 9), piano (3), rhythm arrangements(3), arrangements (7)"
+      },
+      {
+        "name": "Greg Phillinganes",
+        "roles": "Fender Rhodes (1, 3, 5, 6, 9), synthesizers (1, 2, 4–6, 8), keyboards (2, 4), synthesizer programming (8), handclaps (8)"
+      },
+      {
+        "name": "Steve Porcaro",
+        "roles": "Synthesizer programming (2, 3, 5, 7), synthesizers (5, 7, 9), arrangements (7)"
+      },
+      {
+        "name": "Greg Smith",
+        "roles": "Synergy (5), synthesizers (6)"
+      },
+      {
+        "name": "Rod Temperton",
+        "roles": "Synthesizers (4), rhythm and vocal arrangements (2, 4, 9)"
+      },
+      {
+        "name": "Bill Wolfer",
+        "roles": "Synthesizers (1, 6), keyboards (5), programming (6)"
+      },
+      {
+        "name": "Leon \"Ndugu\" Chancler",
+        "roles": "Drums (2, 6, 8)"
+      },
+      {
+        "name": "Jeff Porcaro",
+        "roles": "Drums (3, 5, 7, 9)"
+      },
+      {
+        "name": "Paulinho da Costa",
+        "roles": "Percussion (1, 7)"
+      },
+      {
+        "name": "Steven Ray",
+        "roles": "Bathroom stomp board (1), handclaps (8)"
+      },
+      {
+        "name": "Jerry Hey",
+        "roles": "Trumpet (1, 2, 4), flugelhorn (1, 2, 4), string arrangements (3, 6), strings conductor (3), horn arrangements"
+      },
+      {
+        "name": "Gary Grant",
+        "roles": "Trumpet (1, 2, 4), flugelhorn (1, 2, 4)"
+      },
+      {
+        "name": "Bill Reichenbach",
+        "roles": "Trombone (1, 2, 4)"
+      },
+      {
+        "name": "Larry Williams",
+        "roles": "Saxophone (1, 2, 4), flute (1, 2, 4)"
+      },
+      {
+        "name": "Jerry Lubbock",
+        "roles": "Strings conductor (6)"
+      },
+      {
+        "name": "Julia Waters",
+        "roles": "Background vocals (1)"
+      },
+      {
+        "name": "Maxine Waters Willard",
+        "roles": "Background vocals (1)"
+      },
+      {
+        "name": "Oren Waters",
+        "roles": "Background vocals (1)"
+      },
+      {
+        "name": "Becky López",
+        "roles": "Background vocals (1, 8)"
+      },
+      {
+        "name": "Janet Jackson",
+        "roles": "Background vocals (8)"
+      },
+      {
+        "name": "La Toya Jackson",
+        "roles": "Background vocals (8)"
+      },
+      {
+        "name": "Howard Hewett",
+        "roles": "Background vocals (8)"
+      },
+      {
+        "name": "Bunny Hull",
+        "roles": "Background vocals (1, 8)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Tom Bahler",
+        "roles": "Synclavier (5)"
+      },
+      {
+        "name": "Bruce Swedien",
+        "roles": "Effects (4)"
+      },
+      {
+        "name": "Bruce Cannon",
+        "roles": "Effects (4)"
+      },
+      {
+        "name": "Nelson Hayes",
+        "roles": "Bathroom stomp board (1)"
+      },
+      {
+        "name": "Chris Shepard",
+        "roles": "Vibraslap (5)"
+      },
+      {
+        "name": "Jerry Vinci",
+        "roles": "Concertmaster (3)"
+      },
+      {
+        "name": "1, 5, 6",
+        "roles": "Co-produced by Michael Jackson"
+      },
+      {
+        "name": "Matt Forger",
+        "roles": "Technical engineer"
+      },
+      {
+        "name": "Additional engineers",
+        "roles": "Matt Forger (2, 3, 7–9), Humberto Gatica (3, 7–9), and Donn Landee (track 5 guitar solo)"
+      },
+      {
+        "name": "Steve Bates and Mark Ettel (3, 7–9)",
+        "roles": "Assistant engineers"
+      },
+      {
+        "name": "Hollywood, CA",
+        "roles": "Mastered by Bernie Grundman at Bernie Grundman Mastering"
+      },
+      {
+        "name": "Tony Lane and Nancy Donald",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Dick Zimmerman",
+        "roles": "Photography"
+      },
+      {
+        "name": "Mac James",
+        "roles": "Lettering"
+      },
+      {
+        "name": "Styling",
+        "roles": "Valadé (Design Pool)"
+      }
+    ]
+  }
+}

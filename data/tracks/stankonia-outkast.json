@@ -1,0 +1,264 @@
+{
+  "slug": "stankonia-outkast",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Intro",
+      "duration": "1:09",
+      "writer": "Andre Benjamin, Antwan Patton, David Sheats",
+      "credit": "Benjamin, Patton, Sheats"
+    },
+    {
+      "number": 2,
+      "title": "Gasoline Dreams",
+      "duration": "3:34",
+      "writer": "Andre Benjamin, Antwan Patton, David Sheats, Willie Knighton",
+      "credit": "Benjamin, Patton, Sheats, Knighton"
+    },
+    {
+      "number": 3,
+      "title": "I'm Cool",
+      "duration": "0:42",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 4,
+      "title": "So Fresh, So Clean",
+      "duration": "4:00",
+      "writer": "Organized Noize, Andre Benjamin, Antwan Patton",
+      "credit": "Noize, Benjamin, Patton"
+    },
+    {
+      "number": 5,
+      "title": "Ms. Jackson",
+      "duration": "4:30",
+      "writer": "Andre Benjamin, Antwan Patton, David Sheats",
+      "credit": "Benjamin, Patton, Sheats"
+    },
+    {
+      "number": 6,
+      "title": "Snappin' & Trappin'",
+      "duration": "4:19",
+      "writer": "Andre Benjamin, Antwan Patton, David Sheats, Michael Render, John E.E. Smith, Cory Andrews",
+      "credit": "Benjamin, Patton, Sheats, Render, Smith, Andrews"
+    },
+    {
+      "number": 7,
+      "title": "D.F.",
+      "duration": "0:27",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 8,
+      "title": "Spaghetti Junction",
+      "duration": "3:57",
+      "writer": "Organized Noize, Andre Benjamin, Antwan Patton",
+      "credit": "Noize, Benjamin, Patton"
+    },
+    {
+      "number": 9,
+      "title": "Kim & Cookie",
+      "duration": "1:12",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 10,
+      "title": "I'll Call Before I Come",
+      "duration": "4:18",
+      "writer": "Andre Benjamin, Antwan Patton, David Sheats, Lola Mitchell, Rashida Roberts",
+      "credit": "Benjamin, Patton, Sheats, Mitchell, Roberts"
+    },
+    {
+      "number": 11,
+      "title": "B.O.B",
+      "duration": "5:04",
+      "writer": "Andre Benjamin, Antwan Patton, David Sheats",
+      "credit": "Benjamin, Patton, Sheats"
+    },
+    {
+      "number": 12,
+      "title": "Xplosion",
+      "duration": "4:08",
+      "writer": "Andre Benjamin, Antwan Patton, David Sheats, Louis Freese, Erin Johnson",
+      "credit": "Benjamin, Patton, Sheats, Freese, Johnson"
+    },
+    {
+      "number": 13,
+      "title": "Good Hair",
+      "duration": "0:14",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 14,
+      "title": "We Luv Deez Hoez",
+      "duration": "4:10",
+      "writer": "Organized Noize, Andre Benjamin, Antwan Patton, Jamahr Williams, Cameron Gipp, Bolivar Troncoso",
+      "credit": "Noize, Benjamin, Patton, Williams, Gipp, Troncoso"
+    },
+    {
+      "number": 15,
+      "title": "Humble Mumble",
+      "duration": "4:50",
+      "writer": "Andre Benjamin, Antwan Patton, David Sheats, Erica Wright",
+      "credit": "Benjamin, Patton, Sheats, Wright"
+    },
+    {
+      "number": 16,
+      "title": "Drinkin' Again",
+      "duration": "0:24",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 17,
+      "title": "?",
+      "duration": "1:28",
+      "writer": "Andre Benjamin, Antwan Patton, David Sheats",
+      "credit": "Benjamin, Patton, Sheats"
+    },
+    {
+      "number": 18,
+      "title": "Red Velvet",
+      "duration": "3:52",
+      "writer": "Andre Benjamin, Antwan Patton, David Sheats",
+      "credit": "Benjamin, Patton, Sheats"
+    },
+    {
+      "number": 19,
+      "title": "Cruisin' in the ATL",
+      "duration": "0:19",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 20,
+      "title": "Gangsta Shit",
+      "duration": "4:41",
+      "writer": "Carlton Mahone, Andre Benjamin, Antwan Patton, David Sheats, Robert Barnett, Brian Loving, Cory Andrews",
+      "credit": "Mahone, Benjamin, Patton, Sheats, Barnett, Loving, Andrews"
+    },
+    {
+      "number": 21,
+      "title": "Toilet Tisha",
+      "duration": "4:24",
+      "writer": "Andre Benjamin, Antwan Patton, David Sheats",
+      "credit": "Benjamin, Patton, Sheats"
+    },
+    {
+      "number": 22,
+      "title": "Slum Beautiful",
+      "duration": "4:07",
+      "writer": "Andre Benjamin, Antwan Patton, David Sheats, Thomas Burton",
+      "credit": "Benjamin, Patton, Sheats, Burton"
+    },
+    {
+      "number": 23,
+      "title": "Pre-Nump",
+      "duration": "0:27",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 24,
+      "title": "Stankonia (Stanklove)",
+      "duration": "6:51",
+      "writer": "Andre Benjamin, Antwan Patton, David Sheats, Patrick Brown, Ruben Bailey",
+      "credit": "Benjamin, Patton, Sheats, Brown, Bailey"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Big Boi (Antwan Patton)",
+        "roles": "Vocals, production"
+      },
+      {
+        "name": "André 3000 (Andre Benjamin)",
+        "roles": "Vocals, synthesizers, guitar, production"
+      },
+      {
+        "name": "Donnie Mathis",
+        "roles": "Guitar"
+      },
+      {
+        "name": "David \"Whild\" Brown",
+        "roles": "Guitar"
+      },
+      {
+        "name": "Jason Freeman",
+        "roles": "Horns"
+      },
+      {
+        "name": "Jerry Freeman",
+        "roles": "Horns"
+      },
+      {
+        "name": "Sleepy Brown",
+        "roles": "Piano, synthesised bass"
+      },
+      {
+        "name": "Marvin \"Chanz\" Parkman",
+        "roles": "Piano, keyboards"
+      },
+      {
+        "name": "Earthtone III",
+        "roles": "Keyboards"
+      },
+      {
+        "name": "Organized Noize",
+        "roles": "Keyboards"
+      },
+      {
+        "name": "Preston Crump",
+        "roles": "Bass guitar, synthesized bass"
+      },
+      {
+        "name": "Aaron Mills",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Robert Grister",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Dookie Blossumgame",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Victor Alexander",
+        "roles": "Drums"
+      },
+      {
+        "name": "Rosalin Heard",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Paul Douglas-Feddon",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Myrna \"Screechy Peach\" Crenshaw",
+        "roles": "Backing vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "Mr. DJ (David Sheats)",
+        "roles": "Production"
+      },
+      {
+        "name": "cuts",
+        "roles": "Cutmaster Swiff"
+      },
+      {
+        "name": "Michael Lavine",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

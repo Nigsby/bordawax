@@ -1,0 +1,174 @@
+{
+  "slug": "illmatic-nas",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "The Genesis",
+      "duration": "1:45",
+      "writer": "Nasir Jones, Fred Brathwaite",
+      "credit": "Jones–Brathwaite"
+    },
+    {
+      "number": 2,
+      "title": "N.Y. State of Mind",
+      "duration": "4:53",
+      "writer": "Nasir Jones, Christopher Martin",
+      "credit": "Jones–Martin"
+    },
+    {
+      "number": 3,
+      "title": "Life's a Bitch",
+      "duration": "3:30",
+      "writer": "Nasir Jones, Anthony Cruz, Olu Jones, Robert Wilson, Oliver Scott",
+      "credit": "Jones, Cruz, Jones, Wilson, Scott"
+    },
+    {
+      "number": 4,
+      "title": "The World Is Yours",
+      "duration": "4:50",
+      "writer": "Nasir Jones, Peter Phillips",
+      "credit": "Jones–Phillips"
+    },
+    {
+      "number": 5,
+      "title": "Halftime",
+      "duration": "4:20",
+      "writer": "Nasir Jones, William Paul Mitchell, Gary Byrd, Arthur MacDermot, James Rado, Gerome Ragni",
+      "credit": "Jones, Mitchell, Byrd, MacDermot, Rado, Ragni"
+    },
+    {
+      "number": 6,
+      "title": "Memory Lane (Sittin' in da Park)",
+      "duration": "4:08",
+      "writer": "Nasir Jones, Christopher Martin, Reuben Wilson, Peg Barsella",
+      "credit": "Jones, Martin, Wilson, Barsella"
+    },
+    {
+      "number": 7,
+      "title": "One Love",
+      "duration": "5:25",
+      "writer": "Nasir Jones, Jonathan Davis, Jimmy Heath",
+      "credit": "Jones, Davis, Heath"
+    },
+    {
+      "number": 8,
+      "title": "One Time 4 Your Mind",
+      "duration": "3:18",
+      "writer": "Nasir Jones, William Paul Mitchell",
+      "credit": "Jones–Mitchell"
+    },
+    {
+      "number": 9,
+      "title": "Represent",
+      "duration": "4:12",
+      "writer": "Nasir Jones, Christopher Martin",
+      "credit": "Jones–Martin"
+    },
+    {
+      "number": 10,
+      "title": "It Ain't Hard to Tell",
+      "duration": "3:22",
+      "writer": "Nasir Jones, William Paul Mitchell, Robert Bell, George Brown, Dennis Thomas, Ronald Bell, Claydes Smith, Richard Westfield, Steve Porcaro, John Bettis, Robert Mickens, Gene Redd, Cleveland Horne, Roy Handy",
+      "credit": "Jones, Mitchell, Bell, Brown, Thomas, Bell, Smith, Westfield, Porcaro, Bettis, Mickens, Redd, Horne, Handy"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Nas",
+        "roles": "Lead vocals, co-producer"
+      },
+      {
+        "name": "AZ",
+        "roles": "Co-vocals (3)"
+      },
+      {
+        "name": "Olu Dara",
+        "roles": "Trumpet"
+      },
+      {
+        "name": "Q-Tip",
+        "roles": "Vocals, producer"
+      },
+      {
+        "name": "Pete Rock",
+        "roles": "Vocals, producer"
+      },
+      {
+        "name": "Danny Clinch",
+        "roles": "Photography"
+      }
+    ],
+    "production": [
+      {
+        "name": "DJ Premier",
+        "roles": "Producer"
+      },
+      {
+        "name": "Diego Garrido",
+        "roles": "Engineer, mixing"
+      },
+      {
+        "name": "Jack Hersca",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Large Professor",
+        "roles": "Producer"
+      },
+      {
+        "name": "Tim \"The Funky Red\" Latham",
+        "roles": "Engineer"
+      },
+      {
+        "name": "L.E.S.",
+        "roles": "Producer"
+      },
+      {
+        "name": "Faith Newman",
+        "roles": "Executive producer, producer"
+      },
+      {
+        "name": "MC Serch",
+        "roles": "Executive producer"
+      },
+      {
+        "name": "Anton \"Sample This\" Pushansky",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Kevin Reynolds",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Eddie Sancho",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Jamey Staub",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Louis Tineo",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Jason Vogel",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Stan Wallace",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Aimee Macauley",
+        "roles": "Art director"
+      },
+      {
+        "name": "Tony Dawsey",
+        "roles": "Mastering engineer"
+      }
+    ]
+  }
+}

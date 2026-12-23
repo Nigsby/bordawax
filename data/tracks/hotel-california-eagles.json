@@ -1,0 +1,139 @@
+{
+  "slug": "hotel-california-eagles",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Hotel California",
+      "duration": "6:30",
+      "writer": "* Don Felder * Don Henley * Glenn Frey",
+      "credit": "Frey"
+    },
+    {
+      "number": 2,
+      "title": "New Kid in Town",
+      "duration": "5:04",
+      "writer": "* Henley * Frey * JD Souther",
+      "credit": "Souther"
+    },
+    {
+      "number": 3,
+      "title": "Life in the Fast Lane",
+      "duration": "4:46",
+      "writer": "* Henley * Frey * Joe Walsh",
+      "credit": "Walsh"
+    },
+    {
+      "number": 4,
+      "title": "Wasted Time",
+      "duration": "4:55",
+      "writer": "* Henley * Frey",
+      "credit": "Frey"
+    },
+    {
+      "number": 5,
+      "title": "Wasted Time",
+      "duration": "1:22",
+      "writer": "* Henley * Frey * Jim Ed Norman",
+      "credit": "Norman"
+    },
+    {
+      "number": 6,
+      "title": "Victim of Love",
+      "duration": "4:11",
+      "writer": "* Felder * Henley * Frey * Souther",
+      "credit": "Souther"
+    },
+    {
+      "number": 7,
+      "title": "Pretty Maids All in a Row",
+      "duration": "4:05",
+      "writer": "* Walsh * Joe Vitale",
+      "credit": "Vitale"
+    },
+    {
+      "number": 8,
+      "title": "Try and Love Again",
+      "duration": "5:10",
+      "writer": "Randy Meisner",
+      "credit": "Meisner"
+    },
+    {
+      "number": 9,
+      "title": "The Last Resort",
+      "duration": "7:25",
+      "writer": "* Henley * Frey",
+      "credit": "Frey"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Don Henley",
+        "roles": "Vocals, drums, percussion, synthesizer on “The Last Resort”"
+      },
+      {
+        "name": "Glenn Frey",
+        "roles": "Vocals, guitars, keyboards, piano, clavinet, synthesizer"
+      },
+      {
+        "name": "Don Felder",
+        "roles": "Vocals, guitars, pedal steel guitar on “The Last Resort”"
+      },
+      {
+        "name": "Joe Walsh",
+        "roles": "Vocals, guitars, slide guitar, keyboards, piano, organ, synthesizer"
+      },
+      {
+        "name": "Randy Meisner",
+        "roles": "Vocals, bass, guitarrón on “New Kid in Town”"
+      }
+    ],
+    "production": [
+      {
+        "name": "Bill Szymczyk",
+        "roles": "Producer, engineer, mixing"
+      },
+      {
+        "name": "Allan Blazek, Bruce Hensal, Ed Mashal",
+        "roles": "Engineers"
+      },
+      {
+        "name": "Jim Ed Norman",
+        "roles": "String arrangements, conductor"
+      },
+      {
+        "name": "Sid Sharp",
+        "roles": "Concert master"
+      },
+      {
+        "name": "Don Henley, John Kosh",
+        "roles": "Art direction"
+      },
+      {
+        "name": "John Kosh",
+        "roles": "Design"
+      },
+      {
+        "name": "David Alexander",
+        "roles": "Photography"
+      },
+      {
+        "name": "Kosh",
+        "roles": "Artwork"
+      },
+      {
+        "name": "Norman Seeff",
+        "roles": "Poster design"
+      },
+      {
+        "name": "Ted Jensen",
+        "roles": "Mastering and remastering"
+      },
+      {
+        "name": "Lee Hulko",
+        "roles": "Original LP mastering"
+      }
+    ]
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "slug": "aquemini-outkast",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Hold On, Be Strong",
+      "duration": "1:11",
+      "writer": "Donny Mathis",
+      "credit": "Mathis"
+    },
+    {
+      "number": 2,
+      "title": "Return of the 'G'",
+      "duration": "4:49",
+      "writer": "Giorgio Moroder, Organized Noize, Antwan Patton, André Benjamin",
+      "credit": "Moroder, Noize, Patton, Benjamin"
+    },
+    {
+      "number": 3,
+      "title": "Rosa Parks",
+      "duration": "5:24",
+      "writer": "Antwan Patton, André Benjamin",
+      "credit": "Patton–Benjamin"
+    },
+    {
+      "number": 4,
+      "title": "Skew It on the Bar-B",
+      "duration": "3:15",
+      "writer": "Morton Stevens, Organized Noize, Antwan Patton, André Benjamin, Corey Woods",
+      "credit": "Stevens, Noize, Patton, Benjamin, Woods"
+    },
+    {
+      "number": 5,
+      "title": "Aquemini",
+      "duration": "5:19",
+      "writer": "Antwan Patton, André Benjamin",
+      "credit": "Patton–Benjamin"
+    },
+    {
+      "number": 6,
+      "title": "Synthesizer",
+      "duration": "5:11",
+      "writer": "Antwan Patton, André Benjamin, George Clinton",
+      "credit": "Patton, Benjamin, Clinton"
+    },
+    {
+      "number": 7,
+      "title": "Slump",
+      "duration": "5:09",
+      "writer": "Antwan Patton, Jamahr Williams, Frederick Bell",
+      "credit": "Patton, Williams, Bell"
+    },
+    {
+      "number": 8,
+      "title": "West Savannah",
+      "duration": "4:03",
+      "writer": "Organized Noize, Antwan Patton",
+      "credit": "Noize–Patton"
+    },
+    {
+      "number": 9,
+      "title": "Da Art of Storytellin' (Pt. 1)",
+      "duration": "3:43",
+      "writer": "David Sheats, Antwan Patton, André Benjamin",
+      "credit": "Sheats, Patton, Benjamin"
+    },
+    {
+      "number": 10,
+      "title": "Da Art of Storytellin' (Pt. 2)",
+      "duration": "2:48",
+      "writer": "David Sheats, Antwan Patton, André Benjamin",
+      "credit": "Sheats, Patton, Benjamin"
+    },
+    {
+      "number": 11,
+      "title": "Mamacita",
+      "duration": "5:52",
+      "writer": "Organized Noize, Antwan Patton, André Benjamin, Masada Hogans, Erin Johnson",
+      "credit": "Noize, Patton, Benjamin, Hogans, Johnson"
+    },
+    {
+      "number": 12,
+      "title": "SpottieOttieDopaliscious",
+      "duration": "7:07",
+      "writer": "Antwan Patton, André Benjamin, Patrick Brown",
+      "credit": "Patton, Benjamin, Brown"
+    },
+    {
+      "number": 13,
+      "title": "Y'all Scared",
+      "duration": "4:50",
+      "writer": "David Sheats, Antwan Patton, André Benjamin, Robert Barnett, Willie Knighton, Jr., Cameron Gipp",
+      "credit": "Sheats, Patton, Benjamin, Barnett, Knighton, Jr., Gipp"
+    },
+    {
+      "number": 14,
+      "title": "Nathaniel",
+      "duration": "1:10",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 15,
+      "title": "Liberation",
+      "duration": "8:46",
+      "writer": "Antwan Patton, André Benjamin, Ruben Bailey, Erica Wright, Joi Gilliam, Myrna Crenshaw, Thomas Burton",
+      "credit": "Patton, Benjamin, Bailey, Wright, Gilliam, Crenshaw, Burton"
+    },
+    {
+      "number": 16,
+      "title": "Chonkyfire",
+      "duration": "6:10",
+      "writer": "Antwan Patton, André Benjamin",
+      "credit": "Patton–Benjamin"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Andre 3000",
+        "roles": "Vocals, kalimba (on \"Hold On, Be Strong\")"
+      },
+      {
+        "name": "Big Boi",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Raekwon",
+        "roles": "Vocals"
+      },
+      {
+        "name": "The Four Phonics",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Erykah Badu",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Ruben Bailey",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Big Gipp",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Pat Brown",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Cee Lo Green",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Cool Breeze",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Delvida Flaherty",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Joi Gilliam",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Lil' Will",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Goodie Mob",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Witchdoctor",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Joi",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Khujo",
+        "roles": "Vocals"
+      },
+      {
+        "name": "T-Mo",
+        "roles": "Vocals"
+      },
+      {
+        "name": "CJ Jones",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Jamahr Williams",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Whild Peach",
+        "roles": "Vocals"
+      },
+      {
+        "name": "The South Central Chamber Orchestra",
+        "roles": "Strings, woodwind"
+      },
+      {
+        "name": "Marvin \"Chanz\" Parkman",
+        "roles": "Bass guitar, piano, synthesizer"
+      },
+      {
+        "name": "Victor Alexander",
+        "roles": "Drums"
+      },
+      {
+        "name": "Omar Phillips",
+        "roles": "Percussion"
+      },
+      {
+        "name": "Darian Emory",
+        "roles": "Horn"
+      },
+      {
+        "name": "LaMarquis Mark Jefferson",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Skinny Miracles",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Kenneth Wright",
+        "roles": "Synthesizer"
+      },
+      {
+        "name": "Craig Love",
+        "roles": "Guitar"
+      },
+      {
+        "name": "Tomi Martin",
+        "roles": "Guitar"
+      },
+      {
+        "name": "Martin Terry",
+        "roles": "Electric guitar"
+      },
+      {
+        "name": "Jim Sitterly",
+        "roles": "Violin"
+      },
+      {
+        "name": "Mr. DJ",
+        "roles": "Scratching"
+      },
+      {
+        "name": "George Clinton",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Sleepy Brown",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Jermaine Smith",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Jim Smith",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Debra Killings",
+        "roles": "Background vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "Charles Veal",
+        "roles": "Concert master, orchestral arrangements"
+      },
+      {
+        "name": "Babyface",
+        "roles": "Executive producer"
+      },
+      {
+        "name": "OutKast",
+        "roles": "Executive producer, producer"
+      },
+      {
+        "name": "Organized Noize",
+        "roles": "Composer, executive producer, producer, programming"
+      },
+      {
+        "name": "Mr. DJ Sheats",
+        "roles": "Arranger, mixing, producer"
+      },
+      {
+        "name": "Courtney Taylor",
+        "roles": "Coordination"
+      },
+      {
+        "name": "Josh Butler",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Jonnie Davis \"Most\"",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Shawn Grove",
+        "roles": "Mixing assistant"
+      },
+      {
+        "name": "Claudine Pontier",
+        "roles": "Mixing assistant"
+      },
+      {
+        "name": "Brian Gardner",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Blake Eiseman",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Jean B. Smit",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Bernasky Wall",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Ryan Williams",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Ralph Cacciurri",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Ricco Lumpkins",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Alberto Perez",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Jason Rome",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Kenny Stallworth",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Jason Stokes",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Katy Teasdale",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "D.L. Warfield",
+        "roles": "Art direction, design"
+      },
+      {
+        "name": "Nigel Sawyer",
+        "roles": "Assistant art director, design assistant"
+      },
+      {
+        "name": "Greg Hawkins",
+        "roles": "Artwork"
+      },
+      {
+        "name": "Tom Smugala",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

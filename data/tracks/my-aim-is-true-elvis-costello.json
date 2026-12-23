@@ -1,0 +1,148 @@
+{
+  "slug": "my-aim-is-true-elvis-costello",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Welcome to the Working Week",
+      "duration": "1:20",
+      "writer": "Elvis Costello",
+      "credit": "Costello"
+    },
+    {
+      "number": 2,
+      "title": "Miracle Man",
+      "duration": "2:40",
+      "writer": "Elvis Costello",
+      "credit": "Costello"
+    },
+    {
+      "number": 3,
+      "title": "No Dancing",
+      "duration": "2:30",
+      "writer": "Elvis Costello",
+      "credit": "Costello"
+    },
+    {
+      "number": 4,
+      "title": "Blame It on Cain",
+      "duration": "2:00",
+      "writer": "Elvis Costello",
+      "credit": "Costello"
+    },
+    {
+      "number": 5,
+      "title": "Alison",
+      "duration": "2:00",
+      "writer": "Elvis Costello",
+      "credit": "Costello"
+    },
+    {
+      "number": 6,
+      "title": "Sneaky Feelings",
+      "duration": "2:30",
+      "writer": "Elvis Costello",
+      "credit": "Costello"
+    },
+    {
+      "number": 7,
+      "title": "(The Angels Wanna Wear My) Red Shoes",
+      "duration": "2:30",
+      "writer": "Elvis Costello",
+      "credit": "Costello"
+    },
+    {
+      "number": 8,
+      "title": "Less Than Zero",
+      "duration": "1:30",
+      "writer": "Elvis Costello",
+      "credit": "Costello"
+    },
+    {
+      "number": 9,
+      "title": "Mystery Dance",
+      "duration": "2:00",
+      "writer": "Elvis Costello",
+      "credit": "Costello"
+    },
+    {
+      "number": 10,
+      "title": "Pay It Back",
+      "duration": "2:00",
+      "writer": "Elvis Costello",
+      "credit": "Costello"
+    },
+    {
+      "number": 11,
+      "title": "I'm Not Angry",
+      "duration": "3:30",
+      "writer": "Elvis Costello",
+      "credit": "Costello"
+    },
+    {
+      "number": 12,
+      "title": "Waiting for the End of the World",
+      "duration": "3:40",
+      "writer": "Elvis Costello",
+      "credit": "Costello"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Elvis Costello",
+        "roles": "Vocals, guitar, piano and drumsticks on \"Mystery Dance\""
+      },
+      {
+        "name": "John McFee",
+        "roles": "Lead guitar, pedal steel guitar, backing vocals"
+      },
+      {
+        "name": "Sean Hopper",
+        "roles": "Piano, organ, backing vocals"
+      },
+      {
+        "name": "Johnny Ciambotti",
+        "roles": "Bass, backing vocals"
+      },
+      {
+        "name": "Mickey Shine",
+        "roles": "Drums"
+      },
+      {
+        "name": "Stan Shaw",
+        "roles": "Organ on \"Less Than Zero\""
+      },
+      {
+        "name": "Nick Lowe",
+        "roles": "Backing vocals, piano, drumsticks and bass on \"Mystery Dance\""
+      },
+      {
+        "name": "Andrew Bodnar",
+        "roles": "Bass on \"Watching the Detectives\""
+      },
+      {
+        "name": "Steve Goulding",
+        "roles": "Drums on \"Watching the Detectives\""
+      },
+      {
+        "name": "Steve Nieve",
+        "roles": "Organ and piano overdubs on \"Watching the Detectives\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Nick Lowe",
+        "roles": "Producer"
+      },
+      {
+        "name": "Barry \"Bazza\" Farmer",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Wendy Sherman",
+        "roles": "Art direction, design"
+      }
+    ]
+  }
+}

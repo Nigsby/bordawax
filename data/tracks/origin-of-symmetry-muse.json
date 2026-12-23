@@ -1,0 +1,209 @@
+{
+  "slug": "origin-of-symmetry-muse",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "New Born",
+      "duration": "6:03",
+      "writer": "Matt Bellamy",
+      "credit": "Bellamy"
+    },
+    {
+      "number": 2,
+      "title": "Bliss",
+      "duration": "4:12",
+      "writer": "Matt Bellamy",
+      "credit": "Bellamy"
+    },
+    {
+      "number": 3,
+      "title": "Space Dementia",
+      "duration": "6:20",
+      "writer": "Matt Bellamy",
+      "credit": "Bellamy"
+    },
+    {
+      "number": 4,
+      "title": "Hyper Music",
+      "duration": "3:20",
+      "writer": "Matt Bellamy",
+      "credit": "Bellamy"
+    },
+    {
+      "number": 5,
+      "title": "Plug In Baby",
+      "duration": "3:40",
+      "writer": "Matt Bellamy",
+      "credit": "Bellamy"
+    },
+    {
+      "number": 6,
+      "title": "Citizen Erased",
+      "duration": "7:19",
+      "writer": "Matt Bellamy",
+      "credit": "Bellamy"
+    },
+    {
+      "number": 7,
+      "title": "Micro Cuts",
+      "duration": "3:38",
+      "writer": "Matt Bellamy",
+      "credit": "Bellamy"
+    },
+    {
+      "number": 8,
+      "title": "Screenager",
+      "duration": "4:20",
+      "writer": "Matt Bellamy",
+      "credit": "Bellamy"
+    },
+    {
+      "number": 9,
+      "title": "Darkshines",
+      "duration": "4:47",
+      "writer": "Matt Bellamy",
+      "credit": "Bellamy"
+    },
+    {
+      "number": 10,
+      "title": "Feeling Good",
+      "duration": "3:19",
+      "writer": "Matt Bellamy",
+      "credit": "Bellamy"
+    },
+    {
+      "number": 11,
+      "title": "Megalomania",
+      "duration": "4:40",
+      "writer": "Matt Bellamy",
+      "credit": "Bellamy"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Matt Bellamy",
+        "roles": "Lead vocals, guitars, keyboards; string arrangement, production, mixing"
+      },
+      {
+        "name": "Chris Wolstenholme",
+        "roles": "Basses, backing vocals, vibraphone; production, mixing"
+      },
+      {
+        "name": "Dominic Howard",
+        "roles": "Drums, percussion; production, mixing"
+      },
+      {
+        "name": "Jacqueline Norrie",
+        "roles": "Violin"
+      },
+      {
+        "name": "Sara Herbert",
+        "roles": "Violin"
+      },
+      {
+        "name": "Clare Finnimore",
+        "roles": "Viola"
+      },
+      {
+        "name": "Caroline Lavelle",
+        "roles": "Cello"
+      }
+    ],
+    "production": [
+      {
+        "name": "Blue Source",
+        "roles": "Art direction"
+      },
+      {
+        "name": "William Eagar",
+        "roles": "Cover image"
+      },
+      {
+        "name": "Darrell Gibbs",
+        "roles": "Artwork"
+      },
+      {
+        "name": "Austin",
+        "roles": "Artwork"
+      },
+      {
+        "name": "Leo Marcantonio",
+        "roles": "Artwork"
+      },
+      {
+        "name": "Tomi Oladipo",
+        "roles": "Artwork"
+      },
+      {
+        "name": "Butch Gordon",
+        "roles": "Artwork"
+      },
+      {
+        "name": "Tim Berry",
+        "roles": "Artwork"
+      },
+      {
+        "name": "Adam Cruickshank",
+        "roles": "Artwork"
+      },
+      {
+        "name": "Marilyn Petridean",
+        "roles": "Artwork"
+      },
+      {
+        "name": "Simon Earith",
+        "roles": "Artwork"
+      },
+      {
+        "name": "David Foldvari",
+        "roles": "Artwork"
+      },
+      {
+        "name": "David Bottrill",
+        "roles": "Production and engineering (tracks 1, 2, 5 and 9)"
+      },
+      {
+        "name": "John Leckie",
+        "roles": "Production and engineering (tracks 3, 4, 6–8, 10 and 11)"
+      },
+      {
+        "name": "Ric Peet",
+        "roles": "Engineering (tracks 3, 4, 6–8, 10 and 11)"
+      },
+      {
+        "name": "Steve Cooper",
+        "roles": "Additional engineering (tracks 1, 2, 5 and 9)"
+      },
+      {
+        "name": "Chris Brown",
+        "roles": "Additional engineering and programming (tracks 3, 4, 6–8, 10 and 11)"
+      },
+      {
+        "name": "Mark Thomas",
+        "roles": "Assistant engineering (tracks 2, 4, 5 and 7)"
+      },
+      {
+        "name": "Claire Lewis",
+        "roles": "Assistant engineering (tracks 3, 4, 6–8, 10 and 11)"
+      },
+      {
+        "name": "Damon Iddins",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Mirek Styles",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "John Cornfield",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Ray Staff",
+        "roles": "Mastering"
+      }
+    ]
+  }
+}

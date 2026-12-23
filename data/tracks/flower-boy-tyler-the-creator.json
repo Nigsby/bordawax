@@ -1,0 +1,222 @@
+{
+  "slug": "flower-boy-tyler-the-creator",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Foreword",
+      "duration": "3:14",
+      "writer": "Tyler Okonma, Alex O'Connor, Michael Karoli, Jaki Liebezeit, Irmin Schmidt, Holger Schuering, Damo Suzuki",
+      "credit": "Okonma, O'Connor, Karoli, Liebezeit, Schmidt, Schuering, Suzuki"
+    },
+    {
+      "number": 2,
+      "title": "Where This Flower Blooms",
+      "duration": "3:14",
+      "writer": "Tyler Okonma, Frank Ocean",
+      "credit": "Okonma–Ocean"
+    },
+    {
+      "number": 3,
+      "title": "Sometimes...",
+      "duration": "0:36",
+      "writer": "Tyler, the Creator",
+      "credit": "Tyler–Creator"
+    },
+    {
+      "number": 4,
+      "title": "See You Again",
+      "duration": "3:00",
+      "writer": "Tyler, the Creator",
+      "credit": "Tyler–Creator"
+    },
+    {
+      "number": 5,
+      "title": "Who Dat Boy",
+      "duration": "3:25",
+      "writer": "Tyler Okonma, Rakim Mayers",
+      "credit": "Okonma–Mayers"
+    },
+    {
+      "number": 6,
+      "title": "Pothole",
+      "duration": "3:57",
+      "writer": "Tyler Okonma, Roy Ayers",
+      "credit": "Okonma–Ayers"
+    },
+    {
+      "number": 7,
+      "title": "Garden Shed",
+      "duration": "3:43",
+      "writer": "Tyler Okonma, Estelle Swaray",
+      "credit": "Okonma–Swaray"
+    },
+    {
+      "number": 8,
+      "title": "Boredom",
+      "duration": "5:20",
+      "writer": "Tyler, the Creator",
+      "credit": "Tyler–Creator"
+    },
+    {
+      "number": 9,
+      "title": "I Ain't Got Time!",
+      "duration": "3:26",
+      "writer": "Tyler, the Creator",
+      "credit": "Tyler–Creator"
+    },
+    {
+      "number": 10,
+      "title": "911 / Mr. Lonely",
+      "duration": "4:15",
+      "writer": "Tyler Okonma, Frank Ocean, Raymond Calhoun",
+      "credit": "Okonma, Ocean, Calhoun"
+    },
+    {
+      "number": 11,
+      "title": "Droppin' Seeds",
+      "duration": "1:00",
+      "writer": "Tyler Okonma, Dwayne Carter, Jr.",
+      "credit": "Okonma, Carter, Jr."
+    },
+    {
+      "number": 12,
+      "title": "November",
+      "duration": "3:45",
+      "writer": "Tyler, the Creator",
+      "credit": "Tyler–Creator"
+    },
+    {
+      "number": 13,
+      "title": "Glitter",
+      "duration": "3:44",
+      "writer": "Tyler, the Creator",
+      "credit": "Tyler–Creator"
+    },
+    {
+      "number": 14,
+      "title": "Enjoy Right Now, Today",
+      "duration": "3:55",
+      "writer": "Tyler, the Creator",
+      "credit": "Tyler–Creator"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Tyler, the Creator",
+        "roles": "Lead vocals, production, recording, art, packaging design"
+      },
+      {
+        "name": "Rex Orange County",
+        "roles": "Featured vocals (tracks 1, 8), background vocals (track 7)"
+      },
+      {
+        "name": "Frank Ocean",
+        "roles": "Featured vocals (tracks 2, 10)"
+      },
+      {
+        "name": "Kali Uchis",
+        "roles": "Featured vocals (track 4)"
+      },
+      {
+        "name": "ASAP Rocky",
+        "roles": "Featured vocals (track 5), additional vocals (track 10)"
+      },
+      {
+        "name": "Jaden Smith",
+        "roles": "Featured vocals (track 6)"
+      },
+      {
+        "name": "Estelle",
+        "roles": "Featured vocals (track 7)"
+      },
+      {
+        "name": "Anna of the North",
+        "roles": "Featured vocals (track 8), additional vocals (track 10)"
+      },
+      {
+        "name": "Steve Lacy",
+        "roles": "Featured vocals (track 10), guitar (track 13)"
+      },
+      {
+        "name": "Lil Wayne",
+        "roles": "Featured vocals (track 11)"
+      },
+      {
+        "name": "Pharrell Williams",
+        "roles": "Vocals (track 14)"
+      },
+      {
+        "name": "Shane Powers",
+        "roles": "Additional vocals (track 3)"
+      },
+      {
+        "name": "Corinne Bailey Rae",
+        "roles": "Additional vocals (track 8)"
+      },
+      {
+        "name": "Davon \"Jasper\" Wilson",
+        "roles": "Additional vocals (track 10)"
+      },
+      {
+        "name": "Schoolboy Q",
+        "roles": "Additional vocals (track 10)"
+      },
+      {
+        "name": "Lionel Boyce",
+        "roles": "Additional vocals (track 10)"
+      },
+      {
+        "name": "Alexander Brettin",
+        "roles": "Background vocals (track 6)"
+      },
+      {
+        "name": "Austin Feinstein",
+        "roles": "Guitar (tracks 1, 7, 8)"
+      },
+      {
+        "name": "Sofia Okkonen",
+        "roles": "Photography"
+      },
+      {
+        "name": "Wyatt",
+        "roles": "Photography"
+      }
+    ],
+    "production": [
+      {
+        "name": "Vic Wainstein",
+        "roles": "Recording"
+      },
+      {
+        "name": "Derek Jenner",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Josh Sellers",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Neal H Pogue",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Zachary Acosta",
+        "roles": "Mixing assistance"
+      },
+      {
+        "name": "Mike Bozzi",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Eric White",
+        "roles": "Art"
+      },
+      {
+        "name": "Koopz",
+        "roles": "Packaging design"
+      }
+    ]
+  }
+}

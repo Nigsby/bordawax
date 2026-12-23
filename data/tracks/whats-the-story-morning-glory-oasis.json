@@ -1,0 +1,164 @@
+{
+  "slug": "whats-the-story-morning-glory-oasis",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Hello",
+      "duration": "3:21",
+      "writer": "Noel Gallagher, Gary Glitter, Mike Leander",
+      "credit": "Gallagher, Glitter, Leander"
+    },
+    {
+      "number": 2,
+      "title": "Roll with It",
+      "duration": "3:59",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 3,
+      "title": "Wonderwall",
+      "duration": "4:18",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 4,
+      "title": "Don't Look Back in Anger",
+      "duration": "4:48",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 5,
+      "title": "Hey Now!",
+      "duration": "5:41",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 6,
+      "title": "",
+      "duration": "0:44",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 7,
+      "title": "Some Might Say",
+      "duration": "5:29",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 8,
+      "title": "Cast No Shadow",
+      "duration": "4:51",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 9,
+      "title": "She's Electric",
+      "duration": "3:40",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 10,
+      "title": "Morning Glory",
+      "duration": "5:03",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 11,
+      "title": "",
+      "duration": "0:39",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 12,
+      "title": "Champagne Supernova",
+      "duration": "7:27",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Liam Gallagher",
+        "roles": "Vocals (1–3, 5, 7–10, 12), tambourine"
+      },
+      {
+        "name": "Noel Gallagher",
+        "roles": "Lead guitar, acoustic guitar, backing vocals, lead vocals (4), Mellotron, piano, EBow, bass (3, 6, 8, 9, 11), production"
+      },
+      {
+        "name": "Paul \"Bonehead\" Arthurs",
+        "roles": "Rhythm guitar (all except 3), Mellotron, piano, Hammond organ (4)"
+      },
+      {
+        "name": "Paul \"Guigsy\" McGuigan",
+        "roles": "Bass (1, 2, 4, 5, 7, 10, 12)"
+      },
+      {
+        "name": "Alan \"Whitey\" White",
+        "roles": "Drums, percussion (all except 7)"
+      },
+      {
+        "name": "Tony McCarroll",
+        "roles": "Drums (7)"
+      },
+      {
+        "name": "Brian Cannon",
+        "roles": "Keyboards (10)"
+      },
+      {
+        "name": "Owen Morris",
+        "roles": "Kurzweil strings (3, 4), Mellotron (12)"
+      },
+      {
+        "name": "Paul Weller",
+        "roles": "Lead guitar (6, 11, 12), backing vocals (12), harmonica (6, 11), whistle (12)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Owen Morris",
+        "roles": "Production"
+      },
+      {
+        "name": "Neil Dorfsman",
+        "roles": "Multichannel mixing (SACD version)"
+      },
+      {
+        "name": "David Swope",
+        "roles": "Assistant mixing (SACD version)"
+      },
+      {
+        "name": "Barry Grint",
+        "roles": "Original audio mastering at Abbey Road Studios"
+      },
+      {
+        "name": "Vlado Meller",
+        "roles": "Mastering (SACD version)"
+      },
+      {
+        "name": "Michael Spencer Jones",
+        "roles": "Photography"
+      },
+      {
+        "name": "Brian Cannon",
+        "roles": "Artwork, design"
+      },
+      {
+        "name": "Mathew Sankey",
+        "roles": "Assistant design"
+      }
+    ]
+  }
+}

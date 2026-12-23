@@ -1,0 +1,136 @@
+{
+  "slug": "disintegration-the-cure",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Plainsong",
+      "duration": "5:17",
+      "writer": "Robert Smith",
+      "credit": "Smith"
+    },
+    {
+      "number": 2,
+      "title": "Pictures of You",
+      "duration": "7:28",
+      "writer": "Robert Smith",
+      "credit": "Smith"
+    },
+    {
+      "number": 3,
+      "title": "Closedown",
+      "duration": "4:18",
+      "writer": "Robert Smith",
+      "credit": "Smith"
+    },
+    {
+      "number": 4,
+      "title": "Love Song",
+      "duration": "3:29",
+      "writer": "Robert Smith",
+      "credit": "Smith"
+    },
+    {
+      "number": 5,
+      "title": "Last Dance",
+      "duration": "4:45",
+      "writer": "Robert Smith",
+      "credit": "Smith"
+    },
+    {
+      "number": 6,
+      "title": "Lullaby",
+      "duration": "4:09",
+      "writer": "Robert Smith",
+      "credit": "Smith"
+    },
+    {
+      "number": 7,
+      "title": "Fascination Street",
+      "duration": "5:16",
+      "writer": "Robert Smith",
+      "credit": "Smith"
+    },
+    {
+      "number": 8,
+      "title": "Prayers for Rain",
+      "duration": "6:08",
+      "writer": "Robert Smith",
+      "credit": "Smith"
+    },
+    {
+      "number": 9,
+      "title": "The Same Deep Water as You",
+      "duration": "9:22",
+      "writer": "Robert Smith",
+      "credit": "Smith"
+    },
+    {
+      "number": 10,
+      "title": "Disintegration",
+      "duration": "8:19",
+      "writer": "Robert Smith",
+      "credit": "Smith"
+    },
+    {
+      "number": 11,
+      "title": "Homesick",
+      "duration": "7:07",
+      "writer": "Robert Smith",
+      "credit": "Smith"
+    },
+    {
+      "number": 12,
+      "title": "Untitled",
+      "duration": "6:33",
+      "writer": "Robert Smith",
+      "credit": "Smith"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Robert Smith",
+        "roles": "Guitars, vocals, keyboards, six-string bass"
+      },
+      {
+        "name": "Simon Gallup",
+        "roles": "Bass, keyboards"
+      },
+      {
+        "name": "Porl Thompson",
+        "roles": "Guitars"
+      },
+      {
+        "name": "Boris Williams",
+        "roles": "Drums, percussion"
+      },
+      {
+        "name": "Roger O'Donnell",
+        "roles": "Keyboards"
+      },
+      {
+        "name": "Lol Tolhurst",
+        "roles": "\"other instruments\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Robert Smith",
+        "roles": "Production, engineering"
+      },
+      {
+        "name": "David M. Allen",
+        "roles": "Production, engineering"
+      },
+      {
+        "name": "Richard Sullivan",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Roy Spong",
+        "roles": "Engineering"
+      }
+    ]
+  }
+}

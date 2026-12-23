@@ -1,0 +1,261 @@
+{
+  "slug": "the-blueprint-jay-z",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "The Ruler's Back",
+      "duration": "3:50",
+      "writer": "Shawn Carter, Roosevelt Harrell III, Phil Hurtt, Walter Sigler",
+      "credit": "Carter, III, Hurtt, Sigler"
+    },
+    {
+      "number": 2,
+      "title": "Takeover",
+      "duration": "5:13",
+      "writer": "Shawn Carter, Kanye West, Eric Burdon, Lawrence Parker, Alan Lomax, Bryan Chandler, Rodney Lemay, Jim Morrison, John Densmore, Robby Krieger, Ray Manzarek",
+      "credit": "Carter, West, Burdon, Parker, Lomax, Chandler, Lemay, Morrison, Densmore, Krieger, Manzarek"
+    },
+    {
+      "number": 3,
+      "title": "Izzo (H.O.V.A.)",
+      "duration": "4:00",
+      "writer": "Shawn Carter, Kanye West, Berry Gordy, Alphonso Mizell, Freddie Perren, Deke Richards",
+      "credit": "Carter, West, Gordy, Mizell, Perren, Richards"
+    },
+    {
+      "number": 4,
+      "title": "Girls, Girls, Girls",
+      "duration": "4:35",
+      "writer": "Shawn Carter, Justin Smith, Tom Brock, Robert Relf",
+      "credit": "Carter, Smith, Brock, Relf"
+    },
+    {
+      "number": 5,
+      "title": "Jigga That Nigga",
+      "duration": "3:24",
+      "writer": "Shawn Carter, Jean-Claude Olivier, Samuel Barnes",
+      "credit": "Carter, Olivier, Barnes"
+    },
+    {
+      "number": 6,
+      "title": "U Don't Know",
+      "duration": "3:19",
+      "writer": "Shawn Carter, Justin Smith, Bobby Byrd",
+      "credit": "Carter, Smith, Byrd"
+    },
+    {
+      "number": 7,
+      "title": "Hola' Hovito",
+      "duration": "4:33",
+      "writer": "Shawn Carter, Timothy Mosley",
+      "credit": "Carter–Mosley"
+    },
+    {
+      "number": 8,
+      "title": "Heart of the City (Ain't No Love)",
+      "duration": "3:43",
+      "writer": "Shawn Carter, Kanye West, Michael Price, Dan Walsh",
+      "credit": "Carter, West, Price, Walsh"
+    },
+    {
+      "number": 9,
+      "title": "Never Change",
+      "duration": "3:59",
+      "writer": "Shawn Carter, Kanye West, Robert Eugene Miller",
+      "credit": "Carter, West, Miller"
+    },
+    {
+      "number": 10,
+      "title": "Song Cry",
+      "duration": "5:04",
+      "writer": "Shawn Carter, Justin Smith, Douglas Gibbs, Ralph Johnson",
+      "credit": "Carter, Smith, Gibbs, Johnson"
+    },
+    {
+      "number": 11,
+      "title": "All I Need",
+      "duration": "4:27",
+      "writer": "Shawn Carter, Schevise Harrell, Michael D. Monroe",
+      "credit": "Carter, Harrell, Monroe"
+    },
+    {
+      "number": 12,
+      "title": "Renegade",
+      "duration": "5:38",
+      "writer": "Shawn Carter, Marshall Mathers, Luis Resto",
+      "credit": "Carter, Mathers, Resto"
+    },
+    {
+      "number": 13,
+      "title": "Blueprint (Momma Loves Me)",
+      "duration": "3:41",
+      "writer": "Shawn Carter, Schevise Harrell, Al Green",
+      "credit": "Carter, Harrell, Green"
+    },
+    {
+      "number": 14,
+      "title": "Breathe Easy (Lyrical Exercise)",
+      "duration": "3:45",
+      "writer": "Shawn Carter, Justin Smith, Tyrone Thomas, August Moon, Gerald Brown, Stanley Clarke, Michael Garson, Raymond Gomez",
+      "credit": "Carter, Smith, Thomas, Moon, Brown, Clarke, Garson, Gomez"
+    },
+    {
+      "number": 15,
+      "title": "Girls, Girls, Girls (Part 2)",
+      "duration": "4:14",
+      "writer": "Shawn Carter, Justin Smith, Robert Poindexter, Jackie Members",
+      "credit": "Carter, Smith, Poindexter, Members"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Slick Rick",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Q-Tip",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Biz Markie",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Demme Ulloa",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Schevise Harrell",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Lauren Leek",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Keon Bryce",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Stephanie Miller",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Michele Mills",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Josey Scott",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Victor Flowers",
+        "roles": "Organ"
+      },
+      {
+        "name": "Kanye West",
+        "roles": "Producer, vocals"
+      },
+      {
+        "name": "DJ Head",
+        "roles": "Drum programming"
+      },
+      {
+        "name": "Jonathan Mannion",
+        "roles": "Photography"
+      }
+    ],
+    "production": [
+      {
+        "name": "Shawn \"Jay-Z\" Carter",
+        "roles": "Performer, executive producer"
+      },
+      {
+        "name": "Eminem",
+        "roles": "Performer, producer, mixing"
+      },
+      {
+        "name": "Just Blaze",
+        "roles": "Producer"
+      },
+      {
+        "name": "Bink",
+        "roles": "Producer"
+      },
+      {
+        "name": "Timbaland",
+        "roles": "Producer"
+      },
+      {
+        "name": "Poke & Tone",
+        "roles": "Producer"
+      },
+      {
+        "name": "Damon Dash",
+        "roles": "Executive producer"
+      },
+      {
+        "name": "Kareem \"Biggs\" Burke",
+        "roles": "Executive producer"
+      },
+      {
+        "name": "Gimel \"Young Guru\" Keaton",
+        "roles": "Engineer, mixing"
+      },
+      {
+        "name": "Jimmy Douglas",
+        "roles": "Engineer, mixing"
+      },
+      {
+        "name": "Rajon Wright",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Shane Woodley",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Jason Goldstein",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Richard Huredia",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Supa Engineer \"Duro\"",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Doug Wilson",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Tony Vanias",
+        "roles": "Recording director"
+      },
+      {
+        "name": "Tony Dawsey",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Jason Noto",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Della Valle",
+        "roles": "Images"
+      },
+      {
+        "name": "Dana \"Sonni Black\" Anderson",
+        "roles": "Composer"
+      },
+      {
+        "name": "Sonet Lumiere Philadelphia",
+        "roles": "Music publisher"
+      }
+    ]
+  }
+}

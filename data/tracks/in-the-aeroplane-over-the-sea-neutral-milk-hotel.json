@@ -1,0 +1,137 @@
+{
+  "slug": "in-the-aeroplane-over-the-sea-neutral-milk-hotel",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "The King of Carrot Flowers, Pt. One",
+      "duration": "2:00",
+      "writer": "Jeff Mangum",
+      "credit": "Mangum"
+    },
+    {
+      "number": 2,
+      "title": "The King of Carrot Flowers, Pts. Two & Three",
+      "duration": "3:06",
+      "writer": "Jeremy Barnes, Julian Koster, Jeff Mangum, Scott Spillane",
+      "credit": "Barnes, Koster, Mangum, Spillane"
+    },
+    {
+      "number": 3,
+      "title": "In the Aeroplane Over the Sea",
+      "duration": "3:22",
+      "writer": "Jeff Mangum",
+      "credit": "Mangum"
+    },
+    {
+      "number": 4,
+      "title": "Two-Headed Boy",
+      "duration": "4:26",
+      "writer": "Jeff Mangum",
+      "credit": "Mangum"
+    },
+    {
+      "number": 5,
+      "title": "The Fool",
+      "duration": "1:53",
+      "writer": "Scott Spillane",
+      "credit": "Spillane"
+    },
+    {
+      "number": 6,
+      "title": "Holland, 1945",
+      "duration": "3:15",
+      "writer": "Jeff Mangum",
+      "credit": "Mangum"
+    },
+    {
+      "number": 7,
+      "title": "Communist Daughter",
+      "duration": "1:57",
+      "writer": "Jeff Mangum",
+      "credit": "Mangum"
+    },
+    {
+      "number": 8,
+      "title": "Oh Comely",
+      "duration": "8:18",
+      "writer": "Jeff Mangum",
+      "credit": "Mangum"
+    },
+    {
+      "number": 9,
+      "title": "Ghost",
+      "duration": "4:08",
+      "writer": "Jeff Mangum",
+      "credit": "Mangum"
+    },
+    {
+      "number": 10,
+      "title": "[untitled]",
+      "duration": "2:16",
+      "writer": "Jeff Mangum",
+      "credit": "Mangum"
+    },
+    {
+      "number": 11,
+      "title": "Two-Headed Boy, Pt. Two",
+      "duration": "5:13",
+      "writer": "Jeff Mangum",
+      "credit": "Mangum"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Jeff Mangum",
+        "roles": "Guitar, vocals, organ, floor tom, bowed fuzz bass, tapes, shortwave radio"
+      },
+      {
+        "name": "Jeremy Barnes",
+        "roles": "Drums, organ"
+      },
+      {
+        "name": "Scott Spillane",
+        "roles": "Trumpet, flugelhorn, trombone, euphonium"
+      },
+      {
+        "name": "Julian Koster",
+        "roles": "Wandering Genie organ, singing saw, bowed banjo, accordion, white noise"
+      },
+      {
+        "name": "Robert Schneider",
+        "roles": "Home organ, air organ, fuzz bass, harmony vocal, one-note piano"
+      },
+      {
+        "name": "Rick Benjamin",
+        "roles": "Trombone"
+      },
+      {
+        "name": "Marisa Bissinger",
+        "roles": "Saxophone, flugelhorn"
+      }
+    ],
+    "production": [
+      {
+        "name": "Laura Carter",
+        "roles": "Zanzithophone"
+      },
+      {
+        "name": "Michelle Anderson",
+        "roles": "Uilleann pipes"
+      },
+      {
+        "name": "Chris Bilheimer",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Jeff Mangum",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Brian Dewan",
+        "roles": "\"Flying Victrola\" illustration"
+      }
+    ]
+  }
+}

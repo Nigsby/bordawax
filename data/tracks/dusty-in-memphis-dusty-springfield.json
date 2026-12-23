@@ -1,0 +1,225 @@
+{
+  "slug": "dusty-in-memphis-dusty-springfield",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Just a Little Lovin'",
+      "duration": "2:18",
+      "writer": "Barry Mann, Cynthia Weil",
+      "credit": "Mann–Weil"
+    },
+    {
+      "number": 2,
+      "title": "So Much Love",
+      "duration": "3:29",
+      "writer": "Gerry Goffin, Carole King",
+      "credit": "Goffin–King"
+    },
+    {
+      "number": 3,
+      "title": "Son of a Preacher Man",
+      "duration": "2:27",
+      "writer": "John Hurley, Ronnie Wilkins",
+      "credit": "Hurley–Wilkins"
+    },
+    {
+      "number": 4,
+      "title": "I Don't Want to Hear It Anymore",
+      "duration": "3:07",
+      "writer": "Randy Newman",
+      "credit": "Newman"
+    },
+    {
+      "number": 5,
+      "title": "Don't Forget About Me",
+      "duration": "2:49",
+      "writer": "Gerry Goffin, Carole King",
+      "credit": "Goffin–King"
+    },
+    {
+      "number": 6,
+      "title": "Breakfast in Bed",
+      "duration": "2:55",
+      "writer": "Eddie Hinton, Donnie Fritts",
+      "credit": "Hinton–Fritts"
+    },
+    {
+      "number": 7,
+      "title": "Just One Smile",
+      "duration": "2:39",
+      "writer": "Randy Newman",
+      "credit": "Newman"
+    },
+    {
+      "number": 8,
+      "title": "The Windmills of Your Mind",
+      "duration": "3:49",
+      "writer": "Alan, Marilyn Bergman, Michel Legrand",
+      "credit": "Alan, Bergman, Legrand"
+    },
+    {
+      "number": 9,
+      "title": "In the Land of Make Believe",
+      "duration": "2:30",
+      "writer": "Burt Bacharach, Hal David",
+      "credit": "Bacharach–David"
+    },
+    {
+      "number": 10,
+      "title": "No Easy Way Down",
+      "duration": "3:09",
+      "writer": "Gerry Goffin, Carole King",
+      "credit": "Goffin–King"
+    },
+    {
+      "number": 11,
+      "title": "I Can't Make It Alone",
+      "duration": "3:59",
+      "writer": "Gerry Goffin, Carole King",
+      "credit": "Goffin–King"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Dusty Springfield",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Arif Mardin",
+        "roles": "Producer, arranger, strings arranger, horns arranger"
+      },
+      {
+        "name": "Tom Dowd",
+        "roles": "Producer, arranger, horns arranger, audio engineer"
+      },
+      {
+        "name": "The Sweet Inspirations",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Reggie Young",
+        "roles": "Guitar, electric sitar"
+      },
+      {
+        "name": "Tommy Cogbill",
+        "roles": "Bass guitar, guitar on \"Don't Forget About Me\""
+      },
+      {
+        "name": "Bobby Emmons",
+        "roles": "Organ, electric piano, congas on \"The Windmills of Your Mind\""
+      },
+      {
+        "name": "Bobby Wood",
+        "roles": "Acoustic piano"
+      },
+      {
+        "name": "Gene Chrisman",
+        "roles": "Drums"
+      },
+      {
+        "name": "Mike Leech",
+        "roles": "Congas on \"Don't Forget About Me\" and \"In the Land of Make Believe\""
+      },
+      {
+        "name": "Ed Kollis",
+        "roles": "Harmonica"
+      },
+      {
+        "name": "David Redfern",
+        "roles": "Photography"
+      }
+    ],
+    "production": [
+      {
+        "name": "Jerry Wexler",
+        "roles": "Producer"
+      },
+      {
+        "name": "Gene Orloff",
+        "roles": "Conductor, arranger"
+      },
+      {
+        "name": "Terry Manning",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Dan Hersch",
+        "roles": "Remastering"
+      },
+      {
+        "name": "Bill Inglot",
+        "roles": "Remastering"
+      },
+      {
+        "name": "Jim Feldman",
+        "roles": "Liner notes"
+      },
+      {
+        "name": "Haig Adishian",
+        "roles": "Cover design"
+      },
+      {
+        "name": "Deborah Frost",
+        "roles": "Project assistant"
+      },
+      {
+        "name": "Jeff Barry",
+        "roles": "Producer (relates to bonus materials)"
+      },
+      {
+        "name": "Thom Bell",
+        "roles": "Arranger (relates to bonus materials)"
+      },
+      {
+        "name": "Jim Pierson",
+        "roles": "Compilation producer, liner notes"
+      },
+      {
+        "name": "Dan Hersch",
+        "roles": "Remastering"
+      },
+      {
+        "name": "Jim Feldman",
+        "roles": "Liner notes"
+      },
+      {
+        "name": "Haig Adishian",
+        "roles": "Design"
+      },
+      {
+        "name": "Rachel Gutek",
+        "roles": "Reissue design"
+      },
+      {
+        "name": "Gary Moore",
+        "roles": "Liner notes, digital remastering"
+      },
+      {
+        "name": "Stanley Booth",
+        "roles": "Liner notes"
+      },
+      {
+        "name": "Elvis Costello",
+        "roles": "Liner notes"
+      },
+      {
+        "name": "Jerry Wexler",
+        "roles": "Liner notes"
+      },
+      {
+        "name": "Tom Dowd",
+        "roles": "Liner notes"
+      },
+      {
+        "name": "Arif Mardin",
+        "roles": "Liner notes"
+      },
+      {
+        "name": "Paul Howes",
+        "roles": "Liner notes"
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "slug": "master-of-puppets-metallica",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Battery",
+      "duration": "5:13",
+      "writer": "James Hetfield, Lars Ulrich",
+      "credit": "Hetfield–Ulrich"
+    },
+    {
+      "number": 2,
+      "title": "Master of Puppets",
+      "duration": "8:36",
+      "writer": "James Hetfield, Lars Ulrich, Cliff Burton, Kirk Hammett",
+      "credit": "Hetfield, Ulrich, Burton, Hammett"
+    },
+    {
+      "number": 3,
+      "title": "The Thing That Should Not Be",
+      "duration": "6:37",
+      "writer": "James Hetfield, Lars Ulrich, Kirk Hammett",
+      "credit": "Hetfield, Ulrich, Hammett"
+    },
+    {
+      "number": 4,
+      "title": "Welcome Home (Sanitarium)",
+      "duration": "6:28",
+      "writer": "James Hetfield, Lars Ulrich, Kirk Hammett",
+      "credit": "Hetfield, Ulrich, Hammett"
+    },
+    {
+      "number": 5,
+      "title": "Disposable Heroes",
+      "duration": "8:17",
+      "writer": "James Hetfield, Lars Ulrich, Kirk Hammett",
+      "credit": "Hetfield, Ulrich, Hammett"
+    },
+    {
+      "number": 6,
+      "title": "Leper Messiah",
+      "duration": "5:40",
+      "writer": "James Hetfield, Lars Ulrich",
+      "credit": "Hetfield–Ulrich"
+    },
+    {
+      "number": 7,
+      "title": "Orion",
+      "duration": "8:28",
+      "writer": "James Hetfield, Lars Ulrich, Cliff Burton",
+      "credit": "Hetfield, Ulrich, Burton"
+    },
+    {
+      "number": 8,
+      "title": "Damage, Inc.",
+      "duration": "5:33",
+      "writer": "James Hetfield, Lars Ulrich, Cliff Burton, Kirk Hammett",
+      "credit": "Hetfield, Ulrich, Burton, Hammett"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "James Hetfield",
+        "roles": "Rhythm guitar, vocals, acoustic guitars on \"Battery\", 1st guitar solo on \"Master of Puppets\", 2nd guitar solo on \"Orion\""
+      },
+      {
+        "name": "Lars Ulrich",
+        "roles": "Drums, percussion"
+      },
+      {
+        "name": "Cliff Burton",
+        "roles": "Bass, backing vocals"
+      },
+      {
+        "name": "Kirk Hammett",
+        "roles": "Lead guitar"
+      },
+      {
+        "name": "Jason Newsted",
+        "roles": "Bass and backing vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "Metallica",
+        "roles": "Production"
+      },
+      {
+        "name": "Flemming Rasmussen",
+        "roles": "Production, engineering"
+      },
+      {
+        "name": "Andy Wroblewski",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Michael Wagener",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Mark Wilzcak",
+        "roles": "Assistant mixing engineer"
+      },
+      {
+        "name": "George Marino",
+        "roles": "Mastering, remastering on 1995 re-release"
+      },
+      {
+        "name": "Howie Weinberg, Gentry Studer",
+        "roles": "2017 remastering"
+      },
+      {
+        "name": "Metallica, Peter Mensch",
+        "roles": "Cover concept"
+      },
+      {
+        "name": "Don Brautigam",
+        "roles": "Cover illustration"
+      },
+      {
+        "name": "Ross Halfin",
+        "roles": "Inner sleeve photos"
+      },
+      {
+        "name": "Rich Likong, Ross Halfin, Rob Ellis",
+        "roles": "Back cover photos"
+      },
+      {
+        "name": "Mike Gillies",
+        "roles": "Mixing"
+      }
+    ]
+  }
+}

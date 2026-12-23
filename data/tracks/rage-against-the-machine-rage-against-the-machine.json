@@ -1,0 +1,146 @@
+{
+  "slug": "rage-against-the-machine-rage-against-the-machine",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Bombtrack",
+      "duration": "4:02",
+      "writer": "Rage Against the Machine (Tim Commerford, Zack de la Rocha, Tom Morello, Brad Wilk)",
+      "credit": "Commerford, Rocha, Morello, Wilk)"
+    },
+    {
+      "number": 2,
+      "title": "Killing in the Name",
+      "duration": "5:14",
+      "writer": "Rage Against the Machine (Tim Commerford, Zack de la Rocha, Tom Morello, Brad Wilk)",
+      "credit": "Commerford, Rocha, Morello, Wilk)"
+    },
+    {
+      "number": 3,
+      "title": "Take the Power Back",
+      "duration": "5:36",
+      "writer": "Rage Against the Machine (Tim Commerford, Zack de la Rocha, Tom Morello, Brad Wilk)",
+      "credit": "Commerford, Rocha, Morello, Wilk)"
+    },
+    {
+      "number": 4,
+      "title": "Settle for Nothing",
+      "duration": "4:49",
+      "writer": "Rage Against the Machine (Tim Commerford, Zack de la Rocha, Tom Morello, Brad Wilk)",
+      "credit": "Commerford, Rocha, Morello, Wilk)"
+    },
+    {
+      "number": 5,
+      "title": "Bullet in the Head",
+      "duration": "5:08",
+      "writer": "Rage Against the Machine (Tim Commerford, Zack de la Rocha, Tom Morello, Brad Wilk)",
+      "credit": "Commerford, Rocha, Morello, Wilk)"
+    },
+    {
+      "number": 6,
+      "title": "Know Your Enemy",
+      "duration": "4:57",
+      "writer": "Rage Against the Machine (Tim Commerford, Zack de la Rocha, Tom Morello, Brad Wilk)",
+      "credit": "Commerford, Rocha, Morello, Wilk)"
+    },
+    {
+      "number": 7,
+      "title": "Wake Up",
+      "duration": "6:06",
+      "writer": "Rage Against the Machine (Tim Commerford, Zack de la Rocha, Tom Morello, Brad Wilk)",
+      "credit": "Commerford, Rocha, Morello, Wilk)"
+    },
+    {
+      "number": 8,
+      "title": "Fistful of Steel",
+      "duration": "5:32",
+      "writer": "Rage Against the Machine (Tim Commerford, Zack de la Rocha, Tom Morello, Brad Wilk)",
+      "credit": "Commerford, Rocha, Morello, Wilk)"
+    },
+    {
+      "number": 9,
+      "title": "Township Rebellion",
+      "duration": "5:22",
+      "writer": "Rage Against the Machine (Tim Commerford, Zack de la Rocha, Tom Morello, Brad Wilk)",
+      "credit": "Commerford, Rocha, Morello, Wilk)"
+    },
+    {
+      "number": 10,
+      "title": "Freedom",
+      "duration": "6:06",
+      "writer": "Rage Against the Machine (Tim Commerford, Zack de la Rocha, Tom Morello, Brad Wilk)",
+      "credit": "Commerford, Rocha, Morello, Wilk)"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Zack de la Rocha",
+        "roles": "Vocals, production, art direction"
+      },
+      {
+        "name": "Tom Morello",
+        "roles": "Guitar, production, art direction"
+      },
+      {
+        "name": "Timmy C.",
+        "roles": "Bass, backing vocals, production, art direction"
+      },
+      {
+        "name": "Brad Wilk",
+        "roles": "Drums, percussion, production, art direction"
+      },
+      {
+        "name": "Maynard James Keenan",
+        "roles": "Additional vocals on \"Know Your Enemy\""
+      },
+      {
+        "name": "Stephen Perkins",
+        "roles": "Additional percussion on \"Know Your Enemy\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Craig Doubet",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Stan Katayama",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Nicky Lindeman",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Bob Ludwig",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Garth Richardson",
+        "roles": "Production, engineering"
+      },
+      {
+        "name": "Jeff Sheehan",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Steve Sisco",
+        "roles": "Mixing assistant"
+      },
+      {
+        "name": "Andy Wallace",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Vlado Meller",
+        "roles": "2012 remaster"
+      },
+      {
+        "name": "Steve Hoffman",
+        "roles": "2016 Hybrid SACD remaster"
+      }
+    ]
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "slug": "automatic-for-the-people-r-e-m",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Drive",
+      "duration": "4:31",
+      "writer": "Bill Berry, Peter Buck, Mike Mills, Michael Stipe",
+      "credit": "Berry, Buck, Mills, Stipe"
+    },
+    {
+      "number": 2,
+      "title": "Try Not to Breathe",
+      "duration": "3:50",
+      "writer": "Bill Berry, Peter Buck, Mike Mills, Michael Stipe",
+      "credit": "Berry, Buck, Mills, Stipe"
+    },
+    {
+      "number": 3,
+      "title": "The Sidewinder Sleeps Tonite",
+      "duration": "4:06",
+      "writer": "Bill Berry, Peter Buck, Mike Mills, Michael Stipe",
+      "credit": "Berry, Buck, Mills, Stipe"
+    },
+    {
+      "number": 4,
+      "title": "Everybody Hurts",
+      "duration": "5:17",
+      "writer": "Bill Berry, Peter Buck, Mike Mills, Michael Stipe",
+      "credit": "Berry, Buck, Mills, Stipe"
+    },
+    {
+      "number": 5,
+      "title": "New Orleans Instrumental No. 1",
+      "duration": "2:13",
+      "writer": "Bill Berry, Peter Buck, Mike Mills, Michael Stipe",
+      "credit": "Berry, Buck, Mills, Stipe"
+    },
+    {
+      "number": 6,
+      "title": "Sweetness Follows",
+      "duration": "4:19",
+      "writer": "Bill Berry, Peter Buck, Mike Mills, Michael Stipe",
+      "credit": "Berry, Buck, Mills, Stipe"
+    },
+    {
+      "number": 7,
+      "title": "Monty Got a Raw Deal",
+      "duration": "3:17",
+      "writer": "Bill Berry, Peter Buck, Mike Mills, Michael Stipe",
+      "credit": "Berry, Buck, Mills, Stipe"
+    },
+    {
+      "number": 8,
+      "title": "Ignoreland",
+      "duration": "4:24",
+      "writer": "Bill Berry, Peter Buck, Mike Mills, Michael Stipe",
+      "credit": "Berry, Buck, Mills, Stipe"
+    },
+    {
+      "number": 9,
+      "title": "Star Me Kitten",
+      "duration": "3:15",
+      "writer": "Bill Berry, Peter Buck, Mike Mills, Michael Stipe",
+      "credit": "Berry, Buck, Mills, Stipe"
+    },
+    {
+      "number": 10,
+      "title": "Man on the Moon",
+      "duration": "5:13",
+      "writer": "Bill Berry, Peter Buck, Mike Mills, Michael Stipe",
+      "credit": "Berry, Buck, Mills, Stipe"
+    },
+    {
+      "number": 11,
+      "title": "Nightswimming",
+      "duration": "4:16",
+      "writer": "Bill Berry, Peter Buck, Mike Mills, Michael Stipe",
+      "credit": "Berry, Buck, Mills, Stipe"
+    },
+    {
+      "number": 12,
+      "title": "Find the River",
+      "duration": "3:50",
+      "writer": "Bill Berry, Peter Buck, Mike Mills, Michael Stipe",
+      "credit": "Berry, Buck, Mills, Stipe"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Bill Berry",
+        "roles": "Drums, percussion, backing vocals, electric piano on \"New Orleans Instrumental No. 1\""
+      },
+      {
+        "name": "Peter Buck",
+        "roles": "Electric and acoustic guitars, mandolin, dulcimer on \"Try Not to Breathe\", bouzouki on \"Monty Got a Raw Deal\""
+      },
+      {
+        "name": "Mike Mills",
+        "roles": "Bass guitar, backing vocals, organ, accordion, piano, double bass on \"New Orleans Instrumental No. 1\", fuzz bass on \"Ignoreland\", acoustic guitar on \"Find the River\""
+      },
+      {
+        "name": "Michael Stipe",
+        "roles": "Lead vocals"
+      },
+      {
+        "name": "Scott Litt",
+        "roles": "Harmonica and clavinet on \"Ignoreland\""
+      },
+      {
+        "name": "Knox Chandler",
+        "roles": "Cello on \"Sweetness Follows\" and \"Monty Got A Raw Deal\""
+      },
+      {
+        "name": "Deborah Workman",
+        "roles": "Oboe on \"Nightswimming\""
+      },
+      {
+        "name": "Kathleen Kee, Daniel Laufer, Elizabeth Proctor Murphy",
+        "roles": "Cello"
+      },
+      {
+        "name": "Reid Harris, Paul Murphy, Heidi Nitchie",
+        "roles": "Viola"
+      }
+    ],
+    "production": [
+      {
+        "name": "John Paul Jones",
+        "roles": "Orchestral arrangements"
+      },
+      {
+        "name": "George Hanson",
+        "roles": "Conductor"
+      },
+      {
+        "name": "Scott Litt",
+        "roles": "Producer, mixing engineer"
+      },
+      {
+        "name": "R.E.M.",
+        "roles": "Producers"
+      },
+      {
+        "name": "Clif Norrell",
+        "roles": "Recording engineer, mixing engineer"
+      },
+      {
+        "name": "Stephen Marcussen",
+        "roles": "Mastering engineer (Precision Mastering)"
+      },
+      {
+        "name": "Ed Brooks",
+        "roles": "Second engineer (Seattle)"
+      },
+      {
+        "name": "George Cowan",
+        "roles": "Second engineer (Bearsville)"
+      },
+      {
+        "name": "Adrian Hernandez",
+        "roles": "Second assistant engineer (Hollywood)"
+      },
+      {
+        "name": "John Keane",
+        "roles": "Recording engineer (Athens)"
+      },
+      {
+        "name": "Mark Howard",
+        "roles": "Second engineer (New Orleans)"
+      },
+      {
+        "name": "Tod Lemkuhl",
+        "roles": "Second engineer (Seattle)"
+      },
+      {
+        "name": "Ted Malia",
+        "roles": "Second engineer (Atlanta)"
+      },
+      {
+        "name": "Andrew Roshberg",
+        "roles": "Second engineer (Miami)"
+      },
+      {
+        "name": "Anton Corbijn",
+        "roles": "Photographs"
+      },
+      {
+        "name": "Tom Recchion",
+        "roles": "Art direction, design"
+      },
+      {
+        "name": "Michael Stipe",
+        "roles": "Art direction, design"
+      },
+      {
+        "name": "Fredrik Nilsen",
+        "roles": "Back cover photos"
+      },
+      {
+        "name": "Cecil Juanarena",
+        "roles": "Computer imaging"
+      }
+    ]
+  }
+}

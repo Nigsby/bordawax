@@ -1,0 +1,206 @@
+{
+  "slug": "reasonable-doubt-jay-z",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Can't Knock the Hustle",
+      "duration": "5:17",
+      "writer": "Shawn Carter, Marcus Miller, Jerome Foster",
+      "credit": "Carter, Miller, Foster"
+    },
+    {
+      "number": 2,
+      "title": "Politics as Usual",
+      "duration": "3:41",
+      "writer": "Shawn Carter, David Willis, Cynthia Biggs",
+      "credit": "Carter, Willis, Biggs"
+    },
+    {
+      "number": 3,
+      "title": "Brooklyn's Finest",
+      "duration": "4:36",
+      "writer": "Shawn Carter, Rodolfo Franklin, Christopher Wallace",
+      "credit": "Carter, Franklin, Wallace"
+    },
+    {
+      "number": 4,
+      "title": "Dead Presidents II",
+      "duration": "4:27",
+      "writer": "Shawn Carter, Lonnie Liston Smith, David Willis",
+      "credit": "Carter, Smith, Willis"
+    },
+    {
+      "number": 5,
+      "title": "Feelin' It",
+      "duration": "3:48",
+      "writer": "Shawn Carter, David Willis",
+      "credit": "Carter–Willis"
+    },
+    {
+      "number": 6,
+      "title": "D'Evils",
+      "duration": "3:31",
+      "writer": "Shawn Carter, Christopher Martin",
+      "credit": "Carter–Martin"
+    },
+    {
+      "number": 7,
+      "title": "22 Two's",
+      "duration": "3:29",
+      "writer": "Shawn Carter, David Willis",
+      "credit": "Carter–Willis"
+    },
+    {
+      "number": 8,
+      "title": "Can I Live",
+      "duration": "4:10",
+      "writer": "Shawn Carter, Irving Lorenzo",
+      "credit": "Carter–Lorenzo"
+    },
+    {
+      "number": 9,
+      "title": "Ain't No Nigga",
+      "duration": "4:03",
+      "writer": "Shawn Carter, Inga Marchand, Jonathan Burks",
+      "credit": "Carter, Marchand, Burks"
+    },
+    {
+      "number": 10,
+      "title": "Friend or Foe",
+      "duration": "1:49",
+      "writer": "Shawn Carter, Christopher Martin",
+      "credit": "Carter–Martin"
+    },
+    {
+      "number": 11,
+      "title": "Coming of Age",
+      "duration": "3:59",
+      "writer": "Shawn Carter, Rodolfo Franklin, James Mtume",
+      "credit": "Carter, Franklin, Mtume"
+    },
+    {
+      "number": 12,
+      "title": "Cashmere Thoughts",
+      "duration": "2:56",
+      "writer": "Shawn Carter, Rodolfo Franklin",
+      "credit": "Carter–Franklin"
+    },
+    {
+      "number": 13,
+      "title": "Bring It On",
+      "duration": "5:01",
+      "writer": "Shawn Carter, Christopher Martin, Jonathan Burks, Todd Gaither",
+      "credit": "Carter, Martin, Burks, Gaither"
+    },
+    {
+      "number": 14,
+      "title": "Regrets",
+      "duration": "4:34",
+      "writer": "Shawn Carter, Patty F. Di Pasquale",
+      "credit": "Carter–Pasquale"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Mary J. Blige",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Mecca",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Jonathan Mannion",
+        "roles": "Photography"
+      }
+    ],
+    "production": [
+      {
+        "name": "Jay-Z",
+        "roles": "Performer, executive producer"
+      },
+      {
+        "name": "Damon Dash",
+        "roles": "Producer, executive producer"
+      },
+      {
+        "name": "Kareem \"Biggs\" Burke",
+        "roles": "Executive producer"
+      },
+      {
+        "name": "Big Jaz",
+        "roles": "Producer, performer, mixing"
+      },
+      {
+        "name": "Memphis Bleek",
+        "roles": "Performer"
+      },
+      {
+        "name": "Notorious B.I.G.",
+        "roles": "Performer"
+      },
+      {
+        "name": "Sauce Money",
+        "roles": "Performer"
+      },
+      {
+        "name": "Foxy Brown",
+        "roles": "Performer"
+      },
+      {
+        "name": "Ski",
+        "roles": "Producer, mixing"
+      },
+      {
+        "name": "DJ Premier",
+        "roles": "Producer, mixing"
+      },
+      {
+        "name": "Clark Kent",
+        "roles": "Producer, mixing"
+      },
+      {
+        "name": "DJ Irv",
+        "roles": "Producer, mixing"
+      },
+      {
+        "name": "Sean Cane",
+        "roles": "Producer"
+      },
+      {
+        "name": "Dahoud",
+        "roles": "Producer"
+      },
+      {
+        "name": "DJ Peter Panic",
+        "roles": "Producer, mixing"
+      },
+      {
+        "name": "Kenny Ortíz",
+        "roles": "Engineer, mixing"
+      },
+      {
+        "name": "Joe Quinde",
+        "roles": "Engineer, mixing"
+      },
+      {
+        "name": "Eddie Sancho",
+        "roles": "Engineer, mixing"
+      },
+      {
+        "name": "Carlos Bess",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Adrien Vargas",
+        "roles": "Art direction, design"
+      },
+      {
+        "name": "Cey Adams",
+        "roles": "Artwork"
+      }
+    ]
+  }
+}

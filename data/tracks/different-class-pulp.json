@@ -1,0 +1,180 @@
+{
+  "slug": "different-class-pulp",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Mis-Shapes",
+      "duration": "3:46",
+      "writer": "Jarvis Cocker",
+      "credit": "Cocker"
+    },
+    {
+      "number": 2,
+      "title": "Pencil Skirt",
+      "duration": "3:11",
+      "writer": "Jarvis Cocker",
+      "credit": "Cocker"
+    },
+    {
+      "number": 3,
+      "title": "Common People",
+      "duration": "5:50",
+      "writer": "Jarvis Cocker",
+      "credit": "Cocker"
+    },
+    {
+      "number": 4,
+      "title": "I Spy",
+      "duration": "5:55",
+      "writer": "Jarvis Cocker",
+      "credit": "Cocker"
+    },
+    {
+      "number": 5,
+      "title": "Disco 2000",
+      "duration": "4:33",
+      "writer": "Jarvis Cocker",
+      "credit": "Cocker"
+    },
+    {
+      "number": 6,
+      "title": "Live Bed Show",
+      "duration": "3:29",
+      "writer": "Jarvis Cocker",
+      "credit": "Cocker"
+    },
+    {
+      "number": 7,
+      "title": "Something Changed",
+      "duration": "3:18",
+      "writer": "Jarvis Cocker",
+      "credit": "Cocker"
+    },
+    {
+      "number": 8,
+      "title": "Sorted for E's & Wizz",
+      "duration": "3:47",
+      "writer": "Jarvis Cocker",
+      "credit": "Cocker"
+    },
+    {
+      "number": 9,
+      "title": "F.E.E.L.I.N.G.C.A.L.L.E.D.L.O.V.E",
+      "duration": "6:01",
+      "writer": "Jarvis Cocker",
+      "credit": "Cocker"
+    },
+    {
+      "number": 10,
+      "title": "Underwear",
+      "duration": "4:06",
+      "writer": "Jarvis Cocker",
+      "credit": "Cocker"
+    },
+    {
+      "number": 11,
+      "title": "Monday Morning",
+      "duration": "4:16",
+      "writer": "Jarvis Cocker",
+      "credit": "Cocker"
+    },
+    {
+      "number": 12,
+      "title": "Bar Italia",
+      "duration": "3:42",
+      "writer": "Jarvis Cocker",
+      "credit": "Cocker"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Jarvis Cocker",
+        "roles": "Vocals, Vox Marauder guitar, Ovation 12 string guitar, Sigma acoustic guitar, Roland VP-330, Roland SH-09, Mellotron, Micromoog, Synare"
+      },
+      {
+        "name": "Russell Senior",
+        "roles": "Fender Jazzmaster guitar, violin"
+      },
+      {
+        "name": "Candida Doyle",
+        "roles": "Farfisa Compact Professional II organ, Ensoniq ASR-10, Korg Trident II, Minimoog, Fender Rhodes piano, Roland Juno 6, Roland SH-09"
+      },
+      {
+        "name": "Steve Mackey",
+        "roles": "Musicman Sabre bass"
+      },
+      {
+        "name": "Mark Webber",
+        "roles": "Gibson ES 345, Gibson Les Paul guitar, Gibson Firebird guitar, Sigma acoustic guitar, Casio Tonebank CT-470, Fender Rhodes piano, Roland Juno 6"
+      },
+      {
+        "name": "Nick Banks",
+        "roles": "Yamaha drums, Zildjian cymbals, percussion"
+      }
+    ],
+    "production": [
+      {
+        "name": "Chris Thomas",
+        "roles": "Production, additional guitar and keyboards"
+      },
+      {
+        "name": "David \"Chipper\" Nicholas",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Julie Gardner",
+        "roles": "Engineering assistance (except tracks 3 and 10)"
+      },
+      {
+        "name": "Pete Lewis",
+        "roles": "Engineering assistance (tracks 3 and 10), additional engineering"
+      },
+      {
+        "name": "Matthew Vaughan",
+        "roles": "Programming (except tracks 3 and 10)"
+      },
+      {
+        "name": "Olle Romo",
+        "roles": "Programming (tracks 3 and 10), additional programming"
+      },
+      {
+        "name": "Antony Genn",
+        "roles": "Additional programming"
+      },
+      {
+        "name": "Mark Haley",
+        "roles": "Additional programming"
+      },
+      {
+        "name": "Anne Dudley",
+        "roles": "Orchestral arrangement and conducting (tracks 4, 7 and 9)"
+      },
+      {
+        "name": "Gavyn Wright",
+        "roles": "Orchestra leader"
+      },
+      {
+        "name": "Andy Strange",
+        "roles": "Orchestra recording assistance"
+      },
+      {
+        "name": "Kevin Metcalfe",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Geoff Pesche",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Donald Milne",
+        "roles": "Photography"
+      },
+      {
+        "name": "Rankin",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "horses-patti-smith",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Gloria",
+      "duration": "5:54",
+      "writer": "Patti Smith (part one), Van Morrison (part two)",
+      "credit": "one)–two)"
+    },
+    {
+      "number": 2,
+      "title": "Redondo Beach",
+      "duration": "3:24",
+      "writer": "Patti Smith, Richard Sohl, Lenny Kaye",
+      "credit": "Smith, Sohl, Kaye"
+    },
+    {
+      "number": 3,
+      "title": "Birdland",
+      "duration": "9:16",
+      "writer": "Patti Smith, Richard Sohl, Lenny Kaye, Ivan Král",
+      "credit": "Smith, Sohl, Kaye, Král"
+    },
+    {
+      "number": 4,
+      "title": "Free Money",
+      "duration": "3:47",
+      "writer": "Patti Smith, Lenny Kaye",
+      "credit": "Smith–Kaye"
+    },
+    {
+      "number": 5,
+      "title": "Kimberly",
+      "duration": "4:26",
+      "writer": "Patti Smith, Allen Lanier, Ivan Král",
+      "credit": "Smith, Lanier, Král"
+    },
+    {
+      "number": 6,
+      "title": "Break It Up",
+      "duration": "4:05",
+      "writer": "Patti Smith, Tom Verlaine",
+      "credit": "Smith–Verlaine"
+    },
+    {
+      "number": 7,
+      "title": "Land",
+      "duration": "9:36",
+      "writer": "Smith (parts one, three), Chris Kenner (part two), Antoine Domino (part two)",
+      "credit": "one, three), two), two)"
+    },
+    {
+      "number": 8,
+      "title": "Elegie",
+      "duration": "2:42",
+      "writer": "Patti Smith, Allen Lanier",
+      "credit": "Smith–Lanier"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Patti Smith",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Jay Dee Daugherty",
+        "roles": "Drums"
+      },
+      {
+        "name": "Lenny Kaye",
+        "roles": "Lead guitar"
+      },
+      {
+        "name": "Ivan Král",
+        "roles": "Guitar, bass"
+      },
+      {
+        "name": "Richard Sohl",
+        "roles": "Piano"
+      }
+    ],
+    "production": [
+      {
+        "name": "John Cale",
+        "roles": "Production"
+      },
+      {
+        "name": "Frank D'Augusta",
+        "roles": "Engineering (assistant)"
+      },
+      {
+        "name": "Bob Heimall",
+        "roles": "Design"
+      },
+      {
+        "name": "Bernie Kirsh",
+        "roles": "Engineering, mastering"
+      },
+      {
+        "name": "Allen Lanier",
+        "roles": "Guitar on \"Elegie\""
+      },
+      {
+        "name": "Bob Ludwig",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Robert Mapplethorpe",
+        "roles": "Photography"
+      },
+      {
+        "name": "Tom Verlaine",
+        "roles": "Guitar on \"Break It Up\""
+      }
+    ]
+  }
+}

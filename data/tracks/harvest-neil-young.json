@@ -1,0 +1,154 @@
+{
+  "slug": "harvest-neil-young",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Out on the Weekend",
+      "duration": "4:35",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 2,
+      "title": "Harvest",
+      "duration": "3:03",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 3,
+      "title": "A Man Needs a Maid",
+      "duration": "4:00",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 4,
+      "title": "Heart of Gold",
+      "duration": "3:05",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 5,
+      "title": "Are You Ready for the Country?",
+      "duration": "3:21",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 6,
+      "title": "Old Man",
+      "duration": "3:22",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 7,
+      "title": "There's a World",
+      "duration": "3:00",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 8,
+      "title": "Alabama",
+      "duration": "4:02",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 9,
+      "title": "The Needle and the Damage Done",
+      "duration": "2:00",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 10,
+      "title": "Words (Between the Lines of Age)",
+      "duration": "6:42",
+      "writer": "Neil Young",
+      "credit": "Young"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Neil Young",
+        "roles": "Lead vocals, lead and acoustic guitar, piano, harmonica"
+      },
+      {
+        "name": "Teddy Irwin",
+        "roles": "Second acoustic guitar on \"Heart of Gold\""
+      },
+      {
+        "name": "John Harris",
+        "roles": "Piano on \"Harvest\""
+      },
+      {
+        "name": "James McMahon",
+        "roles": "Piano on \"Old Man\""
+      },
+      {
+        "name": "James Taylor",
+        "roles": "Banjo, backing vocals on \"Heart of Gold\" and \"Old Man\""
+      },
+      {
+        "name": "Linda Ronstadt",
+        "roles": "Backing vocals on \"Heart of Gold\" and \"Old Man\""
+      },
+      {
+        "name": "David Crosby",
+        "roles": "Backing vocals on \"Are You Ready for the Country?\" and \"Alabama\""
+      },
+      {
+        "name": "Stephen Stills",
+        "roles": "Backing vocals on \"Alabama\" and \"Words\""
+      },
+      {
+        "name": "Graham Nash",
+        "roles": "Backing vocals on \"Are You Ready for the Country?\" and \"Words\""
+      },
+      {
+        "name": "Ben Keith",
+        "roles": "Pedal steel guitar"
+      },
+      {
+        "name": "Jack Nitzsche",
+        "roles": "Arrangements on \"A Man Needs a Maid\" and \"There's a World\"; lap steel guitar on \"Are You Ready for the Country?\"; piano on \"Alabama\" and \"Words\""
+      },
+      {
+        "name": "Tim Drummond",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Kenny Buttrey",
+        "roles": "Drums"
+      }
+    ],
+    "production": [
+      {
+        "name": "London Symphony Orchestra",
+        "roles": "Orchestra on \"A Man Needs a Maid\" and \"There's a World\""
+      },
+      {
+        "name": "David Meecham",
+        "roles": "Conductor on \"A Man Needs a Maid\" and \"There's a World\""
+      },
+      {
+        "name": "Neil Young, Elliot Mazer",
+        "roles": "Producer"
+      },
+      {
+        "name": "Henry Lewy",
+        "roles": "Producer on \"Needle and the Damage Done\""
+      },
+      {
+        "name": "Jack Nitzsche",
+        "roles": "Producer on \"There's a World\" and \"A Man Needs a Maid\""
+      }
+    ]
+  }
+}

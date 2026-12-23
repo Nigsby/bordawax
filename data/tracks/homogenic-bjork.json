@@ -1,0 +1,250 @@
+{
+  "slug": "homogenic-bjork",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Hunter",
+      "duration": "4:13",
+      "writer": "produced by Björk, Mark Bell",
+      "credit": "Björk–Bell"
+    },
+    {
+      "number": 2,
+      "title": "Jóga",
+      "duration": "5:05",
+      "writer": "produced by Björk, Sjón",
+      "credit": "Björk–Sjón"
+    },
+    {
+      "number": 3,
+      "title": "Unravel",
+      "duration": "3:17",
+      "writer": "produced by Björk, Guy Sigsworth",
+      "credit": "Björk–Sigsworth"
+    },
+    {
+      "number": 4,
+      "title": "Bachelorette",
+      "duration": "5:16",
+      "writer": "produced by Björk, Sjón",
+      "credit": "Björk–Sjón"
+    },
+    {
+      "number": 5,
+      "title": "All Neon Like",
+      "duration": "5:52",
+      "writer": "produced by Björk, Mark Bell",
+      "credit": "Björk–Bell"
+    },
+    {
+      "number": 6,
+      "title": "5 Years",
+      "duration": "4:29",
+      "writer": "produced by Björk, Mark Bell",
+      "credit": "Björk–Bell"
+    },
+    {
+      "number": 7,
+      "title": "Immature",
+      "duration": "3:06",
+      "writer": "produced by Björk, Mark Bell",
+      "credit": "Björk–Bell"
+    },
+    {
+      "number": 8,
+      "title": "Alarm Call",
+      "duration": "4:19",
+      "writer": "produced by Björk, Mark Bell",
+      "credit": "Björk–Bell"
+    },
+    {
+      "number": 9,
+      "title": "Pluto",
+      "duration": "3:19",
+      "writer": "produced by Björk, Mark Bell",
+      "credit": "Björk–Bell"
+    },
+    {
+      "number": 10,
+      "title": "All Is Full of Love",
+      "duration": "4:32",
+      "writer": "produced by Björk, Mark Bell",
+      "credit": "Björk–Bell"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Alasdair Alloy",
+        "roles": "Glass harmonica"
+      },
+      {
+        "name": "Mark Bell",
+        "roles": "Keyboards"
+      },
+      {
+        "name": "Björk",
+        "roles": "Keyboards, vocals"
+      },
+      {
+        "name": "Mike Brittain",
+        "roles": "Bass"
+      },
+      {
+        "name": "Jeffrey Bryant",
+        "roles": "Horn"
+      },
+      {
+        "name": "Paul Gardhaim",
+        "roles": "Bass"
+      },
+      {
+        "name": "Yasuhiro Kobayashi",
+        "roles": "Accordion"
+      },
+      {
+        "name": "Chris Laurence",
+        "roles": "Bass"
+      },
+      {
+        "name": "Trevor Morais",
+        "roles": "Drums, electronic drums"
+      },
+      {
+        "name": "Paul Pritchard",
+        "roles": "Bass"
+      },
+      {
+        "name": "Frank Ricotti",
+        "roles": "Snare drums"
+      },
+      {
+        "name": "Guy Sigsworth",
+        "roles": "Clavichord, keyboards, pipe organ"
+      },
+      {
+        "name": "Mike Thompson",
+        "roles": "Horn"
+      },
+      {
+        "name": "Helen Tunstall",
+        "roles": "Harp"
+      }
+    ],
+    "production": [
+      {
+        "name": "Isobel Griffiths",
+        "roles": "Orchestra contractor"
+      },
+      {
+        "name": "Steve Henderson",
+        "roles": "Timbales, timpani"
+      },
+      {
+        "name": "Björk",
+        "roles": "Arrangements, programming, production"
+      },
+      {
+        "name": "Howie B",
+        "roles": "Programming, production, mixing"
+      },
+      {
+        "name": "Mark Bell",
+        "roles": "Programming, production, drum programming, crew"
+      },
+      {
+        "name": "Danny Joe Brown Band",
+        "roles": "Programming, mixing assistance"
+      },
+      {
+        "name": "Richard Brown",
+        "roles": "Programming"
+      },
+      {
+        "name": "Kirsten Cowie",
+        "roles": "Mixing assistance, assistance"
+      },
+      {
+        "name": "Eumir Deodato",
+        "roles": "Arrangements, orchestration, transcription"
+      },
+      {
+        "name": "Marius de Vries",
+        "roles": "Programming"
+      },
+      {
+        "name": "Markus Dravs",
+        "roles": "Programming, production, engineering, drum programming, crew"
+      },
+      {
+        "name": "Jason Groucott",
+        "roles": "Mixing assistance, assistance"
+      },
+      {
+        "name": "James Loughrey",
+        "roles": "Mixing assistance, assistance"
+      },
+      {
+        "name": "Sie Medway-Smith",
+        "roles": "Mixing assistance, assistance"
+      },
+      {
+        "name": "Rob Murphy",
+        "roles": "Mixing assistance, assistance"
+      },
+      {
+        "name": "Nilesh Patel",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Russel Polden",
+        "roles": "Mixing assistance, assistance"
+      },
+      {
+        "name": "Steve Price",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Guy Sigsworth",
+        "roles": "Production"
+      },
+      {
+        "name": "Tony Stanton",
+        "roles": "Copying"
+      },
+      {
+        "name": "Mark \"Spike\" Stent",
+        "roles": "Mixing, crew"
+      },
+      {
+        "name": "Rebecca Storey",
+        "roles": "Mixing assistance, assistance"
+      },
+      {
+        "name": "Paul Walton",
+        "roles": "Mixing assistance"
+      },
+      {
+        "name": "Jason Westbrook",
+        "roles": "Mixing assistance, assistance"
+      },
+      {
+        "name": "Alexander McQueen",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Nick Knight",
+        "roles": "Photography"
+      },
+      {
+        "name": "Katy England",
+        "roles": "Styling"
+      },
+      {
+        "name": "Me Company",
+        "roles": "Sleeve design"
+      }
+    ]
+  }
+}

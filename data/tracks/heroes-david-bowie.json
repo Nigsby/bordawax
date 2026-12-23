@@ -1,0 +1,138 @@
+{
+  "slug": "heroes-david-bowie",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Beauty and the Beast",
+      "duration": "3:32",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 2,
+      "title": "Joe the Lion",
+      "duration": "3:05",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 3,
+      "title": "'Heroes'",
+      "duration": "6:07",
+      "writer": "David Bowie, Brian Eno",
+      "credit": "Bowie–Eno"
+    },
+    {
+      "number": 4,
+      "title": "Sons of the Silent Age",
+      "duration": "3:15",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 5,
+      "title": "Blackout",
+      "duration": "3:50",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 6,
+      "title": "V-2 Schneider",
+      "duration": "3:10",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 7,
+      "title": "Sense of Doubt",
+      "duration": "3:57",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 8,
+      "title": "Moss Garden",
+      "duration": "5:03",
+      "writer": "David Bowie, Brian Eno",
+      "credit": "Bowie–Eno"
+    },
+    {
+      "number": 9,
+      "title": "Neuköln",
+      "duration": "4:34",
+      "writer": "David Bowie, Brian Eno",
+      "credit": "Bowie–Eno"
+    },
+    {
+      "number": 10,
+      "title": "The Secret Life of Arabia",
+      "duration": "3:46",
+      "writer": "David Bowie, Brian Eno, Carlos Alomar",
+      "credit": "Bowie, Eno, Alomar"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "David Bowie",
+        "roles": "Vocals, keyboards, guitars, saxophone, koto, tambourine, backing vocals"
+      },
+      {
+        "name": "Brian Eno",
+        "roles": "Synthesisers, keyboards, guitar treatments"
+      },
+      {
+        "name": "Robert Fripp",
+        "roles": "Lead guitar"
+      },
+      {
+        "name": "Carlos Alomar",
+        "roles": "Rhythm guitar"
+      },
+      {
+        "name": "George Murray",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Dennis Davis",
+        "roles": "Drums, percussion"
+      },
+      {
+        "name": "Tony Visconti",
+        "roles": "Percussion, backing vocals"
+      },
+      {
+        "name": "Antonia Maass (Maaß)",
+        "roles": "Backing vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "David Bowie",
+        "roles": "Producer"
+      },
+      {
+        "name": "Tony Visconti",
+        "roles": "Producer, engineer"
+      },
+      {
+        "name": "Colin Thurston",
+        "roles": "Engineer"
+      },
+      {
+        "name": "David Richards",
+        "roles": "Assistant engineer, mixing"
+      },
+      {
+        "name": "Eugene Chaplin",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Jonathan Wyner",
+        "roles": "Mastering engineer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "slug": "the-college-dropout-kanye-west",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Intro (Skit)",
+      "duration": "0:19",
+      "writer": "Kanye West",
+      "credit": "West"
+    },
+    {
+      "number": 2,
+      "title": "We Don't Care",
+      "duration": "3:59",
+      "writer": "Kanye West, Miri Ben-Ari, Ross Vannelli",
+      "credit": "West, Ben-Ari, Vannelli"
+    },
+    {
+      "number": 3,
+      "title": "Graduation Day",
+      "duration": "1:22",
+      "writer": "Kanye West, John Stephens, Miri Ben-Ari",
+      "credit": "West, Stephens, Ben-Ari"
+    },
+    {
+      "number": 4,
+      "title": "All Falls Down",
+      "duration": "3:43",
+      "writer": "Kanye West, Lauryn Hill",
+      "credit": "West–Hill"
+    },
+    {
+      "number": 5,
+      "title": "I'll Fly Away",
+      "duration": "1:09",
+      "writer": "Albert E. Brumley",
+      "credit": "Brumley"
+    },
+    {
+      "number": 6,
+      "title": "Spaceship",
+      "duration": "5:24",
+      "writer": "Kanye West, Leonard Harris, Dexter Mills, Marvin Gaye, Gwen Gordy Fuqua, Sandra Greene",
+      "credit": "West, Harris, Mills, Gaye, Fuqua, Greene"
+    },
+    {
+      "number": 7,
+      "title": "Jesus Walks",
+      "duration": "3:13",
+      "writer": "Kanye West, Che Smith, Miri Ben-Ari, Curtis Lundy",
+      "credit": "West, Smith, Ben-Ari, Lundy"
+    },
+    {
+      "number": 8,
+      "title": "Never Let Me Down",
+      "duration": "5:24",
+      "writer": "Kanye West, Shawn Carter, James Richardson, Michael Bolton, Bruce Kulick",
+      "credit": "West, Carter, Richardson, Bolton, Kulick"
+    },
+    {
+      "number": 9,
+      "title": "Get Em High",
+      "duration": "4:49",
+      "writer": "Kanye West, Talib Kweli Greene, Lonnie Rashid Lynn Jr.",
+      "credit": "West, Greene, Jr."
+    },
+    {
+      "number": 10,
+      "title": "Workout Plan (Skit)",
+      "duration": "0:46",
+      "writer": "Kanye West",
+      "credit": "West"
+    },
+    {
+      "number": 11,
+      "title": "The New Workout Plan",
+      "duration": "5:22",
+      "writer": "Kanye West, John Stephens, Bosco Kante, Sumeke Rainey, Miri Ben-Ari",
+      "credit": "West, Stephens, Kante, Rainey, Ben-Ari"
+    },
+    {
+      "number": 12,
+      "title": "Slow Jamz",
+      "duration": "5:16",
+      "writer": "Kanye West, Carl Mitchell, Burt Bacharach, Hal David",
+      "credit": "West, Mitchell, Bacharach, David"
+    },
+    {
+      "number": 13,
+      "title": "Breathe In Breathe Out",
+      "duration": "4:06",
+      "writer": "Kanye West, Brian Miller",
+      "credit": "West–Miller"
+    },
+    {
+      "number": 14,
+      "title": "School Spirit (Skit 1)",
+      "duration": "1:18",
+      "writer": "Kanye West",
+      "credit": "West"
+    },
+    {
+      "number": 15,
+      "title": "School Spirit",
+      "duration": "3:02",
+      "writer": "Kanye West, Aretha Franklin",
+      "credit": "West–Franklin"
+    },
+    {
+      "number": 16,
+      "title": "School Spirit (Skit 2)",
+      "duration": "0:43",
+      "writer": "Kanye West",
+      "credit": "West"
+    },
+    {
+      "number": 17,
+      "title": "Lil Jimmy (Skit)",
+      "duration": "0:53",
+      "writer": "Kanye West",
+      "credit": "West"
+    },
+    {
+      "number": 18,
+      "title": "Two Words",
+      "duration": "4:26",
+      "writer": "Kanye West, Dante Smith, Leslie Pridgen, Lou Wilson, Ric Wilson, Carlos Wilson",
+      "credit": "West, Smith, Pridgen, Wilson, Wilson, Wilson"
+    },
+    {
+      "number": 19,
+      "title": "Through the Wire",
+      "duration": "3:41",
+      "writer": "Kanye West, David Foster, Tom Keane, Cynthia Weil",
+      "credit": "West, Foster, Keane, Weil"
+    },
+    {
+      "number": 20,
+      "title": "Family Business",
+      "duration": "4:38",
+      "writer": "Kanye West",
+      "credit": "West"
+    },
+    {
+      "number": 21,
+      "title": "Last Call",
+      "duration": "12:40",
+      "writer": "Kanye West, Michael Perretta, Tony Williams, Ken Lewis",
+      "credit": "West, Perretta, Williams, Lewis"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "John Legend",
+        "roles": "Vocals (track 3), additional vocals (tracks 2, 6, 7, 11, 21), background vocals (track 8), piano (track 3)"
+      },
+      {
+        "name": "DeRay",
+        "roles": "Additional vocals (tracks 1, 5, 14, 16, 17)"
+      },
+      {
+        "name": "Tony Williams",
+        "roles": "Additional vocals (track 5, 6, 15, 17, 21)"
+      },
+      {
+        "name": "Sumeke Rainey",
+        "roles": "Additional vocals (tracks 9, 11)"
+      },
+      {
+        "name": "Tracie Spencer",
+        "roles": "Additional vocals (track 12), background vocals (track 8)"
+      },
+      {
+        "name": "Riccarda Watkins",
+        "roles": "Additional vocals (track 2)"
+      },
+      {
+        "name": "Candis Brown",
+        "roles": "Additional vocals (track 10)"
+      },
+      {
+        "name": "Brandi Kuykenvall",
+        "roles": "Additional vocals (track 10)"
+      },
+      {
+        "name": "Tiera Singleton",
+        "roles": "Additional vocals (track 10)"
+      },
+      {
+        "name": "Aisha Tyler",
+        "roles": "Additional vocals (track 12)"
+      },
+      {
+        "name": "Thomasina Atkins",
+        "roles": "Additional vocals (track 20)"
+      },
+      {
+        "name": "Linda Petty",
+        "roles": "Additional vocals (track 20)"
+      },
+      {
+        "name": "Beverly McCargo",
+        "roles": "Additional vocals (track 20)"
+      },
+      {
+        "name": "Lavel Mena",
+        "roles": "Additional vocals (track 20)"
+      },
+      {
+        "name": "Thai Jones",
+        "roles": "Additional vocals (track 20)"
+      },
+      {
+        "name": "Kevin Shannon",
+        "roles": "Additional vocals (track 20)"
+      },
+      {
+        "name": "Tarey Torae",
+        "roles": "Additional vocals (track 20)"
+      },
+      {
+        "name": "Rude Jude",
+        "roles": "Additional vocals (track 22)"
+      },
+      {
+        "name": "Terrence Hardy",
+        "roles": "\"kids\" vocals (track 2)"
+      },
+      {
+        "name": "Diamond Alabi-Isama",
+        "roles": "\"kids\" vocals (track 2)"
+      },
+      {
+        "name": "James \"JT\" Knight",
+        "roles": "\"kids\" vocals (track 2)"
+      },
+      {
+        "name": "Keyshia Cole",
+        "roles": "Background vocals (track 2)"
+      },
+      {
+        "name": "Ervin \"EP\" Pope",
+        "roles": "Keyboards (tracks 8, 12), piano (tracks 5, 11, 17, 21)"
+      },
+      {
+        "name": "Glenn Jefferey",
+        "roles": "Guitars (tracks 8, 12, 21)"
+      },
+      {
+        "name": "Keenan \"Kee-note\" Holloway",
+        "roles": "Bass (tracks 8, 12), additional bass (track 21)"
+      },
+      {
+        "name": "Frank Walker",
+        "roles": "Percussion (tracks 3, 8, 12)"
+      },
+      {
+        "name": "Ken Lewis",
+        "roles": "Acoustic guitar (track 4), sample recreation and performance (track 8), additional instrumentation (track 20), guitar, bass, keyboard, percussion, vocal (track 21)"
+      },
+      {
+        "name": "Eric \"E-Bass\" Johnson",
+        "roles": "Guitars (tracks 4, 11)"
+      },
+      {
+        "name": "Keith Slattery",
+        "roles": "Keyboards (track 18)"
+      },
+      {
+        "name": "Scott Ward",
+        "roles": "Bass guitar (track 19)"
+      },
+      {
+        "name": "Josh Zandman",
+        "roles": "Piano (track 20)"
+      },
+      {
+        "name": "Miri Ben-Ari",
+        "roles": "Violins production, writing, arrangement and performance (tracks 2, 3, 7, 11, 13, 18, 22)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Bosko",
+        "roles": "Talkbox (track 11)"
+      },
+      {
+        "name": "Rabeka Tunei",
+        "roles": "Recording (tracks 1, 4–6, 8, 10, 14–17, 20, 21)"
+      },
+      {
+        "name": "Eugene A. Toale",
+        "roles": "Recording (tracks 2, 3, 7, 11, 13, 22)"
+      },
+      {
+        "name": "Andrew Dawson",
+        "roles": "Recording (tracks 6, 7, 11, 15)"
+      },
+      {
+        "name": "Anthony Kilhoffer",
+        "roles": "Recording (tracks 3, 8, 9)"
+      },
+      {
+        "name": "Tatsuya Sato",
+        "roles": "Recording (tracks 4, 6, 7)"
+      },
+      {
+        "name": "Rich Balmer",
+        "roles": "Recording (tracks 2, 22)"
+      },
+      {
+        "name": "Brent Kolatalo",
+        "roles": "Recording (tracks 8, 21), assistant engineering (track 22)"
+      },
+      {
+        "name": "Keith Slattery",
+        "roles": "Recording (tracks 11, 18)"
+      },
+      {
+        "name": "Jacob Andrew",
+        "roles": "Recording (tracks 13, 20)"
+      },
+      {
+        "name": "Gimel \"Guru\" Keaton",
+        "roles": "Recording (track 8)"
+      },
+      {
+        "name": "Jacelyn Parry",
+        "roles": "Recording (track 8)"
+      },
+      {
+        "name": "Michael Eleopoulos",
+        "roles": "Recording (track 9)"
+      },
+      {
+        "name": "Dave Dar",
+        "roles": "Recording (track 9)"
+      },
+      {
+        "name": "Jason Rauhoff",
+        "roles": "Recording (track 13)"
+      },
+      {
+        "name": "Marc Fuller",
+        "roles": "Recording (track 18)"
+      },
+      {
+        "name": "Carlisle Young",
+        "roles": "Recording (track 18)"
+      },
+      {
+        "name": "Francis Graham",
+        "roles": "Recording (track 19)"
+      },
+      {
+        "name": "Manny Marroquin",
+        "roles": "Mixing (tracks 1–10, 12–17, 19–21)"
+      },
+      {
+        "name": "Jared Lopez",
+        "roles": "Mixing (track 11)"
+      },
+      {
+        "name": "Mike Dean",
+        "roles": "Mixing (track 18)"
+      },
+      {
+        "name": "Ken Lewis",
+        "roles": "Mixing (track 22)"
+      },
+      {
+        "name": "Eddy Schreyer",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Danny Clinch",
+        "roles": "Photography"
+      },
+      {
+        "name": "Eric Duvauchelle",
+        "roles": "Art direction and design"
+      },
+      {
+        "name": "Mike Godshall",
+        "roles": "Art direction and design"
+      },
+      {
+        "name": "Jim Morris",
+        "roles": "Art direction and design"
+      },
+      {
+        "name": "Stephanie Reynolds",
+        "roles": "Art direction and design"
+      },
+      {
+        "name": "Lauri Rowe",
+        "roles": "Art direction and design"
+      },
+      {
+        "name": "Bobby Naugle",
+        "roles": "Dropout Bear logo design"
+      },
+      {
+        "name": "Sam Hansen",
+        "roles": "Dropout Bear logo design"
+      }
+    ]
+  }
+}

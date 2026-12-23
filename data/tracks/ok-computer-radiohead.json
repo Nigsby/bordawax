@@ -1,0 +1,136 @@
+{
+  "slug": "ok-computer-radiohead",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Airbag",
+      "duration": "4:44",
+      "writer": "Thom Yorke, Jonny Greenwood, Philip Selway, Ed O'Brien, Colin Greenwood",
+      "credit": "Yorke, Greenwood, Selway, O'Brien, Greenwood"
+    },
+    {
+      "number": 2,
+      "title": "Paranoid Android",
+      "duration": "6:23",
+      "writer": "Thom Yorke, Jonny Greenwood, Philip Selway, Ed O'Brien, Colin Greenwood",
+      "credit": "Yorke, Greenwood, Selway, O'Brien, Greenwood"
+    },
+    {
+      "number": 3,
+      "title": "Subterranean Homesick Alien",
+      "duration": "4:27",
+      "writer": "Thom Yorke, Jonny Greenwood, Philip Selway, Ed O'Brien, Colin Greenwood",
+      "credit": "Yorke, Greenwood, Selway, O'Brien, Greenwood"
+    },
+    {
+      "number": 4,
+      "title": "Exit Music (For a Film)",
+      "duration": "4:24",
+      "writer": "Thom Yorke, Jonny Greenwood, Philip Selway, Ed O'Brien, Colin Greenwood",
+      "credit": "Yorke, Greenwood, Selway, O'Brien, Greenwood"
+    },
+    {
+      "number": 5,
+      "title": "Let Down",
+      "duration": "4:59",
+      "writer": "Thom Yorke, Jonny Greenwood, Philip Selway, Ed O'Brien, Colin Greenwood",
+      "credit": "Yorke, Greenwood, Selway, O'Brien, Greenwood"
+    },
+    {
+      "number": 6,
+      "title": "Karma Police",
+      "duration": "4:21",
+      "writer": "Thom Yorke, Jonny Greenwood, Philip Selway, Ed O'Brien, Colin Greenwood",
+      "credit": "Yorke, Greenwood, Selway, O'Brien, Greenwood"
+    },
+    {
+      "number": 7,
+      "title": "Fitter Happier",
+      "duration": "1:57",
+      "writer": "Thom Yorke, Jonny Greenwood, Philip Selway, Ed O'Brien, Colin Greenwood",
+      "credit": "Yorke, Greenwood, Selway, O'Brien, Greenwood"
+    },
+    {
+      "number": 8,
+      "title": "Electioneering",
+      "duration": "3:50",
+      "writer": "Thom Yorke, Jonny Greenwood, Philip Selway, Ed O'Brien, Colin Greenwood",
+      "credit": "Yorke, Greenwood, Selway, O'Brien, Greenwood"
+    },
+    {
+      "number": 9,
+      "title": "Climbing Up the Walls",
+      "duration": "4:45",
+      "writer": "Thom Yorke, Jonny Greenwood, Philip Selway, Ed O'Brien, Colin Greenwood",
+      "credit": "Yorke, Greenwood, Selway, O'Brien, Greenwood"
+    },
+    {
+      "number": 10,
+      "title": "No Surprises",
+      "duration": "3:48",
+      "writer": "Thom Yorke, Jonny Greenwood, Philip Selway, Ed O'Brien, Colin Greenwood",
+      "credit": "Yorke, Greenwood, Selway, O'Brien, Greenwood"
+    },
+    {
+      "number": 11,
+      "title": "Lucky",
+      "duration": "4:19",
+      "writer": "Thom Yorke, Jonny Greenwood, Philip Selway, Ed O'Brien, Colin Greenwood",
+      "credit": "Yorke, Greenwood, Selway, O'Brien, Greenwood"
+    },
+    {
+      "number": 12,
+      "title": "The Tourist",
+      "duration": "5:24",
+      "writer": "Thom Yorke, Jonny Greenwood, Philip Selway, Ed O'Brien, Colin Greenwood",
+      "credit": "Yorke, Greenwood, Selway, O'Brien, Greenwood"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Radiohead",
+        "roles": "Committing to tape, music, string arrangements"
+      },
+      {
+        "name": "Nick Ingman",
+        "roles": "String conducting"
+      }
+    ],
+    "production": [
+      {
+        "name": "Nigel Godrich",
+        "roles": "Committing to tape, audio level balancing"
+      },
+      {
+        "name": "Stanley Donwood",
+        "roles": "Pictures"
+      },
+      {
+        "name": "The White Chocolate Farm",
+        "roles": "Pictures"
+      },
+      {
+        "name": "Gerard Navarro",
+        "roles": "Studio assistance"
+      },
+      {
+        "name": "Jon Bailey",
+        "roles": "Studio assistance"
+      },
+      {
+        "name": "Chris Scard",
+        "roles": "Studio assistance"
+      },
+      {
+        "name": "Chris \"King Fader\" Blair",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Matt Bale",
+        "roles": "Additional artwork"
+      }
+    ]
+  }
+}

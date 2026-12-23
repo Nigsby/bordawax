@@ -1,0 +1,349 @@
+{
+  "slug": "graceland-paul-simon",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "The Boy in the Bubble",
+      "duration": "3:59",
+      "writer": "Forere Motloheloa, Paul Simon",
+      "credit": "Motloheloa–Simon"
+    },
+    {
+      "number": 2,
+      "title": "Graceland",
+      "duration": "4:48",
+      "writer": "Paul Simon",
+      "credit": "Simon"
+    },
+    {
+      "number": 3,
+      "title": "I Know What I Know",
+      "duration": "3:13",
+      "writer": "General MD Shirinda, Paul Simon",
+      "credit": "Shirinda–Simon"
+    },
+    {
+      "number": 4,
+      "title": "Gumboots",
+      "duration": "2:44",
+      "writer": "Lulu Masilela, Jonhjon Mkhalali, Paul Simon",
+      "credit": "Masilela, Mkhalali, Simon"
+    },
+    {
+      "number": 5,
+      "title": "Diamonds on the Soles of Her Shoes",
+      "duration": "5:45",
+      "writer": "Joseph Shabalala, Paul Simon",
+      "credit": "Shabalala–Simon"
+    },
+    {
+      "number": 6,
+      "title": "You Can Call Me Al",
+      "duration": "4:39",
+      "writer": "Paul Simon",
+      "credit": "Simon"
+    },
+    {
+      "number": 7,
+      "title": "Under African Skies",
+      "duration": "3:37",
+      "writer": "Paul Simon",
+      "credit": "Simon"
+    },
+    {
+      "number": 8,
+      "title": "Homeless",
+      "duration": "3:48",
+      "writer": "Joseph Shabalala, Paul Simon",
+      "credit": "Shabalala–Simon"
+    },
+    {
+      "number": 9,
+      "title": "Crazy Love, Vol. II",
+      "duration": "4:18",
+      "writer": "Paul Simon",
+      "credit": "Simon"
+    },
+    {
+      "number": 10,
+      "title": "That Was Your Mother",
+      "duration": "2:52",
+      "writer": "Paul Simon",
+      "credit": "Simon"
+    },
+    {
+      "number": 11,
+      "title": "All Around the World or the Myth of Fingerprints",
+      "duration": "3:15",
+      "writer": "Paul Simon",
+      "credit": "Simon"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Paul Simon",
+        "roles": "Lead vocals; backing vocals (1, 2, 4, 6, 9), acoustic guitar (1, 2, 11), Synclavier (3, 4), guitars (3, 5, 7), six-string bass (6)"
+      },
+      {
+        "name": "Bakithi Kumalo",
+        "roles": "Bass (1, 2, 5, 6, 7)"
+      },
+      {
+        "name": "Adrian Belew",
+        "roles": "Guitar synthesizer (1, 6, 9), guitars (7)"
+      },
+      {
+        "name": "Rob Mounsey",
+        "roles": "Synthesizers (1, 6), horn arrangements (6) [uncredited on album]"
+      },
+      {
+        "name": "Vusi Khumalo",
+        "roles": "Drums (1, 2)"
+      },
+      {
+        "name": "Makhaya Mahlangu",
+        "roles": "Percussion (1, 2)"
+      },
+      {
+        "name": "Forere Motloheloa",
+        "roles": "Accordion (1)"
+      },
+      {
+        "name": "Ray Phiri",
+        "roles": "Guitars (2, 5, 6, 7, 9)"
+      },
+      {
+        "name": "Demola Adepoju",
+        "roles": "Pedal steel guitar (2)"
+      },
+      {
+        "name": "The Everly Brothers",
+        "roles": "Vocals (2)"
+      },
+      {
+        "name": "The Gaza Sisters",
+        "roles": "Vocals (3)"
+      },
+      {
+        "name": "Ralph MacDonald",
+        "roles": "Percussion (4, 6, 7, 11)"
+      },
+      {
+        "name": "Jonhjon Mkhalali",
+        "roles": "Accordion (4)"
+      },
+      {
+        "name": "Daniel Xilakazi",
+        "roles": "Lead and rhythm guitar (4)"
+      },
+      {
+        "name": "Petrus Manile",
+        "roles": "Drums (4)"
+      },
+      {
+        "name": "Lulu Masilela",
+        "roles": "Tambourine (4)"
+      },
+      {
+        "name": "Barney Rachabane",
+        "roles": "Saxophone (4)"
+      },
+      {
+        "name": "Mike Makhalemele",
+        "roles": "Saxophone (4)"
+      },
+      {
+        "name": "Teaspoon Ndelu",
+        "roles": "Saxophone (4)"
+      },
+      {
+        "name": "Michelle Cobbs",
+        "roles": "Vocals (4)"
+      },
+      {
+        "name": "Diane Garisto",
+        "roles": "Vocals (4)"
+      },
+      {
+        "name": "Isaac Mtshali",
+        "roles": "Drums (5, 6, 7, 9)"
+      },
+      {
+        "name": "Ladysmith Black Mambazo",
+        "roles": "Vocals (5, 6, 8)"
+      },
+      {
+        "name": "Youssou N'Dour",
+        "roles": "Percussion (5)"
+      },
+      {
+        "name": "Babacar Faye",
+        "roles": "Percussion (5)"
+      },
+      {
+        "name": "Assane Thiam",
+        "roles": "Percussion (5)"
+      },
+      {
+        "name": "Alex Foster",
+        "roles": "Alto saxophone (5)"
+      },
+      {
+        "name": "Lenny Pickett",
+        "roles": "Tenor saxophone (5)"
+      },
+      {
+        "name": "Earl Gardner",
+        "roles": "Trumpet (5)"
+      },
+      {
+        "name": "Ronnie Cuber",
+        "roles": "Baritone and bass saxophones (6)"
+      },
+      {
+        "name": "Morris Goldberg",
+        "roles": "Penny whistle (6), soprano saxophone (9)"
+      },
+      {
+        "name": "Dave Bargeron",
+        "roles": "Trombone (6)"
+      },
+      {
+        "name": "Kim Allan Cissel",
+        "roles": "Trombone (6)"
+      },
+      {
+        "name": "Randy Brecker",
+        "roles": "Trumpet (6)"
+      },
+      {
+        "name": "Jon Faddis",
+        "roles": "Trumpet (6)"
+      },
+      {
+        "name": "Alan Rubin",
+        "roles": "Trumpet (6)"
+      },
+      {
+        "name": "Lew Soloff",
+        "roles": "Trumpet (6)"
+      },
+      {
+        "name": "Linda Ronstadt",
+        "roles": "Lead vocals (7)"
+      },
+      {
+        "name": "Joseph Shabalala",
+        "roles": "Lead vocals (8)"
+      },
+      {
+        "name": "Lloyd Lelosa",
+        "roles": "Bass (9)"
+      },
+      {
+        "name": "Alton Rubin Sr.",
+        "roles": "Accordion (10)"
+      },
+      {
+        "name": "Sherman Robertson",
+        "roles": "Guitars (10)"
+      },
+      {
+        "name": "Alonzo Johnson",
+        "roles": "Bass (10)"
+      },
+      {
+        "name": "Alton Rubin Jr.",
+        "roles": "Drums (10)"
+      },
+      {
+        "name": "Johnny Hoyt",
+        "roles": "Saxophone (10)"
+      },
+      {
+        "name": "David Hidalgo",
+        "roles": "Accordion, guitars, vocals (11)"
+      },
+      {
+        "name": "César Rosas",
+        "roles": "Guitars, vocals (11)"
+      },
+      {
+        "name": "Conrad Lozano",
+        "roles": "Bass (11)"
+      },
+      {
+        "name": "Louie Pérez",
+        "roles": "Drums (11)"
+      },
+      {
+        "name": "Steve Berlin",
+        "roles": "Saxophone (11)"
+      },
+      {
+        "name": "Steve Gadd",
+        "roles": "Additional drums (11)"
+      }
+    ],
+    "production": [
+      {
+        "name": "David Rubin",
+        "roles": "Washboard (10)"
+      },
+      {
+        "name": "Paul Simon",
+        "roles": "Producer, arrangements, liner notes"
+      },
+      {
+        "name": "Ray Phiri",
+        "roles": "Co-arrangements"
+      },
+      {
+        "name": "Roy Halee",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Mark Cobrin",
+        "roles": "Assistant engineer (1–7, 9, 11)"
+      },
+      {
+        "name": "Peter Thwaites",
+        "roles": "Assistant engineer (1–4, 9)"
+      },
+      {
+        "name": "Steven Strassman",
+        "roles": "Assistant engineer (2, 7, 11)"
+      },
+      {
+        "name": "Andrew Fraser",
+        "roles": "Assistant engineer (8)"
+      },
+      {
+        "name": "Greg Calbi",
+        "roles": "Mastering at Sterling Sound (New York City, New York)"
+      },
+      {
+        "name": "Jeffrey Kent Ayeroff",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Jeri McManus",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Kim Champagne",
+        "roles": "Design"
+      },
+      {
+        "name": "Mark Sexton",
+        "roles": "Front cover photography"
+      },
+      {
+        "name": "Gary Heery",
+        "roles": "Back cover photography"
+      }
+    ]
+  }
+}

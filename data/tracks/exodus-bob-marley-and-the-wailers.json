@@ -1,0 +1,80 @@
+{
+  "slug": "exodus-bob-marley-and-the-wailers",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Natural Mystic",
+      "duration": "3:28",
+      "writer": "Bob Marley",
+      "credit": "Marley"
+    },
+    {
+      "number": 2,
+      "title": "So Much Things to Say",
+      "duration": "3:08",
+      "writer": "Bob Marley",
+      "credit": "Marley"
+    },
+    {
+      "number": 3,
+      "title": "Guiltiness",
+      "duration": "3:19",
+      "writer": "Bob Marley",
+      "credit": "Marley"
+    },
+    {
+      "number": 4,
+      "title": "The Heathen",
+      "duration": "2:32",
+      "writer": "Bob Marley",
+      "credit": "Marley"
+    },
+    {
+      "number": 5,
+      "title": "Exodus",
+      "duration": "7:40",
+      "writer": "Bob Marley",
+      "credit": "Marley"
+    },
+    {
+      "number": 6,
+      "title": "Jamming",
+      "duration": "3:31",
+      "writer": "Bob Marley",
+      "credit": "Marley"
+    },
+    {
+      "number": 7,
+      "title": "Waiting in Vain",
+      "duration": "4:16",
+      "writer": "Bob Marley",
+      "credit": "Marley"
+    },
+    {
+      "number": 8,
+      "title": "Turn Your Lights Down Low",
+      "duration": "3:39",
+      "writer": "Bob Marley",
+      "credit": "Marley"
+    },
+    {
+      "number": 9,
+      "title": "Three Little Birds",
+      "duration": "3:00",
+      "writer": "Bob Marley",
+      "credit": "Marley"
+    },
+    {
+      "number": 10,
+      "title": "One Love/People Get Ready",
+      "duration": "2:52",
+      "writer": "Bob Marley",
+      "credit": "Marley"
+    }
+  ],
+  "personnel": {
+    "musicians": [],
+    "production": []
+  }
+}

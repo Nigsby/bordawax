@@ -1,0 +1,166 @@
+{
+  "slug": "discovery-daft-punk",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "One More Time",
+      "duration": "5:20",
+      "writer": "Anthony Moore",
+      "credit": "Moore"
+    },
+    {
+      "number": 2,
+      "title": "Aerodynamic",
+      "duration": "3:27",
+      "writer": "Thomas Bangalter, Guy-Manuel de Homem-Christo, with additional writers noted",
+      "credit": "Bangalter, Homem-Christo, noted"
+    },
+    {
+      "number": 3,
+      "title": "Digital Love",
+      "duration": "4:58",
+      "writer": "Carlos Sosa, George Duke",
+      "credit": "Sosa–Duke"
+    },
+    {
+      "number": 4,
+      "title": "Harder, Better, Faster, Stronger",
+      "duration": "3:45",
+      "writer": "Edwin Birdsong",
+      "credit": "Birdsong"
+    },
+    {
+      "number": 5,
+      "title": "Crescendolls",
+      "duration": "3:31",
+      "writer": "Dwight Brewster, Aleta Jennings",
+      "credit": "Brewster–Jennings"
+    },
+    {
+      "number": 6,
+      "title": "Nightvision",
+      "duration": "1:44",
+      "writer": "Thomas Bangalter, Guy-Manuel de Homem-Christo, with additional writers noted",
+      "credit": "Bangalter, Homem-Christo, noted"
+    },
+    {
+      "number": 7,
+      "title": "Superheroes",
+      "duration": "3:57",
+      "writer": "Barry Manilow, Marty Panzer",
+      "credit": "Manilow–Panzer"
+    },
+    {
+      "number": 8,
+      "title": "High Life",
+      "duration": "3:22",
+      "writer": "Thomas Bangalter, Guy-Manuel de Homem-Christo, with additional writers noted",
+      "credit": "Bangalter, Homem-Christo, noted"
+    },
+    {
+      "number": 9,
+      "title": "Something About Us",
+      "duration": "3:51",
+      "writer": "Thomas Bangalter, Guy-Manuel de Homem-Christo, with additional writers noted",
+      "credit": "Bangalter, Homem-Christo, noted"
+    },
+    {
+      "number": 10,
+      "title": "Voyager",
+      "duration": "3:47",
+      "writer": "Thomas Bangalter, Guy-Manuel de Homem-Christo, with additional writers noted",
+      "credit": "Bangalter, Homem-Christo, noted"
+    },
+    {
+      "number": 11,
+      "title": "Veridis Quo",
+      "duration": "5:44",
+      "writer": "Thomas Bangalter, Guy-Manuel de Homem-Christo, with additional writers noted",
+      "credit": "Bangalter, Homem-Christo, noted"
+    },
+    {
+      "number": 12,
+      "title": "Short Circuit",
+      "duration": "3:26",
+      "writer": "Thomas Bangalter, Guy-Manuel de Homem-Christo, with additional writers noted",
+      "credit": "Bangalter, Homem-Christo, noted"
+    },
+    {
+      "number": 13,
+      "title": "Face to Face",
+      "duration": "3:58",
+      "writer": "Todd Imperatrice",
+      "credit": "Imperatrice"
+    },
+    {
+      "number": 14,
+      "title": "Too Long",
+      "duration": "10:00",
+      "writer": "Anthony Moore",
+      "credit": "Moore"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Daft Punk",
+        "roles": "Vocals (tracks 3, 4, 9), vocoders, sequencers, sampling, synthesizers, Wurlitzer electric piano, guitars, bass, talkbox, drum machines, production, concept, art direction"
+      },
+      {
+        "name": "Romanthony",
+        "roles": "Vocals (tracks 1, 14), co-production (track 14)"
+      },
+      {
+        "name": "Todd Edwards",
+        "roles": "Vocals and co-production (track 13)"
+      },
+      {
+        "name": "Luis Sanchis",
+        "roles": "Piano photo"
+      }
+    ],
+    "production": [
+      {
+        "name": "Nilesh Patel",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Alex & Martin",
+        "roles": "Concept, art direction"
+      },
+      {
+        "name": "Cédric Hervet",
+        "roles": "Concept, art direction"
+      },
+      {
+        "name": "Gildas Loaëc",
+        "roles": "Concept, art direction"
+      },
+      {
+        "name": "Simon Scott",
+        "roles": "Concept, art direction"
+      },
+      {
+        "name": "Daniel Vangarde",
+        "roles": "Concept, art direction"
+      },
+      {
+        "name": "Pedro Winter",
+        "roles": "Concept, art direction"
+      },
+      {
+        "name": "Mitchell Feinberg",
+        "roles": "Liquid metal photos"
+      },
+      {
+        "name": "Tony Gardner, Alterian",
+        "roles": "Bionics engineering"
+      },
+      {
+        "name": "Tamiyuki \"Spike\" Sugiyama",
+        "roles": "Tokyo connector"
+      }
+    ]
+  }
+}

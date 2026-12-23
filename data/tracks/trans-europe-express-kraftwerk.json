@@ -1,0 +1,116 @@
+{
+  "slug": "trans-europe-express-kraftwerk",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Europe Endless",
+      "duration": "9:40",
+      "writer": "Ralf Hütter, Florian Schneider",
+      "credit": "Hütter–Schneider"
+    },
+    {
+      "number": 2,
+      "title": "The Hall of Mirrors",
+      "duration": "7:56",
+      "writer": "Ralf Hütter, Florian Schneider, Emil Schult",
+      "credit": "Hütter, Schneider, Schult"
+    },
+    {
+      "number": 3,
+      "title": "Showroom Dummies",
+      "duration": "6:15",
+      "writer": "Ralf Hütter",
+      "credit": "Hütter"
+    },
+    {
+      "number": 4,
+      "title": "Trans-Europe Express",
+      "duration": "6:52",
+      "writer": "Ralf Hütter, Emil Schult",
+      "credit": "Hütter–Schult"
+    },
+    {
+      "number": 5,
+      "title": "Metal on Metal",
+      "duration": "2:11",
+      "writer": "Ralf Hütter",
+      "credit": "Hütter"
+    },
+    {
+      "number": 6,
+      "title": "Abzug",
+      "duration": "4:53",
+      "writer": "Ralf Hütter",
+      "credit": "Hütter"
+    },
+    {
+      "number": 7,
+      "title": "Franz Schubert",
+      "duration": "4:26",
+      "writer": "Ralf Hütter",
+      "credit": "Hütter"
+    },
+    {
+      "number": 8,
+      "title": "Endless Endless",
+      "duration": "0:55",
+      "writer": "Ralf Hütter, Florian Schneider",
+      "credit": "Hütter–Schneider"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Ralf Hütter",
+        "roles": "Voice, synthesizers, Vako Orchestron, synthanorma-sequenzer, electronics, producer"
+      },
+      {
+        "name": "Florian Schneider",
+        "roles": "Voice, vocoder, votrax, synthesizer, electronics, producer"
+      },
+      {
+        "name": "Karl Bartos",
+        "roles": "Electronic percussion"
+      },
+      {
+        "name": "Wolfgang Flür",
+        "roles": "Electronic percussion"
+      }
+    ],
+    "production": [
+      {
+        "name": "Peter Bollig",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Bill Halverson",
+        "roles": "Engineer (The Record Plant, Hollywood)"
+      },
+      {
+        "name": "Thomas Kuckuck",
+        "roles": "Engineer (Rüssl Studio, Hamburg)"
+      },
+      {
+        "name": "Maurice Seymour",
+        "roles": "Photography"
+      },
+      {
+        "name": "J. Stara",
+        "roles": "Photography"
+      },
+      {
+        "name": "Günther Fröhling",
+        "roles": "Photography (2009 remaster only)"
+      },
+      {
+        "name": "Ink Studios",
+        "roles": "Typographic design"
+      },
+      {
+        "name": "Johann Zambryski",
+        "roles": "Artwork reconstruction (2009 remaster)"
+      }
+    ]
+  }
+}

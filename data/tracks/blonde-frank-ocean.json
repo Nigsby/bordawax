@@ -1,0 +1,451 @@
+{
+  "slug": "blonde-frank-ocean",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Nikes",
+      "duration": "5:14",
+      "writer": "Christopher Breaux, James Blake",
+      "credit": "Breaux–Blake"
+    },
+    {
+      "number": 2,
+      "title": "Ivy",
+      "duration": "4:09",
+      "writer": "Christopher Breaux, Malay Ho",
+      "credit": "Breaux–Ho"
+    },
+    {
+      "number": 3,
+      "title": "Pink + White",
+      "duration": "3:04",
+      "writer": "Christopher Breaux, Pharrell Williams",
+      "credit": "Breaux–Williams"
+    },
+    {
+      "number": 4,
+      "title": "Be Yourself",
+      "duration": "1:26",
+      "writer": "Buddy Ross",
+      "credit": "Ross"
+    },
+    {
+      "number": 5,
+      "title": "Solo",
+      "duration": "4:17",
+      "writer": "Christopher Breaux, Malay Ho",
+      "credit": "Breaux–Ho"
+    },
+    {
+      "number": 6,
+      "title": "Skyline To",
+      "duration": "3:04",
+      "writer": "Christopher Breaux, Tyler Okonma, Christophe Chassol",
+      "credit": "Breaux, Okonma, Chassol"
+    },
+    {
+      "number": 7,
+      "title": "Self Control",
+      "duration": "4:09",
+      "writer": "Christopher Breaux",
+      "credit": "Breaux"
+    },
+    {
+      "number": 8,
+      "title": "Good Guy",
+      "duration": "1:06",
+      "writer": "Christopher Breaux",
+      "credit": "Breaux"
+    },
+    {
+      "number": 9,
+      "title": "Nights",
+      "duration": "5:07",
+      "writer": "Christopher Breaux, Joe Thornalley, Michael Uzowuru",
+      "credit": "Breaux, Thornalley, Uzowuru"
+    },
+    {
+      "number": 10,
+      "title": "Solo (Reprise)",
+      "duration": "1:18",
+      "writer": "André Benjamin, James Blake, Christopher Breaux",
+      "credit": "Benjamin, Blake, Breaux"
+    },
+    {
+      "number": 11,
+      "title": "Pretty Sweet",
+      "duration": "2:38",
+      "writer": "Christopher Breaux",
+      "credit": "Breaux"
+    },
+    {
+      "number": 12,
+      "title": "Facebook Story",
+      "duration": "1:08",
+      "writer": "Sebastian Akchoté, Buddy Ross",
+      "credit": "Akchoté–Ross"
+    },
+    {
+      "number": 13,
+      "title": "Close to You",
+      "duration": "1:25",
+      "writer": "Christopher Breaux, Buddy Ross, Burt Bacharach, Harold David",
+      "credit": "Breaux, Ross, Bacharach, David"
+    },
+    {
+      "number": 14,
+      "title": "White Ferrari",
+      "duration": "4:08",
+      "writer": "Christopher Breaux, Kanye West, Malay Ho, John Lennon, Paul McCartney",
+      "credit": "Breaux, West, Ho, Lennon, McCartney"
+    },
+    {
+      "number": 15,
+      "title": "Seigfried",
+      "duration": "5:34",
+      "writer": "Christopher Breaux, Malay Ho, Rostam Batmanglij, Elliott Smith",
+      "credit": "Breaux, Ho, Batmanglij, Smith"
+    },
+    {
+      "number": 16,
+      "title": "Godspeed",
+      "duration": "2:57",
+      "writer": "Christopher Breaux, Malay Ho",
+      "credit": "Breaux–Ho"
+    },
+    {
+      "number": 17,
+      "title": "Futura Free",
+      "duration": "9:24",
+      "writer": "Christopher Breaux, Dave Allen, Hugo Burnham, Andy Gill, Jon King",
+      "credit": "Breaux, Allen, Burnham, Gill, King"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Frank Ocean",
+        "roles": "Lead vocals, keyboards (tracks 8, 17), programming (track 7), sample programming (track 14), drum programming (track 17), additional programming (tracks 1, 5, 16), guitars (track 9), choir (track 16)"
+      },
+      {
+        "name": "Kim Burrell",
+        "roles": "Featured vocals (track 16)"
+      },
+      {
+        "name": "Yung Lean",
+        "roles": "Featured vocals (track 16)"
+      },
+      {
+        "name": "Amber Coffman",
+        "roles": "Additional vocals (track 1)"
+      },
+      {
+        "name": "Jazmine Sullivan",
+        "roles": "Additional vocals (track 5)"
+      },
+      {
+        "name": "Beyoncé Knowles-Carter",
+        "roles": "Additional vocals (track 3)"
+      },
+      {
+        "name": "Malay Ho",
+        "roles": "Keyboards (tracks 14–17), guitars (tracks 6, 7, 11, 15), drum programming (tracks 1, 11), mellotron (track 1), bass (track 15)"
+      },
+      {
+        "name": "Buddy Ross",
+        "roles": "Keyboards (tracks 9, 13, 14, 17), bass (track 11), additional programming (track 13)"
+      },
+      {
+        "name": "Jon Brion",
+        "roles": "Keyboards (tracks 7, 9, 10, 14), drum programming (track 10)"
+      },
+      {
+        "name": "Pharrell Williams",
+        "roles": "Keyboards (track 3), drum programming (track 3), bass (track 3)"
+      },
+      {
+        "name": "Joe Thornalley",
+        "roles": "Keyboards (track 9), drum programming (tracks 9, 13)"
+      },
+      {
+        "name": "James Blake",
+        "roles": "Keyboards (tracks 5, 6, 10, 16)"
+      },
+      {
+        "name": "Mars 1500",
+        "roles": "Keyboards (tracks 5, 16)"
+      },
+      {
+        "name": "Christophe Chassol",
+        "roles": "Keyboards (track 6), Moog solo (track 6)"
+      },
+      {
+        "name": "Rostam Batmanglij",
+        "roles": "Keyboards (track 15)"
+      },
+      {
+        "name": "Om'Mas Keith",
+        "roles": "Drum programming (tracks 1, 11, 17), bass (track 17)"
+      },
+      {
+        "name": "Sebastian Akchoté",
+        "roles": "Drum programming (track 14), sample programming (track 14), strings (track 16)"
+      },
+      {
+        "name": "Tyler Okonma",
+        "roles": "Drum programming (track 6)"
+      },
+      {
+        "name": "Michael Uzowuru",
+        "roles": "Drum programming (track 9)"
+      },
+      {
+        "name": "Alex Giannascoli",
+        "roles": "Guitars (tracks 7, 14)"
+      },
+      {
+        "name": "Fish",
+        "roles": "Guitars (track 2)"
+      },
+      {
+        "name": "Austin Feinstein",
+        "roles": "Guitars (track 7)"
+      },
+      {
+        "name": "Spaceman",
+        "roles": "Guitars (track 9)"
+      },
+      {
+        "name": "Eric Gorfain",
+        "roles": "Violin concertmaster (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Daphne Chen",
+        "roles": "Violin (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Marisa Kuney",
+        "roles": "Violin (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Charlie Bisharat",
+        "roles": "Violin (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Katie Sloan",
+        "roles": "Violin (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Songa Lee",
+        "roles": "Violin (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Gina Kronstadt",
+        "roles": "Violin (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Lisa Dondlinger",
+        "roles": "Violin (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Terry Glenny",
+        "roles": "Violin (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Chris Woods",
+        "roles": "Violin (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Neel Hammond",
+        "roles": "Violin (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Marcy Vaj",
+        "roles": "Violin (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Crystal Alforque",
+        "roles": "Violin (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Leah Katz",
+        "roles": "Viola (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Rodney Wirtz",
+        "roles": "Viola (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Stefan Smith",
+        "roles": "Viola (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Adriana Zoppo",
+        "roles": "Viola (tracks 3, 7, 11)"
+      },
+      {
+        "name": "John Krovoza",
+        "roles": "Cello (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Simon Huber",
+        "roles": "Cello (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Ginger Murphy",
+        "roles": "Cello (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Alisha Bauer",
+        "roles": "Cello (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Stefanie Fife",
+        "roles": "Cello (tracks 3, 7, 11)"
+      },
+      {
+        "name": "London Contemporary Orchestra",
+        "roles": "Strings (track 15)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Frank Ocean",
+        "roles": "Production (tracks 1–3, 5–17), arrangement (tracks 1, 5, 6, 9, 13, 14, 16), executive production"
+      },
+      {
+        "name": "Malay Ho",
+        "roles": "Production (tracks 1, 6, 7, 11, 15–17), arrangement (tracks 1, 6, 11)"
+      },
+      {
+        "name": "Om'Mas Keith",
+        "roles": "Production (tracks 1, 2, 6, 11, 14, 16, 17), arrangement (tracks 1, 11, 17)"
+      },
+      {
+        "name": "James Blake",
+        "roles": "Production (tracks 5, 10, 16), arrangement (tracks 5, 10, 16)"
+      },
+      {
+        "name": "Jon Brion",
+        "roles": "Production (tracks 7, 10, 14), arrangement (tracks 7, 9–11, 14), string arrangement (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Buddy Ross",
+        "roles": "Production (tracks 9, 13), arrangement (tracks 9, 13, 14)"
+      },
+      {
+        "name": "Rostam Batmanglij",
+        "roles": "Production (track 2), arrangement (track 2)"
+      },
+      {
+        "name": "Pharrell Williams",
+        "roles": "Production (track 3)"
+      },
+      {
+        "name": "Joe Thornalley",
+        "roles": "Production (track 9), arrangement (track 9)"
+      },
+      {
+        "name": "Michael Uzowuru",
+        "roles": "Production (track 9)"
+      },
+      {
+        "name": "Francis Starlite",
+        "roles": "Production (track 13), arrangement (track 13)"
+      },
+      {
+        "name": "Alex Giannascoli",
+        "roles": "Arrangement (tracks 7, 14)"
+      },
+      {
+        "name": "Christophe Chassol",
+        "roles": "Arrangement (track 6)"
+      },
+      {
+        "name": "Austin Feinstein",
+        "roles": "Arrangement (track 7)"
+      },
+      {
+        "name": "Sebastian Akchoté",
+        "roles": "Arrangement (track 16), string arrangement (track 16)"
+      },
+      {
+        "name": "Benjamin Wright",
+        "roles": "String arrangement (track 3)"
+      },
+      {
+        "name": "Jonny Greenwood",
+        "roles": "String arrangement (track 15)"
+      },
+      {
+        "name": "Francis Starlite",
+        "roles": "Vocoder (track 13)"
+      },
+      {
+        "name": "Caleb Laven",
+        "roles": "Recording"
+      },
+      {
+        "name": "Jeff Ellis",
+        "roles": "Recording"
+      },
+      {
+        "name": "Jason Lader",
+        "roles": "Recording"
+      },
+      {
+        "name": "Matt Mysko",
+        "roles": "Recording"
+      },
+      {
+        "name": "Sam Petts-Davies",
+        "roles": "Recording"
+      },
+      {
+        "name": "Tom Elmhirst",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Noah Goldstein",
+        "roles": "Mixing"
+      },
+      {
+        "name": "David Wrench",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Mike Dean",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Greg Koller",
+        "roles": "Strings recording (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Eric Caudieux",
+        "roles": "Strings recording (tracks 3, 7, 11)"
+      },
+      {
+        "name": "Frank Ocean",
+        "roles": "Creative direction, photography"
+      },
+      {
+        "name": "Thomas Mastorakos",
+        "roles": "Creative direction"
+      },
+      {
+        "name": "Viviane Sassen",
+        "roles": "Photography"
+      },
+      {
+        "name": "Wolfgang Tillmans",
+        "roles": "Photography"
+      },
+      {
+        "name": "Jessica Haye",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "slug": "doolittle-pixies",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Debaser",
+      "duration": "2:52",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    },
+    {
+      "number": 2,
+      "title": "Tame",
+      "duration": "1:55",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    },
+    {
+      "number": 3,
+      "title": "Wave of Mutilation",
+      "duration": "2:04",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    },
+    {
+      "number": 4,
+      "title": "I Bleed",
+      "duration": "2:34",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    },
+    {
+      "number": 5,
+      "title": "Here Comes Your Man",
+      "duration": "3:21",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    },
+    {
+      "number": 6,
+      "title": "Dead",
+      "duration": "2:21",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    },
+    {
+      "number": 7,
+      "title": "Monkey Gone to Heaven",
+      "duration": "2:56",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    },
+    {
+      "number": 8,
+      "title": "Mr. Grieves",
+      "duration": "2:05",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    },
+    {
+      "number": 9,
+      "title": "Crackity Jones",
+      "duration": "1:24",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    },
+    {
+      "number": 10,
+      "title": "La La Love You",
+      "duration": "2:43",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    },
+    {
+      "number": 11,
+      "title": "No. 13 Baby",
+      "duration": "3:51",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    },
+    {
+      "number": 12,
+      "title": "There Goes My Gun",
+      "duration": "1:49",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    },
+    {
+      "number": 13,
+      "title": "Hey",
+      "duration": "3:31",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    },
+    {
+      "number": 14,
+      "title": "Silver",
+      "duration": "2:25",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    },
+    {
+      "number": 15,
+      "title": "Gouge Away",
+      "duration": "2:45",
+      "writer": "Black Francis",
+      "credit": "Francis"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Black Francis",
+        "roles": "Vocals, rhythm guitar, acoustic guitar"
+      },
+      {
+        "name": "Kim Deal",
+        "roles": "Bass guitar, vocals, acoustic slide guitar (\"Silver\"), plucked piano strings (\"Monkey Gone to Heaven\")"
+      },
+      {
+        "name": "Joey Santiago",
+        "roles": "Lead guitar, backing vocals"
+      },
+      {
+        "name": "David Lovering",
+        "roles": "Drums, lead vocal (\"La La Love You\"), bass guitar (\"Silver\")"
+      },
+      {
+        "name": "Karen Karlsrud",
+        "roles": "Violin (\"Monkey Gone to Heaven\")"
+      },
+      {
+        "name": "Corine Metter",
+        "roles": "Violin (\"Monkey Gone to Heaven\")"
+      },
+      {
+        "name": "Arthur Fiacco",
+        "roles": "Cello (\"Monkey Gone to Heaven\")"
+      },
+      {
+        "name": "Ann Rorich",
+        "roles": "Cello (\"Monkey Gone to Heaven\")"
+      }
+    ],
+    "production": [
+      {
+        "name": "Gil Norton",
+        "roles": "Producer, engineer"
+      },
+      {
+        "name": "Dave Snider",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Matt Lane",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Steve Haigler",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Vaughan Oliver",
+        "roles": "Art direction, sleeve design"
+      },
+      {
+        "name": "Simon Larbalestier",
+        "roles": "Photography"
+      },
+      {
+        "name": "Chris Bigg",
+        "roles": "Calligraphy"
+      }
+    ]
+  }
+}

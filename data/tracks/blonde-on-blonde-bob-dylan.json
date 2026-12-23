@@ -1,0 +1,174 @@
+{
+  "slug": "blonde-on-blonde-bob-dylan",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Rainy Day Women #12 & 35",
+      "duration": "4:36",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 2,
+      "title": "Pledging My Time",
+      "duration": "3:50",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 3,
+      "title": "Visions of Johanna",
+      "duration": "7:33",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 4,
+      "title": "One of Us Must Know (Sooner or Later)",
+      "duration": "4:54",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 5,
+      "title": "I Want You",
+      "duration": "3:07",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 6,
+      "title": "Stuck Inside of Mobile with the Memphis Blues Again",
+      "duration": "7:05",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 7,
+      "title": "Leopard-Skin Pill-Box Hat",
+      "duration": "3:58",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 8,
+      "title": "Just Like a Woman",
+      "duration": "4:52",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 9,
+      "title": "Most Likely You Go Your Way and I'll Go Mine",
+      "duration": "3:30",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 10,
+      "title": "Temporary Like Achilles",
+      "duration": "5:02",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 11,
+      "title": "Absolutely Sweet Marie",
+      "duration": "4:57",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 12,
+      "title": "4th Time Around",
+      "duration": "4:35",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 13,
+      "title": "Obviously 5 Believers",
+      "duration": "3:35",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 14,
+      "title": "Sad Eyed Lady of the Lowlands",
+      "duration": "11:23",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Bob Dylan",
+        "roles": "Vocals; harmonica (tracks 1, 2, 4, 5, 8–12, 14), guitar (tracks 4, 7, 13), acoustic guitar (tracks 5, 6, 8, 12, 14)"
+      },
+      {
+        "name": "Robbie Robertson",
+        "roles": "Guitar (tracks 2–4, 7, 9–11, 13)"
+      },
+      {
+        "name": "Rick Danko",
+        "roles": "Bass guitar (track 4)"
+      },
+      {
+        "name": "Charlie McCoy",
+        "roles": "Trumpet (tracks 1, 9), acoustic guitar (tracks 2, 3, 5–8, 11, 12, 14), harmonica (tracks 3, 6, 13), bass guitar (track 10)"
+      },
+      {
+        "name": "Al Kooper",
+        "roles": "Tambourine (track 1), organ (tracks 2–9, 11–14), electric piano (track 10)"
+      },
+      {
+        "name": "Wayne Moss",
+        "roles": "Bass guitar (track 1), guitar (tracks 3, 5–9, 11, 13), acoustic guitar (tracks 12, 14)"
+      },
+      {
+        "name": "Joe South",
+        "roles": "Guitar (tracks 2, 6–8, 10, 11, 14), bass guitar (tracks 3, 5, 9, 12, 14)"
+      },
+      {
+        "name": "Kenneth Buttrey",
+        "roles": "Percussion; drums (tracks 1–3, 5–14)"
+      },
+      {
+        "name": "Hargus \"Pig\" Robbins",
+        "roles": "Piano (tracks 1, 2, 5–11, 13, 14)"
+      },
+      {
+        "name": "Henry Strzelecki",
+        "roles": "Organ (track 1), bass guitar (tracks 2, 5–8, 11, 13)"
+      },
+      {
+        "name": "Bobby Gregg",
+        "roles": "Drums (track 4)"
+      },
+      {
+        "name": "Paul Griffin",
+        "roles": "Piano (track 4)"
+      },
+      {
+        "name": "Mac Gayden",
+        "roles": "Guitar (track 11)"
+      },
+      {
+        "name": "Wayne Butler",
+        "roles": "Trombone (track 1)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Bob Johnston",
+        "roles": "Record producer"
+      },
+      {
+        "name": "Jerry Schatzberg",
+        "roles": "Cover photographer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "slug": "super-fly-curtis-mayfield",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Little Child Runnin' Wild",
+      "duration": "5:23",
+      "writer": "Curtis Mayfield",
+      "credit": "Mayfield"
+    },
+    {
+      "number": 2,
+      "title": "Pusherman",
+      "duration": "5:04",
+      "writer": "Curtis Mayfield",
+      "credit": "Mayfield"
+    },
+    {
+      "number": 3,
+      "title": "Freddie's Dead",
+      "duration": "5:27",
+      "writer": "Curtis Mayfield",
+      "credit": "Mayfield"
+    },
+    {
+      "number": 4,
+      "title": "Junkie Chase",
+      "duration": "1:36",
+      "writer": "Curtis Mayfield",
+      "credit": "Mayfield"
+    },
+    {
+      "number": 5,
+      "title": "Give Me Your Love (Love Song)",
+      "duration": "4:20",
+      "writer": "Curtis Mayfield",
+      "credit": "Mayfield"
+    },
+    {
+      "number": 6,
+      "title": "Eddie You Should Know Better",
+      "duration": "2:16",
+      "writer": "Curtis Mayfield",
+      "credit": "Mayfield"
+    },
+    {
+      "number": 7,
+      "title": "No Thing on Me (Cocaine Song)",
+      "duration": "4:53",
+      "writer": "Curtis Mayfield",
+      "credit": "Mayfield"
+    },
+    {
+      "number": 8,
+      "title": "Think",
+      "duration": "3:43",
+      "writer": "Curtis Mayfield",
+      "credit": "Mayfield"
+    },
+    {
+      "number": 9,
+      "title": "Superfly",
+      "duration": "3:55",
+      "writer": "Curtis Mayfield",
+      "credit": "Mayfield"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Curtis Mayfield",
+        "roles": "Vocals, guitar, producer"
+      },
+      {
+        "name": "Phil Upchurch",
+        "roles": "Guitar"
+      },
+      {
+        "name": "Joseph Lucky Scott",
+        "roles": "Bass (all tracks)"
+      },
+      {
+        "name": "Master Henry Gibson",
+        "roles": "Percussion (all tracks)"
+      },
+      {
+        "name": "Tyrone McCullen",
+        "roles": "Drums (\"Pusherman\")"
+      },
+      {
+        "name": "Morris Jennings",
+        "roles": "Drums (all tracks except \"Pusherman\")"
+      },
+      {
+        "name": "Craig McMullen",
+        "roles": "Guitar (all tracks)"
+      },
+      {
+        "name": "Harry \"Slip\" Lepp",
+        "roles": "Trombone"
+      }
+    ],
+    "production": [
+      {
+        "name": "Roger Anfinsen",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Johnny Pate",
+        "roles": "Orchestrator, arranger"
+      },
+      {
+        "name": "Glen Christensen",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Milton Sincoff",
+        "roles": "Packaging"
+      }
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "slug": "baduizm-erykah-badu",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Rimshot (Intro)",
+      "duration": "1:56",
+      "writer": "Erykah Badu, Madukwu Chinwah",
+      "credit": "Badu–Chinwah"
+    },
+    {
+      "number": 2,
+      "title": "On & On",
+      "duration": "3:45",
+      "writer": "Erykah Badu, Jahmal \"JaBorn\" Cantero",
+      "credit": "Badu–Cantero"
+    },
+    {
+      "number": 3,
+      "title": "Appletree",
+      "duration": "4:25",
+      "writer": "Erykah Badu, Robert Bradford",
+      "credit": "Badu–Bradford"
+    },
+    {
+      "number": 4,
+      "title": "Otherside of the Game",
+      "duration": "6:33",
+      "writer": "Erykah Badu, Questlove, Richard Nichols, James Poyser",
+      "credit": "Badu, Questlove, Nichols, Poyser"
+    },
+    {
+      "number": 5,
+      "title": "Sometimes (Mix #9)",
+      "duration": "0:44",
+      "writer": "Erykah Badu, The Roots, Richard Nichols, James Poyser",
+      "credit": "Badu, Roots, Nichols, Poyser"
+    },
+    {
+      "number": 6,
+      "title": "Next Lifetime",
+      "duration": "6:26",
+      "writer": "Erykah Badu, Anthony Scott",
+      "credit": "Badu–Scott"
+    },
+    {
+      "number": 7,
+      "title": "Afro (Freestyle Skit)",
+      "duration": "2:04",
+      "writer": "Erykah Badu, James Poyser, Jafar Barron",
+      "credit": "Badu, Poyser, Barron"
+    },
+    {
+      "number": 8,
+      "title": "Certainly",
+      "duration": "4:43",
+      "writer": "Erykah Badu, Madukwu Chinwah",
+      "credit": "Badu–Chinwah"
+    },
+    {
+      "number": 9,
+      "title": "4 Leaf Clover",
+      "duration": "4:34",
+      "writer": "David Lewis, Wayne Lewis",
+      "credit": "Lewis–Lewis"
+    },
+    {
+      "number": 10,
+      "title": "No Love",
+      "duration": "5:08",
+      "writer": "Erykah Badu, Robert Bradford",
+      "credit": "Badu–Bradford"
+    },
+    {
+      "number": 11,
+      "title": "Drama",
+      "duration": "6:02",
+      "writer": "Erykah Badu, Tyallen Macklin",
+      "credit": "Badu–Macklin"
+    },
+    {
+      "number": 12,
+      "title": "Sometimes...",
+      "duration": "4:10",
+      "writer": "Erykah Badu, The Roots, Richard Nichols, James Poyser",
+      "credit": "Badu, Roots, Nichols, Poyser"
+    },
+    {
+      "number": 13,
+      "title": "Certainly (Flipped It)",
+      "duration": "5:26",
+      "writer": "Erykah Badu, Madukwu Chinwah",
+      "credit": "Badu–Chinwah"
+    },
+    {
+      "number": 14,
+      "title": "Rimshot (Outro)",
+      "duration": "2:19",
+      "writer": "Erykah Badu, Madukwu Chinwah",
+      "credit": "Badu–Chinwah"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Erykah Badu",
+        "roles": "Keyboards (track 3), lead vocals (all tracks), background vocals (tracks 2–6, 8–9, 11)"
+      },
+      {
+        "name": "Ron Carter",
+        "roles": "Bass (track 11)"
+      },
+      {
+        "name": "Madukwu Chinwah",
+        "roles": "Additional voices (track 13)"
+      },
+      {
+        "name": "Ike Lee III",
+        "roles": "Keyboards (track 3, track 9; additional on track 10)"
+      },
+      {
+        "name": "N'Dambi",
+        "roles": "Additional voices (track 13)"
+      },
+      {
+        "name": "Bob Power",
+        "roles": "Guitar (track 11), keyboards (11), multiple instruments (2)"
+      },
+      {
+        "name": "Tone The Backbone",
+        "roles": "Multiple instruments (track 6)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Kedar Massenburg",
+        "roles": "Executive producer"
+      },
+      {
+        "name": "2, 6–9, 11, 14), John Meredith (1, 3, 10, 14)",
+        "roles": "Assistant engineers: Paul Shatraw (track 13), Sharon Kearney (11), Charles McCrorey (1"
+      },
+      {
+        "name": "14), Tim Latham (3–6, 8–9, 12), Bob Powers (2, 11)",
+        "roles": "Mixing: Ken \"Duro\" Ifill (tracks 1, 7, 10, 13"
+      },
+      {
+        "name": "Additional Drum Machines",
+        "roles": "Erykah Badu (track 10), John Meredith (10)"
+      },
+      {
+        "name": "Sandie Lee Drake",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Susan Bibeau",
+        "roles": "Design"
+      },
+      {
+        "name": "Marc Baptiste",
+        "roles": "Photography"
+      },
+      {
+        "name": "Stylist",
+        "roles": "Andrew Dosunmu"
+      }
+    ]
+  }
+}

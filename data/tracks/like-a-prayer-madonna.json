@@ -1,0 +1,325 @@
+{
+  "slug": "like-a-prayer-madonna",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Like a Prayer",
+      "duration": "5:41",
+      "writer": "produced by Madonna, Patrick Leonard",
+      "credit": "Madonna–Leonard"
+    },
+    {
+      "number": 2,
+      "title": "Express Yourself",
+      "duration": "4:39",
+      "writer": "produced by Madonna, Stephen Bray",
+      "credit": "Madonna–Bray"
+    },
+    {
+      "number": 3,
+      "title": "Love Song",
+      "duration": "4:52",
+      "writer": "produced by Madonna, Prince",
+      "credit": "Madonna–Prince"
+    },
+    {
+      "number": 4,
+      "title": "Till Death Do Us Part",
+      "duration": "5:16",
+      "writer": "produced by Madonna, Patrick Leonard",
+      "credit": "Madonna–Leonard"
+    },
+    {
+      "number": 5,
+      "title": "Promise to Try",
+      "duration": "4:21",
+      "writer": "produced by Madonna, Patrick Leonard",
+      "credit": "Madonna–Leonard"
+    },
+    {
+      "number": 6,
+      "title": "Cherish",
+      "duration": "5:03",
+      "writer": "produced by Madonna, Patrick Leonard",
+      "credit": "Madonna–Leonard"
+    },
+    {
+      "number": 7,
+      "title": "Dear Jessie",
+      "duration": "4:20",
+      "writer": "produced by Madonna, Patrick Leonard",
+      "credit": "Madonna–Leonard"
+    },
+    {
+      "number": 8,
+      "title": "Oh Father",
+      "duration": "4:57",
+      "writer": "produced by Madonna, Patrick Leonard",
+      "credit": "Madonna–Leonard"
+    },
+    {
+      "number": 9,
+      "title": "Keep It Together",
+      "duration": "5:03",
+      "writer": "produced by Madonna, Stephen Bray",
+      "credit": "Madonna–Bray"
+    },
+    {
+      "number": 10,
+      "title": "Spanish Eyes",
+      "duration": "5:15",
+      "writer": "produced by Madonna, Patrick Leonard",
+      "credit": "Madonna–Leonard"
+    },
+    {
+      "number": 11,
+      "title": "Act of Contrition",
+      "duration": "2:19",
+      "writer": "produced by Madonna, Patrick Leonard",
+      "credit": "Madonna–Leonard"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Madonna",
+        "roles": "Lead vocals, backing vocals, additional synthesizers"
+      },
+      {
+        "name": "Patrick Leonard",
+        "roles": "Acoustic piano, Hammond B3 organ, clavinet, synthesizers"
+      },
+      {
+        "name": "Stephen Bray",
+        "roles": "Synthesizers"
+      },
+      {
+        "name": "Jai Winding",
+        "roles": "Synthesizers"
+      },
+      {
+        "name": "Geary Lanier",
+        "roles": "Clavinet"
+      },
+      {
+        "name": "Prince",
+        "roles": "Guitars, vocals"
+      },
+      {
+        "name": "Bruce Gaitsch",
+        "roles": "Guitars, acoustic guitar"
+      },
+      {
+        "name": "Dann Huff",
+        "roles": "Guitars"
+      },
+      {
+        "name": "Chester Kamen",
+        "roles": "Guitars"
+      },
+      {
+        "name": "David Williams",
+        "roles": "Guitars"
+      },
+      {
+        "name": "Russ Powell",
+        "roles": "Guitars"
+      },
+      {
+        "name": "Marcos Loya",
+        "roles": "Requinto guitar, backing vocals"
+      },
+      {
+        "name": "Randy Jackson",
+        "roles": "Bass"
+      },
+      {
+        "name": "Guy Pratt",
+        "roles": "Bass"
+      },
+      {
+        "name": "Jonathan Moffett",
+        "roles": "Drums"
+      },
+      {
+        "name": "Jeff Porcaro",
+        "roles": "Drums"
+      },
+      {
+        "name": "John Robinson",
+        "roles": "Drums"
+      },
+      {
+        "name": "Luis Conte",
+        "roles": "Percussion"
+      },
+      {
+        "name": "Paulinho da Costa",
+        "roles": "Percussion"
+      },
+      {
+        "name": "Joe Porcaro",
+        "roles": "Marimba"
+      },
+      {
+        "name": "Sandra Crouch",
+        "roles": "Tambourine"
+      },
+      {
+        "name": "Chuck Findley",
+        "roles": "Brass section, horn arrangements"
+      },
+      {
+        "name": "Joe Mayer",
+        "roles": "French horn"
+      },
+      {
+        "name": "Richard Todd",
+        "roles": "French horn"
+      },
+      {
+        "name": "Bill Meyers",
+        "roles": "String arrangements and conductor"
+      },
+      {
+        "name": "Suzie Katayama",
+        "roles": "Cello"
+      },
+      {
+        "name": "The Andraé Crouch Choir",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Rose Banks",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Donna De Lory",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Lynne Fiddmont",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Niki Haris",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Marilyn Martin",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Ali Nadirah",
+        "roles": "Backing vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "David Boruff",
+        "roles": "Brass section"
+      },
+      {
+        "name": "Dick Hyde",
+        "roles": "Brass section"
+      },
+      {
+        "name": "Steven Madaio",
+        "roles": "Brass section"
+      },
+      {
+        "name": "Larry Corbett",
+        "roles": "Concertmaster"
+      },
+      {
+        "name": "Madonna",
+        "roles": "Producer"
+      },
+      {
+        "name": "Patrick Leonard",
+        "roles": "Producer"
+      },
+      {
+        "name": "Stephen Bray",
+        "roles": "Producer"
+      },
+      {
+        "name": "Prince",
+        "roles": "Producer"
+      },
+      {
+        "name": "Bill Bottrell",
+        "roles": "Sound engineer, mixing"
+      },
+      {
+        "name": "Heidi Hanschu",
+        "roles": "Sound engineer"
+      },
+      {
+        "name": "Eddie Miller",
+        "roles": "Sound engineer"
+      },
+      {
+        "name": "Stephen Shelton",
+        "roles": "Sound engineer"
+      },
+      {
+        "name": "Michael Vail Blum",
+        "roles": "Additional engineer"
+      },
+      {
+        "name": "Stacy Baird",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Robert Salcedo",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Joe Schiff",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Bob Ludwig",
+        "roles": "Mastering at Masterdisk (New York City, New York)"
+      },
+      {
+        "name": "John Good",
+        "roles": "Drum technician"
+      },
+      {
+        "name": "Harry McCarthy",
+        "roles": "Drum technician"
+      },
+      {
+        "name": "Ivy Skoff",
+        "roles": "Production coordinator"
+      },
+      {
+        "name": "Herb Ritts",
+        "roles": "Photography"
+      },
+      {
+        "name": "Jeri Heiden",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Margo Chase",
+        "roles": "Logo design"
+      },
+      {
+        "name": "Freddy DeMann",
+        "roles": "Management"
+      },
+      {
+        "name": "Melissa Crow",
+        "roles": "Management"
+      },
+      {
+        "name": "Elisa Lane",
+        "roles": "Management"
+      }
+    ]
+  }
+}

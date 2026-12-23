@@ -1,0 +1,103 @@
+{
+  "slug": "closer-joy-division",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Atrocity Exhibition",
+      "duration": "6:06",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 2,
+      "title": "Isolation",
+      "duration": "2:53",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 3,
+      "title": "Passover",
+      "duration": "4:46",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 4,
+      "title": "Colony",
+      "duration": "3:55",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 5,
+      "title": "A Means to an End",
+      "duration": "4:07",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 6,
+      "title": "Heart and Soul",
+      "duration": "5:51",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 7,
+      "title": "Twenty Four Hours",
+      "duration": "4:26",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 8,
+      "title": "The Eternal",
+      "duration": "6:07",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    },
+    {
+      "number": 9,
+      "title": "Decades",
+      "duration": "6:10",
+      "writer": "Ian Curtis, Peter Hook, Stephen Morris, Bernard Sumner",
+      "credit": "Curtis, Hook, Morris, Sumner"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Ian Curtis",
+        "roles": "Vocals, guitar (track 6), melodica (track 9)"
+      },
+      {
+        "name": "Bernard Sumner",
+        "roles": "Guitar (all except tracks 1, 2 and 6), bass guitar (track 1), synthesisers (tracks 2, 6, 8, and 9)"
+      },
+      {
+        "name": "Peter Hook",
+        "roles": "Bass guitar (all except track 1), guitar (track 1), six-string bass guitar (tracks 3, 6, and 8)"
+      },
+      {
+        "name": "Stephen Morris",
+        "roles": "Drums (all except tracks 2 and 8), electronic drums (tracks 2, 4, 8, 9), percussion (all except track 2)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Martin Hannett",
+        "roles": "Production, engineering"
+      },
+      {
+        "name": "Michael Johnson",
+        "roles": "Engineering assistance"
+      },
+      {
+        "name": "Jon Caffery",
+        "roles": "Engineering"
+      }
+    ]
+  }
+}

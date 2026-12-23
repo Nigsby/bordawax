@@ -1,0 +1,351 @@
+{
+  "slug": "channel-orange-frank-ocean",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Start",
+      "duration": "0:45",
+      "writer": "Christopher Breaux, James Ho",
+      "credit": "Breaux–Ho"
+    },
+    {
+      "number": 2,
+      "title": "Thinkin Bout You",
+      "duration": "3:20",
+      "writer": "Christopher Breaux, Shea Taylor",
+      "credit": "Breaux–Taylor"
+    },
+    {
+      "number": 3,
+      "title": "Fertilizer",
+      "duration": "0:39",
+      "writer": "James Fauntleroy, Reginald Perry",
+      "credit": "Fauntleroy–Perry"
+    },
+    {
+      "number": 4,
+      "title": "Sierra Leone",
+      "duration": "2:28",
+      "writer": "Christopher Breaux, James Ho",
+      "credit": "Breaux–Ho"
+    },
+    {
+      "number": 5,
+      "title": "Sweet Life",
+      "duration": "4:22",
+      "writer": "Christopher Breaux, Pharrell Williams",
+      "credit": "Breaux–Williams"
+    },
+    {
+      "number": 6,
+      "title": "Not Just Money",
+      "duration": "0:59",
+      "writer": "Rosie Watson",
+      "credit": "Watson"
+    },
+    {
+      "number": 7,
+      "title": "Super Rich Kids",
+      "duration": "5:04",
+      "writer": "Christopher Breaux, James Ho, Thebe Kgositsile, Mark Morales, Nathaniel Robinson Jr., Mark Rooney, Kirk Robinson, Roy Hammond",
+      "credit": "Breaux, Ho, Kgositsile, Morales, Jr., Rooney, Robinson, Hammond"
+    },
+    {
+      "number": 8,
+      "title": "Pilot Jones",
+      "duration": "3:04",
+      "writer": "Christopher Breaux, Shea Taylor",
+      "credit": "Breaux–Taylor"
+    },
+    {
+      "number": 9,
+      "title": "Crack Rock",
+      "duration": "3:44",
+      "writer": "Christopher Breaux, James Ho",
+      "credit": "Breaux–Ho"
+    },
+    {
+      "number": 10,
+      "title": "Pyramids",
+      "duration": "9:52",
+      "writer": "Christopher Breaux, James Ho",
+      "credit": "Breaux–Ho"
+    },
+    {
+      "number": 11,
+      "title": "Lost",
+      "duration": "3:54",
+      "writer": "Christopher Breaux, James Ho, Micah Otano, Edwin Paul Shelton II",
+      "credit": "Breaux, Ho, Otano, II"
+    },
+    {
+      "number": 12,
+      "title": "White",
+      "duration": "1:16",
+      "writer": "Christopher Breaux, Tyler Okonma",
+      "credit": "Breaux–Okonma"
+    },
+    {
+      "number": 13,
+      "title": "Monks",
+      "duration": "3:20",
+      "writer": "Christopher Breaux, James Ho",
+      "credit": "Breaux–Ho"
+    },
+    {
+      "number": 14,
+      "title": "Bad Religion",
+      "duration": "2:55",
+      "writer": "Christopher Breaux, Monte Neuble, Charlie Gambetta, Kevin Risto, Waynne Nugent",
+      "credit": "Breaux, Neuble, Gambetta, Risto, Nugent"
+    },
+    {
+      "number": 15,
+      "title": "Pink Matter",
+      "duration": "4:28",
+      "writer": "Christopher Breaux, James Ho, André Benjamin",
+      "credit": "Breaux, Ho, Benjamin"
+    },
+    {
+      "number": 16,
+      "title": "Forrest Gump",
+      "duration": "3:14",
+      "writer": "Christopher Breaux, James Ho",
+      "credit": "Breaux–Ho"
+    },
+    {
+      "number": 17,
+      "title": "End",
+      "duration": "2:14",
+      "writer": "Christopher Breaux, James Ho",
+      "credit": "Breaux–Ho"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "André 3000",
+        "roles": "Guitars"
+      },
+      {
+        "name": "Auntie Rosie",
+        "roles": "Additional vocals"
+      },
+      {
+        "name": "Jeff Babko",
+        "roles": "Keyboards"
+      },
+      {
+        "name": "Stacy Barthe",
+        "roles": "Additional vocals"
+      },
+      {
+        "name": "Juliet Buck",
+        "roles": "Additional vocals"
+      },
+      {
+        "name": "Raymond Buck",
+        "roles": "Additional vocals"
+      },
+      {
+        "name": "Matt Chamberlain",
+        "roles": "Additional programming, drums"
+      },
+      {
+        "name": "Crimson Tide Cheerleaders",
+        "roles": "Additional vocals"
+      },
+      {
+        "name": "Dave Eggar",
+        "roles": "Strings"
+      },
+      {
+        "name": "\"Football game crowd\"",
+        "roles": "Additional vocals"
+      },
+      {
+        "name": "Lalah Hathaway",
+        "roles": "Additional vocals"
+      },
+      {
+        "name": "Charlie Hunter",
+        "roles": "Bass, guitars"
+      },
+      {
+        "name": "Taylor Johnson",
+        "roles": "Guitars"
+      },
+      {
+        "name": "Om'Mas Keith",
+        "roles": "Additional vocals, keyboards"
+      },
+      {
+        "name": "Malay",
+        "roles": "Additional vocals, additional programming, bass, brass keyboards, guitars"
+      },
+      {
+        "name": "John Mayer",
+        "roles": "Guitars"
+      },
+      {
+        "name": "Danielle Miranda-Simms",
+        "roles": "Additional vocals"
+      },
+      {
+        "name": "Frank Ocean",
+        "roles": "Keyboards"
+      },
+      {
+        "name": "Elizabeth Paige",
+        "roles": "Additional vocals"
+      },
+      {
+        "name": "Chuck Palmer",
+        "roles": "Strings"
+      },
+      {
+        "name": "Sara Parkins",
+        "roles": "Strings"
+      },
+      {
+        "name": "Shea Taylor",
+        "roles": "Keyboards"
+      },
+      {
+        "name": "Pharrell Williams",
+        "roles": "Additional programming, keyboards"
+      }
+    ],
+    "production": [
+      {
+        "name": "Irvin Mayfield",
+        "roles": "Brass"
+      },
+      {
+        "name": "Francisco Torres",
+        "roles": "Brass"
+      },
+      {
+        "name": "Wil Anspach",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Calvin Bailif",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Matt Brownlie",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Chad Carlisle",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Andrew Coleman",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Brendan Dekora",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Nabil Elderkin",
+        "roles": "Photography"
+      },
+      {
+        "name": "Jeff Ellis",
+        "roles": "Additional mixing, engineering"
+      },
+      {
+        "name": "Doug Fenske",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Matty Green",
+        "roles": "Assistant mixing"
+      },
+      {
+        "name": "Adam Harr",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Ghazi Hourani",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Om'Mas Keith",
+        "roles": "Engineering, production"
+      },
+      {
+        "name": "Ryan Kennedy",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Miguel Lara",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Peter Mack",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Malay",
+        "roles": "Mixing, production"
+      },
+      {
+        "name": "Aaron Martinez",
+        "roles": "Album art"
+      },
+      {
+        "name": "Thomas Mastorakos",
+        "roles": "Album art"
+      },
+      {
+        "name": "Vlado Meller",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Paul Meyer",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Frank Ocean",
+        "roles": "Mixing, production"
+      },
+      {
+        "name": "Pharrell",
+        "roles": "Production"
+      },
+      {
+        "name": "Mark Santangelo",
+        "roles": "Assistant mastering"
+      },
+      {
+        "name": "Phillip Scott III",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Mark \"Spike\" Stent",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Pat Thrall",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Phil Toselli",
+        "roles": "Album art"
+      },
+      {
+        "name": "Marcos Tovar",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Vic Wainstein",
+        "roles": "Engineering"
+      }
+    ]
+  }
+}

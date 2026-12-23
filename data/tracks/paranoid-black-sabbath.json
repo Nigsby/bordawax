@@ -1,0 +1,100 @@
+{
+  "slug": "paranoid-black-sabbath",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "War Pigs",
+      "duration": "7:57",
+      "writer": "Tony Iommi, Geezer Butler, Bill Ward, Ozzy Osbourne",
+      "credit": "Iommi, Butler, Ward, Osbourne"
+    },
+    {
+      "number": 2,
+      "title": "Paranoid",
+      "duration": "2:48",
+      "writer": "Tony Iommi, Geezer Butler, Bill Ward, Ozzy Osbourne",
+      "credit": "Iommi, Butler, Ward, Osbourne"
+    },
+    {
+      "number": 3,
+      "title": "Planet Caravan",
+      "duration": "4:32",
+      "writer": "Tony Iommi, Geezer Butler, Bill Ward, Ozzy Osbourne",
+      "credit": "Iommi, Butler, Ward, Osbourne"
+    },
+    {
+      "number": 4,
+      "title": "Iron Man",
+      "duration": "5:56",
+      "writer": "Tony Iommi, Geezer Butler, Bill Ward, Ozzy Osbourne",
+      "credit": "Iommi, Butler, Ward, Osbourne"
+    },
+    {
+      "number": 5,
+      "title": "Electric Funeral",
+      "duration": "4:53",
+      "writer": "Tony Iommi, Geezer Butler, Bill Ward, Ozzy Osbourne",
+      "credit": "Iommi, Butler, Ward, Osbourne"
+    },
+    {
+      "number": 6,
+      "title": "Hand of Doom",
+      "duration": "7:08",
+      "writer": "Tony Iommi, Geezer Butler, Bill Ward, Ozzy Osbourne",
+      "credit": "Iommi, Butler, Ward, Osbourne"
+    },
+    {
+      "number": 7,
+      "title": "Rat Salad",
+      "duration": "2:30",
+      "writer": "Tony Iommi, Geezer Butler, Bill Ward, Ozzy Osbourne",
+      "credit": "Iommi, Butler, Ward, Osbourne"
+    },
+    {
+      "number": 8,
+      "title": "Fairies Wear Boots",
+      "duration": "6:15",
+      "writer": "Tony Iommi, Geezer Butler, Bill Ward, Ozzy Osbourne",
+      "credit": "Iommi, Butler, Ward, Osbourne"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Ozzy Osbourne",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Tony Iommi",
+        "roles": "Guitars, flute on \"Planet Caravan\", keyboards"
+      },
+      {
+        "name": "Geezer Butler",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Bill Ward",
+        "roles": "Drums (all except \"Planet Caravan\"), congas on \"Planet Caravan\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Tom Allom",
+        "roles": "Engineering, piano on \"Planet Caravan\""
+      },
+      {
+        "name": "Rodger Bain",
+        "roles": "Production"
+      },
+      {
+        "name": "Brian Humphries",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Marcus Keef",
+        "roles": "Graphic design, photography"
+      }
+    ]
+  }
+}

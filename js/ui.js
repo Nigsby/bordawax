@@ -593,8 +593,8 @@ export function openDetailModal(key, state) {
 
     if (el.modalTrackCount && el.modalTrackList) {
       if (!tracks.length) {
-        el.modalTrackCount.textContent = "Pilot only";
-        el.modalTrackList.innerHTML = `<li class="text-zinc-500">Track listings are currently enabled for Abbey Road.</li>`;
+        el.modalTrackCount.textContent = "Unavailable";
+        el.modalTrackList.innerHTML = `<li class="text-zinc-500">No track listing available for this album yet.</li>`;
       } else {
         el.modalTrackCount.textContent = `${tracks.length} tracks`;
         el.modalTrackList.innerHTML = tracks

@@ -1,0 +1,209 @@
+{
+  "slug": "talking-book-stevie-wonder",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "You Are the Sunshine of My Life",
+      "duration": "2:58",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    },
+    {
+      "number": 2,
+      "title": "Maybe Your Baby",
+      "duration": "6:45",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    },
+    {
+      "number": 3,
+      "title": "You and I (We Can Conquer the World)",
+      "duration": "4:39",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    },
+    {
+      "number": 4,
+      "title": "Tuesday Heartbreak",
+      "duration": "3:09",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    },
+    {
+      "number": 5,
+      "title": "You've Got It Bad Girl",
+      "duration": "4:55",
+      "writer": "*Wonder *Yvonne Wright",
+      "credit": "Wright"
+    },
+    {
+      "number": 6,
+      "title": "Superstition",
+      "duration": "4:26",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    },
+    {
+      "number": 7,
+      "title": "Big Brother",
+      "duration": "3:35",
+      "writer": "Stevie Wonder",
+      "credit": "Wonder"
+    },
+    {
+      "number": 8,
+      "title": "Blame It on the Sun",
+      "duration": "3:28",
+      "writer": "*Wonder *Syreeta Wright",
+      "credit": "Wright"
+    },
+    {
+      "number": 9,
+      "title": "Lookin' for Another Pure Love",
+      "duration": "4:45",
+      "writer": "*Wonder *S. Wright",
+      "credit": "Wright"
+    },
+    {
+      "number": 10,
+      "title": "I Believe (When I Fall in Love It Will Be Forever)",
+      "duration": "4:48",
+      "writer": "*Wonder *Y. Wright",
+      "credit": "Wright"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, background vocal, Fender Rhodes, drums"
+      },
+      {
+        "name": "Jim Gilstrap",
+        "roles": "First lead vocal, background vocal"
+      },
+      {
+        "name": "Lani Groves",
+        "roles": "Second lead vocal, background vocal"
+      },
+      {
+        "name": "Gloria Barley",
+        "roles": "Background vocal"
+      },
+      {
+        "name": "Scott Edwards",
+        "roles": "Electric bass"
+      },
+      {
+        "name": "Daniel Ben Zebulon",
+        "roles": "Congas"
+      },
+      {
+        "name": "Uncredited",
+        "roles": "Horn section"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, background vocal, Hohner Clavinet, drums, Moog bass"
+      },
+      {
+        "name": "Ray Parker Jr.",
+        "roles": "Electric guitar"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, piano, T.O.N.T.O. synthesizer, Moog bass"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, background vocal, Fender Rhodes, Hohner Clavinet, drums, Moog bass"
+      },
+      {
+        "name": "Deniece Williams",
+        "roles": "Background vocal"
+      },
+      {
+        "name": "Shirley Brewer",
+        "roles": "Background vocal"
+      },
+      {
+        "name": "David Sanborn",
+        "roles": "Alto saxophone"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, background vocal, Fender Rhodes, drums, Moog bass, T.O.N.T.O. synthesizer"
+      },
+      {
+        "name": "Jim Gilstrap",
+        "roles": "Background vocal"
+      },
+      {
+        "name": "Lani Groves",
+        "roles": "Background vocal"
+      },
+      {
+        "name": "Daniel Ben Zebulon",
+        "roles": "Congas"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, Hohner Clavinet, drums, Moog bass"
+      },
+      {
+        "name": "Trevor Lawrence",
+        "roles": "Tenor saxophone"
+      },
+      {
+        "name": "Steve Madaio",
+        "roles": "Trumpet"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocals, Hohner Clavinet, drums/percussion, harmonica, Moog bass"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, background vocal, piano, harpsichord, drums, Moog bass, T.O.N.T.O. synthesizer"
+      },
+      {
+        "name": "Jim Gilstrap",
+        "roles": "Background vocal"
+      },
+      {
+        "name": "Lani Groves",
+        "roles": "Background vocal"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, background vocal, Fender Rhodes, drums, Moog bass"
+      },
+      {
+        "name": "Debra Wilson",
+        "roles": "Background vocal"
+      },
+      {
+        "name": "Shirley Brewer",
+        "roles": "Background vocal"
+      },
+      {
+        "name": "Loris Harvin (Delores Harvin)",
+        "roles": "Background vocal"
+      },
+      {
+        "name": "Jeff Beck",
+        "roles": "Electric guitar"
+      },
+      {
+        "name": "Buzz Feiten (Howard \"Buzz\" Feiten)",
+        "roles": "Electric guitar"
+      },
+      {
+        "name": "Stevie Wonder",
+        "roles": "Lead vocal, background vocal, piano, Hohner Clavinet, drums, Moog bass"
+      }
+    ],
+    "production": []
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "slug": "silent-alarm-bloc-party",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Like Eating Glass",
+      "duration": "4:22",
+      "writer": "Bloc Party",
+      "credit": "Party"
+    },
+    {
+      "number": 2,
+      "title": "Helicopter",
+      "duration": "3:40",
+      "writer": "Bloc Party",
+      "credit": "Party"
+    },
+    {
+      "number": 3,
+      "title": "Positive Tension",
+      "duration": "3:55",
+      "writer": "Bloc Party",
+      "credit": "Party"
+    },
+    {
+      "number": 4,
+      "title": "Banquet",
+      "duration": "3:21",
+      "writer": "Bloc Party",
+      "credit": "Party"
+    },
+    {
+      "number": 5,
+      "title": "Blue Light",
+      "duration": "2:47",
+      "writer": "Bloc Party",
+      "credit": "Party"
+    },
+    {
+      "number": 6,
+      "title": "She's Hearing Voices",
+      "duration": "3:29",
+      "writer": "Bloc Party",
+      "credit": "Party"
+    },
+    {
+      "number": 7,
+      "title": "This Modern Love",
+      "duration": "4:25",
+      "writer": "Bloc Party",
+      "credit": "Party"
+    },
+    {
+      "number": 8,
+      "title": "The Pioneers",
+      "duration": "3:35",
+      "writer": "Bloc Party",
+      "credit": "Party"
+    },
+    {
+      "number": 9,
+      "title": "Price of Gasoline",
+      "duration": "4:19",
+      "writer": "Bloc Party",
+      "credit": "Party"
+    },
+    {
+      "number": 10,
+      "title": "So Here We Are",
+      "duration": "3:52",
+      "writer": "Bloc Party",
+      "credit": "Party"
+    },
+    {
+      "number": 11,
+      "title": "Luno",
+      "duration": "3:57",
+      "writer": "Bloc Party",
+      "credit": "Party"
+    },
+    {
+      "number": 12,
+      "title": "Plans",
+      "duration": "4:10",
+      "writer": "Bloc Party",
+      "credit": "Party"
+    },
+    {
+      "number": 13,
+      "title": "Compliments",
+      "duration": "4:43",
+      "writer": "Bloc Party",
+      "credit": "Party"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Kele Okereke",
+        "roles": "Lead vocals, rhythm guitar"
+      },
+      {
+        "name": "Russell Lissack",
+        "roles": "Lead guitar"
+      },
+      {
+        "name": "Gordon Moakes",
+        "roles": "Bass, backing vocals, synthesiser"
+      },
+      {
+        "name": "Matt Tong",
+        "roles": "Drums, backing vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "Paul Epworth",
+        "roles": "Production; programming on \"Banquet\""
+      },
+      {
+        "name": "Bloc Party",
+        "roles": "Production"
+      },
+      {
+        "name": "Eliot James",
+        "roles": "Recording (except \"Banquet\" and \"Compliments\"), additional production and programming (except \"Banquet\")"
+      },
+      {
+        "name": "Mark \"Top\" Rankin",
+        "roles": "Recording on \"Banquet\" and \"Compliments\""
+      },
+      {
+        "name": "Joe Hirst",
+        "roles": "Recording assistant"
+      },
+      {
+        "name": "\"Fashion Show\"",
+        "roles": "Recording assistant"
+      },
+      {
+        "name": "Rich Costey",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Ness Sherry",
+        "roles": "Album cover photograph"
+      },
+      {
+        "name": "Paul Epworth",
+        "roles": "Photography (except Russell, Copenhagen)"
+      },
+      {
+        "name": "Matt Tong",
+        "roles": "Photography (Russell, Copenhagen)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "slug": "my-life-mary-j-blige",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Intro",
+      "duration": "1:04",
+      "writer": "Mary J. Blige",
+      "credit": "Blige"
+    },
+    {
+      "number": 2,
+      "title": "Mary Jane (All Night Long)",
+      "duration": "4:39",
+      "writer": "Rick James, Mary J. Blige",
+      "credit": "James–Blige"
+    },
+    {
+      "number": 3,
+      "title": "You Bring Me Joy",
+      "duration": "4:13",
+      "writer": "Mary J. Blige, Joel \"JoJo\" Hailey",
+      "credit": "Blige–Hailey"
+    },
+    {
+      "number": 4,
+      "title": "Marvin Interlude",
+      "duration": "0:36",
+      "writer": "Mary J. Blige",
+      "credit": "Blige"
+    },
+    {
+      "number": 5,
+      "title": "I'm the Only Woman",
+      "duration": "4:30",
+      "writer": "Mary J. Blige",
+      "credit": "Blige"
+    },
+    {
+      "number": 6,
+      "title": "K. Murray Interlude",
+      "duration": "0:22",
+      "writer": "Keith Murray, Chucky Thompson, Sean \"Puffy\" Combs, Nashiem Myrick",
+      "credit": "Murray, Thompson, Combs, Myrick"
+    },
+    {
+      "number": 7,
+      "title": "My Life",
+      "duration": "4:17",
+      "writer": "Mary J. Blige, Arlene DelValle, Chucky Thompson, Sean \"Puffy\" Combs",
+      "credit": "Blige, DelValle, Thompson, Combs"
+    },
+    {
+      "number": 8,
+      "title": "You Gotta Believe",
+      "duration": "5:02",
+      "writer": "Mary J. Blige, Big Bub, Faith Evans, Cedric \"K-Ci\" Hailey, Chucky Thompson, Sean \"Puffy\" Combs",
+      "credit": "Blige, Bub, Evans, Hailey, Thompson, Combs"
+    },
+    {
+      "number": 9,
+      "title": "I Never Wanna Live Without You",
+      "duration": "6:17",
+      "writer": "Mary J. Blige, Big Bub, Faith Evans, Chucky Thompson, Sean \"Puffy\" Combs, Herb Middleton",
+      "credit": "Blige, Bub, Evans, Thompson, Combs, Middleton"
+    },
+    {
+      "number": 10,
+      "title": "I'm Goin' Down",
+      "duration": "3:42",
+      "writer": "Norman Whitfield",
+      "credit": "Whitfield"
+    },
+    {
+      "number": 11,
+      "title": "My Life Interlude",
+      "duration": "1:15",
+      "writer": "Mary J. Blige, Big Bub, Chucky Thompson, Sean \"Puffy\" Combs",
+      "credit": "Blige, Bub, Thompson, Combs"
+    },
+    {
+      "number": 12,
+      "title": "Be with You",
+      "duration": "4:26",
+      "writer": "Mary J. Blige, Chucky Thompson, Sean \"Puffy\" Combs",
+      "credit": "Blige, Thompson, Combs"
+    },
+    {
+      "number": 13,
+      "title": "Mary's Joint",
+      "duration": "5:02",
+      "writer": "Mary J. Blige, Sean \"Puffy\" Combs, Chucky Thompson",
+      "credit": "Blige, Combs, Thompson"
+    },
+    {
+      "number": 14,
+      "title": "Don't Go",
+      "duration": "4:59",
+      "writer": "Mary J. Blige, Big Bub, Faith Evans, Sean \"Puffy\" Combs, Chucky Thompson",
+      "credit": "Blige, Bub, Evans, Combs, Thompson"
+    },
+    {
+      "number": 15,
+      "title": "I Love You",
+      "duration": "4:31",
+      "writer": "Mary J. Blige, Sean \"Puffy\" Combs",
+      "credit": "Blige–Combs"
+    },
+    {
+      "number": 16,
+      "title": "No One Else",
+      "duration": "4:15",
+      "writer": "K-Ci Hailey",
+      "credit": "Hailey"
+    },
+    {
+      "number": 17,
+      "title": "Be Happy",
+      "duration": "5:49",
+      "writer": "Blige (Lyrics), DelValle (Lyrics), Combs (Music), Jean-Claude Olivier (Music)",
+      "credit": "(Lyrics), (Lyrics), (Music), (Music)"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Mary J. Blige",
+        "roles": "Vocals (1–2, 4, 10–12, 15, lead on 3, 5, 7–9, 13–14, 16–17), background vocals (8–9, additional on 14, 16)"
+      },
+      {
+        "name": "Big Bub",
+        "roles": "Additional background vocals (14)"
+      },
+      {
+        "name": "Bassy Bob Brockmann",
+        "roles": "Strings, additional keyboards (1), digital music programming (1, 3), recording engineer (3–5, 8–9, 11–12, 15), mixing (1, 3–4, 6, 8, 11–12)"
+      },
+      {
+        "name": "Bruce Purse",
+        "roles": "Trumpet (10)"
+      },
+      {
+        "name": "Prince Charles Alexander",
+        "roles": "Flute, piccolo flute, tenor saxophone (10), recording engineer (5, 7, 10, 15, 17), mixing (7, 10, 17)"
+      },
+      {
+        "name": "Chucky Thompson",
+        "roles": "Keyboards (9, additional on 8), instruments (4, 11–13, all other on 9, additional on 2–3, 5, 7, 14–15, 17)"
+      },
+      {
+        "name": "Mr. Dalvin",
+        "roles": "Arranger, additional instruments (16)"
+      },
+      {
+        "name": "Darryl Pearson",
+        "roles": "Additional bass (16)"
+      },
+      {
+        "name": "Diane Monroe",
+        "roles": "Violin (10)"
+      },
+      {
+        "name": "Eileen Folson",
+        "roles": "Cello (10)"
+      },
+      {
+        "name": "Faith Evans",
+        "roles": "Background vocals (8–9, additional on 14)"
+      },
+      {
+        "name": "Frank Colon",
+        "roles": "Percussion (10)"
+      },
+      {
+        "name": "Fred McFarlane",
+        "roles": "Additional keyboards (10)"
+      },
+      {
+        "name": "Gloria Agostini",
+        "roles": "Harp (10)"
+      },
+      {
+        "name": "Herb Middleton",
+        "roles": "Keyboards (8, additional on 9), all other instruments (8)"
+      },
+      {
+        "name": "JoJo Hailey",
+        "roles": "Background vocals (3, 8)"
+      },
+      {
+        "name": "K-Ci Hailey",
+        "roles": "Arranger, background vocals (8), background vocals (16)"
+      },
+      {
+        "name": "Keith Murray",
+        "roles": "Vocals (6)"
+      },
+      {
+        "name": "Kevin \"K-Dog\" Johnson",
+        "roles": "Drums (10)"
+      },
+      {
+        "name": "Latonya J. Blige",
+        "roles": "Background vocals (3, 5, 13, 17, additional on 7)"
+      },
+      {
+        "name": "Lenny Underwood",
+        "roles": "Piano (10)"
+      },
+      {
+        "name": "Lesa Terry",
+        "roles": "Violin (10)"
+      },
+      {
+        "name": "Mark \"Led\" Ledford",
+        "roles": "Trumpet (10)"
+      },
+      {
+        "name": "Nasheim Myrick",
+        "roles": "Recording engineer (1, 3–7, 9, 11–15, 17), music programming (3)"
+      },
+      {
+        "name": "Paul Pesco",
+        "roles": "Guitar (10)"
+      },
+      {
+        "name": "Rashad Smith",
+        "roles": "Additional music programming (7)"
+      },
+      {
+        "name": "Regina Carter",
+        "roles": "Violin (10)"
+      },
+      {
+        "name": "Sante D'Orazio",
+        "roles": "Photography"
+      },
+      {
+        "name": "Victor Bailey",
+        "roles": "Bass (10)"
+      },
+      {
+        "name": "Vincent Henry",
+        "roles": "Alto saxophone (10)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Andre Harrell",
+        "roles": "Executive producer"
+      },
+      {
+        "name": "Debra Young",
+        "roles": "Production coordination"
+      },
+      {
+        "name": "Herb Powers",
+        "roles": "Mastering"
+      },
+      {
+        "name": "JoDee Stringham",
+        "roles": "Design"
+      },
+      {
+        "name": "Keenya Mauldin",
+        "roles": "Hair stylist"
+      },
+      {
+        "name": "Rich Travali",
+        "roles": "Recording engineer (2, 9)"
+      },
+      {
+        "name": "Rob Paustian",
+        "roles": "Recording engineer (15–16), mixing (16)"
+      },
+      {
+        "name": "Sam Fine",
+        "roles": "Make-up"
+      },
+      {
+        "name": "Sean \"Puffy\" Combs",
+        "roles": "Executive producer"
+      },
+      {
+        "name": "Sybil Pennix",
+        "roles": "Stylist"
+      },
+      {
+        "name": "Tim Dawg",
+        "roles": "Associate executive producer"
+      },
+      {
+        "name": "Tony Maserati",
+        "roles": "Recording engineer (1, 5–7, 9, 11, 13–15), mixing (2, 5, 7, 9, 13–15, 17)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "slug": "straight-outta-compton-n-w-a",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Straight Outta Compton",
+      "duration": "4:18",
+      "writer": "* Eric Wright * Andre Young * O'Shea Jackson * Lorenzo Patterson",
+      "credit": "Patterson"
+    },
+    {
+      "number": 2,
+      "title": "Fuck tha Police",
+      "duration": "5:44",
+      "writer": "* Young * Jackson * Patterson * Harry Whitaker * Dejon Aguayo",
+      "credit": "Aguayo"
+    },
+    {
+      "number": 3,
+      "title": "Gangsta Gangsta",
+      "duration": "5:36",
+      "writer": "* Wright * Young * Jackson * Patterson * Steve Arrington * Charles Carter * Roger Parker * Buddy Hankerson * William DeVaughn * Andrew Noland * Walter Morrison * Gregory Webster * Leroy Bonner * Marshall Jones * Ralph Middlebrooks * Norman Napier * Marvin Pierce",
+      "credit": "Pierce"
+    },
+    {
+      "number": 4,
+      "title": "If It Ain't Ruff",
+      "duration": "3:34",
+      "writer": "* Young * Patterson * Leroy Mitchell",
+      "credit": "Mitchell"
+    },
+    {
+      "number": 5,
+      "title": "Parental Discretion Iz Advised",
+      "duration": "5:15",
+      "writer": "* Wright * Jackson * Patterson",
+      "credit": "Patterson"
+    },
+    {
+      "number": 6,
+      "title": "8 Ball (Remix)",
+      "duration": "4:52",
+      "writer": "* Young * Jackson * Ronnie Hudson * Mikel Hooks * Roger Troutman * Larry Troutman",
+      "credit": "Troutman"
+    },
+    {
+      "number": 7,
+      "title": "Something Like That",
+      "duration": "3:35",
+      "writer": "* Young * Patterson",
+      "credit": "Patterson"
+    },
+    {
+      "number": 8,
+      "title": "Express Yourself",
+      "duration": "4:25",
+      "writer": "* Young * Jackson * Charles Wright",
+      "credit": "Wright"
+    },
+    {
+      "number": 9,
+      "title": "Compton's N the House (Remix)",
+      "duration": "5:20",
+      "writer": "* Wright * Jackson * Patterson",
+      "credit": "Patterson"
+    },
+    {
+      "number": 10,
+      "title": "I Ain't Tha 1",
+      "duration": "4:54",
+      "writer": "* Jackson * Randy Muller",
+      "credit": "Muller"
+    },
+    {
+      "number": 11,
+      "title": "Dopeman (Remix)",
+      "duration": "5:20",
+      "writer": "* Young * Jackson * Webster * Morrison * Bonner * Middlebrooks * Noland * Jones * Napier * Pierce",
+      "credit": "Pierce"
+    },
+    {
+      "number": 12,
+      "title": "Quiet on tha Set",
+      "duration": "3:59",
+      "writer": "* Young * Patterson",
+      "credit": "Patterson"
+    },
+    {
+      "number": 13,
+      "title": "Something 2 Dance 2",
+      "duration": "3:24",
+      "writer": "* Wright * Young * Kim Nazel * Sylvester Stewart",
+      "credit": "Stewart"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Eazy-E",
+        "roles": "Rapping (tracks 1–3, 5, 6, 9, 11–13), spoken word (tracks 1–3, 10, 12), co-producer (track 6), executive producer"
+      },
+      {
+        "name": "Ice Cube",
+        "roles": "Rapping (tracks 1–3, 5, 10, 11), spoken word (tracks 2, 8)"
+      },
+      {
+        "name": "MC Ren",
+        "roles": "Rapping (tracks 1–5, 7, 9, 12), spoken word (tracks 2, 3, 7, 9)"
+      },
+      {
+        "name": "Dr. Dre",
+        "roles": "Rapping (tracks 5, 7–9, 11, 13), spoken word (tracks 1–3, 7–9), keyboards and drum programming"
+      },
+      {
+        "name": "DJ Yella",
+        "roles": "Sampling, turntables, drum programming"
+      },
+      {
+        "name": "Arabian Prince",
+        "roles": "Rapping (track 13), keyboards and drum programming (tracks 1–3, 7, 9, 13)"
+      },
+      {
+        "name": "The D.O.C.",
+        "roles": "Rapping (track 5), spoken word (track 2)"
+      },
+      {
+        "name": "Krazy Dee",
+        "roles": "Spoken word (tracks 2, 3, 11)"
+      },
+      {
+        "name": "Eric Poppleton",
+        "roles": "Photography"
+      }
+    ],
+    "production": [
+      {
+        "name": "Big Bass Brian",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Donovan Sound",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Helane Freeman",
+        "roles": "Art direction"
+      }
+    ]
+  }
+}

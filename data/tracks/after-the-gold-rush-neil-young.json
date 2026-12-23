@@ -1,0 +1,137 @@
+{
+  "slug": "after-the-gold-rush-neil-young",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Tell Me Why",
+      "duration": "2:45",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 2,
+      "title": "After the Gold Rush",
+      "duration": "3:45",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 3,
+      "title": "Only Love Can Break Your Heart",
+      "duration": "3:05",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 4,
+      "title": "Southern Man",
+      "duration": "5:41",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 5,
+      "title": "Till the Morning Comes",
+      "duration": "1:17",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 6,
+      "title": "Oh, Lonesome Me",
+      "duration": "",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 7,
+      "title": "Don't Let It Bring You Down",
+      "duration": "2:56",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 8,
+      "title": "Birds",
+      "duration": "2:34",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 9,
+      "title": "When You Dance I Can Really Love",
+      "duration": "3:44",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 10,
+      "title": "I Believe in You",
+      "duration": "3:24",
+      "writer": "Neil Young",
+      "credit": "Young"
+    },
+    {
+      "number": 11,
+      "title": "Cripple Creek Ferry",
+      "duration": "1:34",
+      "writer": "Neil Young",
+      "credit": "Young"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Neil Young",
+        "roles": "Guitar, piano, harmonica, vibes, lead vocals"
+      },
+      {
+        "name": "Danny Whitten",
+        "roles": "Guitar, vocals"
+      },
+      {
+        "name": "Nils Lofgren",
+        "roles": "Guitar, piano, vocals"
+      },
+      {
+        "name": "Jack Nitzsche",
+        "roles": "Piano"
+      },
+      {
+        "name": "Billy Talbot",
+        "roles": "Bass"
+      },
+      {
+        "name": "Greg Reeves",
+        "roles": "Bass"
+      },
+      {
+        "name": "Ralph Molina",
+        "roles": "Drums, vocals"
+      },
+      {
+        "name": "Stephen Stills",
+        "roles": "Vocals (credited as Steve Stills)"
+      },
+      {
+        "name": "Bill Peterson",
+        "roles": "Flugelhorn"
+      },
+      {
+        "name": "Joel Bernstein",
+        "roles": "Photography"
+      }
+    ],
+    "production": [
+      {
+        "name": "Gary Burden",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Elliot Roberts",
+        "roles": "Direction"
+      }
+    ]
+  }
+}

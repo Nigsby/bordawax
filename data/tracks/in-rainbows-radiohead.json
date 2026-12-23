@@ -1,0 +1,114 @@
+{
+  "slug": "in-rainbows-radiohead",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "15 Step",
+      "duration": "3:58",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 2,
+      "title": "Bodysnatchers",
+      "duration": "4:02",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 3,
+      "title": "Nude",
+      "duration": "4:15",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 4,
+      "title": "Weird Fishes / Arpeggi",
+      "duration": "5:18",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 5,
+      "title": "All I Need",
+      "duration": "3:49",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 6,
+      "title": "Faust Arp",
+      "duration": "2:10",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 7,
+      "title": "Reckoner",
+      "duration": "4:50",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 8,
+      "title": "House of Cards",
+      "duration": "5:28",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 9,
+      "title": "Jigsaw Falling into Place",
+      "duration": "4:09",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 10,
+      "title": "Videotape",
+      "duration": "4:40",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "The Millennia Ensemble",
+        "roles": "Strings"
+      },
+      {
+        "name": "Everton Nelson",
+        "roles": "Leader"
+      }
+    ],
+    "production": [
+      {
+        "name": "Sally Herbert",
+        "roles": "Conductor"
+      },
+      {
+        "name": "Nigel Godrich",
+        "roles": "Producer, mixing engineer, recording engineer"
+      },
+      {
+        "name": "Graeme Stewart",
+        "roles": "Pre-production"
+      },
+      {
+        "name": "Richard Woodcraft, Hugo Nicolson, Dan Grech-Marguerat",
+        "roles": "Recording engineer"
+      },
+      {
+        "name": "Bob Ludwig",
+        "roles": "Mastering engineer"
+      },
+      {
+        "name": "Stanley Donwood, Dr Tchock",
+        "roles": "Artwork"
+      }
+    ]
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "slug": "parklife-blur",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Girls & Boys",
+      "duration": "4:50",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 2,
+      "title": "Tracy Jacks",
+      "duration": "4:20",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 3,
+      "title": "End of a Century",
+      "duration": "2:46",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 4,
+      "title": "Parklife",
+      "duration": "3:05",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 5,
+      "title": "Bank Holiday",
+      "duration": "1:42",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 6,
+      "title": "Badhead",
+      "duration": "3:25",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 7,
+      "title": "The Debt Collector",
+      "duration": "2:10",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 8,
+      "title": "Far Out",
+      "duration": "1:41",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 9,
+      "title": "To the End",
+      "duration": "4:05",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 10,
+      "title": "London Loves",
+      "duration": "4:15",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 11,
+      "title": "Trouble in the Message Centre",
+      "duration": "4:09",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 12,
+      "title": "Clover Over Dover",
+      "duration": "3:22",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 13,
+      "title": "Magic America",
+      "duration": "3:38",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 14,
+      "title": "Jubilee",
+      "duration": "2:48",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 15,
+      "title": "This Is a Low",
+      "duration": "5:07",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    },
+    {
+      "number": 16,
+      "title": "Lot 105",
+      "duration": "1:17",
+      "writer": "Damon Albarn",
+      "credit": "Albarn"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Damon Albarn",
+        "roles": "Lead and backing vocals, piano, Hammond organ, Moog, string synthesiser, harpsichord, melodica, vibraphone, recorder, programming"
+      },
+      {
+        "name": "Graham Coxon",
+        "roles": "Electric and acoustic guitars, backing vocals, clarinet, saxophone, percussion"
+      },
+      {
+        "name": "Alex James",
+        "roles": "Bass guitar, vocals on \"Far Out\", crowd noise"
+      },
+      {
+        "name": "Dave Rowntree",
+        "roles": "Drums, percussion, programming, crowd noise"
+      },
+      {
+        "name": "Stephen Street",
+        "roles": "Synthesiser (credited as \"vintage\" keys), sound effects, programming"
+      },
+      {
+        "name": "Stephen Hague",
+        "roles": "Accordion on \"To the End\""
+      },
+      {
+        "name": "Louisa Fuller",
+        "roles": "Violin"
+      },
+      {
+        "name": "Mark",
+        "roles": "Violin"
+      },
+      {
+        "name": "John Metcalfe",
+        "roles": "Viola, string arrangement"
+      },
+      {
+        "name": "Ivan McCready",
+        "roles": "Cello"
+      },
+      {
+        "name": "Richard Edwards",
+        "roles": "Trombone on \"End of a Century\""
+      },
+      {
+        "name": "Roddy Lorimer",
+        "roles": "Flugelhorn on \"End of a Century\", trombone on \"Badhead\""
+      },
+      {
+        "name": "Tim Sanders",
+        "roles": "Tenor sax on \"Badhead\" and \"The Debt Collector\", soprano sax on \"The Debt Collector\""
+      },
+      {
+        "name": "Simon Clarke",
+        "roles": "Baritone sax on \"Badhead\" on \"The Debt Collector\", alto sax on \"The Debt Collector\", flute on \"The Debt Collector\""
+      },
+      {
+        "name": "Neil Sidwell",
+        "roles": "Trombone on \"The Debt Collector\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Lætitia Sadier",
+        "roles": "\"chanteuse\" on \"To the End\""
+      },
+      {
+        "name": "Phil Daniels",
+        "roles": "Narration on \"Parklife\""
+      },
+      {
+        "name": "Stephen Street",
+        "roles": "Production (all except \"To the End\")"
+      },
+      {
+        "name": "Stephen Hague",
+        "roles": "Production and additional engineering on \"To the End\""
+      },
+      {
+        "name": "John Smith",
+        "roles": "Engineering, production on \"To the End\""
+      },
+      {
+        "name": "Blur",
+        "roles": "Production on \"To the End\""
+      }
+    ]
+  }
+}

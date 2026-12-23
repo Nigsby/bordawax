@@ -1,0 +1,153 @@
+{
+  "slug": "definitely-maybe-oasis",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Rock 'n' Roll Star",
+      "duration": "5:23",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 2,
+      "title": "Shakermaker",
+      "duration": "5:08",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 3,
+      "title": "Live Forever",
+      "duration": "4:36",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 4,
+      "title": "Up in the Sky",
+      "duration": "4:28",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 5,
+      "title": "Columbia",
+      "duration": "6:17",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 6,
+      "title": "Supersonic",
+      "duration": "4:43",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 7,
+      "title": "Bring It On Down",
+      "duration": "4:17",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 8,
+      "title": "Cigarettes & Alcohol",
+      "duration": "4:49",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 9,
+      "title": "Digsy's Dinner",
+      "duration": "2:32",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 10,
+      "title": "Slide Away",
+      "duration": "6:32",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    },
+    {
+      "number": 11,
+      "title": "Married with Children",
+      "duration": "3:11",
+      "writer": "Noel Gallagher",
+      "credit": "Gallagher"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Liam Gallagher",
+        "roles": "Vocals, tambourine"
+      },
+      {
+        "name": "Noel Gallagher",
+        "roles": "Lead guitar, backing vocals, bass guitar on \"Up in the Sky\" and \"Slide Away\""
+      },
+      {
+        "name": "Paul \"Bonehead\" Arthurs",
+        "roles": "Rhythm guitar, piano on \"Live Forever\" and \"Digsy's Dinner\""
+      },
+      {
+        "name": "Paul \"Guigsy\" McGuigan",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Tony McCarroll",
+        "roles": "Drums"
+      }
+    ],
+    "production": [
+      {
+        "name": "Anthony Griffiths",
+        "roles": "Backing vocals on \"Supersonic\""
+      },
+      {
+        "name": "Mark Coyle",
+        "roles": "Production (all except \"Slide Away\"), mixing on \"Supersonic\" and \"Married with Children\", engineering"
+      },
+      {
+        "name": "Oasis",
+        "roles": "Production (all except \"Slide Away\")"
+      },
+      {
+        "name": "Owen Morris",
+        "roles": "Additional production, mixing"
+      },
+      {
+        "name": "Barry Grint",
+        "roles": "Mastering"
+      },
+      {
+        "name": "David Batchelor",
+        "roles": "Production on \"Slide Away\""
+      },
+      {
+        "name": "Anjali Dutt",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Dave Scott",
+        "roles": "Engineering, mixing"
+      },
+      {
+        "name": "Roy Spong",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Brian Cannon for Microdot",
+        "roles": "Sleeve concept, design, art direction"
+      },
+      {
+        "name": "Michael Spencer Jones",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

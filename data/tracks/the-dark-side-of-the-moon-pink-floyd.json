@@ -1,0 +1,154 @@
+{
+  "slug": "the-dark-side-of-the-moon-pink-floyd",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Speak to Me",
+      "duration": "1:05",
+      "writer": "Roger Waters, Nick Mason",
+      "credit": "Waters–Mason"
+    },
+    {
+      "number": 2,
+      "title": "Breathe (In the Air)",
+      "duration": "2:49",
+      "writer": "Roger Waters, * David Gilmour * Richard Wright",
+      "credit": "Waters–Wright"
+    },
+    {
+      "number": 3,
+      "title": "On the Run",
+      "duration": "3:45",
+      "writer": "Roger Waters, * Gilmour * Waters",
+      "credit": "Waters–Waters"
+    },
+    {
+      "number": 4,
+      "title": "Time",
+      "duration": "6:53",
+      "writer": "Roger Waters, * Mason * Waters * Wright * Gilmour",
+      "credit": "Waters–Gilmour"
+    },
+    {
+      "number": 5,
+      "title": "The Great Gig in the Sky",
+      "duration": "4:47",
+      "writer": "Roger Waters, * Wright * Clare Torry",
+      "credit": "Waters–Torry"
+    },
+    {
+      "number": 6,
+      "title": "Money",
+      "duration": "6:22",
+      "writer": "Roger Waters",
+      "credit": "Waters"
+    },
+    {
+      "number": 7,
+      "title": "Us and Them",
+      "duration": "7:49",
+      "writer": "Roger Waters, * Wright",
+      "credit": "Waters–Wright"
+    },
+    {
+      "number": 8,
+      "title": "Any Colour You Like",
+      "duration": "3:26",
+      "writer": "Roger Waters, * Gilmour * Mason * Wright",
+      "credit": "Waters–Wright"
+    },
+    {
+      "number": 9,
+      "title": "Brain Damage",
+      "duration": "3:46",
+      "writer": "Roger Waters",
+      "credit": "Waters"
+    },
+    {
+      "number": 10,
+      "title": "Eclipse",
+      "duration": "2:12",
+      "writer": "Roger Waters",
+      "credit": "Waters"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "David Gilmour",
+        "roles": "Vocals, guitars, VCS3"
+      },
+      {
+        "name": "Nick Mason",
+        "roles": "Drums, percussion, tape effects"
+      },
+      {
+        "name": "Roger Waters",
+        "roles": "Bass guitar, vocals, VCS3, tape effects"
+      },
+      {
+        "name": "Richard Wright",
+        "roles": "Keyboards, vocals, VCS3"
+      },
+      {
+        "name": "Dick Parry",
+        "roles": "Saxophone on \"Money\" and \"Us and Them\""
+      },
+      {
+        "name": "Clare Torry",
+        "roles": "Vocals on \"The Great Gig in the Sky\""
+      },
+      {
+        "name": "Doris Troy",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Lesley Duncan",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Liza Strike",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Barry St. John",
+        "roles": "Backing vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "Pink Floyd",
+        "roles": "Producers"
+      },
+      {
+        "name": "Alan Parsons",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Peter James",
+        "roles": "Assistant (incorrectly identified as \"Peter Jones\" on first US pressings of the LP)"
+      },
+      {
+        "name": "Chris Thomas",
+        "roles": "Mix supervisor"
+      },
+      {
+        "name": "Doug Sax, James Guthrie",
+        "roles": "1992 remastering at The Mastering Lab"
+      },
+      {
+        "name": "James Guthrie, Joel Plante",
+        "roles": "2011 remastering at das boot recording"
+      },
+      {
+        "name": "Hipgnosis",
+        "roles": "Sleeve design, photography"
+      },
+      {
+        "name": "George Hardie",
+        "roles": "Sleeve art, stickers art"
+      }
+    ]
+  }
+}

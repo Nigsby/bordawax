@@ -1,0 +1,196 @@
+{
+  "slug": "tapestry-carole-king",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "I Feel the Earth Move",
+      "duration": "3:00",
+      "writer": "Carole King",
+      "credit": "King"
+    },
+    {
+      "number": 2,
+      "title": "So Far Away",
+      "duration": "3:54",
+      "writer": "Carole King",
+      "credit": "King"
+    },
+    {
+      "number": 3,
+      "title": "It's Too Late",
+      "duration": "3:51",
+      "writer": "Toni Stern, Carole King",
+      "credit": "Stern–King"
+    },
+    {
+      "number": 4,
+      "title": "Home Again",
+      "duration": "2:29",
+      "writer": "Carole King",
+      "credit": "King"
+    },
+    {
+      "number": 5,
+      "title": "Beautiful",
+      "duration": "3:08",
+      "writer": "Carole King",
+      "credit": "King"
+    },
+    {
+      "number": 6,
+      "title": "Way Over Yonder",
+      "duration": "4:49",
+      "writer": "Carole King",
+      "credit": "King"
+    },
+    {
+      "number": 7,
+      "title": "You've Got a Friend",
+      "duration": "5:09",
+      "writer": "Carole King",
+      "credit": "King"
+    },
+    {
+      "number": 8,
+      "title": "Where You Lead",
+      "duration": "3:20",
+      "writer": "Toni Stern, Carole King",
+      "credit": "Stern–King"
+    },
+    {
+      "number": 9,
+      "title": "Will You Love Me Tomorrow",
+      "duration": "4:13",
+      "writer": "Gerry Goffin, Carole King",
+      "credit": "Goffin–King"
+    },
+    {
+      "number": 10,
+      "title": "Smackwater Jack",
+      "duration": "3:42",
+      "writer": "Gerry Goffin, Carole King",
+      "credit": "Goffin–King"
+    },
+    {
+      "number": 11,
+      "title": "Tapestry",
+      "duration": "3:15",
+      "writer": "Carole King",
+      "credit": "King"
+    },
+    {
+      "number": 12,
+      "title": "(You Make Me Feel Like) A Natural Woman",
+      "duration": "3:59",
+      "writer": "Gerry Goffin, Carole King, Jerry Wexler",
+      "credit": "Goffin, King, Wexler"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Carole King",
+        "roles": "Lead and backing vocals, keyboards (1, 5, 11, 12), piano (2–4, 6–10)"
+      },
+      {
+        "name": "Ralph Schuckett",
+        "roles": "Electric piano (3, 8, 10)"
+      },
+      {
+        "name": "Danny Kortchmar",
+        "roles": "Electric guitar (1, 3, 6, 8, 10), acoustic guitar (9), congas (3, 5, 7)"
+      },
+      {
+        "name": "James Taylor",
+        "roles": "Acoustic guitar (2, 4, 6, 7, 9), backing vocals (9)"
+      },
+      {
+        "name": "Charles Larkey",
+        "roles": "Electric bass (1–3, 5, 6, 8, 10), string bass (4, 7, 9, 12)"
+      },
+      {
+        "name": "Joel O'Brien",
+        "roles": "Drums (1, 3, 5, 6, 10)"
+      },
+      {
+        "name": "Russ Kunkel",
+        "roles": "Drums (2, 4, 8, 9)"
+      },
+      {
+        "name": "Curtis Amy",
+        "roles": "Flute (2), soprano saxophone (3), tenor saxophone (6), baritone saxophone (10)"
+      },
+      {
+        "name": "Barry Socher",
+        "roles": "Violin (6, 7)"
+      },
+      {
+        "name": "David Campbell",
+        "roles": "Viola (6, 7)"
+      },
+      {
+        "name": "Terry King",
+        "roles": "Cello (6, 7)"
+      },
+      {
+        "name": "Perry Steinberg",
+        "roles": "String bass (6)"
+      },
+      {
+        "name": "Merry Clayton",
+        "roles": "Backing vocals (6, 8, 10)"
+      },
+      {
+        "name": "Julia Tillman",
+        "roles": "Backing vocals (8, 10)"
+      },
+      {
+        "name": "Joni Mitchell",
+        "roles": "Backing vocals (9)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Lou Adler",
+        "roles": "Producer"
+      },
+      {
+        "name": "Hank Cicalo",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Vic Anesini",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Roland Young",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Chuck Beeson",
+        "roles": "Design"
+      },
+      {
+        "name": "Jim McCrary",
+        "roles": "Photography"
+      },
+      {
+        "name": "Michael Putland",
+        "roles": "Photograph on CD tray of 1999 re-release"
+      },
+      {
+        "name": "Bob Irwin",
+        "roles": "Production for 1999 re-release"
+      },
+      {
+        "name": "Jessica Killorin",
+        "roles": "Product manager for 1999 re-release"
+      },
+      {
+        "name": "Smay Vision",
+        "roles": "Design for 1999 re-release"
+      }
+    ]
+  }
+}

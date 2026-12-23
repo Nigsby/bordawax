@@ -1,0 +1,129 @@
+{
+  "slug": "dummy-portishead",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Mysterons",
+      "duration": "5:02",
+      "writer": "Geoff Barrow, Beth Gibbons, Adrian Utley",
+      "credit": "Barrow, Gibbons, Utley"
+    },
+    {
+      "number": 2,
+      "title": "Sour Times",
+      "duration": "4:14",
+      "writer": "Geoff Barrow, Beth Gibbons, Adrian Utley, Lalo Schifrin, Smokey Brooks, Otis Turner",
+      "credit": "Barrow, Gibbons, Utley, Schifrin, Brooks, Turner"
+    },
+    {
+      "number": 3,
+      "title": "Strangers",
+      "duration": "3:55",
+      "writer": "Geoff Barrow, Beth Gibbons, Adrian Utley, Wayne Shorter",
+      "credit": "Barrow, Gibbons, Utley, Shorter"
+    },
+    {
+      "number": 4,
+      "title": "It Could Be Sweet",
+      "duration": "4:16",
+      "writer": "Geoff Barrow, Beth Gibbons",
+      "credit": "Barrow–Gibbons"
+    },
+    {
+      "number": 5,
+      "title": "Wandering Star",
+      "duration": "4:51",
+      "writer": "Geoff Barrow, Beth Gibbons, Lee Oskar, Jerry Goldstein, Morris Dickerson, Harold Ray Brown, Sylvester Allen, Howard E. Scott, Lonnie Jordan, Charles W. Miller",
+      "credit": "Barrow, Gibbons, Oskar, Goldstein, Dickerson, Brown, Allen, Scott, Jordan, Miller"
+    },
+    {
+      "number": 6,
+      "title": "It's a Fire",
+      "duration": "3:48",
+      "writer": "Geoff Barrow, Beth Gibbons, Adrian Utley",
+      "credit": "Barrow, Gibbons, Utley"
+    },
+    {
+      "number": 7,
+      "title": "Numb",
+      "duration": "3:54",
+      "writer": "Geoff Barrow, Beth Gibbons, Adrian Utley",
+      "credit": "Barrow, Gibbons, Utley"
+    },
+    {
+      "number": 8,
+      "title": "Roads",
+      "duration": "5:02",
+      "writer": "Geoff Barrow, Beth Gibbons, Adrian Utley",
+      "credit": "Barrow, Gibbons, Utley"
+    },
+    {
+      "number": 9,
+      "title": "Pedestal",
+      "duration": "3:39",
+      "writer": "Geoff Barrow, Beth Gibbons, Adrian Utley",
+      "credit": "Barrow, Gibbons, Utley"
+    },
+    {
+      "number": 10,
+      "title": "Biscuit",
+      "duration": "5:01",
+      "writer": "Geoff Barrow, Beth Gibbons, Johnnie Ray",
+      "credit": "Barrow, Gibbons, Ray"
+    },
+    {
+      "number": 11,
+      "title": "Glory Box",
+      "duration": "5:06",
+      "writer": "Geoff Barrow, Beth Gibbons, Adrian Utley, Isaac Hayes",
+      "credit": "Barrow, Gibbons, Utley, Hayes"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Geoff Barrow",
+        "roles": "Rhodes piano (tracks 1, 3, 4, 10); drums (tracks 6, 7); programming (tracks 2, 5, 7–9, 11); string arrangements; production"
+      },
+      {
+        "name": "Beth Gibbons",
+        "roles": "Vocals, production"
+      }
+    ],
+    "production": [
+      {
+        "name": "Dave McDonald",
+        "roles": "Engineering; nose flute (track 8)"
+      },
+      {
+        "name": "Adrian Utley",
+        "roles": "Guitar (tracks 1–3, 5, 8, 11); bass (tracks 6–9); theremin (track 1); Hammond organ (track 11); string arrangements (track 8); production"
+      },
+      {
+        "name": "Clive Deamer",
+        "roles": "Drums (tracks 1, 3, 5, 7–10)"
+      },
+      {
+        "name": "Gary Baldwin",
+        "roles": "Hammond organ (tracks 5–7)"
+      },
+      {
+        "name": "Neil Solman",
+        "roles": "Rhodes piano (tracks 2, 8); Hammond organ (track 2)"
+      },
+      {
+        "name": "Richard Newell",
+        "roles": "Drum programming (track 4)"
+      },
+      {
+        "name": "Strings Unlimited",
+        "roles": "Strings (track 8)"
+      },
+      {
+        "name": "Andy Hague",
+        "roles": "Trumpet (track 9)"
+      }
+    ]
+  }
+}

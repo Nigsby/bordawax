@@ -1,0 +1,188 @@
+{
+  "slug": "enter-the-wu-tang-36-chambers-wu-tang-clan",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Bring da Ruckus",
+      "duration": "4:10",
+      "writer": "Wu-Tang Clan, produced by Prince Rakeem \"The RZA\"",
+      "credit": "Clan–RZA\""
+    },
+    {
+      "number": 2,
+      "title": "Shame on a Nigga",
+      "duration": "2:57",
+      "writer": "Wu-Tang Clan, produced by Prince Rakeem \"The RZA\"",
+      "credit": "Clan–RZA\""
+    },
+    {
+      "number": 3,
+      "title": "Clan in da Front",
+      "duration": "4:33",
+      "writer": "Wu-Tang Clan, produced by Prince Rakeem \"The RZA\"",
+      "credit": "Clan–RZA\""
+    },
+    {
+      "number": 4,
+      "title": "Wu-Tang: 7th Chamber",
+      "duration": "6:05",
+      "writer": "Wu-Tang Clan, produced by Prince Rakeem \"The RZA\"",
+      "credit": "Clan–RZA\""
+    },
+    {
+      "number": 5,
+      "title": "Can It Be All So Simple\", \"Intermission",
+      "duration": "6:53",
+      "writer": "Wu-Tang Clan, produced by Prince Rakeem \"The RZA\"",
+      "credit": "Clan–RZA\""
+    },
+    {
+      "number": 6,
+      "title": "Da Mystery of Chessboxin'",
+      "duration": "4:48",
+      "writer": "Wu-Tang Clan, produced by Prince Rakeem \"The RZA\"",
+      "credit": "Clan–RZA\""
+    },
+    {
+      "number": 7,
+      "title": "Wu-Tang Clan Ain't Nuthing ta F' Wit",
+      "duration": "3:36",
+      "writer": "Wu-Tang Clan, produced by Prince Rakeem \"The RZA\"",
+      "credit": "Clan–RZA\""
+    },
+    {
+      "number": 8,
+      "title": "C.R.E.A.M.",
+      "duration": "4:12",
+      "writer": "Wu-Tang Clan, produced by Prince Rakeem \"The RZA\"",
+      "credit": "Clan–RZA\""
+    },
+    {
+      "number": 9,
+      "title": "Method Man",
+      "duration": "5:50",
+      "writer": "Wu-Tang Clan, produced by Prince Rakeem \"The RZA\"",
+      "credit": "Clan–RZA\""
+    },
+    {
+      "number": 10,
+      "title": "Protect Ya Neck",
+      "duration": "4:52",
+      "writer": "Wu-Tang Clan, produced by Prince Rakeem \"The RZA\"",
+      "credit": "Clan–RZA\""
+    },
+    {
+      "number": 11,
+      "title": "Tearz",
+      "duration": "4:17",
+      "writer": "Wu-Tang Clan, produced by Prince Rakeem \"The RZA\"",
+      "credit": "Clan–RZA\""
+    },
+    {
+      "number": 12,
+      "title": "Wu-Tang: 7th Chamber - Part II\", \"Conclusion",
+      "duration": "6:10",
+      "writer": "Wu-Tang Clan, produced by Prince Rakeem \"The RZA\"",
+      "credit": "Clan–RZA\""
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Prince Rakeem \"The RZA\"",
+        "roles": "Production, mixing, arranging, programming"
+      }
+    ],
+    "production": [
+      {
+        "name": "The Method Man",
+        "roles": "Co-production (\"Wu-Tang Clan Ain't Nuthing ta F' Wit\")"
+      },
+      {
+        "name": "Ol' Dirty Bastard",
+        "roles": "Co-production (\"Da Mystery of Chessboxin{{' \"}})"
+      },
+      {
+        "name": "Ethan Ryman",
+        "roles": "Engineering (all tracks except \"Da Mystery of Chessboxin{{' \"}})"
+      },
+      {
+        "name": "Carlos Bess",
+        "roles": "Engineering (\"Da Mystery of Chessboxin{{' \"}})"
+      },
+      {
+        "name": "The 4th Disciple",
+        "roles": "Scratches"
+      },
+      {
+        "name": "GLC, NYC",
+        "roles": "Editing"
+      },
+      {
+        "name": "Chris Gehringer",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Robert Diggs",
+        "roles": "Executive production"
+      },
+      {
+        "name": "Oli Grant",
+        "roles": "Executive production, production supervising"
+      },
+      {
+        "name": "Mitchell Diggs",
+        "roles": "Executive production, production supervising, Wu-Tang management"
+      },
+      {
+        "name": "Dennis Coles",
+        "roles": "Executive production"
+      },
+      {
+        "name": "John Gibbons",
+        "roles": "Production supervising, Wu-Tang management"
+      },
+      {
+        "name": "Theodore Michael",
+        "roles": "Production supervising"
+      },
+      {
+        "name": "Mike McDonald",
+        "roles": "Production supervising, Wu-Tang management"
+      },
+      {
+        "name": "John Hamilton",
+        "roles": "Wu-Tang management"
+      },
+      {
+        "name": "Jonathan Lugo",
+        "roles": "Wu-Tang management"
+      },
+      {
+        "name": "Vince Hamlin",
+        "roles": "Wu-Tang management"
+      },
+      {
+        "name": "Trevor William",
+        "roles": "A&R management"
+      },
+      {
+        "name": "Jacqueline Murphy",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Dan Hastings/Cartel",
+        "roles": "Photography"
+      },
+      {
+        "name": "Amy Wenzler",
+        "roles": "Design"
+      },
+      {
+        "name": "Richard Bravo/Cartel",
+        "roles": "Set design"
+      }
+    ]
+  }
+}

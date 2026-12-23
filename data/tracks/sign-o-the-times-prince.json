@@ -1,0 +1,184 @@
+{
+  "slug": "sign-o-the-times-prince",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Sign o' the Times",
+      "duration": "5:02",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 2,
+      "title": "Play in the Sunshine",
+      "duration": "5:05",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 3,
+      "title": "Housequake",
+      "duration": "4:38",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 4,
+      "title": "The Ballad of Dorothy Parker",
+      "duration": "4:04",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 5,
+      "title": "It",
+      "duration": "5:10",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 6,
+      "title": "Starfish and Coffee",
+      "duration": "2:51",
+      "writer": "Prince, Susannah Melvoin",
+      "credit": "Prince–Melvoin"
+    },
+    {
+      "number": 7,
+      "title": "Slow Love",
+      "duration": "4:18",
+      "writer": "Prince, Carole Davis",
+      "credit": "Prince–Davis"
+    },
+    {
+      "number": 8,
+      "title": "Hot Thing",
+      "duration": "5:39",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 9,
+      "title": "Forever in My Life",
+      "duration": "3:38",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 10,
+      "title": "U Got the Look",
+      "duration": "3:58",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 11,
+      "title": "If I Was Your Girlfriend",
+      "duration": "4:54",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 12,
+      "title": "Strange Relationship",
+      "duration": "4:04",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 13,
+      "title": "I Could Never Take the Place of Your Man",
+      "duration": "6:31",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 14,
+      "title": "The Cross",
+      "duration": "4:46",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 15,
+      "title": "It's Gonna Be a Beautiful Night",
+      "duration": "8:59",
+      "writer": "Prince, Doctor Fink, Eric Leeds",
+      "credit": "Prince, Fink, Leeds"
+    },
+    {
+      "number": 16,
+      "title": "Adore",
+      "duration": "6:29",
+      "writer": "Prince",
+      "credit": "Prince"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Prince",
+        "roles": "Lead and backing vocals, guitars, bass guitar, piano, synthesizers, Fairlight CMI (tracks 1;1–6, 1;8, 2;1–5, 2;7), Hammond organ (tracks 1;4, 2;7), Linn LM-1, LinnDrum, acoustic drums (tracks 1;2, 1;6–7, 2;5), percussion, Publison IM90 Infernal Machine (tracks 1;3, 2;1–3)"
+      },
+      {
+        "name": "Wendy Melvoin",
+        "roles": "Backing vocals (tracks 1;7, 2;6), electric guitar (tracks 1;7, 2;3, 2;6), tambourine and Fairlight CMI (track 2;3)"
+      },
+      {
+        "name": "Lisa Coleman",
+        "roles": "Backing vocals (track 1;7), Fairlight CMI (track 2;3), keyboards and backing vocals (track 2;6)"
+      },
+      {
+        "name": "Sheila E.",
+        "roles": "Linn LM-1, cymbals, hi-hat, cowbells and timbales (track 2;1), congas (track 2;3), percussion and transmississippirap (track 2;6)"
+      },
+      {
+        "name": "Dr. Fink",
+        "roles": "Keyboards (track 2;6)"
+      },
+      {
+        "name": "Miko Weaver",
+        "roles": "Electric guitar (track 2;6)"
+      },
+      {
+        "name": "Brown Mark",
+        "roles": "Bass guitar (track 2;6)"
+      },
+      {
+        "name": "Eric Leeds",
+        "roles": "Saxophone (tracks 1;3, 1;7–8, 2;6–7)"
+      },
+      {
+        "name": "Atlanta Bliss",
+        "roles": "Trumpet (tracks 1;3, 1;7, 2;6–7)"
+      },
+      {
+        "name": "Susannah Melvoin",
+        "roles": "Backing vocals (tracks 1;2, 1;4, 1;6), vocals (track 2;6)"
+      },
+      {
+        "name": "Jill Jones",
+        "roles": "Vocals (track 2;6)"
+      },
+      {
+        "name": "Novi Novog",
+        "roles": "Violin (track 2;7)"
+      },
+      {
+        "name": "Sheena Easton",
+        "roles": "Lead vocals (track 2;1)"
+      },
+      {
+        "name": "Clare Fischer",
+        "roles": "String arrangements"
+      }
+    ],
+    "production": [
+      {
+        "name": "Bobby Z.",
+        "roles": "Simmons SDSV (track 2;6)"
+      }
+    ]
+  }
+}

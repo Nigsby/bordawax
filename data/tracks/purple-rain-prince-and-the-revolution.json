@@ -1,0 +1,191 @@
+{
+  "slug": "purple-rain-prince-and-the-revolution",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Let's Go Crazy",
+      "duration": "4:39",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 2,
+      "title": "Take Me with U",
+      "duration": "3:54",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 3,
+      "title": "The Beautiful Ones",
+      "duration": "5:14",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 4,
+      "title": "Computer Blue",
+      "duration": "3:59",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 5,
+      "title": "Darling Nikki",
+      "duration": "4:14",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 6,
+      "title": "When Doves Cry",
+      "duration": "5:52",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 7,
+      "title": "I Would Die 4 U",
+      "duration": "2:59",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 8,
+      "title": "Baby I'm a Star",
+      "duration": "4:24",
+      "writer": "Prince",
+      "credit": "Prince"
+    },
+    {
+      "number": 9,
+      "title": "Purple Rain",
+      "duration": "8:40",
+      "writer": "Prince",
+      "credit": "Prince"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Prince",
+        "roles": "Lead vocals (all tracks), spoken vocals (track 3), backing vocals (tracks 1–2, 4, 6–9), electric guitar (tracks 1, 3–9), acoustic guitar (track 2), bass (tracks 2–3, 5), Yamaha CP-80 (track 3), synthesizers (tracks 2, 4–9), Oberheim OB-SX (track 3), Yamaha DX7 (track 6), programming (tracks 1, 4, 8), Linn LM-1 (tracks 5–6), LinnDrum (track 2), Simmons SDSV (track 2), drums (tracks 2–3, 5), electronic drums (tracks 3, 5–6), tambourine (track 2), percussion (track 2), claps (track 8)"
+      },
+      {
+        "name": "Brownmark",
+        "roles": "Backing vocals (tracks 1, 7, 9), bass (tracks 1, 4, 7–9)"
+      },
+      {
+        "name": "Lisa Coleman",
+        "roles": "Co-lead vocals (track 2), spoken vocals (track 4), backing vocals (tracks 1–2, 4, 7–9), synthesizers (tracks 1, 4, 7–9), claps (track 8)"
+      },
+      {
+        "name": "Doctor Fink",
+        "roles": "Backing vocals (tracks 1, 7, 9), Yamaha CP-70 (track 9), synthesizers (tracks 1, 4, 8), Memorymoog (track 7), Linn LM-1 (track 7), Oberheim OB-X (track 1)"
+      },
+      {
+        "name": "Wendy Melvoin",
+        "roles": "Spoken vocals (track 4), backing vocals (tracks 1, 4, 7–9), electric guitar (tracks 1, 4, 7–9)"
+      },
+      {
+        "name": "Bobby Z.",
+        "roles": "Backing vocals (tracks 7, 9), Linn LM-1 (tracks 1, 4, 7, 9), Simmons SDSV (tracks 1, 4, 7, 9), drums (tracks 1, 4, 7, 9), percussion (tracks 1, 4, 7)"
+      },
+      {
+        "name": "Apollonia",
+        "roles": "Co-lead and backing vocals (track 2)"
+      },
+      {
+        "name": "Jill Jones",
+        "roles": "Co-lead vocals (track 2), backing vocals (tracks 2, 8)"
+      },
+      {
+        "name": "David Coleman",
+        "roles": "Cello (tracks 2, 8–9), finger cymbals (track 2)"
+      },
+      {
+        "name": "Novi Novog",
+        "roles": "Violin (tracks 2, 9), electric violin (track 8)"
+      },
+      {
+        "name": "Suzie Katayama",
+        "roles": "Cello (tracks 8–9)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Prince",
+        "roles": "Producer, strings arrangement (tracks 2, 8–9)"
+      },
+      {
+        "name": "David Leonard",
+        "roles": "Recording engineer (tracks 1–4, 6–9)"
+      },
+      {
+        "name": "Susan Rogers",
+        "roles": "Recording engineer (tracks 1–2, 4–5)"
+      },
+      {
+        "name": "Peggy McCreary",
+        "roles": "Recording engineer (tracks 3–9)"
+      },
+      {
+        "name": "Don Batts",
+        "roles": "Recording engineer (track 5)"
+      },
+      {
+        "name": "David Hewitt, Kooster McAllister, David Rivkin",
+        "roles": "Recording engineers (tracks 7–9)"
+      },
+      {
+        "name": "Lisa Coleman",
+        "roles": "Strings arrangement (tracks 2, 8–9)"
+      },
+      {
+        "name": "Bernie Grundman",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Prince",
+        "roles": "Clothing (credited for \"rags\"), art direction"
+      },
+      {
+        "name": "Laura LiPuma",
+        "roles": "Design"
+      },
+      {
+        "name": "Ed Thrasher and Associates",
+        "roles": "Front cover photograph"
+      },
+      {
+        "name": "Ron Slenzak",
+        "roles": "Front cover photograph"
+      },
+      {
+        "name": "Larry Williams",
+        "roles": "Additional photography"
+      },
+      {
+        "name": "Doug Henders",
+        "roles": "Painting"
+      },
+      {
+        "name": "Earl Jones",
+        "roles": "Hair"
+      },
+      {
+        "name": "Jayson Jeffreys",
+        "roles": "Makeup"
+      },
+      {
+        "name": "Louis & Vaughn",
+        "roles": "Clothing (credited for \"rags\")"
+      },
+      {
+        "name": "Marie France",
+        "roles": "Clothing (credited for \"rags\")"
+      }
+    ]
+  }
+}

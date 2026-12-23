@@ -1,0 +1,145 @@
+{
+  "slug": "rumours-fleetwood-mac",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Second Hand News",
+      "duration": "2:43",
+      "writer": "Lindsey Buckingham",
+      "credit": "Buckingham"
+    },
+    {
+      "number": 2,
+      "title": "Dreams",
+      "duration": "4:14",
+      "writer": "Stevie Nicks",
+      "credit": "Nicks"
+    },
+    {
+      "number": 3,
+      "title": "Never Going Back Again",
+      "duration": "2:02",
+      "writer": "Lindsey Buckingham",
+      "credit": "Buckingham"
+    },
+    {
+      "number": 4,
+      "title": "Don't Stop",
+      "duration": "3:11",
+      "writer": "Christine McVie",
+      "credit": "McVie"
+    },
+    {
+      "number": 5,
+      "title": "Go Your Own Way",
+      "duration": "3:38",
+      "writer": "Lindsey Buckingham",
+      "credit": "Buckingham"
+    },
+    {
+      "number": 6,
+      "title": "Songbird",
+      "duration": "3:20",
+      "writer": "Christine McVie",
+      "credit": "McVie"
+    },
+    {
+      "number": 7,
+      "title": "The Chain",
+      "duration": "4:28",
+      "writer": "Lindsey Buckingham, Mick Fleetwood, Christine McVie, John McVie, Stevie Nicks",
+      "credit": "Buckingham, Fleetwood, McVie, McVie, Nicks"
+    },
+    {
+      "number": 8,
+      "title": "You Make Loving Fun",
+      "duration": "3:31",
+      "writer": "Christine McVie",
+      "credit": "McVie"
+    },
+    {
+      "number": 9,
+      "title": "I Don't Want to Know",
+      "duration": "3:11",
+      "writer": "Stevie Nicks",
+      "credit": "Nicks"
+    },
+    {
+      "number": 10,
+      "title": "Oh Daddy",
+      "duration": "3:54",
+      "writer": "Christine McVie",
+      "credit": "McVie"
+    },
+    {
+      "number": 11,
+      "title": "Gold Dust Woman",
+      "duration": "4:51",
+      "writer": "Stevie Nicks",
+      "credit": "Nicks"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Lindsey Buckingham",
+        "roles": "Guitars, vocals, percussion (on \"Second Hand News\" and \"You Make Loving Fun\")"
+      },
+      {
+        "name": "Stevie Nicks",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Christine McVie",
+        "roles": "Keyboards, synthesizer, vocals, vibraphone (on \"Dreams\")"
+      },
+      {
+        "name": "John McVie",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Mick Fleetwood",
+        "roles": "Drums, percussion, electric harpsichord (on \"Gold Dust Woman\")"
+      }
+    ],
+    "production": [
+      {
+        "name": "Fleetwood Mac",
+        "roles": "Producers"
+      },
+      {
+        "name": "Ken Caillat; Richard Dashut",
+        "roles": "Producers, engineers"
+      },
+      {
+        "name": "Chris Morris",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Rhyno; Ray Lindsey; Jeff Jacobs",
+        "roles": "Studio crew"
+      },
+      {
+        "name": "Ken Perry; Charlie Watts",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Desmond Strobel",
+        "roles": "Album design"
+      },
+      {
+        "name": "Herbert W. Worthington",
+        "roles": "Photography, concept"
+      },
+      {
+        "name": "Fleetwood Mac",
+        "roles": "Concept"
+      },
+      {
+        "name": "Larry Vigon/Vigon Nahas Vigon",
+        "roles": "Hand lettering"
+      }
+    ]
+  }
+}

@@ -1,0 +1,342 @@
+{
+  "slug": "the-marshall-mathers-lp-eminem",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Public Service Announcement 2000",
+      "duration": "0:25",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 2,
+      "title": "Kill You",
+      "duration": "4:24",
+      "writer": "Marshall Mathers, Andre Young, Melvin Bradford",
+      "credit": "Mathers, Young, Bradford"
+    },
+    {
+      "number": 3,
+      "title": "Stan",
+      "duration": "6:44",
+      "writer": "Marshall Mathers, Dido Armstrong, Mark James, Paul Herman",
+      "credit": "Mathers, Armstrong, James, Herman"
+    },
+    {
+      "number": 4,
+      "title": "Paul (skit)",
+      "duration": "0:10",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 5,
+      "title": "Who Knew",
+      "duration": "3:47",
+      "writer": "Marshall Mathers, Andre Young, Melvin Bradford",
+      "credit": "Mathers, Young, Bradford"
+    },
+    {
+      "number": 6,
+      "title": "Steve Berman (skit)",
+      "duration": "0:53",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 7,
+      "title": "The Way I Am",
+      "duration": "4:50",
+      "writer": "Marshall Mathers",
+      "credit": "Mathers"
+    },
+    {
+      "number": 8,
+      "title": "The Real Slim Shady",
+      "duration": "4:44",
+      "writer": "Marshall Mathers, Andre Young, Melvin Bradford, Tommy Coster, Mike Elizondo",
+      "credit": "Mathers, Young, Bradford, Coster, Elizondo"
+    },
+    {
+      "number": 9,
+      "title": "Remember Me?",
+      "duration": "3:38",
+      "writer": "Marshall Mathers, Eric Collins, Kirk Jones, Andre Young, Melvin Bradford",
+      "credit": "Mathers, Collins, Jones, Young, Bradford"
+    },
+    {
+      "number": 10,
+      "title": "I'm Back",
+      "duration": "5:09",
+      "writer": "Marshall Mathers, Andre Young, Melvin Bradford",
+      "credit": "Mathers, Young, Bradford"
+    },
+    {
+      "number": 11,
+      "title": "Marshall Mathers",
+      "duration": "5:21",
+      "writer": "Marshall Mathers, Jeffrey \"Jeff\" Bass, Mark \"Marky\" Bass",
+      "credit": "Mathers, Bass, Bass"
+    },
+    {
+      "number": 12,
+      "title": "Ken Kaniff (skit)",
+      "duration": "1:01",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 13,
+      "title": "Drug Ballad",
+      "duration": "5:00",
+      "writer": "Marshall Mathers, Jeffrey \"Jeff\" Bass, Mark \"Marky\" Bass",
+      "credit": "Mathers, Bass, Bass"
+    },
+    {
+      "number": 14,
+      "title": "Amityville",
+      "duration": "4:14",
+      "writer": "Marshall Mathers, Rufus Johnson, Jeffrey \"Jeff\" Bass, Mark \"Marky\" Bass",
+      "credit": "Mathers, Johnson, Bass, Bass"
+    },
+    {
+      "number": 15,
+      "title": "Bitch Please II",
+      "duration": "4:48",
+      "writer": "Marshall Mathers, Andre Young, Calvin Broadus, Thomas Coster Jr., Alvin Joyner, Nathaniel Hale, Mike Elizondo",
+      "credit": "Mathers, Young, Broadus, Jr., Joyner, Hale, Elizondo"
+    },
+    {
+      "number": 16,
+      "title": "Kim",
+      "duration": "6:17",
+      "writer": "Marshall Mathers, Jeffrey \"Jeff\" Bass, Mark \"Marky\" Bass",
+      "credit": "Mathers, Bass, Bass"
+    },
+    {
+      "number": 17,
+      "title": "Under the Influence",
+      "duration": "5:21",
+      "writer": "Marshall Mathers, DeShaun Holton, Rufus Johnson, Ondre Moore, Von Carlisle, Denaun Porter, Jeffrey \"Jeff\" Bass, Mark \"Marky\" Bass",
+      "credit": "Mathers, Holton, Johnson, Moore, Carlisle, Porter, Bass, Bass"
+    },
+    {
+      "number": 18,
+      "title": "Criminal",
+      "duration": "5:19",
+      "writer": "Marshall Mathers, Jeffrey \"Jeff\" Bass, Mark \"Marky\" Bass",
+      "credit": "Mathers, Bass, Bass"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Eminem",
+        "roles": "Vocals (tracks 1–3, 5–19), production (tracks 1, 7, 11, 13, 14, 17–19), mixing (tracks 3, 14, 17, 19), co-production (track 3)"
+      },
+      {
+        "name": "Dr. Dre",
+        "roles": "Mixing (tracks 1, 2, 4–6, 8–13, 15, 16, 18), production (tracks 2, 5, 6, 8–10, 12, 15), vocals (track 15)"
+      },
+      {
+        "name": "Mike Elizondo",
+        "roles": "Bass (tracks 2, 3, 5, 7–10, 14, 15), guitar (tracks 7, 8), keyboards (tracks 15)"
+      },
+      {
+        "name": "Thomas Coster Jr.",
+        "roles": "Keyboards (tracks 2, 5, 7, 8, 10, 12)"
+      },
+      {
+        "name": "DJ Head",
+        "roles": "Drum programming (tracks 11, 13, 14, 17–19)"
+      },
+      {
+        "name": "Sean Cruse",
+        "roles": "Guitar (tracks 2, 3)"
+      },
+      {
+        "name": "John Bigham",
+        "roles": "Guitar (tracks 5, 10)"
+      },
+      {
+        "name": "Jeff Bass",
+        "roles": "Vocals (track 1)"
+      },
+      {
+        "name": "Dido",
+        "roles": "Vocals (track 3)"
+      },
+      {
+        "name": "Paul \"Bunyan\" Rosenberg",
+        "roles": "Spoken word (track 4)"
+      },
+      {
+        "name": "Steve Berman",
+        "roles": "Vocals (track 6)"
+      },
+      {
+        "name": "RBX",
+        "roles": "Vocals (track 9)"
+      },
+      {
+        "name": "Sticky Fingaz",
+        "roles": "Vocals (track 9)"
+      },
+      {
+        "name": "Camara Kambon",
+        "roles": "Keyboards (track 9)"
+      },
+      {
+        "name": "Dina Rae",
+        "roles": "Vocals (track 13)"
+      },
+      {
+        "name": "Bizarre",
+        "roles": "Vocals (track 14)"
+      },
+      {
+        "name": "Snoop Dogg",
+        "roles": "Vocals (track 15)"
+      },
+      {
+        "name": "Xzibit",
+        "roles": "Vocals (track 15)"
+      },
+      {
+        "name": "Nate Dogg",
+        "roles": "Vocals (track 15)"
+      },
+      {
+        "name": "D-12",
+        "roles": "Vocals (track 17)"
+      },
+      {
+        "name": "Joe Mama-Nitzberg",
+        "roles": "Photography and art coordination"
+      },
+      {
+        "name": "Jonathan \"Xtra Gangsta\" Mannion",
+        "roles": "Photography"
+      }
+    ],
+    "production": [
+      {
+        "name": "Richard \"Segal\" Huredia",
+        "roles": "Engineering (tracks 2, 3, 5–18)"
+      },
+      {
+        "name": "F.B.T.",
+        "roles": "Production (tracks 1, 11, 13, 14, 16–19)"
+      },
+      {
+        "name": "Mel-Man",
+        "roles": "Production (tracks 2, 5, 6, 8–10, 12)"
+      },
+      {
+        "name": "Jim McCrone",
+        "roles": "Engineering assistance (tracks 2, 5, 8, 10, 14, 15)"
+      },
+      {
+        "name": "Michelle Forbes",
+        "roles": "Engineering assistance (tracks 6, 8, 12)"
+      },
+      {
+        "name": "The 45 King",
+        "roles": "Production (track 3)"
+      },
+      {
+        "name": "Thomas Rounds",
+        "roles": "Engineering assistance (track 7)"
+      },
+      {
+        "name": "Mike Butler",
+        "roles": "Engineering (track 17)"
+      },
+      {
+        "name": "Aaron Lepley",
+        "roles": "Engineering (track 17)"
+      },
+      {
+        "name": "Dr. Dre",
+        "roles": "Executive production"
+      },
+      {
+        "name": "Paul D. Rosenberg, Esq.",
+        "roles": "Eminem management"
+      },
+      {
+        "name": "Joel Martin",
+        "roles": "F.B.T. productions management"
+      },
+      {
+        "name": "Jason Noto",
+        "roles": "Art direction and design"
+      },
+      {
+        "name": "Karen Pinegar",
+        "roles": "F.B.T. assistance"
+      },
+      {
+        "name": "Sarah Catlett",
+        "roles": "F.B.T. assistance"
+      },
+      {
+        "name": "Richard Segal Huredia",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Steve King",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Chris Conway",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Mike Butler",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Lance Pierre",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Rob Ebeling",
+        "roles": "Engineering"
+      },
+      {
+        "name": "James McCrone",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Aaron Lepley",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Rich Behrens",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Michelle Forbes",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Akane Nakamura",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Brian \"Big Bass\" Gardner",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Cara Lewis",
+        "roles": "Eminem booking"
+      },
+      {
+        "name": "Marc Labelle",
+        "roles": "Eminem road management"
+      }
+    ]
+  }
+}

@@ -1,0 +1,215 @@
+{
+  "slug": "blue-lines-massive-attack",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Safe from Harm",
+      "duration": "5:18",
+      "writer": "Grantley Marshall, Andrew Vowles, Robert Del Naja, Shara Nelson, William Cobham",
+      "credit": "Marshall, Vowles, Naja, Nelson, Cobham"
+    },
+    {
+      "number": 2,
+      "title": "One Love",
+      "duration": "4:48",
+      "writer": "Grantley Marshall, Andrew Vowles, Del Naja, Claude Williams, Horace Andy",
+      "credit": "Marshall, Vowles, Naja, Williams, Andy"
+    },
+    {
+      "number": 3,
+      "title": "Blue Lines",
+      "duration": "4:21",
+      "writer": "Grantley Marshall, Andrew Vowles, Del Naja, Adrian Thaws",
+      "credit": "Marshall, Vowles, Naja, Thaws"
+    },
+    {
+      "number": 4,
+      "title": "Be Thankful for What You've Got",
+      "duration": "4:09",
+      "writer": "William DeVaughn",
+      "credit": "DeVaughn"
+    },
+    {
+      "number": 5,
+      "title": "Five Man Army",
+      "duration": "6:04",
+      "writer": "Grantley Marshall, Andrew Vowles, Del Naja, Adrian Thaws, Claude Williams",
+      "credit": "Marshall, Vowles, Naja, Thaws, Williams"
+    },
+    {
+      "number": 6,
+      "title": "Unfinished Sympathy",
+      "duration": "5:08",
+      "writer": "Grantley Marshall, Andrew Vowles, Del Naja, Jonathan Sharp, Shara Nelson",
+      "credit": "Marshall, Vowles, Naja, Sharp, Nelson"
+    },
+    {
+      "number": 7,
+      "title": "Daydreaming",
+      "duration": "4:14",
+      "writer": "Grantley Marshall, Andrew Vowles, Del Naja, Wally Badarou, Adrian Thaws",
+      "credit": "Marshall, Vowles, Naja, Badarou, Thaws"
+    },
+    {
+      "number": 8,
+      "title": "Lately",
+      "duration": "4:26",
+      "writer": "Grantley Marshall, Andrew Vowles, Del Naja, Shara Nelson, Gus Redmond, Larry Brownlee, Jeffrey Simon, Fred E. Simon",
+      "credit": "Marshall, Vowles, Naja, Nelson, Redmond, Brownlee, Simon, Simon"
+    },
+    {
+      "number": 9,
+      "title": "Hymn of the Big Wheel",
+      "duration": "6:36",
+      "writer": "Grantley Marshall, Andrew Vowles, Del Naja, Neneh Cherry, Horace Andy",
+      "credit": "Marshall, Vowles, Naja, Cherry, Andy"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Shara Nelson",
+        "roles": "Vocals (tracks 1, 6–8)"
+      },
+      {
+        "name": "Horace Andy",
+        "roles": "Vocals (tracks 2, 5, 9)"
+      },
+      {
+        "name": "3D",
+        "roles": "Vocals (tracks 1, 3, 5, 7)"
+      },
+      {
+        "name": "Tricky",
+        "roles": "Vocals (tracks 3, 5, 7)"
+      },
+      {
+        "name": "Daddy G",
+        "roles": "Vocals (tracks 3, 5, 7)"
+      },
+      {
+        "name": "Tony Bryan",
+        "roles": "Vocals (track 4)"
+      },
+      {
+        "name": "Paul Johnson",
+        "roles": "Bass guitar (track 3)"
+      },
+      {
+        "name": "Jonny Dollar",
+        "roles": "Songwriting, string composition (track 6)"
+      },
+      {
+        "name": "Wil Malone",
+        "roles": "String arrangement, conducting (track 6)"
+      },
+      {
+        "name": "Gavyn Wright",
+        "roles": "Leader (track 6)"
+      },
+      {
+        "name": "Mikey General",
+        "roles": "Backing vocal (track 9)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Coach House (Bristol)",
+        "roles": "Recording (tracks 1, 2, 6, 8, 9); mixing (track 8)"
+      },
+      {
+        "name": "Matrix (London)",
+        "roles": "Mixing (tracks 1, 4–6, 9)"
+      },
+      {
+        "name": "Konk Studios (London)",
+        "roles": "Mixing (tracks 2, 7)"
+      },
+      {
+        "name": "Eastcote Studios (London)",
+        "roles": "Recording (tracks 3, 5)"
+      },
+      {
+        "name": "Cherry Bear Studios",
+        "roles": "Recording (tracks 4, 7)"
+      },
+      {
+        "name": "Abbey Road Studios (London)",
+        "roles": "Recording (track 6)"
+      },
+      {
+        "name": "Roundhouse (London)",
+        "roles": "Mixing (track 7)"
+      },
+      {
+        "name": "Hot Nights (London)",
+        "roles": "Recording (track 9)"
+      },
+      {
+        "name": "LOUD Mastering (Taunton)",
+        "roles": "Remixing, remastering (2012 Mix/Master)"
+      },
+      {
+        "name": "Neneh Cherry",
+        "roles": "Additional arrangement (track 9)"
+      },
+      {
+        "name": "Massive Attack",
+        "roles": "Production, mixing"
+      },
+      {
+        "name": "Jonny Dollar",
+        "roles": "Production, mixing"
+      },
+      {
+        "name": "Cameron McVey (Booga Bear)",
+        "roles": "Executive production"
+      },
+      {
+        "name": "Jeremy Allom",
+        "roles": "Mix engineering (tracks 1, 3–7, 9)"
+      },
+      {
+        "name": "Bryan Chuck New",
+        "roles": "Mix engineering (tracks 2, 8)"
+      },
+      {
+        "name": "Kevin Petri",
+        "roles": "Engineering (tracks 3, 5)"
+      },
+      {
+        "name": "Haydn",
+        "roles": "String engineering (track 6)"
+      },
+      {
+        "name": "John Dent",
+        "roles": "Remastering (2012 mix/master)"
+      },
+      {
+        "name": "Bruno Ellingham",
+        "roles": "Remixing (2012 mix/master)"
+      },
+      {
+        "name": "Blame: Judy",
+        "roles": "Art"
+      },
+      {
+        "name": "\"3D\" Del Naja",
+        "roles": "Art, design"
+      },
+      {
+        "name": "Michael Nash",
+        "roles": "Art, design"
+      },
+      {
+        "name": "Jean-Baptiste Mondino",
+        "roles": "Back cover photo"
+      },
+      {
+        "name": "Eddie Monsoon",
+        "roles": "Single faces"
+      }
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "slug": "london-calling-the-clash",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "London Calling",
+      "duration": "3:19",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    },
+    {
+      "number": 2,
+      "title": "Brand New Cadillac",
+      "duration": "2:09",
+      "writer": "Vince Taylor",
+      "credit": "Taylor"
+    },
+    {
+      "number": 3,
+      "title": "Jimmy Jazz",
+      "duration": "3:52",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    },
+    {
+      "number": 4,
+      "title": "Hateful",
+      "duration": "2:45",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    },
+    {
+      "number": 5,
+      "title": "Rudie Can't Fail",
+      "duration": "3:26",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    },
+    {
+      "number": 6,
+      "title": "Spanish Bombs",
+      "duration": "3:19",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    },
+    {
+      "number": 7,
+      "title": "The Right Profile",
+      "duration": "3:56",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    },
+    {
+      "number": 8,
+      "title": "Lost in the Supermarket",
+      "duration": "3:47",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    },
+    {
+      "number": 9,
+      "title": "Clampdown",
+      "duration": "3:49",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    },
+    {
+      "number": 10,
+      "title": "The Guns of Brixton",
+      "duration": "3:07",
+      "writer": "Paul Simonon",
+      "credit": "Simonon"
+    },
+    {
+      "number": 11,
+      "title": "Wrong 'Em Boyo",
+      "duration": "3:10",
+      "writer": "Clive Alphonso",
+      "credit": "Alphonso"
+    },
+    {
+      "number": 12,
+      "title": "Death or Glory",
+      "duration": "3:55",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    },
+    {
+      "number": 13,
+      "title": "Koka Kola",
+      "duration": "1:46",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    },
+    {
+      "number": 14,
+      "title": "The Card Cheat",
+      "duration": "3:51",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    },
+    {
+      "number": 15,
+      "title": "Lover's Rock",
+      "duration": "4:01",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    },
+    {
+      "number": 16,
+      "title": "Four Horsemen",
+      "duration": "2:56",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    },
+    {
+      "number": 17,
+      "title": "I'm Not Down",
+      "duration": "3:00",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    },
+    {
+      "number": 18,
+      "title": "Revolution Rock",
+      "duration": "5:37",
+      "writer": "Jackie Edwards, Danny Ray",
+      "credit": "Edwards–Ray"
+    },
+    {
+      "number": 19,
+      "title": "Train in Vain",
+      "duration": "3:09",
+      "writer": "Joe Strummer, Mick Jones",
+      "credit": "Strummer–Jones"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Joe Strummer",
+        "roles": "Rhythm guitar, vocals, piano"
+      },
+      {
+        "name": "Mick Jones",
+        "roles": "Lead guitar, vocals, piano, harmonica"
+      },
+      {
+        "name": "Paul Simonon",
+        "roles": "Bass, vocals"
+      },
+      {
+        "name": "Topper Headon",
+        "roles": "Drums, percussion"
+      },
+      {
+        "name": "Mickey Gallagher",
+        "roles": "Organ"
+      },
+      {
+        "name": "Ray Bevis",
+        "roles": "Tenor saxophone"
+      },
+      {
+        "name": "John Earle",
+        "roles": "Tenor and baritone saxophone"
+      },
+      {
+        "name": "Chris Gower",
+        "roles": "Trombone"
+      },
+      {
+        "name": "Dick Hanson",
+        "roles": "Trumpet, flugelhorn"
+      }
+    ],
+    "production": [
+      {
+        "name": "Guy Stevens",
+        "roles": "Producer"
+      },
+      {
+        "name": "Bill Price",
+        "roles": "Chief engineer"
+      },
+      {
+        "name": "Jerry Green",
+        "roles": "Second engineer"
+      },
+      {
+        "name": "Ray Lowry",
+        "roles": "Design"
+      },
+      {
+        "name": "Pennie Smith",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

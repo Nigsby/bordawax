@@ -1,0 +1,204 @@
+{
+  "slug": "let-england-shake-pj-harvey",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Let England Shake",
+      "duration": "3:09",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 2,
+      "title": "The Last Living Rose",
+      "duration": "2:21",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 3,
+      "title": "The Glorious Land",
+      "duration": "3:34",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 4,
+      "title": "The Words That Maketh Murder",
+      "duration": "3:45",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 5,
+      "title": "All and Everyone",
+      "duration": "5:39",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 6,
+      "title": "On Battleship Hill",
+      "duration": "4:07",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 7,
+      "title": "England",
+      "duration": "3:11",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 8,
+      "title": "In the Dark Places",
+      "duration": "2:59",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 9,
+      "title": "Bitter Branches",
+      "duration": "2:29",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 10,
+      "title": "Hanging in the Wire",
+      "duration": "2:42",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 11,
+      "title": "Written on the Forehead",
+      "duration": "3:39",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 12,
+      "title": "The Colour of the Earth",
+      "duration": "2:33",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 13,
+      "title": "The Guns Called Me Back Again",
+      "duration": "2:45",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 14,
+      "title": "The Nightingale",
+      "duration": "4:13",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 15,
+      "title": "The Last Living Rose",
+      "duration": "2:50",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 16,
+      "title": "The Words That Maketh Murder",
+      "duration": "4:25",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "PJ Harvey",
+        "roles": "Vocals, guitar (2, 3, 5, 7, 8, 11, 12), autoharp (1, 4, 5, 12), saxophone (1, 2, 4, 5, 8), zither (6), violin (7)"
+      },
+      {
+        "name": "John Parish",
+        "roles": "Guitar (2–4, 6, 9, 10, 12), drums (1, 2, 5, 7–9, 12), percussion (3, 4, 6, 11), trombone (1, 2, 4, 5, 8), rhodes (1, 8, 11), mellotron (1, 7, 12), xylophone (1), backing vocals (2–6, 8, 9, 11, 12)"
+      },
+      {
+        "name": "Mick Harvey",
+        "roles": "Vocals (12), guitar (8, 9, 11), bass (4), drums (2, 4, 11), percussion (4, 6, 11), bass harmonica (1, 4, 5, 8, 9), piano (1, 6, 10), organ (2, 5, 7, 8), rhodes (3, 6), xylophone (9), backing vocals (2–6, 8–12)"
+      },
+      {
+        "name": "Jean-Marc Butty",
+        "roles": "Drums (3, 6, 8, 10, 12), backing vocals (3, 5, 6, 8)"
+      },
+      {
+        "name": "Sammy Hurden",
+        "roles": "Backing vocals (8, 12)"
+      },
+      {
+        "name": "Greta Berlin",
+        "roles": "Backing vocals (8, 12)"
+      },
+      {
+        "name": "Lucy Roberts",
+        "roles": "Backing vocals (8, 12)"
+      },
+      {
+        "name": "Seamus Murphy",
+        "roles": "Photography"
+      },
+      {
+        "name": "Cat Stevens",
+        "roles": "Photography"
+      }
+    ],
+    "production": [
+      {
+        "name": "Flood",
+        "roles": "Producer, mixing"
+      },
+      {
+        "name": "Rob Kirwan",
+        "roles": "Engineer, recording"
+      },
+      {
+        "name": "Stefano de Silva",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Catherine Marks",
+        "roles": "Mixing assistant"
+      },
+      {
+        "name": "John Catlin",
+        "roles": "Mixing assistant"
+      },
+      {
+        "name": "John Parish",
+        "roles": "Additional producer"
+      },
+      {
+        "name": "Mick Harvey",
+        "roles": "Additional producer"
+      },
+      {
+        "name": "PJ Harvey",
+        "roles": "Additional producer"
+      },
+      {
+        "name": "Rob Crane",
+        "roles": "Layout, design"
+      },
+      {
+        "name": "PJ Harvey",
+        "roles": "Layout, design, drawings"
+      },
+      {
+        "name": "Michelle Henning",
+        "roles": "Cover design"
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "slug": "the-low-end-theory-a-tribe-called-quest",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Excursions",
+      "duration": "3:55",
+      "writer": "Jonathan Davis",
+      "credit": "Davis"
+    },
+    {
+      "number": 2,
+      "title": "Buggin' Out",
+      "duration": "3:37",
+      "writer": "* Davis * Ali Shaheed Muhammad * Malik Taylor",
+      "credit": "Taylor"
+    },
+    {
+      "number": 3,
+      "title": "Rap Promoter",
+      "duration": "2:13",
+      "writer": "* Davis * Muhammad",
+      "credit": "Muhammad"
+    },
+    {
+      "number": 4,
+      "title": "Butter",
+      "duration": "3:39",
+      "writer": "* Davis * Muhammad * Taylor",
+      "credit": "Taylor"
+    },
+    {
+      "number": 5,
+      "title": "Verses from the Abstract",
+      "duration": "3:59",
+      "writer": "Jonathan Davis",
+      "credit": "Davis"
+    },
+    {
+      "number": 6,
+      "title": "Show Business",
+      "duration": "3:53",
+      "writer": "* Skeff Anselm * Davis * Lorenzo Dechalus * Joseph Kirkland * Muhammad * Derek Murphy * Taylor",
+      "credit": "Taylor"
+    },
+    {
+      "number": 7,
+      "title": "Vibes and Stuff",
+      "duration": "4:18",
+      "writer": "* Davis * Taylor",
+      "credit": "Taylor"
+    },
+    {
+      "number": 8,
+      "title": "The Infamous Date Rape",
+      "duration": "2:54",
+      "writer": "* Davis * Muhammad * Taylor",
+      "credit": "Taylor"
+    },
+    {
+      "number": 9,
+      "title": "Check the Rhime",
+      "duration": "3:37",
+      "writer": "* Davis * Muhammad * Taylor",
+      "credit": "Taylor"
+    },
+    {
+      "number": 10,
+      "title": "Everything Is Fair",
+      "duration": "2:58",
+      "writer": "* Anselm * Davis * Muhammad * Taylor",
+      "credit": "Taylor"
+    },
+    {
+      "number": 11,
+      "title": "Jazz (We've Got)",
+      "duration": "4:10",
+      "writer": "* Davis * Muhammad * Taylor",
+      "credit": "Taylor"
+    },
+    {
+      "number": 12,
+      "title": "Skypager",
+      "duration": "2:12",
+      "writer": "* Davis * Muhammad * Taylor",
+      "credit": "Taylor"
+    },
+    {
+      "number": 13,
+      "title": "What?",
+      "duration": "2:29",
+      "writer": "Jonathan Davis",
+      "credit": "Davis"
+    },
+    {
+      "number": 14,
+      "title": "Scenario",
+      "duration": "4:10",
+      "writer": "* Davis * Bryan Higgins * James Jackson * Muhammad * Trevor Smith * Taylor",
+      "credit": "Taylor"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Phife Dawg",
+        "roles": "Vocals (all tracks)"
+      },
+      {
+        "name": "Q-Tip",
+        "roles": "Vocals (all tracks)"
+      },
+      {
+        "name": "Ron Carter",
+        "roles": "Double bass (5)"
+      },
+      {
+        "name": "Vinia Mojica",
+        "roles": "Vocals (5)"
+      },
+      {
+        "name": "Skeff Anselm",
+        "roles": "Production (6, 10); vocals (6)"
+      },
+      {
+        "name": "Lorenzo DeChalus",
+        "roles": "Vocals (6)"
+      },
+      {
+        "name": "Joseph Kirkland",
+        "roles": "Vocals (6)"
+      },
+      {
+        "name": "Derrick Murphy",
+        "roles": "Vocals (6)"
+      },
+      {
+        "name": "Bryan Higgins",
+        "roles": "Vocals (14)"
+      },
+      {
+        "name": "James Jackson",
+        "roles": "Vocals (14)"
+      },
+      {
+        "name": "Trevor Smith Jr.",
+        "roles": "Vocals (14)"
+      }
+    ],
+    "production": [
+      {
+        "name": "6, 10",
+        "roles": "Programmed at Jazzy Jay's Studio"
+      },
+      {
+        "name": "A Tribe Called Quest",
+        "roles": "Production (all tracks)"
+      },
+      {
+        "name": "Ali Shaheed Muhammad",
+        "roles": "DJ (all tracks)"
+      },
+      {
+        "name": "A Tribe Called Quest",
+        "roles": "Arrangement, recording, mixing (all tracks)"
+      },
+      {
+        "name": "Bob Power",
+        "roles": "Recording, mixing (all tracks)"
+      },
+      {
+        "name": "Tom Coyne",
+        "roles": "Mastering (all tracks)"
+      },
+      {
+        "name": "Pete Christensen",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Eric Gast",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Rod Hui",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Gerald Julien",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Jim Kvoriak",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Tim Latham",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Anthony Saunders",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Chris Shaw",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Mark Singleton",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Jamey Staub",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Dan Wood",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Jean Kelly",
+        "roles": "Design"
+      },
+      {
+        "name": "ZombArt",
+        "roles": "Design, typography"
+      },
+      {
+        "name": "Joe Grant",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

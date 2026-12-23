@@ -1,0 +1,208 @@
+{
+  "slug": "melodrama-lorde",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Green Light",
+      "duration": "3:54",
+      "writer": "Ella Yelich-O'Connor, Lorde, Jack Antonoff, Joel Little",
+      "credit": "Yelich-O'Connor, Lorde, Antonoff, Little"
+    },
+    {
+      "number": 2,
+      "title": "Sober",
+      "duration": "3:17",
+      "writer": "Ella Yelich-O'Connor, Jack Antonoff",
+      "credit": "Yelich-O'Connor–Antonoff"
+    },
+    {
+      "number": 3,
+      "title": "Homemade Dynamite",
+      "duration": "3:09",
+      "writer": "Ella Yelich-O'Connor, Tove Lo, Lorde, Jakob Jerlström, Ludvig Söderberg",
+      "credit": "Yelich-O'Connor, Lo, Lorde, Jerlström, Söderberg"
+    },
+    {
+      "number": 4,
+      "title": "The Louvre",
+      "duration": "4:31",
+      "writer": "Ella Yelich-O'Connor, Jack Antonoff",
+      "credit": "Yelich-O'Connor–Antonoff"
+    },
+    {
+      "number": 5,
+      "title": "Liability",
+      "duration": "2:52",
+      "writer": "Ella Yelich-O'Connor, Jack Antonoff",
+      "credit": "Yelich-O'Connor–Antonoff"
+    },
+    {
+      "number": 6,
+      "title": "Hard Feelings/Loveless",
+      "duration": "6:07",
+      "writer": "Ella Yelich-O'Connor, Jack Antonoff",
+      "credit": "Yelich-O'Connor–Antonoff"
+    },
+    {
+      "number": 7,
+      "title": "Sober II (Melodrama)",
+      "duration": "2:58",
+      "writer": "Ella Yelich-O'Connor, Jack Antonoff",
+      "credit": "Yelich-O'Connor–Antonoff"
+    },
+    {
+      "number": 8,
+      "title": "Writer in the Dark",
+      "duration": "3:36",
+      "writer": "Ella Yelich-O'Connor, Jack Antonoff",
+      "credit": "Yelich-O'Connor–Antonoff"
+    },
+    {
+      "number": 9,
+      "title": "Supercut",
+      "duration": "4:37",
+      "writer": "Ella Yelich-O'Connor, Jack Antonoff",
+      "credit": "Yelich-O'Connor–Antonoff"
+    },
+    {
+      "number": 10,
+      "title": "Liability (Reprise)",
+      "duration": "2:16",
+      "writer": "Ella Yelich-O'Connor, Jack Antonoff",
+      "credit": "Yelich-O'Connor–Antonoff"
+    },
+    {
+      "number": 11,
+      "title": "Perfect Places",
+      "duration": "3:41",
+      "writer": "Ella Yelich-O'Connor, Jack Antonoff",
+      "credit": "Yelich-O'Connor–Antonoff"
+    }
+  ],
+  "personnel": {
+    "musicians": [],
+    "production": [
+      {
+        "name": "Lorde",
+        "roles": "Executive production, production"
+      },
+      {
+        "name": "Jack Antonoff",
+        "roles": "Executive production, production (tracks 1, 2, 4–11)"
+      },
+      {
+        "name": "Frank Dukes",
+        "roles": "Production (tracks 1, 3, 6–7, 11), additional production (tracks 4, 9), programming (tracks 3, 6–7, 9, 11)"
+      },
+      {
+        "name": "Malay",
+        "roles": "Production (track 2, 6), additional production (tracks 11), programming (tracks 2–4, 6, 9, 11)"
+      },
+      {
+        "name": "Joel Little",
+        "roles": "Production (track 9)"
+      },
+      {
+        "name": "Andrew Wyatt",
+        "roles": "Production (track 11)"
+      },
+      {
+        "name": "Flume",
+        "roles": "Additional production (track 4)"
+      },
+      {
+        "name": "S1",
+        "roles": "Additional production (track 4, 7)"
+      },
+      {
+        "name": "Jean-Benoît Dunckel",
+        "roles": "Additional production (track 9)"
+      },
+      {
+        "name": "Kuk Harrell",
+        "roles": "Vocal production (tracks 1–3), additional vocal production (track 7)"
+      },
+      {
+        "name": "T-Minus",
+        "roles": "Additional production (track 11)"
+      },
+      {
+        "name": "Sam McKinniss",
+        "roles": "Cover artwork"
+      },
+      {
+        "name": "Theo Wenner",
+        "roles": "Photography"
+      },
+      {
+        "name": "World of McIntosh Townhouse",
+        "roles": "Pool shots"
+      },
+      {
+        "name": "12:01 (office of Hassan Rahim)",
+        "roles": "Art direction, design"
+      },
+      {
+        "name": "Laura Sisk",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Barry McCready",
+        "roles": "Engineering assistance (tracks 1, 2, 4–11)"
+      },
+      {
+        "name": "Greg Eliason",
+        "roles": "Engineering assistance (tracks 1–4, 6–9, 11)"
+      },
+      {
+        "name": "Brendan Morawski",
+        "roles": "Engineering assistance (tracks 1, 3–5, 7–11)"
+      },
+      {
+        "name": "Seth Paris",
+        "roles": "Engineering assistance (tracks 2, 8, 10, 11)"
+      },
+      {
+        "name": "Eric Eylands",
+        "roles": "Engineering assistance (tracks 3–7, 10, 11)"
+      },
+      {
+        "name": "Ben Sedano",
+        "roles": "Engineering assistance (tracks 7, 9, 11)"
+      },
+      {
+        "name": "Şerban Ghenea",
+        "roles": "Mixing (tracks 1–4, 6A, 9, 11)"
+      },
+      {
+        "name": "Tom Elmhirst",
+        "roles": "Mixing (tracks 5, 7, 8, 10)"
+      },
+      {
+        "name": "Jack Antonoff",
+        "roles": "Mixing (track 6B)"
+      },
+      {
+        "name": "John Hanes",
+        "roles": "Engineering for mix (tracks 1–4, 6A, 9, 11)"
+      },
+      {
+        "name": "Joe Visciano",
+        "roles": "Mixing assistance (track 5)"
+      },
+      {
+        "name": "Brandon Bost",
+        "roles": "Mixing assistance (tracks 5, 7, 8, 10)"
+      },
+      {
+        "name": "Tom Coyne",
+        "roles": "Mastering (tracks 1, 5)"
+      },
+      {
+        "name": "Randy Merrill",
+        "roles": "Mastering (tracks 2–4, 6–11)"
+      }
+    ]
+  }
+}

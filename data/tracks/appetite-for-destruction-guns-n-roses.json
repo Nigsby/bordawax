@@ -1,0 +1,204 @@
+{
+  "slug": "appetite-for-destruction-guns-n-roses",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Welcome to the Jungle",
+      "duration": "4:31",
+      "writer": "Guns N' Roses",
+      "credit": "Roses"
+    },
+    {
+      "number": 2,
+      "title": "It's So Easy",
+      "duration": "3:21",
+      "writer": "Guns N' Roses, West Arkeen",
+      "credit": "Roses–Arkeen"
+    },
+    {
+      "number": 3,
+      "title": "Nightrain",
+      "duration": "4:26",
+      "writer": "Guns N' Roses",
+      "credit": "Roses"
+    },
+    {
+      "number": 4,
+      "title": "Out ta Get Me",
+      "duration": "4:20",
+      "writer": "Guns N' Roses",
+      "credit": "Roses"
+    },
+    {
+      "number": 5,
+      "title": "Mr. Brownstone",
+      "duration": "3:46",
+      "writer": "Guns N' Roses",
+      "credit": "Roses"
+    },
+    {
+      "number": 6,
+      "title": "Paradise City",
+      "duration": "6:46",
+      "writer": "Guns N' Roses",
+      "credit": "Roses"
+    },
+    {
+      "number": 7,
+      "title": "My Michelle",
+      "duration": "3:39",
+      "writer": "Guns N' Roses",
+      "credit": "Roses"
+    },
+    {
+      "number": 8,
+      "title": "Think About You",
+      "duration": "3:50",
+      "writer": "Guns N' Roses",
+      "credit": "Roses"
+    },
+    {
+      "number": 9,
+      "title": "Sweet Child o' Mine",
+      "duration": "5:55",
+      "writer": "Guns N' Roses",
+      "credit": "Roses"
+    },
+    {
+      "number": 10,
+      "title": "You're Crazy",
+      "duration": "3:16",
+      "writer": "Guns N' Roses",
+      "credit": "Roses"
+    },
+    {
+      "number": 11,
+      "title": "Anything Goes",
+      "duration": "3:25",
+      "writer": "Guns N' Roses, Chris Weber",
+      "credit": "Roses–Weber"
+    },
+    {
+      "number": 12,
+      "title": "Rocket Queen",
+      "duration": "6:13",
+      "writer": "Guns N' Roses",
+      "credit": "Roses"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "W. Axl Rose",
+        "roles": "Lead vocals, backing vocals, synthesizer on \"Paradise City\", percussion"
+      },
+      {
+        "name": "Slash",
+        "roles": "Lead guitar, acoustic guitar, slide guitar, talk box"
+      },
+      {
+        "name": "Izzy Stradlin",
+        "roles": "Rhythm guitar, lead guitar, backing vocals, percussion"
+      },
+      {
+        "name": "Duff \"Rose\" McKagan",
+        "roles": "Bass guitar, backing vocals"
+      },
+      {
+        "name": "Steven Adler",
+        "roles": "Drums"
+      }
+    ],
+    "production": [
+      {
+        "name": "Mike Clink",
+        "roles": "Production, engineering"
+      },
+      {
+        "name": "Steve Thompson",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Michael Barbiero",
+        "roles": "Mixing"
+      },
+      {
+        "name": "George Marino",
+        "roles": "LP, cassette mastering"
+      },
+      {
+        "name": "Barry Diament",
+        "roles": "CD mastering"
+      },
+      {
+        "name": "Dave Reitzas",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Micajah Ryan",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Andy Udoff",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Jeff Poe",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Julian Stoll",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Victor Deyglio",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Adriana Smith",
+        "roles": "Background vocals on \"Rocket Queen\" (uncredited)"
+      },
+      {
+        "name": "Ted Jensen",
+        "roles": "Boxed set mastering at Sterling Sound, New York City"
+      },
+      {
+        "name": "Robert Williams",
+        "roles": "\"Appetite for Destruction\" painting"
+      },
+      {
+        "name": "Michael Hodgson",
+        "roles": "Art direction and design"
+      },
+      {
+        "name": "Robert John",
+        "roles": "Photography"
+      },
+      {
+        "name": "Jack Lue",
+        "roles": "Photography"
+      },
+      {
+        "name": "Greg Freeman",
+        "roles": "Photography"
+      },
+      {
+        "name": "Marc Canter",
+        "roles": "Photography"
+      },
+      {
+        "name": "Leonard McCardie",
+        "roles": "Photography"
+      },
+      {
+        "name": "Bill White Jr.",
+        "roles": "Cross tattoo design"
+      },
+      {
+        "name": "Andy Engell",
+        "roles": "Cross tattoo redrawing"
+      }
+    ]
+  }
+}

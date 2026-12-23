@@ -1,0 +1,156 @@
+{
+  "slug": "never-mind-the-bollocks-heres-the-sex-pistols-sex-pistols",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Holidays in the Sun",
+      "duration": "3:22",
+      "writer": "Paul Cook, Steve Jones, Johnny Rotten, Sid Vicious",
+      "credit": "Cook, Jones, Rotten, Vicious"
+    },
+    {
+      "number": 2,
+      "title": "Bodies",
+      "duration": "3:03",
+      "writer": "Paul Cook, Steve Jones, Johnny Rotten, Sid Vicious",
+      "credit": "Cook, Jones, Rotten, Vicious"
+    },
+    {
+      "number": 3,
+      "title": "No Feelings",
+      "duration": "2:53",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 4,
+      "title": "Liar",
+      "duration": "2:41",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 5,
+      "title": "God Save the Queen",
+      "duration": "3:20",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 6,
+      "title": "Problems",
+      "duration": "4:11",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 7,
+      "title": "Seventeen",
+      "duration": "2:02",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 8,
+      "title": "Anarchy in the U.K.",
+      "duration": "3:32",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 9,
+      "title": "Submission",
+      "duration": "4:12",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 10,
+      "title": "Pretty Vacant",
+      "duration": "3:18",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 11,
+      "title": "New York",
+      "duration": "3:07",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 12,
+      "title": "E.M.I.",
+      "duration": "3:10",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 13,
+      "title": "No Feelings",
+      "duration": "2:46",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 14,
+      "title": "Did You No Wrong",
+      "duration": "3:11",
+      "writer": "Wally Nightingale, Paul Cook, Steve Jones, Johnny Rotten, Glen Matlock",
+      "credit": "Nightingale, Cook, Jones, Rotten, Matlock"
+    },
+    {
+      "number": 15,
+      "title": "No Fun",
+      "duration": "6:25",
+      "writer": "The Stooges",
+      "credit": "Stooges"
+    },
+    {
+      "number": 16,
+      "title": "Satellite",
+      "duration": "4:00",
+      "writer": "",
+      "credit": ""
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Johnny Rotten",
+        "roles": "Lead vocals"
+      },
+      {
+        "name": "Steve Jones",
+        "roles": "Guitar, bass on all tracks except for \"Anarchy in the UK\", backing vocals"
+      },
+      {
+        "name": "Paul Cook",
+        "roles": "Drums"
+      },
+      {
+        "name": "Glen Matlock",
+        "roles": "Bass on \"Anarchy in the UK\""
+      },
+      {
+        "name": "Sid Vicious",
+        "roles": "Partial bass on \"Bodies\" and \"God Save the Queen\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Chris Thomas",
+        "roles": "Producer"
+      },
+      {
+        "name": "Bill Price",
+        "roles": "Producer, engineer"
+      },
+      {
+        "name": "Jon Walls",
+        "roles": "AIR Studios second engineer"
+      }
+    ]
+  }
+}

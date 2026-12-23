@@ -1,0 +1,136 @@
+{
+  "slug": "the-band-the-band",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Across the Great Divide",
+      "duration": "2:53",
+      "writer": "Robbie Robertson",
+      "credit": "Robertson"
+    },
+    {
+      "number": 2,
+      "title": "Rag Mama Rag",
+      "duration": "3:04",
+      "writer": "Robbie Robertson",
+      "credit": "Robertson"
+    },
+    {
+      "number": 3,
+      "title": "The Night They Drove Old Dixie Down",
+      "duration": "3:33",
+      "writer": "Robbie Robertson",
+      "credit": "Robertson"
+    },
+    {
+      "number": 4,
+      "title": "When You Awake",
+      "duration": "3:13",
+      "writer": "Richard Manuel, Robbie Robertson",
+      "credit": "Manuel–Robertson"
+    },
+    {
+      "number": 5,
+      "title": "Up on Cripple Creek",
+      "duration": "4:34",
+      "writer": "Robbie Robertson",
+      "credit": "Robertson"
+    },
+    {
+      "number": 6,
+      "title": "Whispering Pines",
+      "duration": "3:58",
+      "writer": "Richard Manuel, Robbie Robertson",
+      "credit": "Manuel–Robertson"
+    },
+    {
+      "number": 7,
+      "title": "Jemima Surrender",
+      "duration": "3:31",
+      "writer": "Levon Helm, Robbie Robertson",
+      "credit": "Helm–Robertson"
+    },
+    {
+      "number": 8,
+      "title": "Rockin' Chair",
+      "duration": "3:43",
+      "writer": "Robbie Robertson",
+      "credit": "Robertson"
+    },
+    {
+      "number": 9,
+      "title": "Look Out Cleveland",
+      "duration": "3:09",
+      "writer": "Robbie Robertson",
+      "credit": "Robertson"
+    },
+    {
+      "number": 10,
+      "title": "Jawbone",
+      "duration": "4:20",
+      "writer": "Richard Manuel, Robbie Robertson",
+      "credit": "Manuel–Robertson"
+    },
+    {
+      "number": 11,
+      "title": "The Unfaithful Servant",
+      "duration": "4:17",
+      "writer": "Robbie Robertson",
+      "credit": "Robertson"
+    },
+    {
+      "number": 12,
+      "title": "King Harvest (Has Surely Come)",
+      "duration": "3:39",
+      "writer": "Robbie Robertson",
+      "credit": "Robertson"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Rick Danko",
+        "roles": "Vocals, bass guitar, violin, trombone"
+      },
+      {
+        "name": "Levon Helm",
+        "roles": "Vocals, drums, mandolin, guitar"
+      },
+      {
+        "name": "Garth Hudson",
+        "roles": "Organ, clavinet, piano, accordion, soprano, tenor and baritone saxophones, slide trumpet"
+      },
+      {
+        "name": "Richard Manuel",
+        "roles": "Vocals, piano, drums, baritone saxophone, harmonica"
+      },
+      {
+        "name": "Jaime Robbie Robertson",
+        "roles": "Guitars, engineer"
+      }
+    ],
+    "production": [
+      {
+        "name": "John Simon",
+        "roles": "Producer, tuba, electric piano, \"high school and peck horns\", engineer"
+      },
+      {
+        "name": "Tony May",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Joe Zagarino",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Elliott Landy",
+        "roles": "Photography"
+      },
+      {
+        "name": "Bob Cato",
+        "roles": "Album design"
+      }
+    ]
+  }
+}

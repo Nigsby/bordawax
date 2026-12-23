@@ -1,0 +1,203 @@
+{
+  "slug": "supa-dupa-fly-missy-elliott",
+  "source": "canonical",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Busta's Intro",
+      "duration": "1:53",
+      "writer": "Trevor Smith",
+      "credit": "Smith"
+    },
+    {
+      "number": 2,
+      "title": "Hit Em wit da Hee",
+      "duration": "4:19",
+      "writer": "Melissa Elliott, Timothy Mosley, Kimberly Jones, Alicia Richards",
+      "credit": "Elliott, Mosley, Jones, Richards"
+    },
+    {
+      "number": 3,
+      "title": "Sock It 2 Me",
+      "duration": "4:17",
+      "writer": "Melissa Elliott, Timothy Mosley, William Hart, Thom Bell, Shawntae Harris",
+      "credit": "Elliott, Mosley, Hart, Bell, Harris"
+    },
+    {
+      "number": 4,
+      "title": "The Rain (Supa Dupa Fly)",
+      "duration": "4:11",
+      "writer": "Melissa Elliott, Timothy Mosley, Ann Peebles, Bernard Miller, Don Bryant",
+      "credit": "Elliott, Mosley, Peebles, Miller, Bryant"
+    },
+    {
+      "number": 5,
+      "title": "Beep Me 911",
+      "duration": "4:57",
+      "writer": "Melissa Elliott, Timothy Mosley, Melvin Barcliff",
+      "credit": "Elliott, Mosley, Barcliff"
+    },
+    {
+      "number": 6,
+      "title": "They Don't Wanna Fuck wit Me",
+      "duration": "3:18",
+      "writer": "Melissa Elliott, Timothy Mosley",
+      "credit": "Elliott–Mosley"
+    },
+    {
+      "number": 7,
+      "title": "Pass da Blunt",
+      "duration": "3:17",
+      "writer": "Melissa Elliott, Timothy Mosley, Jackie Mittoo, Lloyd Ferguson, Felix Headley Bennett, Huford Brown, Robbie Lyn, Leroy Sibbles, Fitzroy Simpson",
+      "credit": "Elliott, Mosley, Mittoo, Ferguson, Bennett, Brown, Lyn, Sibbles, Simpson"
+    },
+    {
+      "number": 8,
+      "title": "Bite Our Style (Interlude)",
+      "duration": "0:43",
+      "writer": "Melissa Elliott, Timothy Mosley",
+      "credit": "Elliott–Mosley"
+    },
+    {
+      "number": 9,
+      "title": "Friendly Skies",
+      "duration": "4:59",
+      "writer": "Melissa Elliott, Timothy Mosley",
+      "credit": "Elliott–Mosley"
+    },
+    {
+      "number": 10,
+      "title": "Best Friends",
+      "duration": "4:07",
+      "writer": "Melissa Elliott, Timothy Mosley",
+      "credit": "Elliott–Mosley"
+    },
+    {
+      "number": 11,
+      "title": "Don't Be Commin' (In My Face)",
+      "duration": "4:11",
+      "writer": "Melissa Elliott, Timothy Mosley",
+      "credit": "Elliott–Mosley"
+    },
+    {
+      "number": 12,
+      "title": "Izzy Izzy Ahh",
+      "duration": "3:54",
+      "writer": "Melissa Elliott, Timothy Mosley",
+      "credit": "Elliott–Mosley"
+    },
+    {
+      "number": 13,
+      "title": "Why You Hurt Me",
+      "duration": "4:31",
+      "writer": "Melissa Elliott, Timothy Mosley, Eddie Floyd",
+      "credit": "Elliott, Mosley, Floyd"
+    },
+    {
+      "number": 14,
+      "title": "I'm Talkin'",
+      "duration": "5:02",
+      "writer": "Melissa Elliott, Timothy Mosley",
+      "credit": "Elliott–Mosley"
+    },
+    {
+      "number": 15,
+      "title": "Gettaway",
+      "duration": "4:25",
+      "writer": "Melissa Elliott, Timothy Mosley, Tracey Selden, Lashone Siplin",
+      "credit": "Elliott, Mosley, Selden, Siplin"
+    },
+    {
+      "number": 16,
+      "title": "Busta's Outro",
+      "duration": "1:38",
+      "writer": "Trevor Smith, Timothy Mosley",
+      "credit": "Smith–Mosley"
+    },
+    {
+      "number": 17,
+      "title": "Missy's Finale",
+      "duration": "0:24",
+      "writer": "Melissa Elliott",
+      "credit": "Elliott"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "702",
+        "roles": "Vocals, performer"
+      },
+      {
+        "name": "Aaliyah",
+        "roles": "Vocals, performer"
+      },
+      {
+        "name": "Busta Rhymes",
+        "roles": "Vocals, rap, performer"
+      },
+      {
+        "name": "Nicole",
+        "roles": "Vocals, performer"
+      },
+      {
+        "name": "Da Brat",
+        "roles": "Vocals, performer"
+      },
+      {
+        "name": "Missy \"Misdemeanor\" Elliott",
+        "roles": "Vocals, rap, executive producer"
+      },
+      {
+        "name": "Ginuwine",
+        "roles": "Vocals, performer"
+      },
+      {
+        "name": "Lil' Kim",
+        "roles": "Performer"
+      },
+      {
+        "name": "Magoo",
+        "roles": "Rap"
+      },
+      {
+        "name": "Bill Pettaway",
+        "roles": "Bass, guitar"
+      },
+      {
+        "name": "Timbaland",
+        "roles": "Vocals, producer, performer, executive producer, mixing"
+      }
+    ],
+    "production": [
+      {
+        "name": "Kwaku Alston",
+        "roles": "Photography"
+      },
+      {
+        "name": "Starr Foundation/Romon Yang",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Gregory Burke",
+        "roles": "Design"
+      },
+      {
+        "name": "Richard Clark",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Drew Coleman",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Jimmy Douglas",
+        "roles": "Engineer, audio mixing"
+      },
+      {
+        "name": "Herb Powers",
+        "roles": "Mastering"
+      }
+    ]
+  }
+}

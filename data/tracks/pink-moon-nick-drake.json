@@ -1,0 +1,109 @@
+{
+  "slug": "pink-moon-nick-drake",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Pink Moon",
+      "duration": "2:04",
+      "writer": "Nick Drake",
+      "credit": "Drake"
+    },
+    {
+      "number": 2,
+      "title": "Place to Be",
+      "duration": "2:41",
+      "writer": "Nick Drake",
+      "credit": "Drake"
+    },
+    {
+      "number": 3,
+      "title": "Road",
+      "duration": "1:59",
+      "writer": "Nick Drake",
+      "credit": "Drake"
+    },
+    {
+      "number": 4,
+      "title": "Which Will",
+      "duration": "2:57",
+      "writer": "Nick Drake",
+      "credit": "Drake"
+    },
+    {
+      "number": 5,
+      "title": "Horn",
+      "duration": "1:22",
+      "writer": "Nick Drake",
+      "credit": "Drake"
+    },
+    {
+      "number": 6,
+      "title": "Things Behind the Sun",
+      "duration": "3:54",
+      "writer": "Nick Drake",
+      "credit": "Drake"
+    },
+    {
+      "number": 7,
+      "title": "Know",
+      "duration": "2:25",
+      "writer": "Nick Drake",
+      "credit": "Drake"
+    },
+    {
+      "number": 8,
+      "title": "Parasite",
+      "duration": "3:34",
+      "writer": "Nick Drake",
+      "credit": "Drake"
+    },
+    {
+      "number": 9,
+      "title": "Free Ride",
+      "duration": "3:03",
+      "writer": "Nick Drake",
+      "credit": "Drake"
+    },
+    {
+      "number": 10,
+      "title": "Harvest Breed",
+      "duration": "1:36",
+      "writer": "Nick Drake",
+      "credit": "Drake"
+    },
+    {
+      "number": 11,
+      "title": "From the Morning",
+      "duration": "2:31",
+      "writer": "Nick Drake",
+      "credit": "Drake"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Nick Drake",
+        "roles": "Vocals, acoustic guitar; piano on \"Pink Moon\""
+      }
+    ],
+    "production": [
+      {
+        "name": "John Wood",
+        "roles": "Engineer, producer"
+      },
+      {
+        "name": "Michael Trevithick",
+        "roles": "Artwork"
+      },
+      {
+        "name": "Keith Morris",
+        "roles": "Inner sleeve photography"
+      },
+      {
+        "name": "C.C.S. Associates",
+        "roles": "Typography"
+      }
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "slug": "the-joshua-tree-u2",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Where the Streets Have No Name",
+      "duration": "5:38",
+      "writer": "Bono",
+      "credit": "Bono"
+    },
+    {
+      "number": 2,
+      "title": "I Still Haven't Found What I'm Looking For",
+      "duration": "4:38",
+      "writer": "Bono",
+      "credit": "Bono"
+    },
+    {
+      "number": 3,
+      "title": "With or Without You",
+      "duration": "4:56",
+      "writer": "Bono",
+      "credit": "Bono"
+    },
+    {
+      "number": 4,
+      "title": "Bullet the Blue Sky",
+      "duration": "4:32",
+      "writer": "Bono",
+      "credit": "Bono"
+    },
+    {
+      "number": 5,
+      "title": "Running to Stand Still",
+      "duration": "4:18",
+      "writer": "Bono",
+      "credit": "Bono"
+    },
+    {
+      "number": 6,
+      "title": "Red Hill Mining Town",
+      "duration": "4:52",
+      "writer": "Bono",
+      "credit": "Bono"
+    },
+    {
+      "number": 7,
+      "title": "In God's Country",
+      "duration": "2:57",
+      "writer": "Bono",
+      "credit": "Bono"
+    },
+    {
+      "number": 8,
+      "title": "Trip Through Your Wires",
+      "duration": "3:33",
+      "writer": "Bono",
+      "credit": "Bono"
+    },
+    {
+      "number": 9,
+      "title": "One Tree Hill",
+      "duration": "5:23",
+      "writer": "Bono",
+      "credit": "Bono"
+    },
+    {
+      "number": 10,
+      "title": "Exit",
+      "duration": "4:13",
+      "writer": "Bono",
+      "credit": "Bono"
+    },
+    {
+      "number": 11,
+      "title": "Mothers of the Disappeared",
+      "duration": "5:12",
+      "writer": "Bono",
+      "credit": "Bono"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Bono",
+        "roles": "Vocals, harmonica"
+      },
+      {
+        "name": "The Edge",
+        "roles": "Guitars, backing vocals, piano (\"Running to Stand Still\")"
+      },
+      {
+        "name": "Adam Clayton",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Larry Mullen Jr.",
+        "roles": "Drums"
+      },
+      {
+        "name": "Brian Eno",
+        "roles": "Keyboards, DX7 programming, backing vocals"
+      },
+      {
+        "name": "Daniel Lanois",
+        "roles": "Tambourine, Omnichord, additional guitar, backing vocals"
+      },
+      {
+        "name": "Dick Armin",
+        "roles": "RAAD electric cello"
+      },
+      {
+        "name": "Paul Armin",
+        "roles": "RAAD electric viola"
+      },
+      {
+        "name": "Adele Armin",
+        "roles": "RAAD electric violin"
+      }
+    ],
+    "production": [
+      {
+        "name": "The Armin Family",
+        "roles": "(\"One Tree Hill\")"
+      },
+      {
+        "name": "The Arklow Silver Band",
+        "roles": "Brass (\"Red Hill Mining Town\")"
+      },
+      {
+        "name": "Paul Barrett",
+        "roles": "Brass arrangement and conducting"
+      },
+      {
+        "name": "Daniel Lanois",
+        "roles": "Production"
+      },
+      {
+        "name": "Brian Eno",
+        "roles": "Production"
+      },
+      {
+        "name": "Flood",
+        "roles": "Recording"
+      },
+      {
+        "name": "Dave Meegan",
+        "roles": "Additional engineering"
+      },
+      {
+        "name": "Pat McCarthy",
+        "roles": "Additional engineering"
+      },
+      {
+        "name": "Steve Lillywhite",
+        "roles": "Mixing (\"Where the Streets Have No Name\", \"With or Without You\", \"Bullet the Blue Sky\", \"Red Hill Mining Town\")"
+      },
+      {
+        "name": "Mark Wallis",
+        "roles": "Mix engineering"
+      },
+      {
+        "name": "Mary Kettle",
+        "roles": "Assistant mix engineering"
+      },
+      {
+        "name": "Bob Doidge",
+        "roles": "String recording (\"One Tree Hill\")"
+      },
+      {
+        "name": "Joe O'Herlihy",
+        "roles": "Studio crew"
+      },
+      {
+        "name": "Des Broadberry",
+        "roles": "Studio crew"
+      },
+      {
+        "name": "Tom Mullally",
+        "roles": "Studio crew"
+      },
+      {
+        "name": "Tim Buckley",
+        "roles": "Studio crew"
+      },
+      {
+        "name": "Marc Coleman",
+        "roles": "Studio crew"
+      },
+      {
+        "name": "Mary Gough",
+        "roles": "Studio crew"
+      },
+      {
+        "name": "Marion Smyth",
+        "roles": "Studio crew"
+      },
+      {
+        "name": "Kirsty MacColl",
+        "roles": "Album track sequencing"
+      },
+      {
+        "name": "Anton Corbijn",
+        "roles": "Photography"
+      },
+      {
+        "name": "Steve Averill",
+        "roles": "Design, layout"
+      }
+    ]
+  }
+}

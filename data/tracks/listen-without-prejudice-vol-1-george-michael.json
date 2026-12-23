@@ -1,0 +1,138 @@
+{
+  "slug": "listen-without-prejudice-vol-1-george-michael",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Praying for Time",
+      "duration": "4:41",
+      "writer": "George Michael",
+      "credit": "Michael"
+    },
+    {
+      "number": 2,
+      "title": "Freedom! '90",
+      "duration": "6:30",
+      "writer": "George Michael",
+      "credit": "Michael"
+    },
+    {
+      "number": 3,
+      "title": "They Won't Go When I Go",
+      "duration": "5:06",
+      "writer": "Stevie Wonder, Yvonne Wright",
+      "credit": "Wonder–Wright"
+    },
+    {
+      "number": 4,
+      "title": "Something to Save",
+      "duration": "3:18",
+      "writer": "George Michael",
+      "credit": "Michael"
+    },
+    {
+      "number": 5,
+      "title": "Cowboys and Angels",
+      "duration": "7:15",
+      "writer": "George Michael",
+      "credit": "Michael"
+    },
+    {
+      "number": 6,
+      "title": "Waiting for That Day",
+      "duration": "4:49",
+      "writer": "George Michael, Jagger–Richards",
+      "credit": "Michael–Jagger–Richards"
+    },
+    {
+      "number": 7,
+      "title": "Mother's Pride",
+      "duration": "3:59",
+      "writer": "George Michael",
+      "credit": "Michael"
+    },
+    {
+      "number": 8,
+      "title": "Heal the Pain",
+      "duration": "4:41",
+      "writer": "George Michael",
+      "credit": "Michael"
+    },
+    {
+      "number": 9,
+      "title": "Soul Free",
+      "duration": "5:29",
+      "writer": "George Michael",
+      "credit": "Michael"
+    },
+    {
+      "number": 10,
+      "title": "Waiting",
+      "duration": "2:25",
+      "writer": "George Michael",
+      "credit": "Michael"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "George Michael",
+        "roles": "Vocals, keyboards (1, 6, 9), acoustic guitar (4, 7, 8), keyboard bass (2, 5), bass guitar (4, 9), programming, percussion (2, 5), backing vocals, horn arrangements, production"
+      },
+      {
+        "name": "Danny Cummings",
+        "roles": "Drums (5), percussion (2, 8, 9)"
+      },
+      {
+        "name": "Tony Patler",
+        "roles": "Keyboards (9, 10)"
+      },
+      {
+        "name": "Ian Thomas",
+        "roles": "Drums, percussion"
+      },
+      {
+        "name": "Deon Estus",
+        "roles": "Bass guitar (1, 5, 6, 8), backing vocals (6)"
+      },
+      {
+        "name": "Phil Palmer",
+        "roles": "Acoustic guitar, electric guitar"
+      },
+      {
+        "name": "Chris Cameron",
+        "roles": "Keyboards (2, 3, 7), piano (2, 5), horn arrangements, string arrangements (5)"
+      },
+      {
+        "name": "Emily Burridge",
+        "roles": "Cello"
+      },
+      {
+        "name": "Andy Hamilton",
+        "roles": "Saxophone (5)"
+      },
+      {
+        "name": "Alfia Nakipbekova",
+        "roles": "Cello"
+      },
+      {
+        "name": "Pete Gleadall",
+        "roles": "Sequencer, programming"
+      },
+      {
+        "name": "Shirley Lewis",
+        "roles": "Backing vocals (2)"
+      },
+      {
+        "name": "Bradford Branson",
+        "roles": "Inner photography"
+      }
+    ],
+    "production": [
+      {
+        "name": "Chris Porter",
+        "roles": "Mix engineer"
+      }
+    ]
+  }
+}

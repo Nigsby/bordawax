@@ -1,0 +1,126 @@
+{
+  "slug": "slanted-and-enchanted-pavement",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Summer Babe (Winter Version)",
+      "duration": "3:16",
+      "writer": "Stephen Malkmus, Scott Kannberg",
+      "credit": "Malkmus–Kannberg"
+    },
+    {
+      "number": 2,
+      "title": "Trigger Cut / Wounded-Kite at :17",
+      "duration": "3:16",
+      "writer": "Stephen Malkmus, Scott Kannberg",
+      "credit": "Malkmus–Kannberg"
+    },
+    {
+      "number": 3,
+      "title": "No Life Singed Her",
+      "duration": "2:09",
+      "writer": "Stephen Malkmus, Scott Kannberg",
+      "credit": "Malkmus–Kannberg"
+    },
+    {
+      "number": 4,
+      "title": "In the Mouth a Desert",
+      "duration": "3:52",
+      "writer": "Stephen Malkmus, Scott Kannberg",
+      "credit": "Malkmus–Kannberg"
+    },
+    {
+      "number": 5,
+      "title": "Conduit for Sale!",
+      "duration": "2:52",
+      "writer": "Stephen Malkmus, Scott Kannberg",
+      "credit": "Malkmus–Kannberg"
+    },
+    {
+      "number": 6,
+      "title": "Zurich Is Stained",
+      "duration": "1:41",
+      "writer": "Stephen Malkmus, Scott Kannberg",
+      "credit": "Malkmus–Kannberg"
+    },
+    {
+      "number": 7,
+      "title": "Chesley's Little Wrists",
+      "duration": "1:16",
+      "writer": "Stephen Malkmus, Scott Kannberg",
+      "credit": "Malkmus–Kannberg"
+    },
+    {
+      "number": 8,
+      "title": "Loretta's Scars",
+      "duration": "2:55",
+      "writer": "Stephen Malkmus, Scott Kannberg",
+      "credit": "Malkmus–Kannberg"
+    },
+    {
+      "number": 9,
+      "title": "Here",
+      "duration": "3:56",
+      "writer": "Stephen Malkmus, Scott Kannberg",
+      "credit": "Malkmus–Kannberg"
+    },
+    {
+      "number": 10,
+      "title": "Two States",
+      "duration": "1:47",
+      "writer": "Stephen Malkmus, Scott Kannberg",
+      "credit": "Malkmus–Kannberg"
+    },
+    {
+      "number": 11,
+      "title": "Perfume-V",
+      "duration": "2:09",
+      "writer": "Stephen Malkmus, Scott Kannberg",
+      "credit": "Malkmus–Kannberg"
+    },
+    {
+      "number": 12,
+      "title": "Fame Throwa",
+      "duration": "3:22",
+      "writer": "Stephen Malkmus, Scott Kannberg",
+      "credit": "Malkmus–Kannberg"
+    },
+    {
+      "number": 13,
+      "title": "Jackals, False Grails: The Lonesome Era",
+      "duration": "3:21",
+      "writer": "Stephen Malkmus, Scott Kannberg",
+      "credit": "Malkmus–Kannberg"
+    },
+    {
+      "number": 14,
+      "title": "Our Singer",
+      "duration": "3:09",
+      "writer": "Stephen Malkmus, Scott Kannberg",
+      "credit": "Malkmus–Kannberg"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Stephen Malkmus",
+        "roles": "Lead vocals, lead and rhythm guitar"
+      },
+      {
+        "name": "Scott Kannberg",
+        "roles": "Bass guitar, lead and rhythm guitar, backing vocals (tracks 1–2, 4–5), lead vocals (track 10)"
+      },
+      {
+        "name": "Gary Young",
+        "roles": "Drums"
+      }
+    ],
+    "production": [
+      {
+        "name": "Cy Jameson",
+        "roles": "Engineering (track 9)"
+      }
+    ]
+  }
+}

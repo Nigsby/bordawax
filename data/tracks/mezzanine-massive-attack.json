@@ -1,0 +1,177 @@
+{
+  "slug": "mezzanine-massive-attack",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Angel",
+      "duration": "6:18",
+      "writer": "Robert Del Naja, Grantley Marshall, Andrew Vowles, Horace Hinds",
+      "credit": "Naja, Marshall, Vowles, Hinds"
+    },
+    {
+      "number": 2,
+      "title": "Risingson",
+      "duration": "4:58",
+      "writer": "Del Naja, Grantley Marshall, Andrew Vowles, Lou Reed, Pete Seeger",
+      "credit": "Naja, Marshall, Vowles, Reed, Seeger"
+    },
+    {
+      "number": 3,
+      "title": "Teardrop",
+      "duration": "5:29",
+      "writer": "Del Naja, Grantley Marshall, Andrew Vowles, Elizabeth Fraser",
+      "credit": "Naja, Marshall, Vowles, Fraser"
+    },
+    {
+      "number": 4,
+      "title": "Inertia Creeps",
+      "duration": "5:56",
+      "writer": "Del Naja, Grantley Marshall, Andrew Vowles",
+      "credit": "Naja, Marshall, Vowles"
+    },
+    {
+      "number": 5,
+      "title": "Exchange",
+      "duration": "4:11",
+      "writer": "Bob Hilliard, Mort Garson",
+      "credit": "Hilliard–Garson"
+    },
+    {
+      "number": 6,
+      "title": "Dissolved Girl",
+      "duration": "6:07",
+      "writer": "Del Naja, Grantley Marshall, Andrew Vowles, Sarah Jay Hawley, Matt Schwartz",
+      "credit": "Naja, Marshall, Vowles, Hawley, Schwartz"
+    },
+    {
+      "number": 7,
+      "title": "Man Next Door",
+      "duration": "5:55",
+      "writer": "John Holt",
+      "credit": "Holt"
+    },
+    {
+      "number": 8,
+      "title": "Black Milk",
+      "duration": "6:20",
+      "writer": "Del Naja, Grantley Marshall, Andrew Vowles, Elizabeth Fraser, Manfred Mann",
+      "credit": "Naja, Marshall, Vowles, Fraser, Mann"
+    },
+    {
+      "number": 9,
+      "title": "Mezzanine",
+      "duration": "5:54",
+      "writer": "Del Naja, Grantley Marshall, Andrew Vowles",
+      "credit": "Naja, Marshall, Vowles"
+    },
+    {
+      "number": 10,
+      "title": "Group Four",
+      "duration": "8:13",
+      "writer": "Del Naja, Grantley Marshall, Andrew Vowles, Elizabeth Fraser",
+      "credit": "Naja, Marshall, Vowles, Fraser"
+    },
+    {
+      "number": 11,
+      "title": "(Exchange)",
+      "duration": "4:08",
+      "writer": "Bob Hilliard, Mort Garson",
+      "credit": "Hilliard–Garson"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Robert Del Naja",
+        "roles": "Arrangements, vocals, programming, keyboards, samples"
+      },
+      {
+        "name": "Grant Marshall",
+        "roles": "Arrangements, vocals, programming, keyboards, samples"
+      },
+      {
+        "name": "Andrew Vowles",
+        "roles": "Arrangements, programming, keyboards, samples"
+      },
+      {
+        "name": "Neil Davidge",
+        "roles": "Arrangements, programming, keyboards, samples"
+      },
+      {
+        "name": "Horace Andy",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Elizabeth Fraser",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Sarah Jay Hawley",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Angelo Bruschini",
+        "roles": "Guitars"
+      },
+      {
+        "name": "Jon Harris, Bob Locke, Winston Blissett",
+        "roles": "Bass guitars"
+      },
+      {
+        "name": "Andy Gangadeen",
+        "roles": "Drums"
+      },
+      {
+        "name": "Dave Jenkins, Michael Timothy",
+        "roles": "Additional keyboards"
+      }
+    ],
+    "production": [
+      {
+        "name": "Massive Attack",
+        "roles": "Production"
+      },
+      {
+        "name": "Neil Davidge",
+        "roles": "Production"
+      },
+      {
+        "name": "Jan Kybert",
+        "roles": "Pro Tools"
+      },
+      {
+        "name": "Lee Shepherd",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Mark \"Spike\" Stent",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Jan Kybert",
+        "roles": "Mixing assistance"
+      },
+      {
+        "name": "P-Dub",
+        "roles": "Mixing assistance"
+      },
+      {
+        "name": "Tim Young",
+        "roles": "Editing"
+      },
+      {
+        "name": "Nick Knight",
+        "roles": "Photography"
+      },
+      {
+        "name": "Tom Hingston",
+        "roles": "Art direction, design"
+      },
+      {
+        "name": "Robert Del Naja",
+        "roles": "Art direction, design"
+      }
+    ]
+  }
+}

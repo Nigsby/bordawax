@@ -1,0 +1,172 @@
+{
+  "slug": "remain-in-light-talking-heads",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Born Under Punches (The Heat Goes On)",
+      "duration": "5:49",
+      "writer": "David Byrne",
+      "credit": "Byrne"
+    },
+    {
+      "number": 2,
+      "title": "Crosseyed and Painless",
+      "duration": "4:48",
+      "writer": "David Byrne",
+      "credit": "Byrne"
+    },
+    {
+      "number": 3,
+      "title": "The Great Curve",
+      "duration": "6:28",
+      "writer": "David Byrne",
+      "credit": "Byrne"
+    },
+    {
+      "number": 4,
+      "title": "Once in a Lifetime",
+      "duration": "4:19",
+      "writer": "David Byrne",
+      "credit": "Byrne"
+    },
+    {
+      "number": 5,
+      "title": "Houses in Motion",
+      "duration": "4:33",
+      "writer": "David Byrne",
+      "credit": "Byrne"
+    },
+    {
+      "number": 6,
+      "title": "Seen and Not Seen",
+      "duration": "3:25",
+      "writer": "David Byrne",
+      "credit": "Byrne"
+    },
+    {
+      "number": 7,
+      "title": "Listening Wind",
+      "duration": "4:43",
+      "writer": "David Byrne",
+      "credit": "Byrne"
+    },
+    {
+      "number": 8,
+      "title": "The Overload",
+      "duration": "6:25",
+      "writer": "David Byrne",
+      "credit": "Byrne"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "David Byrne",
+        "roles": "Lead vocals, guitars, bass guitar, keyboards, percussion, vocal arrangements"
+      },
+      {
+        "name": "Jerry Harrison",
+        "roles": "Keyboards, guitars, percussion, backing vocals"
+      },
+      {
+        "name": "Tina Weymouth",
+        "roles": "Bass guitar, keyboards, percussion, backing vocals"
+      },
+      {
+        "name": "Chris Frantz",
+        "roles": "Drums, percussion, keyboards, backing vocals"
+      },
+      {
+        "name": "Brian Eno",
+        "roles": "Keyboards, guitars, bass guitar, percussion, backing vocals, vocal arrangements"
+      },
+      {
+        "name": "Adrian Belew",
+        "roles": "Electric guitar, vocals, Roland guitar synthesizer (2, 3, 7, 8)"
+      },
+      {
+        "name": "Robert Palmer",
+        "roles": "Percussion"
+      },
+      {
+        "name": "José Rossy",
+        "roles": "Percussion"
+      },
+      {
+        "name": "Jon Hassell",
+        "roles": "Trumpets, horns"
+      },
+      {
+        "name": "Nona Hendryx",
+        "roles": "Backing vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "Brian Eno",
+        "roles": "Producer, mixing"
+      },
+      {
+        "name": "Dave Jerden",
+        "roles": "Engineer, mixing"
+      },
+      {
+        "name": "David Byrne",
+        "roles": "Mixing"
+      },
+      {
+        "name": "John Potoker",
+        "roles": "Additional engineer, mixing"
+      },
+      {
+        "name": "Rhett Davies",
+        "roles": "Additional engineer"
+      },
+      {
+        "name": "Jack Nuber",
+        "roles": "Additional engineer"
+      },
+      {
+        "name": "Steven Stanley",
+        "roles": "Additional engineer"
+      },
+      {
+        "name": "Kendall Stubbs",
+        "roles": "Additional engineer"
+      },
+      {
+        "name": "Greg Calbi",
+        "roles": "Mastering at Sterling Sound, New York"
+      },
+      {
+        "name": "Tina Weymouth",
+        "roles": "Cover art"
+      },
+      {
+        "name": "Chris Frantz",
+        "roles": "Cover art"
+      },
+      {
+        "name": "Walter Bender",
+        "roles": "Cover art assistant"
+      },
+      {
+        "name": "Scott Fisher",
+        "roles": "Cover art assistant"
+      },
+      {
+        "name": "Tibor Kalman",
+        "roles": "Artwork"
+      },
+      {
+        "name": "Carol Bokuniewics",
+        "roles": "Artwork"
+      },
+      {
+        "name": "MIT Architecture Machine Group",
+        "roles": "Computer rendering"
+      }
+    ]
+  }
+}

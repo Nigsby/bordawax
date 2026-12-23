@@ -1,0 +1,93 @@
+{
+  "slug": "fun-house-the-stooges",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Down on the Street",
+      "duration": "3:42",
+      "writer": "The Stooges (Dave Alexander, Ron Asheton, Scott Asheton, Iggy Pop).",
+      "credit": "Alexander, Asheton, Asheton, Pop)."
+    },
+    {
+      "number": 2,
+      "title": "Loose",
+      "duration": "3:34",
+      "writer": "The Stooges (Dave Alexander, Ron Asheton, Scott Asheton, Iggy Pop).",
+      "credit": "Alexander, Asheton, Asheton, Pop)."
+    },
+    {
+      "number": 3,
+      "title": "T.V. Eye",
+      "duration": "4:16",
+      "writer": "The Stooges (Dave Alexander, Ron Asheton, Scott Asheton, Iggy Pop).",
+      "credit": "Alexander, Asheton, Asheton, Pop)."
+    },
+    {
+      "number": 4,
+      "title": "Dirt",
+      "duration": "7:00",
+      "writer": "The Stooges (Dave Alexander, Ron Asheton, Scott Asheton, Iggy Pop).",
+      "credit": "Alexander, Asheton, Asheton, Pop)."
+    },
+    {
+      "number": 5,
+      "title": "1970",
+      "duration": "5:14",
+      "writer": "The Stooges (Dave Alexander, Ron Asheton, Scott Asheton, Iggy Pop).",
+      "credit": "Alexander, Asheton, Asheton, Pop)."
+    },
+    {
+      "number": 6,
+      "title": "Fun House",
+      "duration": "7:45",
+      "writer": "The Stooges (Dave Alexander, Ron Asheton, Scott Asheton, Iggy Pop).",
+      "credit": "Alexander, Asheton, Asheton, Pop)."
+    },
+    {
+      "number": 7,
+      "title": "L.A. Blues",
+      "duration": "4:52",
+      "writer": "The Stooges (Dave Alexander, Ron Asheton, Scott Asheton, Iggy Pop).",
+      "credit": "Alexander, Asheton, Asheton, Pop)."
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Iggy Pop",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Ron Asheton",
+        "roles": "Guitar"
+      },
+      {
+        "name": "Dave Alexander",
+        "roles": "Bass"
+      },
+      {
+        "name": "Scott Asheton",
+        "roles": "Drums"
+      },
+      {
+        "name": "Steve Mackay",
+        "roles": "Tenor saxophone (5–7)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Don Gallucci",
+        "roles": "Production, organ on single version of \"Down on the Street\""
+      },
+      {
+        "name": "Brian Ross-Myring",
+        "roles": "Remastering, engineer"
+      },
+      {
+        "name": "Tom Hummer",
+        "roles": "Assistant engineer"
+      }
+    ]
+  }
+}

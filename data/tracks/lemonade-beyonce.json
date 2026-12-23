@@ -1,0 +1,476 @@
+{
+  "slug": "lemonade-beyonce",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Pray You Catch Me",
+      "duration": "3:16",
+      "writer": "Kevin Garrett, Beyoncé, James Blake",
+      "credit": "Garrett, Beyoncé, Blake"
+    },
+    {
+      "number": 2,
+      "title": "Hold Up",
+      "duration": "3:41",
+      "writer": "Thomas Wesley Pentz, Ezra Koenig, Beyoncé, Emile Haynie, Joshua Tillman, Uzoechi Emenike, Sean Rhoden, Doc Pomus, Mort Schuman, DeAndre Way, Antonio Randolph, Kelvin McConnell, Brian Chase, Karen Orzolek, Nick Zinner",
+      "credit": "Pentz, Koenig, Beyoncé, Haynie, Tillman, Emenike, Rhoden, Pomus, Schuman, Way, Randolph, McConnell, Chase, Orzolek, Zinner"
+    },
+    {
+      "number": 3,
+      "title": "Don't Hurt Yourself",
+      "duration": "3:53",
+      "writer": "Jack White, Beyoncé, Diana Gordon, James Page, Robert Plant, John Paul Jones, John Bonham",
+      "credit": "White, Beyoncé, Gordon, Page, Plant, Jones, Bonham"
+    },
+    {
+      "number": 4,
+      "title": "Sorry",
+      "duration": "3:52",
+      "writer": "Diana Gordon, Sean Rhoden, Beyoncé",
+      "credit": "Gordon, Rhoden, Beyoncé"
+    },
+    {
+      "number": 5,
+      "title": "6 Inch",
+      "duration": "4:20",
+      "writer": "Abel Tesfaye, Beyoncé, Danny Schofield, Ben Diehl, Terius Nash, Ahmad Balshe, Boots, Dave Portner, Noah Lennox, Brian Weitz, Burt Bacharach, Hal David",
+      "credit": "Tesfaye, Beyoncé, Schofield, Diehl, Nash, Balshe, Boots, Portner, Lennox, Weitz, Bacharach, David"
+    },
+    {
+      "number": 6,
+      "title": "Daddy Lessons",
+      "duration": "4:48",
+      "writer": "Diana Gordon, Beyoncé, Kevin Cossom, Alex Delicata",
+      "credit": "Gordon, Beyoncé, Cossom, Delicata"
+    },
+    {
+      "number": 7,
+      "title": "Love Drought",
+      "duration": "3:57",
+      "writer": "Mike Dean, Ingrid Burley, Beyoncé",
+      "credit": "Dean, Burley, Beyoncé"
+    },
+    {
+      "number": 8,
+      "title": "Sandcastles",
+      "duration": "3:02",
+      "writer": "Vincent Berry II, Beyoncé, Malik Yusef, Midian Mathers",
+      "credit": "II, Beyoncé, Yusef, Mathers"
+    },
+    {
+      "number": 9,
+      "title": "Forward",
+      "duration": "1:19",
+      "writer": "James Blake, Beyoncé",
+      "credit": "Blake–Beyoncé"
+    },
+    {
+      "number": 10,
+      "title": "Freedom",
+      "duration": "4:49",
+      "writer": "Jonathan Coffer, Beyoncé, Carla Williams, Arrow Benjamin, Kendrick Duckworth, Frank Tirado, Alan Lomax, John Lomax, Sr.",
+      "credit": "Coffer, Beyoncé, Williams, Benjamin, Duckworth, Tirado, Lomax, Lomax, Sr."
+    },
+    {
+      "number": 11,
+      "title": "All Night",
+      "duration": "5:22",
+      "writer": "Thomas Wesley Pentz, Beyoncé, Henry Allen, Ilsey Juber, Theron Thomas, Timothy Thomas, Akil King, Jaramye Daniels, André Benjamin, Patrick Brown, Antwan Patton",
+      "credit": "Pentz, Beyoncé, Allen, Juber, Thomas, Thomas, King, Daniels, Benjamin, Brown, Patton"
+    },
+    {
+      "number": 12,
+      "title": "Formation",
+      "duration": "3:26",
+      "writer": "Michael L. Williams II, Khalif Brown, Asheton Hogan, Beyoncé",
+      "credit": "II, Brown, Hogan, Beyoncé"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Beyoncé",
+        "roles": "Vocals (all tracks)"
+      },
+      {
+        "name": "Jack White",
+        "roles": "Vocals & bass guitar (track 3)"
+      },
+      {
+        "name": "The Weeknd",
+        "roles": "Vocals (track 5)"
+      },
+      {
+        "name": "James Blake",
+        "roles": "Vocals & piano (track 9); Jupiter bass (track 1)"
+      },
+      {
+        "name": "Kendrick Lamar",
+        "roles": "Vocals (track 10)"
+      },
+      {
+        "name": "MeLo-X",
+        "roles": "Background vocals (track 2)"
+      },
+      {
+        "name": "Ruby Amanfu",
+        "roles": "Background vocals (track 3)"
+      },
+      {
+        "name": "Chrissy Collins",
+        "roles": "Background vocals (track 4)"
+      },
+      {
+        "name": "Belly",
+        "roles": "Additional vocals (track 5)"
+      },
+      {
+        "name": "Arrow Benjamin",
+        "roles": "Background vocals (track 10)"
+      },
+      {
+        "name": "Diplo",
+        "roles": "Background vocals (track 11); drum programming (tracks 2, 11)"
+      },
+      {
+        "name": "King Henry",
+        "roles": "Background vocals, drum programming & guitar (track 11)"
+      },
+      {
+        "name": "Jr Blender",
+        "roles": "Drum programming & guitar (track 2)"
+      },
+      {
+        "name": "Derek Dixie",
+        "roles": "Drum programming (tracks 3, 6, 11); additional instrumentation (track 5, 11); drums & band session leading (track 6); horns arrangement (tracks 11, 12)"
+      },
+      {
+        "name": "Mike Dean",
+        "roles": "Drum programming & keyboards (track 7)"
+      },
+      {
+        "name": "Patrick Keeler",
+        "roles": "Drums (track 3)"
+      },
+      {
+        "name": "Jon Brion",
+        "roles": "String arrangements (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Eric Gorfain",
+        "roles": "Strings & orchestrations (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Daphne Chen",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Charlie Bisharat",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Josefina Vergara",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Songa Lee",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Marisa Kuney",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Neel Hammond",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Susan Chatman",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Katie Sloan",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Amy Wickman",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Lisa Dondlinger",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Terry Glenny",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Ina Veli",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Gina Kronstadt",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Yelena Yegoryan",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Radu Pieptea",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Crystal Alforque",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Serena McKinney",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Leah Katz",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Alma Fernandez",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Rodney Wirtz",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Briana Bandy",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Anna Bulbrook",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Grace Park",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Richard Dodd",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "John Krovoza",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Ira Glansbeek",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Vanessa Fairbairn-Smith",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Ginger Murphy",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Adrienne Woods",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Denise Briese",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Ryan Cross",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Geoff Osika",
+        "roles": "Strings (tracks 1, 3, 11)"
+      },
+      {
+        "name": "Fats Kaplan",
+        "roles": "Strings (track 3)"
+      },
+      {
+        "name": "Lindsey Smith-Trestle",
+        "roles": "Strings (track 3)"
+      },
+      {
+        "name": "Mark Watrous",
+        "roles": "Strings & Hammond organ (track 3)"
+      },
+      {
+        "name": "Randolph Ellis",
+        "roles": "Horns (tracks 6, 11)"
+      },
+      {
+        "name": "Peter Ortega",
+        "roles": "Horns (tracks 6, 11)"
+      },
+      {
+        "name": "Christopher Gray",
+        "roles": "Horns (tracks 6, 11)"
+      },
+      {
+        "name": "Richard Lucchese",
+        "roles": "Horns (tracks 6, 11)"
+      },
+      {
+        "name": "Patrick Williams",
+        "roles": "Harmonica (track 6)"
+      },
+      {
+        "name": "Erick Walls",
+        "roles": "Guitar (track 6)"
+      },
+      {
+        "name": "Courtney Leonard",
+        "roles": "Bass (track 6)"
+      },
+      {
+        "name": "Marcus Miller",
+        "roles": "Bass (tracks 10, 11)"
+      },
+      {
+        "name": "Jack Chambazyan",
+        "roles": "Synths (track 8)"
+      },
+      {
+        "name": "Boots",
+        "roles": "Synth arrangement (track 8); additional programming (track 10)"
+      },
+      {
+        "name": "B. Carr",
+        "roles": "Additional programming (track 4)"
+      },
+      {
+        "name": "Too Many Zooz",
+        "roles": "Additional instrumentation (track 6)"
+      },
+      {
+        "name": "Myles William",
+        "roles": "Additional programming (track 10)"
+      },
+      {
+        "name": "Matt Doe",
+        "roles": "Trumpet (track 12)"
+      },
+      {
+        "name": "Kevin Garrett",
+        "roles": "Piano (track 1)"
+      },
+      {
+        "name": "Vincent Berry II",
+        "roles": "Piano (track 8)"
+      },
+      {
+        "name": "Canei Finch",
+        "roles": "Additional piano (track 10)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Swae Lee",
+        "roles": "Ad-libs (track 12)"
+      },
+      {
+        "name": "Big Freedia",
+        "roles": "Additional background ad-libs (track 12)"
+      },
+      {
+        "name": "Beyoncé",
+        "roles": "Vocal production (all tracks); executive production"
+      },
+      {
+        "name": "Greg Koller",
+        "roles": "String engineering (tracks 1, 3, 11); keyboard engineering (tracks 1, 11); bass engineering (track 11)"
+      },
+      {
+        "name": "Stuart White",
+        "roles": "Recording & engineering (all tracks); mixing (tracks 1–4, 6, 7, 9, 10, 12, 13); additional production (track 4)"
+      },
+      {
+        "name": "Vance Powell",
+        "roles": "Recording (track 3)"
+      },
+      {
+        "name": "Joshua V. Smith",
+        "roles": "Recording, additional overdubs & Pro Tools editing recording (track 3)"
+      },
+      {
+        "name": "Ramon Rivas",
+        "roles": "Second engineering (tracks 1–7, 9–11)"
+      },
+      {
+        "name": "Mike Dean",
+        "roles": "Engineering (track 7)"
+      },
+      {
+        "name": "Derek Dixie",
+        "roles": "Assistant recording engineering (track 6)"
+      },
+      {
+        "name": "Eric Caudieux",
+        "roles": "Pro Tools editing recording (tracks 1, 3, 11); keyboard recording (tracks 1, 11)"
+      },
+      {
+        "name": "Jon Shacter",
+        "roles": "Engineering assistance (track 2)"
+      },
+      {
+        "name": "Lester Mendoza",
+        "roles": "Additional instrumentation recording (track 3); band recording engineering (track 6); horn recording (track 11)"
+      },
+      {
+        "name": "Ed Spear",
+        "roles": "Additional studio assistance (track 3)"
+      },
+      {
+        "name": "Tony Maserati",
+        "roles": "Mixing (tracks 5, 8, 11)"
+      },
+      {
+        "name": "Jaycen Joshua",
+        "roles": "Mixing (track 12)"
+      },
+      {
+        "name": "John Cranfield",
+        "roles": "Assistant recording engineering (track 1, 9, 11), assistant mix engineering (tracks 2–4, 6, 7, 10)"
+      },
+      {
+        "name": "Tyler Scott",
+        "roles": "Assistant mix engineering (tracks 5, 11)"
+      },
+      {
+        "name": "James Krausse",
+        "roles": "Assistant mix engineering (track 5)"
+      },
+      {
+        "name": "Miles Comaskey",
+        "roles": "Assistant mix engineering (track 8)"
+      },
+      {
+        "name": "Arthur Chambazyan",
+        "roles": "Assistant mix engineering (track 12); studio assistance (tracks 1–4, 6, 7, 9, 10, 12)"
+      },
+      {
+        "name": "David Nakaji",
+        "roles": "Assistant mix engineering (track 12)"
+      },
+      {
+        "name": "Maddox Chhim",
+        "roles": "Assistant mix engineering (track 12)"
+      },
+      {
+        "name": "Dave Kutch",
+        "roles": "Mastering (all tracks)"
+      },
+      {
+        "name": "Teresa LaBarbera Whites",
+        "roles": "A&R executive"
+      }
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "slug": "the-stone-roses-the-stone-roses",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "I Wanna Be Adored",
+      "duration": "4:52",
+      "writer": "Ian Brown, John Squire",
+      "credit": "Brown–Squire"
+    },
+    {
+      "number": 2,
+      "title": "She Bangs the Drums",
+      "duration": "3:43",
+      "writer": "Ian Brown, John Squire",
+      "credit": "Brown–Squire"
+    },
+    {
+      "number": 3,
+      "title": "Waterfall",
+      "duration": "4:37",
+      "writer": "Ian Brown, John Squire",
+      "credit": "Brown–Squire"
+    },
+    {
+      "number": 4,
+      "title": "Don't Stop",
+      "duration": "5:17",
+      "writer": "Ian Brown, John Squire",
+      "credit": "Brown–Squire"
+    },
+    {
+      "number": 5,
+      "title": "Bye Bye Badman",
+      "duration": "4:04",
+      "writer": "Ian Brown, John Squire",
+      "credit": "Brown–Squire"
+    },
+    {
+      "number": 6,
+      "title": "Elizabeth My Dear",
+      "duration": "0:53",
+      "writer": "Ian Brown, John Squire",
+      "credit": "Brown–Squire"
+    },
+    {
+      "number": 7,
+      "title": "(Song for My) Sugar Spun Sister",
+      "duration": "3:25",
+      "writer": "Ian Brown, John Squire",
+      "credit": "Brown–Squire"
+    },
+    {
+      "number": 8,
+      "title": "Made of Stone",
+      "duration": "4:10",
+      "writer": "Ian Brown, John Squire",
+      "credit": "Brown–Squire"
+    },
+    {
+      "number": 9,
+      "title": "Shoot You Down",
+      "duration": "4:10",
+      "writer": "Ian Brown, John Squire",
+      "credit": "Brown–Squire"
+    },
+    {
+      "number": 10,
+      "title": "This Is the One",
+      "duration": "4:58",
+      "writer": "Ian Brown, John Squire",
+      "credit": "Brown–Squire"
+    },
+    {
+      "number": 11,
+      "title": "I Am the Resurrection",
+      "duration": "8:12",
+      "writer": "Ian Brown, John Squire",
+      "credit": "Brown–Squire"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Ian Brown",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Mani",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Reni",
+        "roles": "Drums, backing vocals, piano on \"She Bangs the Drums\""
+      },
+      {
+        "name": "John Squire",
+        "roles": "Guitars, backing vocals on \"She Bangs the Drums\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Peter Hook",
+        "roles": "Production on \"Elephant Stone\""
+      },
+      {
+        "name": "John Leckie",
+        "roles": "Production, mixing engineering on \"Elephant Stone\""
+      },
+      {
+        "name": "Paul Schroeder",
+        "roles": "Engineering"
+      },
+      {
+        "name": "John Squire",
+        "roles": "Artwork"
+      }
+    ]
+  }
+}

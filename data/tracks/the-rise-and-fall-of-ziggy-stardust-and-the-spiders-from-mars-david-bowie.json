@@ -1,0 +1,121 @@
+{
+  "slug": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars-david-bowie",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Five Years",
+      "duration": "4:42",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 2,
+      "title": "Soul Love",
+      "duration": "3:34",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 3,
+      "title": "Moonage Daydream",
+      "duration": "4:40",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 4,
+      "title": "Starman",
+      "duration": "4:10",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 5,
+      "title": "It Ain't Easy",
+      "duration": "2:58",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 6,
+      "title": "Lady Stardust",
+      "duration": "3:22",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 7,
+      "title": "Star",
+      "duration": "2:47",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 8,
+      "title": "Hang On to Yourself",
+      "duration": "2:40",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 9,
+      "title": "Ziggy Stardust",
+      "duration": "3:13",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 10,
+      "title": "Suffragette City",
+      "duration": "3:25",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 11,
+      "title": "Rock 'n' Roll Suicide",
+      "duration": "2:58",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "David Bowie",
+        "roles": "Vocals, acoustic guitar, saxophone, string arrangements; pennywhistle on \"Moonage Daydream\""
+      },
+      {
+        "name": "Mick Ronson",
+        "roles": "Electric guitar, piano, backing vocals, string arrangements; autoharp on \"Five Years\", Mellotron on \"Starman\", ARP 2600 synthesiser on \"Suffragette City\""
+      },
+      {
+        "name": "Trevor Bolder",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Woody Woodmansey",
+        "roles": "Drums; congas on \"Soul Love\""
+      },
+      {
+        "name": "Rick Wakeman",
+        "roles": "Harpsichord on \"It Ain't Easy\" (uncredited)"
+      },
+      {
+        "name": "Dana Gillespie",
+        "roles": "Backing vocals on \"It Ain't Easy\" (uncredited)"
+      }
+    ],
+    "production": [
+      {
+        "name": "David Bowie",
+        "roles": "Production"
+      },
+      {
+        "name": "Ken Scott",
+        "roles": "Production, audio engineering, mixing engineering"
+      }
+    ]
+  }
+}

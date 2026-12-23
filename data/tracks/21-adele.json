@@ -1,0 +1,437 @@
+{
+  "slug": "21-adele",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Rolling in the Deep",
+      "duration": "3:49",
+      "writer": "Adele Adkins, Paul Epworth",
+      "credit": "Adkins–Epworth"
+    },
+    {
+      "number": 2,
+      "title": "Rumour Has It",
+      "duration": "3:43",
+      "writer": "Adele Adkins, Ryan Tedder",
+      "credit": "Adkins–Tedder"
+    },
+    {
+      "number": 3,
+      "title": "Turning Tables",
+      "duration": "4:10",
+      "writer": "Adele Adkins, Ryan Tedder",
+      "credit": "Adkins–Tedder"
+    },
+    {
+      "number": 4,
+      "title": "Don't You Remember",
+      "duration": "4:03",
+      "writer": "Adele Adkins, Dan Wilson",
+      "credit": "Adkins–Wilson"
+    },
+    {
+      "number": 5,
+      "title": "Set Fire to the Rain",
+      "duration": "4:01",
+      "writer": "Adele Adkins, Fraser T. Smith",
+      "credit": "Adkins–Smith"
+    },
+    {
+      "number": 6,
+      "title": "He Won't Go",
+      "duration": "4:37",
+      "writer": "Adele Adkins, Paul Epworth",
+      "credit": "Adkins–Epworth"
+    },
+    {
+      "number": 7,
+      "title": "Take It All",
+      "duration": "3:48",
+      "writer": "Adele Adkins, Francis White",
+      "credit": "Adkins–White"
+    },
+    {
+      "number": 8,
+      "title": "I'll Be Waiting",
+      "duration": "4:01",
+      "writer": "Adele Adkins, Paul Epworth",
+      "credit": "Adkins–Epworth"
+    },
+    {
+      "number": 9,
+      "title": "One and Only",
+      "duration": "5:48",
+      "writer": "Adele Adkins, Dan Wilson, Greg Wells",
+      "credit": "Adkins, Wilson, Wells"
+    },
+    {
+      "number": 10,
+      "title": "Lovesong",
+      "duration": "5:16",
+      "writer": "Robert Smith, Simon Gallup, Boris Williams, Pearl Thompson, Roger O'Donnell",
+      "credit": "Smith, Gallup, Williams, Thompson, O'Donnell"
+    },
+    {
+      "number": 11,
+      "title": "Someone like You",
+      "duration": "4:47",
+      "writer": "Adele Adkins, Dan Wilson",
+      "credit": "Adkins–Wilson"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Adele Adkins",
+        "roles": "Lead vocals"
+      },
+      {
+        "name": "Jo Allen",
+        "roles": "Violin (5)"
+      },
+      {
+        "name": "Stephanie Bennett;",
+        "roles": "Harp (4, 6, 9, 10)"
+      },
+      {
+        "name": "Jerrod Bettis",
+        "roles": "Drums and acoustic guitar (2)"
+      },
+      {
+        "name": "Rachel Stephanie Bolt",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Natalie Bonner",
+        "roles": "Violin (5)"
+      },
+      {
+        "name": "Harry Brown",
+        "roles": "Horn arrangements and trombone (8)"
+      },
+      {
+        "name": "David Campbell",
+        "roles": "String arrangements (4, 6, 9, 10)"
+      },
+      {
+        "name": "Ray Carless",
+        "roles": "Tenor saxophone (1, 8)"
+      },
+      {
+        "name": "Carmen Carter",
+        "roles": "Choir (4, 6, 9, 10)"
+      },
+      {
+        "name": "Lenny Castro",
+        "roles": "Percussion (4, 6, 9, 10)"
+      },
+      {
+        "name": "Stephanie Cavey",
+        "roles": "Violin (5)"
+      },
+      {
+        "name": "Neil Cowley",
+        "roles": "Piano (1, 3, 7, 8)"
+      },
+      {
+        "name": "Caroline Dale",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "David Daniels",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Rosie Danvers",
+        "roles": "String arrangements and violin (5)"
+      },
+      {
+        "name": "Chris Dave",
+        "roles": "Drums (4, 6, 9, 10)"
+      },
+      {
+        "name": "Chris Elliot",
+        "roles": "String arrangements (3)"
+      },
+      {
+        "name": "Paul Epworth",
+        "roles": "Bass, acoustic guitar, electric guitar, percussion, and background vocals (1, 8)"
+      },
+      {
+        "name": "Jimmy Gilstrap",
+        "roles": "Choir (4, 6, 9, 10)"
+      },
+      {
+        "name": "David Hidalgo",
+        "roles": "Accordion and banjo (4, 6, 9, 10)"
+      },
+      {
+        "name": "Smokey Hormel",
+        "roles": "Guitar (4, 6, 9, 10)"
+      },
+      {
+        "name": "Patrick Kiernan",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Boguslaw Kostecki",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Peter Lale",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Noel Langley",
+        "roles": "Trumpet (1, 8)"
+      },
+      {
+        "name": "Chris Laurence",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Julian Leaper",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Rita Manning",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Eleanor Mathieson",
+        "roles": "Violin (5)"
+      },
+      {
+        "name": "Stephen Morris",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Jane Oliver",
+        "roles": "Strings (5)"
+      },
+      {
+        "name": "Emma Owens",
+        "roles": "Strings (5)"
+      },
+      {
+        "name": "Pino Palladino",
+        "roles": "Bass (4, 6, 9, 10)"
+      },
+      {
+        "name": "Tom Pigott-Smith",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Ruston Pomeroy",
+        "roles": "Violin (5)"
+      },
+      {
+        "name": "Hayley Pomfrett",
+        "roles": "Violin (5)"
+      },
+      {
+        "name": "Josef Powell",
+        "roles": "Choir (4, 6, 9, 10)"
+      },
+      {
+        "name": "James Poyser",
+        "roles": "Piano (4, 6, 9, 10)"
+      },
+      {
+        "name": "Jenny Sacha",
+        "roles": "Violin (5)"
+      },
+      {
+        "name": "Kotono Sato",
+        "roles": "Violin (5)"
+      },
+      {
+        "name": "Jackie Shave",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Lucy Shaw",
+        "roles": "Strings (5)"
+      },
+      {
+        "name": "Emlyn Singleton",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Ash Soan",
+        "roles": "Drums (5)"
+      },
+      {
+        "name": "Fraser T Smith",
+        "roles": "Bass guitar and piano (5)"
+      },
+      {
+        "name": "Amy Stanford",
+        "roles": "Strings (5)"
+      },
+      {
+        "name": "Matt Sweeney",
+        "roles": "Guitar (4, 6, 9, 10)"
+      },
+      {
+        "name": "Leo Taylor",
+        "roles": "Drums (1, 8)"
+      },
+      {
+        "name": "Ryan Tedder",
+        "roles": "Electric guitar, bass, piano, Hammond B3, drums, and string arrangement (2)"
+      },
+      {
+        "name": "Ben Thomas",
+        "roles": "Acoustic and electric guitar (8)"
+      },
+      {
+        "name": "Cathy Thompson",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Julia Tillman Waters",
+        "roles": "Choir (4, 6, 9, 10)"
+      },
+      {
+        "name": "Carmen Twillie",
+        "roles": "Choir (4, 6, 9, 10)"
+      },
+      {
+        "name": "Lorna Maxine Waters",
+        "roles": "Choir (4, 6, 9, 10)"
+      },
+      {
+        "name": "Oren Waters",
+        "roles": "Choir director (4, 6, 9, 10)"
+      },
+      {
+        "name": "Bruce White",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Dan Wilson",
+        "roles": "Piano (11)"
+      },
+      {
+        "name": "The Wired Strings",
+        "roles": "Strings (5)"
+      },
+      {
+        "name": "Chris Worsey",
+        "roles": "Strings (3)"
+      },
+      {
+        "name": "Terry Young",
+        "roles": "Choir (4, 6, 9, 10)"
+      },
+      {
+        "name": "Warren Zielinski",
+        "roles": "Strings (3)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Jim Abbiss",
+        "roles": "Producer and mixing (3, 7)"
+      },
+      {
+        "name": "Adele",
+        "roles": "Design, producer (11)"
+      },
+      {
+        "name": "Philip Allen",
+        "roles": "Engineer (11)"
+      },
+      {
+        "name": "Beatriz Artola",
+        "roles": "Engineer (5)"
+      },
+      {
+        "name": "Phillip Broussard Jr.",
+        "roles": "Assistant engineer (4, 6, 9, 10)"
+      },
+      {
+        "name": "Lindsay Chase",
+        "roles": "Production co-ordination (4, 6, 9, 10)"
+      },
+      {
+        "name": "AJ Clark",
+        "roles": "Assistant engineer (2)"
+      },
+      {
+        "name": "Tom Coyne",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Ian Dowling",
+        "roles": "Mixing (3, 7)"
+      },
+      {
+        "name": "Lauren Dukoff",
+        "roles": "Photography"
+      },
+      {
+        "name": "Tom Elmhirst",
+        "roles": "Mixing (1, 2, 8, 11)"
+      },
+      {
+        "name": "Paul Epworth",
+        "roles": "Producer (1, 8)"
+      },
+      {
+        "name": "Greg Fidelman",
+        "roles": "Engineer (4, 6, 9, 10)"
+      },
+      {
+        "name": "Sara Lyn Killion",
+        "roles": "Assistant engineer (4, 6, 9, 10)"
+      },
+      {
+        "name": "Phil Lee",
+        "roles": "Design"
+      },
+      {
+        "name": "Dana Nielsen",
+        "roles": "Editing, Pro Tools"
+      },
+      {
+        "name": "Dan Parry",
+        "roles": "Assistant mixing (1, 2, 8, 11), vocal engineer (2)"
+      },
+      {
+        "name": "Steve Price",
+        "roles": "Strings engineer (5)"
+      },
+      {
+        "name": "Mark Rankin",
+        "roles": "Engineer (1, 8)"
+      },
+      {
+        "name": "Rick Rubin",
+        "roles": "Producer (4, 6, 9, 10)"
+      },
+      {
+        "name": "Andrew Scheps",
+        "roles": "Mixing (4, 6, 9, 10)"
+      },
+      {
+        "name": "Isabel Seeliger-Morley",
+        "roles": "Assistant engineer (5)"
+      },
+      {
+        "name": "Fraser T Smith",
+        "roles": "Producer and mixing (5)"
+      },
+      {
+        "name": "Ryan Tedder",
+        "roles": "Producer, engineer, programming and arranger (2)"
+      },
+      {
+        "name": "Dan Wilson",
+        "roles": "Producer (11)"
+      }
+    ]
+  }
+}

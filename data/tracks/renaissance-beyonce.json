@@ -1,0 +1,404 @@
+{
+  "slug": "renaissance-beyonce",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "I'm That Girl",
+      "duration": "3:28",
+      "writer": "Beyoncé, Terius Gesteelde-Diamant, Diamant, Andrea Summers, Kelman Duran, Michael Dean, Tommy Wright III",
+      "credit": "Beyoncé, Gesteelde-Diamant, Diamant, Summers, Duran, Dean, III"
+    },
+    {
+      "number": 2,
+      "title": "Cozy",
+      "duration": "3:30",
+      "writer": "Beyoncé, Nija Charles, Terius Gesteelde-Diamant, Ts Madison, Honey Redmond, Christopher Penny, Luke Solomon, Dave Giles II, Michael Dean, Corece Smith, Curtis Jones, Kim Cooper, Peter Rauhofer",
+      "credit": "Beyoncé, Charles, Gesteelde-Diamant, Madison, Redmond, Penny, Solomon, II, Dean, Smith, Jones, Cooper, Rauhofer"
+    },
+    {
+      "number": 3,
+      "title": "Alien Superstar",
+      "duration": "3:35",
+      "writer": "Beyoncé, Shawn Carter, Atia Boggs, Barbara Ann Teer, David Brown, Danielle Balbuena, Rami Yacoub, Saliou Diagne, Honey Redmond, Christopher Penny, Luke Solomon, Denisia Andrews, Brittany Coney, Dave Hamelin, Leven Kali, Levar Coppin, Michael Dean, Rob Manzoli, Richard Fairbrass, Christopher Fairbrass, John Holiday, Kim Cooper, Peter Rauhofer",
+      "credit": "Beyoncé, Carter, Boggs, Teer, Brown, Balbuena, Yacoub, Diagne, Redmond, Penny, Solomon, Andrews, Coney, Hamelin, Kali, Coppin, Dean, Manzoli, Fairbrass, Fairbrass, Holiday, Cooper, Rauhofer"
+    },
+    {
+      "number": 4,
+      "title": "Cuff It",
+      "duration": "3:45",
+      "writer": "Beyoncé, Denisia Andrews, Brittany Coney, Terius Gesteelde-Diamant, Nova Wav, Morten Ristorp, Raphael Saadiq, Teena Marie, Allen McGrier, Nile Rodgers",
+      "credit": "Beyoncé, Andrews, Coney, Gesteelde-Diamant, Wav, Ristorp, Saadiq, Marie, McGrier, Rodgers"
+    },
+    {
+      "number": 5,
+      "title": "Energy",
+      "duration": "1:56",
+      "writer": "Beyoncé, Tyshane Thompson, Terius Gesteelde-Diamant, Almando Cresso, Jordan Douglas, Tizita Makuria, Sonny Moore, Denisia Andrews, Brittany Coney, Teena Marie, Allen McGrier, Pharrell Williams, Chad Hugo, Adam Pigott, Freddie Ross",
+      "credit": "Beyoncé, Thompson, Gesteelde-Diamant, Cresso, Douglas, Makuria, Moore, Andrews, Coney, Marie, McGrier, Williams, Hugo, Pigott, Ross"
+    },
+    {
+      "number": 6,
+      "title": "Break My Soul",
+      "duration": "4:38",
+      "writer": "Terius Gesteelde-Diamant, Freddie Ross, Shawn Carter, Beyoncé, Christopher Stewart, Allen George, Fred McFarlane, Adam Pigott",
+      "credit": "Gesteelde-Diamant, Ross, Carter, Beyoncé, Stewart, George, McFarlane, Pigott"
+    },
+    {
+      "number": 7,
+      "title": "Church Girl",
+      "duration": "3:44",
+      "writer": "Beyoncé, Terius Gesteelde-Diamant, Ernest Wilson, Elbernita Clark, Jimi Payton, Dion Norman, Derrick Ordogne, James Brown, Orville Hall, Phillip Price, Ralph MacDonald, William Salter",
+      "credit": "Beyoncé, Gesteelde-Diamant, Wilson, Clark, Payton, Norman, Ordogne, Brown, Hall, Price, MacDonald, Salter"
+    },
+    {
+      "number": 8,
+      "title": "Plastic Off the Sofa",
+      "duration": "4:14",
+      "writer": "Sydney Bennett, Sabrina Claudio, Beyoncé, Nick Green, Patrick Paige II",
+      "credit": "Bennett, Claudio, Beyoncé, Green, II"
+    },
+    {
+      "number": 9,
+      "title": "Virgo's Groove",
+      "duration": "6:08",
+      "writer": "Dustin Bowie, Darius Scott, Jocelyn Donald, Denisia Andrews, Brittany Coney, Beyoncé, Leven Kali, Jesse Wilson, Solomon Cole, Daniel Memmi",
+      "credit": "Bowie, Scott, Donald, Andrews, Coney, Beyoncé, Kali, Wilson, Cole, Memmi"
+    },
+    {
+      "number": 10,
+      "title": "Move",
+      "duration": "3:23",
+      "writer": "Beyoncé, Denisia Andrews, Brittany Coney, Temilade Openiyi, ConeyRichard Isong, Ronald Banful",
+      "credit": "Beyoncé, Andrews, Coney, Openiyi, Isong, Banful"
+    },
+    {
+      "number": 11,
+      "title": "Heated",
+      "duration": "4:20",
+      "writer": "Beyoncé, Aubrey Graham, Denisia Andrews, Brittany Coney, Ricky Lawson, Clarence Coffee Jr., Sean Seaton, Rupert Thomas Jr., Jahaan Sweet, Matthew Samuels, Oliver Rodigan, Travis Garland, Aviel Calev Hirschfield, Jeremy Reeves, Jonathan Yip, Malcolm McDaniel, Ray Charles McCullough II, Ray Romulus",
+      "credit": "Beyoncé, Graham, Andrews, Coney, Lawson, Jr., Seaton, Jr., Sweet, Samuels, Rodigan, Garland, Hirschfield, Reeves, Yip, McDaniel, II, Romulus"
+    },
+    {
+      "number": 12,
+      "title": "Thique",
+      "duration": "4:04",
+      "writer": "Beyoncé, Terius Gesteelde-Diamant, Atia Boggs, Chauncey Hollis Jr., Julian Mason, Jabbar Stevens, Cherdericka Nichols",
+      "credit": "Beyoncé, Gesteelde-Diamant, Boggs, Jr., Mason, Stevens, Nichols"
+    },
+    {
+      "number": 13,
+      "title": "All Up in Your Mind",
+      "duration": "2:49",
+      "writer": "Beyoncé, Jabbar Stevens, Cherdericka Nichols, Michael Tucker, Alexander Cook, Michael Dean, Larry Griffin Jr., Jameil Aossey",
+      "credit": "Beyoncé, Stevens, Nichols, Tucker, Cook, Dean, Jr., Aossey"
+    },
+    {
+      "number": 14,
+      "title": "America Has a Problem",
+      "duration": "3:18",
+      "writer": "Beyoncé, Terius Gesteelde-Diamant, Shawn Carter, Michael Dean, Andrell Rogers, Tino McIntosh",
+      "credit": "Beyoncé, Gesteelde-Diamant, Carter, Dean, Rogers, McIntosh"
+    },
+    {
+      "number": 15,
+      "title": "Pure/Honey",
+      "duration": "4:48",
+      "writer": "Beyoncé, Moi Renée, Darius Scott, Denisia Andrews, Coony, Michael Pollack, Eric Snead, Count Maurice, Kevin Bellmon Richard Cowie Tucker, Brittany Coney, Terius Gesteelde-Diamant, Raphael Saadiq, Jerel Black, Michael Cox",
+      "credit": "Beyoncé, Renée, Scott, Andrews, Coony, Pollack, Snead, Maurice, Tucker, Coney, Gesteelde-Diamant, Saadiq, Black, Cox"
+    },
+    {
+      "number": 16,
+      "title": "Summer Renaissance",
+      "duration": "4:34",
+      "writer": "Beyoncé, Atia Boggs, Levar Coppin, Saliou Diagne, Ricky Lawson, Denisia Andrews, Brittany Coney, Terius Gesteelde-Diamant, Leven Kali, Michael Dean, Donna Summer, Giorgio Moroder, Peter Bellotte, Larry Heard",
+      "credit": "Beyoncé, Boggs, Coppin, Diagne, Lawson, Andrews, Coney, Gesteelde-Diamant, Kali, Dean, Summer, Moroder, Bellotte, Heard"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Beyoncé",
+        "roles": "Vocals (all tracks), programming (tracks 1, 15), horn (15), vocal production"
+      },
+      {
+        "name": "Beam",
+        "roles": "Vocals (4, 5, 11), drums (5)"
+      },
+      {
+        "name": "Grace Jones",
+        "roles": "Vocals (10)"
+      },
+      {
+        "name": "Tems",
+        "roles": "Vocals (10)"
+      },
+      {
+        "name": "The-Dream",
+        "roles": "Background vocals (1, 11), synthesizer (3, 4, 9), programming (7, 14), drums (13, 15)"
+      },
+      {
+        "name": "Kelman Duran",
+        "roles": "Programming (1, 11)"
+      },
+      {
+        "name": "Stuart White",
+        "roles": "Programming (1), drums (7, 11, 12, 15)"
+      },
+      {
+        "name": "Mike Dean",
+        "roles": "Synthesizer (1–3, 13, 14, 16), drums (13), programming (16)"
+      },
+      {
+        "name": "Nija Charles",
+        "roles": "Background vocals (2)"
+      },
+      {
+        "name": "Chris Penny",
+        "roles": "Keyboards (2, 3), programming (2–4)"
+      },
+      {
+        "name": "Honey Dijon",
+        "roles": "Programming (2–4)"
+      },
+      {
+        "name": "Luke Solomon",
+        "roles": "Programming (2–4)"
+      },
+      {
+        "name": "Dave Giles",
+        "roles": "Vocals (2)"
+      },
+      {
+        "name": "Blu June",
+        "roles": "Background vocals (3, 15)"
+      },
+      {
+        "name": "Raphael Saadiq",
+        "roles": "Bass, clavichord, drums, strings (4); horn (15)"
+      },
+      {
+        "name": "Nile Rodgers",
+        "roles": "Guitar (4)"
+      },
+      {
+        "name": "Sheila E.",
+        "roles": "Percussion (4)"
+      },
+      {
+        "name": "Daniel Crawford",
+        "roles": "Piano (4)"
+      },
+      {
+        "name": "Scott Mayo",
+        "roles": "Saxophone (4)"
+      },
+      {
+        "name": "Lemar Guillary",
+        "roles": "Trombone (4)"
+      },
+      {
+        "name": "Jamella Adisa",
+        "roles": "Trumpet (4)"
+      },
+      {
+        "name": "Al Cres",
+        "roles": "Drums (5)"
+      },
+      {
+        "name": "Skrillex",
+        "roles": "Drums (5)"
+      },
+      {
+        "name": "Nova Wav",
+        "roles": "Synthesizer (5)"
+      },
+      {
+        "name": "The Samples",
+        "roles": "Choir (6)"
+      },
+      {
+        "name": "Caleb Curry",
+        "roles": "Vocals (6)"
+      },
+      {
+        "name": "Danielle Withers",
+        "roles": "Vocals (6)"
+      },
+      {
+        "name": "Jasmine Patton",
+        "roles": "Vocals (6)"
+      },
+      {
+        "name": "Jorel Quinn",
+        "roles": "Vocals (6)"
+      },
+      {
+        "name": "Kim Johnson",
+        "roles": "Vocals (6)"
+      },
+      {
+        "name": "Kristen Lowe",
+        "roles": "Vocals (6)"
+      },
+      {
+        "name": "Sabrina Claudio",
+        "roles": "Background vocals (8)"
+      },
+      {
+        "name": "Patrick Paige II",
+        "roles": "Bass (8)"
+      },
+      {
+        "name": "Derek Renfroe",
+        "roles": "Guitar (8)"
+      },
+      {
+        "name": "Leven Kali",
+        "roles": "Synthesizer (8), background vocals (9, 16)"
+      },
+      {
+        "name": "Annika Gesteedle-Diamant",
+        "roles": "Background vocals (9)"
+      },
+      {
+        "name": "Ashlee Wingate",
+        "roles": "Background vocals (9)"
+      },
+      {
+        "name": "Kye Young",
+        "roles": "Background vocals (9)"
+      },
+      {
+        "name": "Laylani Gesteedle-Diamant",
+        "roles": "Background vocals (9)"
+      },
+      {
+        "name": "Ari PenSmith",
+        "roles": "Background vocals (10)"
+      },
+      {
+        "name": "Tatiana \"Tatu\" Matthews",
+        "roles": "Background vocals (11)"
+      },
+      {
+        "name": "Calev",
+        "roles": "Guitar (11)"
+      },
+      {
+        "name": "Cadenza",
+        "roles": "Programming (11)"
+      },
+      {
+        "name": "Hit-Boy",
+        "roles": "Programming (12)"
+      },
+      {
+        "name": "Lil Ju",
+        "roles": "Programming (12)"
+      },
+      {
+        "name": "Jameil Aossey",
+        "roles": "Drums (13)"
+      },
+      {
+        "name": "S1a0",
+        "roles": "Drums (13)"
+      },
+      {
+        "name": "BAH",
+        "roles": "Programming (13)"
+      },
+      {
+        "name": "BloodPop",
+        "roles": "Programming (13, 15), synthesizer (13)"
+      },
+      {
+        "name": "DIXSON",
+        "roles": "Background vocals (15)"
+      },
+      {
+        "name": "Kenneth Whalum",
+        "roles": "Saxophone (15)"
+      },
+      {
+        "name": "Lee Blaske",
+        "roles": "Strings (15)"
+      },
+      {
+        "name": "Keyon Harrold",
+        "roles": "Trumpet (15)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Jason White",
+        "roles": "Conductor (6)"
+      },
+      {
+        "name": "Colin Leonard",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Stuart White",
+        "roles": "Mixing, recording"
+      },
+      {
+        "name": "Andrea Roberts",
+        "roles": "Engineering (all tracks), recording (11)"
+      },
+      {
+        "name": "John Cranfield",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Brandon Harding",
+        "roles": "Recording (1, 2, 4–7)"
+      },
+      {
+        "name": "Chi Coney",
+        "roles": "Recording (3–5, 11, 15, 16)"
+      },
+      {
+        "name": "Hotae Alexander Jang",
+        "roles": "Recording (4, 15), engineering assistance (15)"
+      },
+      {
+        "name": "Russell Graham",
+        "roles": "Recording (4)"
+      },
+      {
+        "name": "Steve Rusch",
+        "roles": "Recording (4)"
+      },
+      {
+        "name": "Chris Mclaughlin",
+        "roles": "Recording (6)"
+      },
+      {
+        "name": "Delroy \"Phatta\" Pottinger",
+        "roles": "Recording (10)"
+      },
+      {
+        "name": "GuiltyBeatz",
+        "roles": "Recording (10)"
+      },
+      {
+        "name": "Jabbar Stevens",
+        "roles": "Recording (13)"
+      },
+      {
+        "name": "Matheus Braz",
+        "roles": "Engineering assistance"
+      },
+      {
+        "name": "Mariel Gomerez",
+        "roles": "A&R"
+      },
+      {
+        "name": "Ricky Lawson",
+        "roles": "A&R/Project Manager"
+      }
+    ]
+  }
+}

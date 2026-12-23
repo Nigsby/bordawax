@@ -1,0 +1,137 @@
+{
+  "slug": "lady-soul-aretha-franklin",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Chain of Fools",
+      "duration": "2:46",
+      "writer": "Don Covay",
+      "credit": "Covay"
+    },
+    {
+      "number": 2,
+      "title": "Money Won't Change You",
+      "duration": "2:08",
+      "writer": "James Brown, Nat Jones",
+      "credit": "Brown–Jones"
+    },
+    {
+      "number": 3,
+      "title": "People Get Ready",
+      "duration": "3:42",
+      "writer": "Curtis Mayfield",
+      "credit": "Mayfield"
+    },
+    {
+      "number": 4,
+      "title": "Niki Hoeky",
+      "duration": "2:31",
+      "writer": "Jim Ford, Lolly Vegas, Pat Vegas",
+      "credit": "Ford, Vegas, Vegas"
+    },
+    {
+      "number": 5,
+      "title": "(You Make Me Feel Like) A Natural Woman",
+      "duration": "2:44",
+      "writer": "Gerry Goffin, Carole King, Jerry Wexler",
+      "credit": "Goffin, King, Wexler"
+    },
+    {
+      "number": 6,
+      "title": "(Sweet Sweet Baby) Since You've Been Gone",
+      "duration": "2:25",
+      "writer": "Aretha Franklin, Ted White",
+      "credit": "Franklin–White"
+    },
+    {
+      "number": 7,
+      "title": "Good to Me As I Am To You",
+      "duration": "3:56",
+      "writer": "Aretha Franklin, Ted White",
+      "credit": "Franklin–White"
+    },
+    {
+      "number": 8,
+      "title": "Come Back Baby",
+      "duration": "2:25",
+      "writer": "Walter Davis",
+      "credit": "Davis"
+    },
+    {
+      "number": 9,
+      "title": "Groovin'",
+      "duration": "2:57",
+      "writer": "Felix Cavaliere, Eddie Brigati",
+      "credit": "Cavaliere–Brigati"
+    },
+    {
+      "number": 10,
+      "title": "Ain't No Way",
+      "duration": "4:17",
+      "writer": "Carolyn Franklin",
+      "credit": "Franklin"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Aretha Franklin",
+        "roles": "Vocals, backing vocals, piano"
+      },
+      {
+        "name": "Eric Clapton, Jimmy Johnson, Joe South, Bobby Womack",
+        "roles": "Guitar"
+      },
+      {
+        "name": "Tommy Cogbill",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Gene Chrisman, Roger Hawkins",
+        "roles": "Drums"
+      },
+      {
+        "name": "Warren Smith",
+        "roles": "Vibraphone"
+      },
+      {
+        "name": "Spooner Oldham",
+        "roles": "Keyboards, electric piano, organ"
+      },
+      {
+        "name": "Bernie Glow, Joe Newman, Melvin Lastie",
+        "roles": "Trumpet"
+      },
+      {
+        "name": "Tony Studd",
+        "roles": "Trombone"
+      },
+      {
+        "name": "King Curtis",
+        "roles": "Tenor saxophone"
+      },
+      {
+        "name": "Frank Wess, Seldon Powell",
+        "roles": "Flute, tenor saxophone"
+      },
+      {
+        "name": "Haywood Henry",
+        "roles": "Baritone saxophone"
+      },
+      {
+        "name": "The Sweet Inspirations",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Carolyn Franklin",
+        "roles": "Backing vocals"
+      },
+      {
+        "name": "Cissy Houston",
+        "roles": "Backing vocals"
+      }
+    ],
+    "production": []
+  }
+}

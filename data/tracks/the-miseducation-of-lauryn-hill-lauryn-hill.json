@@ -1,0 +1,436 @@
+{
+  "slug": "the-miseducation-of-lauryn-hill-lauryn-hill",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Intro",
+      "duration": "0:47",
+      "writer": "Lauryn Hill",
+      "credit": "Hill"
+    },
+    {
+      "number": 2,
+      "title": "Lost Ones",
+      "duration": "5:33",
+      "writer": "Lauryn Hill, Frederick Hibbert",
+      "credit": "Hill–Hibbert"
+    },
+    {
+      "number": 3,
+      "title": "Ex-Factor",
+      "duration": "5:26",
+      "writer": "Lauryn Hill, Alan Bergman, Marilyn Bergman, Dennis Coles, Robert Diggs, Gary Grice, Marvin Hamlisch, Lamont Hawkins, Jason Hunter, Russell Jones, Clifford Smith, Corey Woods",
+      "credit": "Hill, Bergman, Bergman, Coles, Diggs, Grice, Hamlisch, Hawkins, Hunter, Jones, Smith, Woods"
+    },
+    {
+      "number": 4,
+      "title": "To Zion",
+      "duration": "6:09",
+      "writer": "Lauryn Hill, Charles Fox, Norman Gimbel",
+      "credit": "Hill, Fox, Gimbel"
+    },
+    {
+      "number": 5,
+      "title": "Doo Wop (That Thing)",
+      "duration": "5:20",
+      "writer": "Lauryn Hill",
+      "credit": "Hill"
+    },
+    {
+      "number": 6,
+      "title": "Superstar",
+      "duration": "4:57",
+      "writer": "Lauryn Hill, Johari Newton, James Poyser, Jim Morrison, Robby Krieger, John Densmore, Ray Manzarek",
+      "credit": "Hill, Newton, Poyser, Morrison, Krieger, Densmore, Manzarek"
+    },
+    {
+      "number": 7,
+      "title": "Final Hour",
+      "duration": "4:16",
+      "writer": "Lauryn Hill",
+      "credit": "Hill"
+    },
+    {
+      "number": 8,
+      "title": "When It Hurts So Bad",
+      "duration": "5:42",
+      "writer": "Lauryn Hill",
+      "credit": "Hill"
+    },
+    {
+      "number": 9,
+      "title": "I Used to Love Him",
+      "duration": "5:39",
+      "writer": "Lauryn Hill",
+      "credit": "Hill"
+    },
+    {
+      "number": 10,
+      "title": "Forgive Them Father",
+      "duration": "5:15",
+      "writer": "Lauryn Hill, Bob Marley",
+      "credit": "Hill–Marley"
+    },
+    {
+      "number": 11,
+      "title": "Every Ghetto, Every City",
+      "duration": "5:14",
+      "writer": "Lauryn Hill, David Axelrod, Steve \"Silk\" Hurley",
+      "credit": "Hill, Axelrod, Hurley"
+    },
+    {
+      "number": 12,
+      "title": "Nothing Even Matters",
+      "duration": "5:50",
+      "writer": "Lauryn Hill",
+      "credit": "Hill"
+    },
+    {
+      "number": 13,
+      "title": "Everything Is Everything",
+      "duration": "4:53",
+      "writer": "Lauryn Hill, Johari Newton",
+      "credit": "Hill–Newton"
+    },
+    {
+      "number": 14,
+      "title": "The Miseducation of Lauryn Hill",
+      "duration": "3:55",
+      "writer": "Lauryn Hill, Tejumold Newton",
+      "credit": "Hill–Newton"
+    },
+    {
+      "number": 15,
+      "title": "Can't Take My Eyes Off You",
+      "duration": "3:41",
+      "writer": "Bob Crewe, Bob Gaudio",
+      "credit": "Crewe–Gaudio"
+    },
+    {
+      "number": 16,
+      "title": "Tell Him",
+      "duration": "4:40",
+      "writer": "Lauryn Hill",
+      "credit": "Hill"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Al Anderson",
+        "roles": "Guitar (track 12)"
+      },
+      {
+        "name": "Marc Baptiste",
+        "roles": "Back cover photography, spine sheet photography"
+      },
+      {
+        "name": "Tom Barney",
+        "roles": "Bass (tracks 1 and 11–13, and interludes)"
+      },
+      {
+        "name": "Bud Beadle",
+        "roles": "Alto saxophone (tracks 1 and 7, and interludes), flute (tracks 1 and 7, and interludes), tenor saxophone (tracks 1 and 7, and interludes)"
+      },
+      {
+        "name": "Mary J. Blige",
+        "roles": "Vocals (track 9)"
+      },
+      {
+        "name": "Robert Browne",
+        "roles": "Guitar (track 2)"
+      },
+      {
+        "name": "Rudy Byrd",
+        "roles": "Percussion (tracks 3, 6, and 8)"
+      },
+      {
+        "name": "Kenny Bobien",
+        "roles": "Backing vocals (track 4)"
+      },
+      {
+        "name": "Chinah",
+        "roles": "Backing vocals (track 9)"
+      },
+      {
+        "name": "Jared Crawford",
+        "roles": "Live drums (track 4)"
+      },
+      {
+        "name": "D'Angelo",
+        "roles": "Rhodes piano (track 12), vocals (track 12)"
+      },
+      {
+        "name": "Don E",
+        "roles": "Hammond B-3 (track 1 and interludes), Rhodes piano (track 1 and interludes), piano (track 1 and interludes), Wurlitzer (track 1 and interludes)"
+      },
+      {
+        "name": "Francis Dunnery",
+        "roles": "Guitar (tracks 1, 11, and 12, and interludes)"
+      },
+      {
+        "name": "Paul Fakhourie",
+        "roles": "Bass (track 3)"
+      },
+      {
+        "name": "Dean Frasier",
+        "roles": "Saxophone (tracks 5 and 10)"
+      },
+      {
+        "name": "Jenni Fujita",
+        "roles": "Backing vocals (track 5)"
+      },
+      {
+        "name": "Lauryn Hill",
+        "roles": "Arrangement (all tracks), art direction, executive production, guitar (track 6), production (all tracks), songwriting (tracks 1–14 and 16), vocals (tracks 2–16)"
+      },
+      {
+        "name": "Loris Holland",
+        "roles": "Clarinet (track 11), electric piano (track 12), Hammond B-3 (tracks 1 and 12, and interludes), organ (track 14), Rhodes piano (tracks 1, 12, and 14, and interludes), piano (track 1 and interludes), Wurlitzer (tracks 1 and 12, and interludes)"
+      },
+      {
+        "name": "Indigo Quartet",
+        "roles": "Strings (tracks 5, 13, and 14)"
+      },
+      {
+        "name": "Eric Johnson",
+        "roles": "Photography"
+      },
+      {
+        "name": "Fundisha Johnson",
+        "roles": "Backing vocals (track 5)"
+      },
+      {
+        "name": "Sabrina Johnston",
+        "roles": "Backing vocals (track 4)"
+      },
+      {
+        "name": "Julian Marley",
+        "roles": "Guitar (track 10)"
+      },
+      {
+        "name": "Jenifer McNeil",
+        "roles": "Backing vocals (track 9)"
+      },
+      {
+        "name": "Chris Meredith",
+        "roles": "Bass (tracks 8, 10, and 12)"
+      },
+      {
+        "name": "Johari Newton",
+        "roles": "Guitar (tracks 2, 3, and 8), lyrical songwriting (tracks 6 and 13)"
+      },
+      {
+        "name": "Tejumold Newton",
+        "roles": "Musical songwriting (track 14), piano (track 3)"
+      },
+      {
+        "name": "Vada Nobles",
+        "roles": "Additional production (track 2), drum programming (tracks 2, 3, 5, 6, 8, 10, and 13)"
+      },
+      {
+        "name": "Grace Paradise",
+        "roles": "Harp (tracks 4, 6, and 8)"
+      },
+      {
+        "name": "Che \"Guevara\" Pope",
+        "roles": "Drum programming (tracks 5, 6, 8–10, 12, and 13), production (tracks 2 and 4)"
+      },
+      {
+        "name": "James Poyser",
+        "roles": "Celeste (track 5), electric piano (track 5), harpsichord (track 6), Moog bass (tracks 6 and 9), musical songwriting (track 6), organ (track 3), piano (track 5), Rhodes piano (tracks 3, 5, and 12), synth bass (tracks 2 and 4), Wurlitzer (tracks 3, 5, and 6)"
+      },
+      {
+        "name": "Rasheem Pugh",
+        "roles": "Backing vocals (track 5)"
+      },
+      {
+        "name": "Lenesha Randolph",
+        "roles": "Backing vocals (tracks 4, 5, 9, and 13)"
+      },
+      {
+        "name": "Squiddly Ranks",
+        "roles": "Live drums (track 8)"
+      },
+      {
+        "name": "Everol Ray",
+        "roles": "Trumpet (tracks 5 and 10)"
+      },
+      {
+        "name": "Ramon Rivera",
+        "roles": "Backing vocals (track 9)"
+      },
+      {
+        "name": "Earl Robinson",
+        "roles": "Backing vocals (track 4)"
+      },
+      {
+        "name": "Kevin Robinson",
+        "roles": "Trumpet (tracks 1 and 7, and interludes), flugelhorn (tracks 1 and 7, and interludes)"
+      },
+      {
+        "name": "Ronald \"Nambo\" Robinson",
+        "roles": "Trombone (tracks 5 and 10)"
+      },
+      {
+        "name": "Matthew Rubano",
+        "roles": "Bass (tracks 9 and 13)"
+      },
+      {
+        "name": "Carlos Santana",
+        "roles": "Guitar (track 4)"
+      },
+      {
+        "name": "Andrea Simmons",
+        "roles": "Backing vocals (tracks 4 and 9)"
+      },
+      {
+        "name": "Earl Chinna Smith",
+        "roles": "Guitar (tracks 2 and 10)"
+      },
+      {
+        "name": "Andrew Smith",
+        "roles": "Guitar (tracks 1 and 7, and interludes)"
+      },
+      {
+        "name": "John R. Stephens",
+        "roles": "Piano (track 13)"
+      },
+      {
+        "name": "Eddie Stockley",
+        "roles": "Backing vocals (track 4)"
+      },
+      {
+        "name": "Shelley Thunder",
+        "roles": "Vocals (track 10)"
+      },
+      {
+        "name": "Elizabeth Valletti",
+        "roles": "Harp (tracks 1 and 7, and interludes)"
+      },
+      {
+        "name": "Fayyaz Virji",
+        "roles": "Trombone (tracks 1 and 7, and interludes)"
+      },
+      {
+        "name": "Ahmed Wallace",
+        "roles": "Backing vocals (tracks 9 and 13)"
+      },
+      {
+        "name": "Tara Watkins",
+        "roles": "Backing vocals (track 9)"
+      },
+      {
+        "name": "Joe Wilson",
+        "roles": "Piano (track 14)"
+      },
+      {
+        "name": "Rachel Wilson",
+        "roles": "Backing vocals (track 9)"
+      },
+      {
+        "name": "Chuck Young",
+        "roles": "Backing vocals (track 3)"
+      },
+      {
+        "name": "Stuart Zender",
+        "roles": "Bass (tracks 1 and 7, and interludes)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Errol Brown",
+        "roles": "Engineering assistance (tracks 2 and 10)"
+      },
+      {
+        "name": "DJ Supreme",
+        "roles": "DJ elements (track 5)"
+      },
+      {
+        "name": "Veronica Fletcher",
+        "roles": "Hair"
+      },
+      {
+        "name": "Tameka Foster",
+        "roles": "Styling"
+      },
+      {
+        "name": "Anita Gibson",
+        "roles": "Make-up"
+      },
+      {
+        "name": "Debra Ginyard",
+        "roles": "Styling"
+      },
+      {
+        "name": "Erwin Gorostiza",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Matt Howe",
+        "roles": "Recording (tracks 1 and 7, and interludes)"
+      },
+      {
+        "name": "Derek Khan",
+        "roles": "Styling"
+      },
+      {
+        "name": "Devon Kirkpatrick",
+        "roles": "Digital editing"
+      },
+      {
+        "name": "Storm Jefferson",
+        "roles": "Recording (tracks 8, 9, 11, and 12), mixing engineering assistance (tracks 2, 8, and 9)"
+      },
+      {
+        "name": "Ken Johnson",
+        "roles": "Recording (track 9), recording engineering assistance (track 4)"
+      },
+      {
+        "name": "Herb Powers Jr.",
+        "roles": "Mastering (all tracks)"
+      },
+      {
+        "name": "Tony Prendatt",
+        "roles": "Engineering (track 14), recording (tracks 1, 6, 7, 9, and 12–14, and interludes)"
+      },
+      {
+        "name": "Warren Riker",
+        "roles": "Recording (tracks 4, 5, 8, and 12), mixing engineering (tracks 2 and 9)"
+      },
+      {
+        "name": "Jamie Seigel",
+        "roles": "Mixing engineering assistance (track 4)"
+      },
+      {
+        "name": "Greg Thompson",
+        "roles": "Mixing engineering assistance (track 3)"
+      },
+      {
+        "name": "Neil Tucker",
+        "roles": "Recording engineering assistance (tracks 1 and 7, and interludes)"
+      },
+      {
+        "name": "Chip Verspyck",
+        "roles": "Recording engineering assistance (tracks 1, 3, and 7, and interludes)"
+      },
+      {
+        "name": "Brian Vibberts",
+        "roles": "Recording engineering assistance (tracks 6, 10, and 12)"
+      },
+      {
+        "name": "Gordon \"Commissioner Gordon\" Williams",
+        "roles": "Engineering (tracks 9 and 14), mixing (tracks 1, 2, 4–6, 8, 10, 11, 13, and 14, and interludes), project supervision, recording (tracks 2–6 and 8–12)"
+      },
+      {
+        "name": "Suzette Williams",
+        "roles": "A&R"
+      },
+      {
+        "name": "Johnny Wyndrx",
+        "roles": "Recording (track 4)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "slug": "hounds-of-love-kate-bush",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Running Up That Hill (A Deal with God)",
+      "duration": "5:00",
+      "writer": "Kate Bush",
+      "credit": "Bush"
+    },
+    {
+      "number": 2,
+      "title": "Hounds of Love",
+      "duration": "3:02",
+      "writer": "Kate Bush",
+      "credit": "Bush"
+    },
+    {
+      "number": 3,
+      "title": "The Big Sky",
+      "duration": "4:41",
+      "writer": "Kate Bush",
+      "credit": "Bush"
+    },
+    {
+      "number": 4,
+      "title": "Mother Stands for Comfort",
+      "duration": "3:07",
+      "writer": "Kate Bush",
+      "credit": "Bush"
+    },
+    {
+      "number": 5,
+      "title": "Cloudbusting",
+      "duration": "5:10",
+      "writer": "Kate Bush",
+      "credit": "Bush"
+    },
+    {
+      "number": 6,
+      "title": "And Dream of Sheep",
+      "duration": "2:45",
+      "writer": "Kate Bush",
+      "credit": "Bush"
+    },
+    {
+      "number": 7,
+      "title": "Under Ice",
+      "duration": "2:21",
+      "writer": "Kate Bush",
+      "credit": "Bush"
+    },
+    {
+      "number": 8,
+      "title": "Waking the Witch",
+      "duration": "4:18",
+      "writer": "Kate Bush",
+      "credit": "Bush"
+    },
+    {
+      "number": 9,
+      "title": "Watching You Without Me",
+      "duration": "4:06",
+      "writer": "Kate Bush",
+      "credit": "Bush"
+    },
+    {
+      "number": 10,
+      "title": "Jig of Life",
+      "duration": "4:04",
+      "writer": "Kate Bush",
+      "credit": "Bush"
+    },
+    {
+      "number": 11,
+      "title": "Hello Earth",
+      "duration": "6:13",
+      "writer": "Kate Bush, Traditional",
+      "credit": "Bush–Traditional"
+    },
+    {
+      "number": 12,
+      "title": "The Morning Fog",
+      "duration": "2:34",
+      "writer": "Kate Bush",
+      "credit": "Bush"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Kate Bush",
+        "roles": "Vocals, Fairlight synthesizer, Yamaha CS-80, acoustic piano, keyboards"
+      },
+      {
+        "name": "Kevin McAlea",
+        "roles": "Synthesizer sequencing (8), synthesizers (12)"
+      },
+      {
+        "name": "Alan Murphy",
+        "roles": "Guitars (1, 3, 8)"
+      },
+      {
+        "name": "John Williams",
+        "roles": "Guitars (12)"
+      },
+      {
+        "name": "Del Palmer",
+        "roles": "LinnDrum programming, bass guitar (1, 10, 12), handclaps (3), backing vocals (5), Fairlight bass (8)"
+      },
+      {
+        "name": "Martin Glover",
+        "roles": "Bass guitar (3)"
+      },
+      {
+        "name": "Eberhard Weber",
+        "roles": "Double bass (4, 11)"
+      },
+      {
+        "name": "Danny Thompson",
+        "roles": "Double bass (9)"
+      },
+      {
+        "name": "Stuart Elliott",
+        "roles": "Drums (1, 2, 4, 5, 9–11)"
+      },
+      {
+        "name": "Charlie Morgan",
+        "roles": "Drums (2, 3, 5, 8, 10), handclaps (3)"
+      },
+      {
+        "name": "Morris Pert",
+        "roles": "Percussion (3)"
+      },
+      {
+        "name": "Paddy Bush",
+        "roles": "Balalaika (1), didgeridoo (3), backing vocals (5), harmony vocals (7), fujara (12), violins (12)"
+      },
+      {
+        "name": "Jonathan Williams",
+        "roles": "Cello (2)"
+      },
+      {
+        "name": "John Sheahan",
+        "roles": "Whistles (6, 10), fiddles (10)"
+      },
+      {
+        "name": "The Medici Sextet",
+        "roles": "Strings (5)"
+      },
+      {
+        "name": "Dave Lawson",
+        "roles": "String arrangements (5)"
+      },
+      {
+        "name": "Brian Bath",
+        "roles": "Backing vocals (5), guitars (11)"
+      },
+      {
+        "name": "John Carder Bush",
+        "roles": "Backing vocals (5), narration (10)"
+      },
+      {
+        "name": "The Richard Hickox Singers",
+        "roles": "Choir (11)"
+      },
+      {
+        "name": "Richard Hickox",
+        "roles": "Choir master (11)"
+      },
+      {
+        "name": "Michael Berkeley",
+        "roles": "Vocal arrangements (11)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Dónal Lunny",
+        "roles": "Bouzouki (6, 10, 11), bodhrán (10)"
+      },
+      {
+        "name": "Liam O'Flynn",
+        "roles": "Uilleann pipes (10, 11)"
+      },
+      {
+        "name": "Michael Kamen",
+        "roles": "Orchestral arrangements"
+      },
+      {
+        "name": "Bill Whelan",
+        "roles": "Irish arrangements"
+      },
+      {
+        "name": "Kate Bush",
+        "roles": "Producer"
+      },
+      {
+        "name": "Brian Tench",
+        "roles": "Engineer, mixing (1, 3, 5–12)"
+      },
+      {
+        "name": "Del Palmer",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Haydn Bendall",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Paul Hardiman",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Nigel Walker",
+        "roles": "Engineer"
+      },
+      {
+        "name": "James Guthrie",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Bill Somerville-Large",
+        "roles": "Engineer at Windmill Lane Studios"
+      },
+      {
+        "name": "Pearce Dunne",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Julian Mendelsohn",
+        "roles": "Mixing (2, 4)"
+      },
+      {
+        "name": "Ian Cooper",
+        "roles": "Cutting engineer"
+      },
+      {
+        "name": "Chris Blair",
+        "roles": "Digital remastering"
+      }
+    ]
+  }
+}

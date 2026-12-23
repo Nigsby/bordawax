@@ -1,0 +1,119 @@
+{
+  "slug": "led-zeppelin-ii-led-zeppelin",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Whole Lotta Love",
+      "duration": "5:33",
+      "writer": "Jimmy Page, Robert Plant, John Paul Jones, John Bonham, Willie Dixon",
+      "credit": "Page, Plant, Jones, Bonham, Dixon"
+    },
+    {
+      "number": 2,
+      "title": "What Is and What Should Never Be",
+      "duration": "4:47",
+      "writer": "Jimmy Page, Robert Plant",
+      "credit": "Page–Plant"
+    },
+    {
+      "number": 3,
+      "title": "The Lemon Song",
+      "duration": "6:20",
+      "writer": "Jimmy Page, Robert Plant, John Paul Jones, John Bonham, Chester Burnett",
+      "credit": "Page, Plant, Jones, Bonham, Burnett"
+    },
+    {
+      "number": 4,
+      "title": "Thank You",
+      "duration": "3:50",
+      "writer": "Jimmy Page, Robert Plant",
+      "credit": "Page–Plant"
+    },
+    {
+      "number": 5,
+      "title": "Heartbreaker",
+      "duration": "4:15",
+      "writer": "Jimmy Page, Robert Plant, John Paul Jones, John Bonham",
+      "credit": "Page, Plant, Jones, Bonham"
+    },
+    {
+      "number": 6,
+      "title": "Living Loving Maid (She's Just a Woman)",
+      "duration": "2:40",
+      "writer": "Jimmy Page, Robert Plant",
+      "credit": "Page–Plant"
+    },
+    {
+      "number": 7,
+      "title": "Ramble On",
+      "duration": "4:35",
+      "writer": "Jimmy Page, Robert Plant",
+      "credit": "Page–Plant"
+    },
+    {
+      "number": 8,
+      "title": "Moby Dick",
+      "duration": "4:25",
+      "writer": "Jimmy Page, John Paul Jones, John Bonham",
+      "credit": "Page, Jones, Bonham"
+    },
+    {
+      "number": 9,
+      "title": "Bring It On Home",
+      "duration": "4:19",
+      "writer": "Jimmy Page, Robert Plant, John Paul Jones, John Bonham, Willie Dixon",
+      "credit": "Page, Plant, Jones, Bonham, Dixon"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Robert Plant",
+        "roles": "Vocals, harmonica , tambourine"
+      },
+      {
+        "name": "Jimmy Page",
+        "roles": "Guitars, theremin, backing vocals"
+      },
+      {
+        "name": "John Paul Jones",
+        "roles": "Bass guitar, organ, backing vocals"
+      },
+      {
+        "name": "John Bonham",
+        "roles": "Drums, percussion"
+      }
+    ],
+    "production": [
+      {
+        "name": "Jimmy Page",
+        "roles": "Producer"
+      },
+      {
+        "name": "Eddie Kramer",
+        "roles": "Director of engineering and mixing at A & R Studios"
+      },
+      {
+        "name": "Robert Ludwig",
+        "roles": "LP mastering"
+      },
+      {
+        "name": "Peter Grant",
+        "roles": "Executive producer"
+      },
+      {
+        "name": "David Juniper",
+        "roles": "Artwork"
+      },
+      {
+        "name": "Barry Diament at Atlantic Studios",
+        "roles": "First 1987 CD mastering [19127-2]"
+      },
+      {
+        "name": "Jimmy Page and George Marino at Sterling Sound",
+        "roles": "1994 digital remastering (from the original master tapes)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "slug": "jagged-little-pill-alanis-morissette",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "All I Really Want",
+      "duration": "4:45",
+      "writer": "Alanis Morissette",
+      "credit": "Morissette"
+    },
+    {
+      "number": 2,
+      "title": "You Oughta Know",
+      "duration": "4:09",
+      "writer": "Alanis Morissette",
+      "credit": "Morissette"
+    },
+    {
+      "number": 3,
+      "title": "Perfect",
+      "duration": "3:08",
+      "writer": "Alanis Morissette",
+      "credit": "Morissette"
+    },
+    {
+      "number": 4,
+      "title": "Hand in My Pocket",
+      "duration": "3:42",
+      "writer": "Alanis Morissette",
+      "credit": "Morissette"
+    },
+    {
+      "number": 5,
+      "title": "Right through You",
+      "duration": "2:56",
+      "writer": "Alanis Morissette",
+      "credit": "Morissette"
+    },
+    {
+      "number": 6,
+      "title": "Forgiven",
+      "duration": "5:00",
+      "writer": "Alanis Morissette",
+      "credit": "Morissette"
+    },
+    {
+      "number": 7,
+      "title": "You Learn",
+      "duration": "4:00",
+      "writer": "Alanis Morissette",
+      "credit": "Morissette"
+    },
+    {
+      "number": 8,
+      "title": "Head over Feet",
+      "duration": "4:27",
+      "writer": "Alanis Morissette",
+      "credit": "Morissette"
+    },
+    {
+      "number": 9,
+      "title": "Mary Jane",
+      "duration": "4:41",
+      "writer": "Alanis Morissette",
+      "credit": "Morissette"
+    },
+    {
+      "number": 10,
+      "title": "Ironic",
+      "duration": "3:50",
+      "writer": "Alanis Morissette",
+      "credit": "Morissette"
+    },
+    {
+      "number": 11,
+      "title": "Not the Doctor",
+      "duration": "3:48",
+      "writer": "Alanis Morissette",
+      "credit": "Morissette"
+    },
+    {
+      "number": 12,
+      "title": "Wake Up",
+      "duration": "4:54",
+      "writer": "Alanis Morissette",
+      "credit": "Morissette"
+    },
+    {
+      "number": 13,
+      "title": "You Oughta Know\" (Jimmy the Saint Blend) / \"Your House (a cappella)",
+      "duration": "8:13",
+      "writer": "Alanis Morissette",
+      "credit": "Morissette"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Alanis Morissette",
+        "roles": "Vocals (all tracks), harmonica (tracks 1, 4, 8)"
+      },
+      {
+        "name": "Glen Ballard",
+        "roles": "Guitar (tracks 1, 3, 4, 7–12), keyboards (tracks 1, 4, 6–8, 11, 12), programming (tracks 1, 2, 7, 12)"
+      },
+      {
+        "name": "Dave Navarro",
+        "roles": "Guitar on \"You Oughta Know\""
+      },
+      {
+        "name": "Basil Fung",
+        "roles": "Guitar (tracks 3, 10)"
+      },
+      {
+        "name": "Michael Landau",
+        "roles": "Guitar on \"Forgiven\""
+      },
+      {
+        "name": "Joel Shearer",
+        "roles": "Guitar on \"Right Through You\""
+      },
+      {
+        "name": "Lance Morrison",
+        "roles": "Bass guitar (3, 5, 6, 9, 10, 12)"
+      },
+      {
+        "name": "Flea",
+        "roles": "Bass guitar on \"You Oughta Know\""
+      },
+      {
+        "name": "Michael Thompson",
+        "roles": "Organ (tracks 3, 10)"
+      },
+      {
+        "name": "Benmont Tench",
+        "roles": "Organ (tracks 2, 5–7, 9, 12)"
+      },
+      {
+        "name": "Rob Ladd",
+        "roles": "Drums (tracks 3, 10), percussion on \"Ironic\""
+      },
+      {
+        "name": "Matt Laug",
+        "roles": "Drums (tracks 2, 5, 6, 9, 12)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Gota Yashiki",
+        "roles": "Groove activator on \"All I Really Want\""
+      },
+      {
+        "name": "Glen Ballard",
+        "roles": "Producer, engineering, mixing"
+      },
+      {
+        "name": "Scott Campbell",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Ted Blaisdell",
+        "roles": "Additional engineering"
+      },
+      {
+        "name": "David Schiffman",
+        "roles": "Additional engineering"
+      },
+      {
+        "name": "Victor McCoy",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Rich Weingart",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Chris Fogel",
+        "roles": "Engineering and mixing"
+      },
+      {
+        "name": "Francis Buckley",
+        "roles": "Additional mixing"
+      },
+      {
+        "name": "Jolie Levine",
+        "roles": "Production coordination"
+      },
+      {
+        "name": "Chris Bellman",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Tom Recchion",
+        "roles": "Art direction, design"
+      },
+      {
+        "name": "John Patrick Salisbury",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "am-arctic-monkeys",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Do I Wanna Know?",
+      "duration": "4:31",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 2,
+      "title": "R U Mine?",
+      "duration": "3:21",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 3,
+      "title": "One for the Road",
+      "duration": "3:26",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 4,
+      "title": "Arabella",
+      "duration": "3:27",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 5,
+      "title": "I Want It All",
+      "duration": "3:04",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 6,
+      "title": "No. 1 Party Anthem",
+      "duration": "4:03",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 7,
+      "title": "Mad Sounds",
+      "duration": "3:35",
+      "writer": "Alan Smyth, Alex Turner",
+      "credit": "Smyth–Turner"
+    },
+    {
+      "number": 8,
+      "title": "Fireside",
+      "duration": "3:01",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 9,
+      "title": "Why'd You Only Call Me When You're High?",
+      "duration": "2:41",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 10,
+      "title": "Snap Out of It",
+      "duration": "3:12",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 11,
+      "title": "Knee Socks",
+      "duration": "4:17",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 12,
+      "title": "I Wanna Be Yours",
+      "duration": "3:04",
+      "writer": "John Cooper Clarke",
+      "credit": "Clarke"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Alex Turner",
+        "roles": "Lead and backing vocals, guitar, tambourine"
+      },
+      {
+        "name": "Matt Helders",
+        "roles": "Drums, backing vocals, handclaps"
+      },
+      {
+        "name": "Jamie Cook",
+        "roles": "Guitar"
+      },
+      {
+        "name": "Nick O'Malley",
+        "roles": "Bass guitar, backing vocals, baritone guitar"
+      },
+      {
+        "name": "James Ford",
+        "roles": "Keyboards (tracks 3, 6–12), tambourine"
+      },
+      {
+        "name": "Josh Homme",
+        "roles": "Backing vocals (tracks 3 and 11)"
+      },
+      {
+        "name": "Pete Thomas",
+        "roles": "Percussion (track 7)"
+      },
+      {
+        "name": "Bill Ryder-Jones",
+        "roles": "Additional guitar (track 8)"
+      }
+    ],
+    "production": [
+      {
+        "name": "James Ford",
+        "roles": "Production (except track 2)"
+      },
+      {
+        "name": "Ross Orton",
+        "roles": "Co-production (except tracks 1 and 2), production (tracks 1 and 2), engineering (track 2)"
+      },
+      {
+        "name": "Ian Shea",
+        "roles": "Engineering (except track 2)"
+      },
+      {
+        "name": "Tchad Blake",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Brian Lucey",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Alex Turner",
+        "roles": "Design"
+      },
+      {
+        "name": "Matthew Cooper",
+        "roles": "Design"
+      },
+      {
+        "name": "Zachery Michael",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

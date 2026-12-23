@@ -1,0 +1,151 @@
+{
+  "slug": "whatever-people-say-i-am-that-s-what-i-m-not-arctic-monkeys",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "The View from the Afternoon",
+      "duration": "3:38",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 2,
+      "title": "I Bet You Look Good on the Dancefloor",
+      "duration": "2:53",
+      "writer": "Arctic Monkeys",
+      "credit": "Monkeys"
+    },
+    {
+      "number": 3,
+      "title": "Fake Tales of San Francisco",
+      "duration": "2:57",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 4,
+      "title": "Dancing Shoes",
+      "duration": "2:21",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 5,
+      "title": "You Probably Couldn't See for the Lights but You Were Staring Straight at Me",
+      "duration": "2:10",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 6,
+      "title": "Still Take You Home",
+      "duration": "2:53",
+      "writer": "Jamie Cook, Alex Turner",
+      "credit": "Cook–Turner"
+    },
+    {
+      "number": 7,
+      "title": "Riot Van",
+      "duration": "2:14",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 8,
+      "title": "Red Light Indicates Doors Are Secured",
+      "duration": "2:23",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 9,
+      "title": "Mardy Bum",
+      "duration": "2:55",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 10,
+      "title": "Perhaps Vampires Is a Bit Strong But...",
+      "duration": "4:28",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 11,
+      "title": "When the Sun Goes Down",
+      "duration": "3:20",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 12,
+      "title": "From the Ritz to the Rubble",
+      "duration": "3:13",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    },
+    {
+      "number": 13,
+      "title": "A Certain Romance",
+      "duration": "5:31",
+      "writer": "Alex Turner",
+      "credit": "Turner"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "James Ford",
+        "roles": "Electric piano and organ on \"Riot Van\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Jim Abbiss",
+        "roles": "Production, recording (all except \"Mardy Bum\"); mixing on \"Mardy Bum\""
+      },
+      {
+        "name": "Alan Smyth",
+        "roles": "Production on \"Mardy Bum\", additional recording on \"When the Sun Goes Down\""
+      },
+      {
+        "name": "Ewan Davies",
+        "roles": "Recording (all except \"Mardy Bum\")"
+      },
+      {
+        "name": "Henry",
+        "roles": "Recording assistance (all except \"Mardy Bum\")"
+      },
+      {
+        "name": "Andreas Bayr",
+        "roles": "Recording on \"Mardy Bum\""
+      },
+      {
+        "name": "Simon 'Barny' Barnicott",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Owen Skinner",
+        "roles": "Mixing assistance"
+      },
+      {
+        "name": "George Marino",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Juno Liverpool",
+        "roles": "Design"
+      },
+      {
+        "name": "Alexandra Wolkowicz",
+        "roles": "Front & back cover photography, booklet pictures (pages 2, 3, 5, 6, 8-10 & centre photo)"
+      },
+      {
+        "name": "Andy Brown",
+        "roles": "Booklet pictures photography (pages 1, 4, 7, 11, 12)"
+      }
+    ]
+  }
+}

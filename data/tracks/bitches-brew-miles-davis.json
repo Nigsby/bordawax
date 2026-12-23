@@ -1,0 +1,266 @@
+{
+  "slug": "bitches-brew-miles-davis",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Pharaoh's Dance",
+      "duration": "20:07",
+      "writer": "Joe Zawinul",
+      "credit": "Zawinul"
+    },
+    {
+      "number": 2,
+      "title": "Bitches Brew",
+      "duration": "27:00",
+      "writer": "Miles Davis",
+      "credit": "Davis"
+    },
+    {
+      "number": 3,
+      "title": "Spanish Key",
+      "duration": "17:30",
+      "writer": "Miles Davis",
+      "credit": "Davis"
+    },
+    {
+      "number": 4,
+      "title": "John McLaughlin",
+      "duration": "4:23",
+      "writer": "Miles Davis",
+      "credit": "Davis"
+    },
+    {
+      "number": 5,
+      "title": "Miles Runs the Voodoo Down",
+      "duration": "14:03",
+      "writer": "Miles Davis",
+      "credit": "Davis"
+    },
+    {
+      "number": 6,
+      "title": "Sanctuary",
+      "duration": "10:54",
+      "writer": "Wayne Shorter",
+      "credit": "Shorter"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Miles Davis",
+        "roles": "Trumpet"
+      },
+      {
+        "name": "Wayne Shorter",
+        "roles": "Soprano saxophone"
+      },
+      {
+        "name": "Bennie Maupin",
+        "roles": "Bass clarinet"
+      },
+      {
+        "name": "Joe Zawinul",
+        "roles": "Electric piano (left)"
+      },
+      {
+        "name": "Chick Corea",
+        "roles": "Electric piano (right)"
+      },
+      {
+        "name": "John McLaughlin",
+        "roles": "Electric guitar"
+      },
+      {
+        "name": "Dave Holland",
+        "roles": "Bass"
+      },
+      {
+        "name": "Harvey Brooks",
+        "roles": "Electric bass"
+      },
+      {
+        "name": "Lenny White",
+        "roles": "Drum set (left)"
+      },
+      {
+        "name": "Jack DeJohnette",
+        "roles": "Drum set (right)"
+      },
+      {
+        "name": "Don Alias",
+        "roles": "Congas"
+      },
+      {
+        "name": "Juma Santos (credited as \"Jim Riley\")",
+        "roles": "Shaker, congas"
+      },
+      {
+        "name": "Miles Davis",
+        "roles": "Trumpet"
+      },
+      {
+        "name": "Wayne Shorter",
+        "roles": "Soprano saxophone"
+      },
+      {
+        "name": "Bennie Maupin",
+        "roles": "Bass clarinet"
+      },
+      {
+        "name": "Joe Zawinul",
+        "roles": "Electric piano (left)"
+      },
+      {
+        "name": "Chick Corea",
+        "roles": "Electric piano (right)"
+      },
+      {
+        "name": "John McLaughlin",
+        "roles": "Electric guitar"
+      },
+      {
+        "name": "Dave Holland",
+        "roles": "Electric bass"
+      },
+      {
+        "name": "Harvey Brooks",
+        "roles": "Electric bass"
+      },
+      {
+        "name": "Don Alias",
+        "roles": "Drum set (left)"
+      },
+      {
+        "name": "Jack DeJohnette",
+        "roles": "Drum set (right)"
+      },
+      {
+        "name": "Juma Santos (credited as \"Jim Riley\")",
+        "roles": "Congas"
+      },
+      {
+        "name": "Miles Davis",
+        "roles": "Trumpet"
+      },
+      {
+        "name": "Wayne Shorter",
+        "roles": "Soprano saxophone"
+      },
+      {
+        "name": "Bennie Maupin",
+        "roles": "Bass clarinet"
+      },
+      {
+        "name": "Joe Zawinul",
+        "roles": "Electric piano (left)"
+      },
+      {
+        "name": "Larry Young",
+        "roles": "Electric piano (center)"
+      },
+      {
+        "name": "Chick Corea",
+        "roles": "Electric piano (right)"
+      },
+      {
+        "name": "John McLaughlin",
+        "roles": "Electric guitar"
+      },
+      {
+        "name": "Dave Holland",
+        "roles": "Bass"
+      },
+      {
+        "name": "Harvey Brooks",
+        "roles": "Electric bass"
+      },
+      {
+        "name": "Lenny White",
+        "roles": "Drum set (left)"
+      },
+      {
+        "name": "Jack DeJohnette",
+        "roles": "Drum set (right)"
+      },
+      {
+        "name": "Don Alias",
+        "roles": "Congas"
+      },
+      {
+        "name": "Miles Davis",
+        "roles": "Trumpet"
+      },
+      {
+        "name": "Wayne Shorter",
+        "roles": "Soprano saxophone"
+      },
+      {
+        "name": "Bennie Maupin",
+        "roles": "Bass clarinet"
+      },
+      {
+        "name": "Joe Zawinul",
+        "roles": "Electric piano (left)"
+      },
+      {
+        "name": "Chick Corea",
+        "roles": "Electric piano (right)"
+      },
+      {
+        "name": "John McLaughlin",
+        "roles": "Electric guitar"
+      },
+      {
+        "name": "Dave Holland",
+        "roles": "Electric bass"
+      },
+      {
+        "name": "Billy Cobham",
+        "roles": "Drum set (left)"
+      },
+      {
+        "name": "Jack DeJohnette",
+        "roles": "Drum set (right)"
+      },
+      {
+        "name": "Airto Moreira",
+        "roles": "Percussion and cuica"
+      }
+    ],
+    "production": [
+      {
+        "name": "Juma Santos (credited as \"Jim Riley\")",
+        "roles": "Shaker"
+      },
+      {
+        "name": "Teo Macero",
+        "roles": "Producer"
+      },
+      {
+        "name": "Frank Laico",
+        "roles": "Engineer (August 19, 1969 session)"
+      },
+      {
+        "name": "Stan Tonkel",
+        "roles": "Engineer (all other sessions)"
+      },
+      {
+        "name": "Mark Wilder",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Mati Klarwein",
+        "roles": "Cover painting"
+      },
+      {
+        "name": "Bob Belden",
+        "roles": "Reissue producer"
+      },
+      {
+        "name": "Michael Cuscuna",
+        "roles": "Reissue producer"
+      }
+    ]
+  }
+}

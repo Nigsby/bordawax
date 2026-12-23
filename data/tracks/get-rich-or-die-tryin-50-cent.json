@@ -1,0 +1,224 @@
+{
+  "slug": "get-rich-or-die-tryin-50-cent",
+  "source": "canonical",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Intro",
+      "duration": "0:06",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 2,
+      "title": "What Up Gangsta",
+      "duration": "2:59",
+      "writer": "Curtis Jackson, Rob \"Reef\" Tewlow",
+      "credit": "Jackson–Tewlow"
+    },
+    {
+      "number": 3,
+      "title": "Patiently Waiting",
+      "duration": "4:48",
+      "writer": "Curtis Jackson, Marshall Mathers, Mike Elizondo, Luis Resto",
+      "credit": "Jackson, Mathers, Elizondo, Resto"
+    },
+    {
+      "number": 4,
+      "title": "Many Men (Wish Death)",
+      "duration": "4:16",
+      "writer": "Curtis Jackson, Darrell Branch, Luis Resto",
+      "credit": "Jackson, Branch, Resto"
+    },
+    {
+      "number": 5,
+      "title": "In da Club",
+      "duration": "3:13",
+      "writer": "Curtis Jackson, Andre Young, Mike Elizondo",
+      "credit": "Jackson, Young, Elizondo"
+    },
+    {
+      "number": 6,
+      "title": "High All the Time",
+      "duration": "4:29",
+      "writer": "Curtis Jackson, Marshall Mathers, Michael Clervoix, Conrad Almonacy, Luis Resto",
+      "credit": "Jackson, Mathers, Clervoix, Almonacy, Resto"
+    },
+    {
+      "number": 7,
+      "title": "Heat",
+      "duration": "4:14",
+      "writer": "Curtis Jackson, Andre Young, Tommy Coster, Mike Elizondo",
+      "credit": "Jackson, Young, Coster, Elizondo"
+    },
+    {
+      "number": 8,
+      "title": "If I Can't",
+      "duration": "3:16",
+      "writer": "Curtis Jackson, Andre Young, Mike Elizondo",
+      "credit": "Jackson, Young, Elizondo"
+    },
+    {
+      "number": 9,
+      "title": "Blood Hound",
+      "duration": "4:00",
+      "writer": "Curtis Jackson, David Brown, Sean Henderson",
+      "credit": "Jackson, Brown, Henderson"
+    },
+    {
+      "number": 10,
+      "title": "Back Down",
+      "duration": "4:03",
+      "writer": "Curtis Jackson, Andre Young, Ron Feemster, Mike Elizondo",
+      "credit": "Jackson, Young, Feemster, Elizondo"
+    },
+    {
+      "number": 11,
+      "title": "P.I.M.P.",
+      "duration": "4:09",
+      "writer": "Curtis Jackson, Denaun Porter",
+      "credit": "Jackson–Porter"
+    },
+    {
+      "number": 12,
+      "title": "Like My Style",
+      "duration": "3:13",
+      "writer": "Curtis Jackson, Marvin Bernard, Dana Stinson",
+      "credit": "Jackson, Bernard, Stinson"
+    },
+    {
+      "number": 13,
+      "title": "Poor Lil Rich",
+      "duration": "3:19",
+      "writer": "Curtis Jackson, Michael Clervoix",
+      "credit": "Jackson–Clervoix"
+    },
+    {
+      "number": 14,
+      "title": "21 Questions",
+      "duration": "3:44",
+      "writer": "Curtis Jackson, Kevin Risto",
+      "credit": "Jackson–Risto"
+    },
+    {
+      "number": 15,
+      "title": "Don't Push Me",
+      "duration": "4:08",
+      "writer": "Curtis Jackson, Marshall Mathers, Christopher Lloyd, Luis Resto",
+      "credit": "Jackson, Mathers, Lloyd, Resto"
+    },
+    {
+      "number": 16,
+      "title": "Gotta Make It to Heaven",
+      "duration": "4:00",
+      "writer": "Curtis Jackson, Dorsey Wesley",
+      "credit": "Jackson–Wesley"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "50 Cent",
+        "roles": "Vocals/writer"
+      },
+      {
+        "name": "Tommy Coster",
+        "roles": "Keyboards"
+      },
+      {
+        "name": "Mike Elizondo",
+        "roles": "Bass, guitar, keyboards, producer"
+      },
+      {
+        "name": "Eminem",
+        "roles": "Producer, executive producer, mixing, vocals"
+      },
+      {
+        "name": "Luis Resto",
+        "roles": "Keyboards"
+      },
+      {
+        "name": "Ruben Rivera",
+        "roles": "Keyboards, assistant engineer"
+      },
+      {
+        "name": "Tracie Spencer",
+        "roles": "Vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "Justin Bendo",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Sean Blaze",
+        "roles": "Producer, engineer"
+      },
+      {
+        "name": "Darrell Branch",
+        "roles": "Producer"
+      },
+      {
+        "name": "Terence Dudley",
+        "roles": "Producer"
+      },
+      {
+        "name": "Dr. Dre",
+        "roles": "Producer, executive producer, mixing"
+      },
+      {
+        "name": "John \"J. Praize\" Freeman",
+        "roles": "Producer"
+      },
+      {
+        "name": "Steven King",
+        "roles": "Producer, mixing"
+      },
+      {
+        "name": "Megahertz",
+        "roles": "Producer"
+      },
+      {
+        "name": "Red Spyda",
+        "roles": "Producer"
+      },
+      {
+        "name": "Rockwilder",
+        "roles": "Producer"
+      },
+      {
+        "name": "Tom Rounds",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Sha Money XL",
+        "roles": "Producer, engineer"
+      },
+      {
+        "name": "Rob Tewlow",
+        "roles": "Producer"
+      },
+      {
+        "name": "Patrick Viala",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Sacha Waldman",
+        "roles": "Photography"
+      },
+      {
+        "name": "Ted Wohlsen",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Carlisle Young",
+        "roles": "Engineer, digital editing"
+      },
+      {
+        "name": "DJ Rad",
+        "roles": "Producer"
+      }
+    ]
+  }
+}

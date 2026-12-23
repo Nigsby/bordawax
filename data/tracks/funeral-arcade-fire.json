@@ -1,0 +1,166 @@
+{
+  "slug": "funeral-arcade-fire",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Neighborhood #1 (Tunnels)",
+      "duration": "4:48",
+      "writer": "Will Butler, Win Butler, Régine Chassagne, Joshua Deu, Tim Kingsbury, Richard Reed Parry",
+      "credit": "Butler, Butler, Chassagne, Deu, Kingsbury, Parry"
+    },
+    {
+      "number": 2,
+      "title": "Neighborhood #2 (Laïka)",
+      "duration": "3:33",
+      "writer": "Arcade Fire (Will Butler, Win Butler, Régine Chassagne, Tim Kingsbury, Richard Reed Parry)",
+      "credit": "Butler, Butler, Chassagne, Kingsbury, Parry)"
+    },
+    {
+      "number": 3,
+      "title": "Une année sans lumière",
+      "duration": "3:40",
+      "writer": "Arcade Fire (Will Butler, Win Butler, Régine Chassagne, Tim Kingsbury, Richard Reed Parry)",
+      "credit": "Butler, Butler, Chassagne, Kingsbury, Parry)"
+    },
+    {
+      "number": 4,
+      "title": "Neighborhood #3 (Power Out)",
+      "duration": "5:12",
+      "writer": "Will Butler, Win Butler, Régine Chassagne, Joshua Deu, Tim Kingsbury, Richard Reed Parry",
+      "credit": "Butler, Butler, Chassagne, Deu, Kingsbury, Parry"
+    },
+    {
+      "number": 5,
+      "title": "Neighborhood #4 (7 Kettles)",
+      "duration": "4:49",
+      "writer": "Arcade Fire (Will Butler, Win Butler, Régine Chassagne, Tim Kingsbury, Richard Reed Parry)",
+      "credit": "Butler, Butler, Chassagne, Kingsbury, Parry)"
+    },
+    {
+      "number": 6,
+      "title": "Crown of Love",
+      "duration": "4:42",
+      "writer": "Arcade Fire (Will Butler, Win Butler, Régine Chassagne, Tim Kingsbury, Richard Reed Parry)",
+      "credit": "Butler, Butler, Chassagne, Kingsbury, Parry)"
+    },
+    {
+      "number": 7,
+      "title": "Wake Up",
+      "duration": "5:39",
+      "writer": "Arcade Fire (Will Butler, Win Butler, Régine Chassagne, Tim Kingsbury, Richard Reed Parry)",
+      "credit": "Butler, Butler, Chassagne, Kingsbury, Parry)"
+    },
+    {
+      "number": 8,
+      "title": "Haiti",
+      "duration": "4:07",
+      "writer": "Arcade Fire (Will Butler, Win Butler, Régine Chassagne, Tim Kingsbury, Richard Reed Parry)",
+      "credit": "Butler, Butler, Chassagne, Kingsbury, Parry)"
+    },
+    {
+      "number": 9,
+      "title": "Rebellion (Lies)",
+      "duration": "5:10",
+      "writer": "Howard Bilerman, Win Butler, Régine Chassagne, Tim Kingsbury, Richard Reed Parry",
+      "credit": "Bilerman, Butler, Chassagne, Kingsbury, Parry"
+    },
+    {
+      "number": 10,
+      "title": "In the Backseat",
+      "duration": "6:21",
+      "writer": "Arcade Fire (Will Butler, Win Butler, Régine Chassagne, Tim Kingsbury, Richard Reed Parry)",
+      "credit": "Butler, Butler, Chassagne, Kingsbury, Parry)"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Arcade Fire",
+        "roles": "Production, string arrangements, engineering, recording"
+      },
+      {
+        "name": "Win Butler",
+        "roles": "Vocals, 6 and 12 string electric guitars, acoustic guitar, piano, synthesizer, bass"
+      },
+      {
+        "name": "Régine Chassagne",
+        "roles": "Vocals, drums, synthesizer, piano, accordion, xylophone, recorders, percussion"
+      },
+      {
+        "name": "Richard Reed Parry",
+        "roles": "Electric guitar, synthesizer, organ, piano, accordion, xylophone, percussion, double bass, engineering, recording"
+      },
+      {
+        "name": "Tim Kingsbury",
+        "roles": "Bass, electric guitar, acoustic guitar"
+      },
+      {
+        "name": "Howard Bilerman",
+        "roles": "Drums, guitar, engineer, recording"
+      },
+      {
+        "name": "William Butler",
+        "roles": "Bass, xylophone, synthesizer, percussion"
+      },
+      {
+        "name": "Sarah Neufeld",
+        "roles": "Violin, string arrangements"
+      },
+      {
+        "name": "Owen Pallett",
+        "roles": "Violin, string arrangements"
+      },
+      {
+        "name": "Michael Olsen",
+        "roles": "Cello"
+      },
+      {
+        "name": "Pietro Amato",
+        "roles": "Horn"
+      },
+      {
+        "name": "Anita Fust",
+        "roles": "Harp"
+      },
+      {
+        "name": "Sophie Trudeau",
+        "roles": "Violin (track 7)"
+      },
+      {
+        "name": "Jessica Moss",
+        "roles": "Violin (track 7)"
+      },
+      {
+        "name": "Gen Heistek",
+        "roles": "Viola (track 7)"
+      },
+      {
+        "name": "Arlen Thompson",
+        "roles": "Drums (track 7)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Mark Lawson",
+        "roles": "Engineering, recording"
+      },
+      {
+        "name": "Thierry Amar",
+        "roles": "Recording assistance"
+      },
+      {
+        "name": "Ryan Morey",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Hilary Treadwell",
+        "roles": "Photography, artwork"
+      },
+      {
+        "name": "Tracy Maurice",
+        "roles": "Cover art"
+      }
+    ]
+  }
+}

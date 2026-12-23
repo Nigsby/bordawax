@@ -1,0 +1,146 @@
+{
+  "slug": "rubber-soul-the-beatles",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Drive My Car",
+      "duration": "2:25",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 2,
+      "title": "Norwegian Wood (This Bird Has Flown)",
+      "duration": "2:05",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 3,
+      "title": "You Won't See Me",
+      "duration": "3:18",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 4,
+      "title": "Nowhere Man",
+      "duration": "2:40",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 5,
+      "title": "Think for Yourself",
+      "duration": "2:16",
+      "writer": "George Harrison",
+      "credit": "Harrison"
+    },
+    {
+      "number": 6,
+      "title": "The Word",
+      "duration": "2:41",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 7,
+      "title": "Michelle",
+      "duration": "2:40",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 8,
+      "title": "What Goes On",
+      "duration": "2:47",
+      "writer": "Lennon–McCartney–Richard Starkey",
+      "credit": "Starkey"
+    },
+    {
+      "number": 9,
+      "title": "Girl",
+      "duration": "2:30",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 10,
+      "title": "I'm Looking Through You",
+      "duration": "2:23",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 11,
+      "title": "In My Life",
+      "duration": "2:24",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 12,
+      "title": "Wait",
+      "duration": "2:12",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    },
+    {
+      "number": 13,
+      "title": "If I Needed Someone",
+      "duration": "2:20",
+      "writer": "George Harrison",
+      "credit": "Harrison"
+    },
+    {
+      "number": 14,
+      "title": "Run for Your Life",
+      "duration": "2:18",
+      "writer": "Lennon–McCartney",
+      "credit": "Lennon–McCartney"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "John Lennon",
+        "roles": "Lead, harmony and backing vocals; rhythm, acoustic and lead guitars; organ on \"Think for Yourself\"; tambourine"
+      },
+      {
+        "name": "Paul McCartney",
+        "roles": "Lead, harmony and backing vocals; bass, acoustic and lead guitars; piano; maracas"
+      },
+      {
+        "name": "George Harrison",
+        "roles": "Lead, harmony and backing vocals; lead, rhythm and acoustic guitars; sitar on \"Norwegian Wood\"; maracas, tambourine"
+      },
+      {
+        "name": "Ringo Starr",
+        "roles": "Drums, tambourine, maracas, cowbell, bells, cymbals; organ on \"I'm Looking Through You\"; lead vocals on \"What Goes On\""
+      }
+    ],
+    "production": [
+      {
+        "name": "George Martin",
+        "roles": "Production, mixing; piano on \"In My Life\", harmonium on \"The Word\" and \"If I Needed Someone\""
+      },
+      {
+        "name": "Mal Evans",
+        "roles": "Organ on \"You Won't See Me\""
+      },
+      {
+        "name": "Norman Smith",
+        "roles": "Engineering, mixing"
+      },
+      {
+        "name": "Robert Freeman",
+        "roles": "Photography"
+      },
+      {
+        "name": "Charles Front",
+        "roles": "Illustration"
+      }
+    ]
+  }
+}

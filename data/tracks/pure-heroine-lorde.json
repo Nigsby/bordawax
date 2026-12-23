@@ -1,0 +1,169 @@
+{
+  "slug": "pure-heroine-lorde",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Tennis Court",
+      "duration": "3:18",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 2,
+      "title": "400 Lux",
+      "duration": "3:54",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 3,
+      "title": "Royals",
+      "duration": "3:10",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 4,
+      "title": "Ribs",
+      "duration": "4:18",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 5,
+      "title": "Buzzcut Season",
+      "duration": "4:06",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 6,
+      "title": "Team",
+      "duration": "3:13",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 7,
+      "title": "Glory and Gore",
+      "duration": "3:30",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 8,
+      "title": "Still Sane",
+      "duration": "3:08",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 9,
+      "title": "White Teeth Teens",
+      "duration": "3:36",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 10,
+      "title": "A World Alone",
+      "duration": "4:54",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 11,
+      "title": "Bravado",
+      "duration": "3:41",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 12,
+      "title": "Swingin Party",
+      "duration": "3:42",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 13,
+      "title": "Bravado",
+      "duration": "3:43",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 14,
+      "title": "No Better",
+      "duration": "2:50",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 15,
+      "title": "Bravado",
+      "duration": "3:41",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 16,
+      "title": "Million Dollar Bills",
+      "duration": "2:18",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 17,
+      "title": "The Love Club",
+      "duration": "3:21",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 18,
+      "title": "Biting Down",
+      "duration": "3:33",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    },
+    {
+      "number": 19,
+      "title": "Swingin Party",
+      "duration": "3:42",
+      "writer": "Ella Yelich-O'Connor, Joel Little, produced by Little",
+      "credit": "Yelich-O'Connor, Little, Little"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Ella Yelich-O'Connor",
+        "roles": "Vocals, additional production (tracks 5, 6 and 10)"
+      },
+      {
+        "name": "Joel Little",
+        "roles": "Production, mixing, engineering, instrumentation"
+      },
+      {
+        "name": "Charles Howells",
+        "roles": "Photography"
+      }
+    ],
+    "production": [
+      {
+        "name": "Stuart Hawkes",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Mario Hugo",
+        "roles": "Design, illustration"
+      },
+      {
+        "name": "Ania Nowak",
+        "roles": "Design support"
+      }
+    ]
+  }
+}

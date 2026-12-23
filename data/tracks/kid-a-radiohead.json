@@ -1,0 +1,158 @@
+{
+  "slug": "kid-a-radiohead",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Everything in Its Right Place",
+      "duration": "4:11",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 2,
+      "title": "Kid A",
+      "duration": "4:44",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 3,
+      "title": "The National Anthem",
+      "duration": "5:51",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 4,
+      "title": "How to Disappear Completely",
+      "duration": "5:56",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 5,
+      "title": "Treefingers",
+      "duration": "3:42",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 6,
+      "title": "Optimistic",
+      "duration": "5:15",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 7,
+      "title": "In Limbo",
+      "duration": "3:31",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 8,
+      "title": "Idioteque",
+      "duration": "5:09",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 9,
+      "title": "Morning Bell",
+      "duration": "4:35",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 10,
+      "title": "Motion Picture Soundtrack",
+      "duration": "7:01",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Orchestra of St John's",
+        "roles": "Strings"
+      },
+      {
+        "name": "Andy Bush",
+        "roles": "Trumpet"
+      },
+      {
+        "name": "Steve Hamilton",
+        "roles": "Alto saxophone"
+      },
+      {
+        "name": "Martin Hathaway",
+        "roles": "Alto saxophone (etc.)"
+      },
+      {
+        "name": "Andy Hamilton",
+        "roles": "Tenor saxophone"
+      },
+      {
+        "name": "Mark Lockheart",
+        "roles": "Tenor saxophone"
+      },
+      {
+        "name": "Stan Harrison",
+        "roles": "Baritone saxophone"
+      },
+      {
+        "name": "Liam Kirkham",
+        "roles": "Trombone"
+      },
+      {
+        "name": "Mike Kearsey",
+        "roles": "Bass trombone"
+      },
+      {
+        "name": "Henry Binns",
+        "roles": "Rhythm sampling on \"The National Anthem\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Nigel Godrich",
+        "roles": "Production, engineering, mixing"
+      },
+      {
+        "name": "Radiohead",
+        "roles": "Production"
+      },
+      {
+        "name": "Gerard Navarro",
+        "roles": "Production assistance, additional engineering"
+      },
+      {
+        "name": "Graeme Stewart",
+        "roles": "Additional engineering"
+      },
+      {
+        "name": "Stanley",
+        "roles": "Artwork (\"Landscapes, Knives and Glue\")"
+      },
+      {
+        "name": "Tchock",
+        "roles": "Artwork (\"Landscapes, Knives and Glue\")"
+      },
+      {
+        "name": "Chris Blair",
+        "roles": "Mastering"
+      },
+      {
+        "name": "John Lubbock",
+        "roles": "Conducting"
+      },
+      {
+        "name": "Jonny Greenwood",
+        "roles": "Scoring"
+      }
+    ]
+  }
+}

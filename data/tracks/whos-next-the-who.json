@@ -1,0 +1,143 @@
+{
+  "slug": "whos-next-the-who",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Baba O'Riley",
+      "duration": "5:08",
+      "writer": "Pete Townshend",
+      "credit": "Townshend"
+    },
+    {
+      "number": 2,
+      "title": "Bargain",
+      "duration": "5:34",
+      "writer": "Pete Townshend",
+      "credit": "Townshend"
+    },
+    {
+      "number": 3,
+      "title": "Love Ain't for Keeping",
+      "duration": "2:10",
+      "writer": "Pete Townshend",
+      "credit": "Townshend"
+    },
+    {
+      "number": 4,
+      "title": "My Wife",
+      "duration": "3:41",
+      "writer": "Pete Townshend",
+      "credit": "Townshend"
+    },
+    {
+      "number": 5,
+      "title": "The Song Is Over",
+      "duration": "6:14",
+      "writer": "Pete Townshend",
+      "credit": "Townshend"
+    },
+    {
+      "number": 6,
+      "title": "Getting in Tune",
+      "duration": "4:50",
+      "writer": "Pete Townshend",
+      "credit": "Townshend"
+    },
+    {
+      "number": 7,
+      "title": "Going Mobile",
+      "duration": "3:42",
+      "writer": "Pete Townshend",
+      "credit": "Townshend"
+    },
+    {
+      "number": 8,
+      "title": "Behind Blue Eyes",
+      "duration": "3:42",
+      "writer": "Pete Townshend",
+      "credit": "Townshend"
+    },
+    {
+      "number": 9,
+      "title": "Won't Get Fooled Again",
+      "duration": "8:32",
+      "writer": "Pete Townshend",
+      "credit": "Townshend"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Roger Daltrey",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Pete Townshend",
+        "roles": "Guitars, vocals, VCS 3, Lowrey organ, ARP, piano on \"Baba O'Riley\""
+      },
+      {
+        "name": "John Entwistle",
+        "roles": "Bass, vocals, brass, piano on \"My Wife\""
+      },
+      {
+        "name": "Keith Moon",
+        "roles": "Drums, percussion"
+      },
+      {
+        "name": "Nicky Hopkins",
+        "roles": "Piano on \"The Song Is Over\" and \"Getting in Tune\""
+      },
+      {
+        "name": "Dave Arbus",
+        "roles": "Violin on \"Baba O'Riley\""
+      },
+      {
+        "name": "Al Kooper",
+        "roles": "Hammond organ on alternate version of \"Behind Blue Eyes\""
+      },
+      {
+        "name": "Leslie West",
+        "roles": "Lead guitar on Record Plant sessions on \"deluxe edition\" including \"Baby, Don't You Do It\" and \"Love Ain't for Keeping\" (electric version)"
+      }
+    ],
+    "production": [
+      {
+        "name": "The Who",
+        "roles": "Production"
+      },
+      {
+        "name": "Glyn Johns",
+        "roles": "Associate production, recording, mixing"
+      },
+      {
+        "name": "Doug Sax",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Kit Lambert",
+        "roles": "Executive production"
+      },
+      {
+        "name": "Chris Stamp",
+        "roles": "Executive production"
+      },
+      {
+        "name": "Pete Kameron",
+        "roles": "Executive production"
+      },
+      {
+        "name": "John Kosh",
+        "roles": "Album design"
+      },
+      {
+        "name": "Ethan Russell",
+        "roles": "Photography"
+      },
+      {
+        "name": "Steven Wilson",
+        "roles": "Multichannel mixes for the 2023 Who's Next / Life House deluxe set"
+      }
+    ]
+  }
+}

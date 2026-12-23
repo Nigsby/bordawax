@@ -1,0 +1,486 @@
+{
+  "slug": "all-eyez-on-me-2pac",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Ambitionz az a Ridah",
+      "duration": "4:39",
+      "writer": "* Tupac Shakur * Delmar Arnaud",
+      "credit": "Arnaud"
+    },
+    {
+      "number": 2,
+      "title": "All About U",
+      "duration": "4:37",
+      "writer": "* Shakur * Johnny Jackson * Calvin Broadus * Larry Blackmon * Yafeu Fula * Bruce Washington * Thomas Jenkins * Nathaniel Hale",
+      "credit": "Hale"
+    },
+    {
+      "number": 3,
+      "title": "Skandalouz",
+      "duration": "4:09",
+      "writer": "* Shakur * Arnaud",
+      "credit": "Arnaud"
+    },
+    {
+      "number": 4,
+      "title": "Got My Mind Made Up",
+      "duration": "5:13",
+      "writer": "* Shakur * Arnaud * Ricardo Brown * Reginald Noble * Clifford Smith",
+      "credit": "Smith"
+    },
+    {
+      "number": 5,
+      "title": "How Do U Want It",
+      "duration": "4:47",
+      "writer": "* Shakur * Jackson * Bruce Fisher * Quincy Jones * Leon Ware * Stanley Richardson",
+      "credit": "Richardson"
+    },
+    {
+      "number": 6,
+      "title": "2 of Amerikaz Most Wanted",
+      "duration": "4:07",
+      "writer": "* Shakur * Broadus * Arnaud",
+      "credit": "Arnaud"
+    },
+    {
+      "number": 7,
+      "title": "No More Pain",
+      "duration": "6:15",
+      "writer": "* Shakur * Smith * Donald DeGrate * Robert Diggs",
+      "credit": "Diggs"
+    },
+    {
+      "number": 8,
+      "title": "Heartz of Men",
+      "duration": "4:44",
+      "writer": "* Shakur * David Blake * Prince Nelson * George Clinton * Bernie Worrell * William Collins * Clarence Haskins",
+      "credit": "Haskins"
+    },
+    {
+      "number": 9,
+      "title": "Life Goes On",
+      "duration": "5:02",
+      "writer": "* Shakur * Jackson * Charles Simmons * Joseph Jefferson",
+      "credit": "Jefferson"
+    },
+    {
+      "number": 10,
+      "title": "Only God Can Judge Me",
+      "duration": "4:57",
+      "writer": "* Shakur * Doug Rasheed * Anthony Forté * Harold Fretty",
+      "credit": "Fretty"
+    },
+    {
+      "number": 11,
+      "title": "Tradin' War Stories",
+      "duration": "5:30",
+      "writer": "* Shakur * Mike Mosley * James Brown * Ricardo Thomas * Mutah Beale * Malcolm Greenidge * Katari Cox * Betty Newsome * Shawn Thomas",
+      "credit": "Thomas"
+    },
+    {
+      "number": 12,
+      "title": "California Love (Remix)",
+      "duration": "6:25",
+      "writer": "* Shakur * Andre Young * James Anderson * Roger Troutman * Larry Troutman * Norman Durham * Woody Cunningham * Ronnie Hudson * Mikel Hooks * Chris Stainton * Joe Cocker",
+      "credit": "Cocker"
+    },
+    {
+      "number": 13,
+      "title": "I Ain't Mad at Cha",
+      "duration": "4:54",
+      "writer": "* Shakur * Arnaud * Danny Stewart * Etterlene Jordan",
+      "credit": "Jordan"
+    },
+    {
+      "number": 14,
+      "title": "What'z Ya Phone #",
+      "duration": "5:08",
+      "writer": "* Shakur * Jackson",
+      "credit": "Jackson"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "2Pac",
+        "roles": "Associate producer, composer, producer, vocals"
+      },
+      {
+        "name": "Big Syke",
+        "roles": "Vocals"
+      },
+      {
+        "name": "B-Legit",
+        "roles": "Vocals"
+      },
+      {
+        "name": "C-BO",
+        "roles": "Vocals"
+      },
+      {
+        "name": "George Clinton",
+        "roles": "Composer, vocals"
+      },
+      {
+        "name": "Nanci Fletcher",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Dorothy Coleman",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "CPO",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Danny Boy",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Dat Nigga Daz",
+        "roles": "Producer, vocals"
+      },
+      {
+        "name": "Dr. Dre",
+        "roles": "Composer, mixing, producer, vocals"
+      },
+      {
+        "name": "Tha Dogg Pound",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Nate Dogg",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Dramacydal",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Dru Down",
+        "roles": "Vocals"
+      },
+      {
+        "name": "E-40",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Ebony",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Fatal",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Yaki Kadafi",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Jewell",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Puff Johnson",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Jojo the Elf",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Kurupt",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Method Man",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Michel'le",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Nanci Fletcher",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Ken Nahoum",
+        "roles": "Photography"
+      },
+      {
+        "name": "Outlawz",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Rappin' 4-Tay",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Danny Ray",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Redman",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Richie Rich",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Carl \"Butch\" Small",
+        "roles": "Percussion"
+      },
+      {
+        "name": "Stacey Smallie",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Snoop Doggy Dogg",
+        "roles": "Vocals"
+      },
+      {
+        "name": "The Storm",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Sean \"Barney\" Thomas",
+        "roles": "Keyboards"
+      },
+      {
+        "name": "Roger Troutman",
+        "roles": "Composer, vocals, talk box"
+      },
+      {
+        "name": "Natasha Walker",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Danette Williams",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Barbara Wilson",
+        "roles": "Background vocals"
+      },
+      {
+        "name": "Nanci Fletcher",
+        "roles": "Background vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "Suge Knight",
+        "roles": "Executive producer"
+      },
+      {
+        "name": "Norris Anderson",
+        "roles": "Production manager"
+      },
+      {
+        "name": "Delmar \"Daz\" Arnaud",
+        "roles": "Composer"
+      },
+      {
+        "name": "Dave Aron",
+        "roles": "Engineer, mixing"
+      },
+      {
+        "name": "Larry Blackmon",
+        "roles": "Composer"
+      },
+      {
+        "name": "David Blake",
+        "roles": "Composer, mixing, producer, talk box"
+      },
+      {
+        "name": "Bobcat",
+        "roles": "Composer"
+      },
+      {
+        "name": "Calvin Broadus",
+        "roles": "Composer"
+      },
+      {
+        "name": "R. Brown",
+        "roles": "Composer"
+      },
+      {
+        "name": "Larry Chatman",
+        "roles": "Associate producer"
+      },
+      {
+        "name": "Rick Clifford",
+        "roles": "Engineer"
+      },
+      {
+        "name": "G. Clinton Jr.",
+        "roles": "Composer"
+      },
+      {
+        "name": "W. Collins",
+        "roles": "Composer"
+      },
+      {
+        "name": "Kenn Cox",
+        "roles": "Composer"
+      },
+      {
+        "name": "Woody Cunningham",
+        "roles": "Composer"
+      },
+      {
+        "name": "Tommy D. Daugherty",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Robert Diggs",
+        "roles": "Composer"
+      },
+      {
+        "name": "DJ Pooh",
+        "roles": "Composer, mixing, producer"
+      },
+      {
+        "name": "Norman Durham",
+        "roles": "Composer"
+      },
+      {
+        "name": "Bobby Ervin",
+        "roles": "Composer, producer"
+      },
+      {
+        "name": "Brian Gardner",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Michael Geiser",
+        "roles": "Associate engineer"
+      },
+      {
+        "name": "Nathaniel Hale",
+        "roles": "Composer"
+      },
+      {
+        "name": "C. Haskins",
+        "roles": "Composer"
+      },
+      {
+        "name": "Johnny Jackson",
+        "roles": "Composer"
+      },
+      {
+        "name": "Johnny \"J\"",
+        "roles": "Mixing, producer"
+      },
+      {
+        "name": "E. Jordan",
+        "roles": "Composer"
+      },
+      {
+        "name": "Alvin McGill",
+        "roles": "Associate engineer, engineer"
+      },
+      {
+        "name": "Mike Mosley",
+        "roles": "Assistant engineer, composer, mixing, producer"
+      },
+      {
+        "name": "Shirley Murdock",
+        "roles": "Composer"
+      },
+      {
+        "name": "J.P. Pennington",
+        "roles": "Composer"
+      },
+      {
+        "name": "Prince",
+        "roles": "Composer"
+      },
+      {
+        "name": "George Pryce",
+        "roles": "Art direction, design"
+      },
+      {
+        "name": "QD3",
+        "roles": "Composer"
+      },
+      {
+        "name": "Doug Rasheed",
+        "roles": "Composer, producer"
+      },
+      {
+        "name": "Rick Rock",
+        "roles": "Producer"
+      },
+      {
+        "name": "Patrick Shevelin",
+        "roles": "Associate engineer"
+      },
+      {
+        "name": "C. Smith",
+        "roles": "Composer"
+      },
+      {
+        "name": "Henry \"Hendogg\" Smith",
+        "roles": "Illustrations"
+      },
+      {
+        "name": "Troy Staton",
+        "roles": "Engineer"
+      },
+      {
+        "name": "D. Stevens",
+        "roles": "Composer"
+      },
+      {
+        "name": "E. Stevens",
+        "roles": "Composer"
+      },
+      {
+        "name": "D. Stewart",
+        "roles": "Composer"
+      },
+      {
+        "name": "DeVanté Swing",
+        "roles": "Composer, mixing, producer"
+      },
+      {
+        "name": "Roy Tesfay",
+        "roles": "Production co-ordination"
+      },
+      {
+        "name": "Rahiem Prince Thomas",
+        "roles": "Composer"
+      },
+      {
+        "name": "S. Thomas",
+        "roles": "Composer"
+      },
+      {
+        "name": "Larry Troutman",
+        "roles": "Composer"
+      },
+      {
+        "name": "Carlos Warlick",
+        "roles": "Engineer, mixing"
+      },
+      {
+        "name": "Barbara Warren",
+        "roles": "Stylist, unknown contributor role"
+      },
+      {
+        "name": "Bruce Washington",
+        "roles": "Composer"
+      },
+      {
+        "name": "Keston Wright",
+        "roles": "Engineer"
+      }
+    ]
+  }
+}

@@ -58,3 +58,47 @@ To preview locally, serve the repo root with any static server (ES modules don't
 ```sh
 python3 -m http.server 8000
 ```
+
+## To Do
+
+All 193 albums in `albums.json` have a track file in `data/tracks/`. 17 are hand-checked (`"source": "canonical"`); the other 176 were imported from Wikipedia (`"source": "wikipedia"`) and still need review.
+
+### Review imported track files
+
+- [ ] Review the 176 `wikipedia` files (original edition tracklist, writers, personnel) and promote each to `canonical` once checked.
+
+### Fix known data errors
+
+- [ ] Blue (Joni Mitchell): track 9 is a placeholder ("California (alt / Side B opener check)"); "Carey" is missing and the running order needs correcting.
+
+### Fill in missing writers
+
+- [ ] Aquemini (Outkast): track 14
+- [ ] Confessions (Usher): tracks 1, 4, 8
+- [ ] Get Rich or Die Tryin' (50 Cent): track 1 ("Intro")
+- [ ] Live at the Apollo (James Brown): tracks 1–8
+- [ ] My Life in the Bush of Ghosts (Brian Eno & David Byrne): tracks 1–11
+- [ ] Never Mind the Bollocks, Here's the Sex Pistols (Sex Pistols): tracks 3–13, 16
+- [ ] Off the Wall (Michael Jackson): tracks 1, 4, 8, 9
+- [ ] Stankonia (Outkast): tracks 3, 7, 9, 13, 16, 19, 23
+- [ ] Take Care (Drake): tracks 19, 20
+- [ ] The Marshall Mathers LP (Eminem): tracks 1, 4, 6, 12
+- [ ] The Wall (Pink Floyd): tracks 1–8, 10–18, 20, 21, 23, 24, 26
+- [ ] There's a Riot Goin' On (Sly and the Family Stone): tracks 1–12
+
+### Fill in missing durations
+
+- [ ] After the Gold Rush (Neil Young): track 6
+- [ ] Take Care (Drake): tracks 19, 20
+- [ ] The Modern Lovers (The Modern Lovers): tracks 5, 11
+
+### Add personnel
+
+- [ ] Body Talk (Robyn)
+- [ ] Cross (Justice)
+- [ ] Exodus (Bob Marley and the Wailers)
+- [ ] Star Time (James Brown)
+- [ ] The Libertines (The Libertines)
+- [ ] Untrue (Burial)
+- [ ] Up the Bracket (The Libertines)
+- [ ] Voodoo (D'Angelo)

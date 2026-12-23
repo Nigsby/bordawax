@@ -1,0 +1,170 @@
+{
+  "slug": "blood-on-the-tracks-bob-dylan",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Tangled Up in Blue",
+      "duration": "5:42",
+      "writer": "Bob Dylan.",
+      "credit": "Dylan."
+    },
+    {
+      "number": 2,
+      "title": "Simple Twist of Fate",
+      "duration": "4:19",
+      "writer": "Bob Dylan.",
+      "credit": "Dylan."
+    },
+    {
+      "number": 3,
+      "title": "You're a Big Girl Now",
+      "duration": "4:36",
+      "writer": "Bob Dylan.",
+      "credit": "Dylan."
+    },
+    {
+      "number": 4,
+      "title": "Idiot Wind",
+      "duration": "7:48",
+      "writer": "Bob Dylan.",
+      "credit": "Dylan."
+    },
+    {
+      "number": 5,
+      "title": "You're Gonna Make Me Lonesome When You Go",
+      "duration": "2:55",
+      "writer": "Bob Dylan.",
+      "credit": "Dylan."
+    },
+    {
+      "number": 6,
+      "title": "Meet Me in the Morning",
+      "duration": "4:22",
+      "writer": "Bob Dylan.",
+      "credit": "Dylan."
+    },
+    {
+      "number": 7,
+      "title": "Lily, Rosemary and the Jack of Hearts",
+      "duration": "8:51",
+      "writer": "Bob Dylan.",
+      "credit": "Dylan."
+    },
+    {
+      "number": 8,
+      "title": "If You See Her, Say Hello",
+      "duration": "4:49",
+      "writer": "Bob Dylan.",
+      "credit": "Dylan."
+    },
+    {
+      "number": 9,
+      "title": "Shelter from the Storm",
+      "duration": "5:02",
+      "writer": "Bob Dylan.",
+      "credit": "Dylan."
+    },
+    {
+      "number": 10,
+      "title": "Buckets of Rain",
+      "duration": "3:22",
+      "writer": "Bob Dylan.",
+      "credit": "Dylan."
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Bob Dylan",
+        "roles": "Lead vocals, acoustic guitar; mandolin (8); Hammond organ (4); harmonica (1–5, 7, 9)"
+      },
+      {
+        "name": "Chris Weber",
+        "roles": "Acoustic guitar (1, 3, 4, 7); twelve-string guitar (8)"
+      },
+      {
+        "name": "Kevin Odegard",
+        "roles": "Acoustic guitar (1)"
+      },
+      {
+        "name": "Eric Weissberg",
+        "roles": "Acoustic guitar (6)"
+      },
+      {
+        "name": "Charles Brown III",
+        "roles": "Electric guitar (6)"
+      },
+      {
+        "name": "Buddy Cage",
+        "roles": "Pedal steel guitar (6)"
+      },
+      {
+        "name": "Peter Ostroushko",
+        "roles": "Mandolin (8)"
+      },
+      {
+        "name": "Gregg Inhofer",
+        "roles": "Piano (3, 4); keyboards (1); Hammond organ (7, 8)"
+      },
+      {
+        "name": "Thomas McFaul",
+        "roles": "Keyboards (6)"
+      },
+      {
+        "name": "Billy Peterson",
+        "roles": "Bass guitar (1, 4, 7)"
+      },
+      {
+        "name": "Tony Brown",
+        "roles": "Bass guitar (2, 5, 6, 9, 10)"
+      },
+      {
+        "name": "Bill Berg",
+        "roles": "Drums (1, 3, 4, 7, 8)"
+      },
+      {
+        "name": "Richard Crooks",
+        "roles": "Drums (6)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Bob Dylan",
+        "roles": "Producer"
+      },
+      {
+        "name": "Phil Ramone",
+        "roles": "Producer"
+      },
+      {
+        "name": "Philip Rabinowitz",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Paul Martinson",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Glenn Berger",
+        "roles": "Tape operator, assistant engineer"
+      },
+      {
+        "name": "Paul Till",
+        "roles": "Photography"
+      },
+      {
+        "name": "Ron Coro",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Pete Hamill",
+        "roles": "Liner notes"
+      },
+      {
+        "name": "David Oppenheim",
+        "roles": "Illustrations"
+      }
+    ]
+  }
+}

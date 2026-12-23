@@ -1,0 +1,194 @@
+{
+  "slug": "the-downward-spiral-nine-inch-nails",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Mr. Self Destruct",
+      "duration": "4:31",
+      "writer": "Trent Reznor",
+      "credit": "Reznor"
+    },
+    {
+      "number": 2,
+      "title": "Piggy",
+      "duration": "4:24",
+      "writer": "Trent Reznor",
+      "credit": "Reznor"
+    },
+    {
+      "number": 3,
+      "title": "Heresy",
+      "duration": "3:54",
+      "writer": "Trent Reznor",
+      "credit": "Reznor"
+    },
+    {
+      "number": 4,
+      "title": "March of the Pigs",
+      "duration": "2:59",
+      "writer": "Trent Reznor",
+      "credit": "Reznor"
+    },
+    {
+      "number": 5,
+      "title": "Closer",
+      "duration": "6:14",
+      "writer": "Trent Reznor",
+      "credit": "Reznor"
+    },
+    {
+      "number": 6,
+      "title": "Ruiner",
+      "duration": "4:58",
+      "writer": "Trent Reznor",
+      "credit": "Reznor"
+    },
+    {
+      "number": 7,
+      "title": "The Becoming",
+      "duration": "5:31",
+      "writer": "Trent Reznor",
+      "credit": "Reznor"
+    },
+    {
+      "number": 8,
+      "title": "I Do Not Want This",
+      "duration": "5:41",
+      "writer": "Trent Reznor",
+      "credit": "Reznor"
+    },
+    {
+      "number": 9,
+      "title": "Big Man with a Gun",
+      "duration": "1:36",
+      "writer": "Trent Reznor",
+      "credit": "Reznor"
+    },
+    {
+      "number": 10,
+      "title": "A Warm Place",
+      "duration": "3:22",
+      "writer": "Trent Reznor",
+      "credit": "Reznor"
+    },
+    {
+      "number": 11,
+      "title": "Eraser",
+      "duration": "4:53",
+      "writer": "Trent Reznor",
+      "credit": "Reznor"
+    },
+    {
+      "number": 12,
+      "title": "Reptile",
+      "duration": "6:52",
+      "writer": "Trent Reznor",
+      "credit": "Reznor"
+    },
+    {
+      "number": 13,
+      "title": "The Downward Spiral",
+      "duration": "3:58",
+      "writer": "Trent Reznor",
+      "credit": "Reznor"
+    },
+    {
+      "number": 14,
+      "title": "Hurt",
+      "duration": "6:16",
+      "writer": "Trent Reznor",
+      "credit": "Reznor"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Trent Reznor",
+        "roles": "Vocals, all performance except where noted, arranger, producer (all tracks), drum treatments (track 8), mixing (track 14), programming, continuity"
+      },
+      {
+        "name": "Mark \"Flood\" Ellis",
+        "roles": "Producer (tracks 1, 2, 5–7, 10–12), hi-hat programming (track 5), ARP 2600 (track 7), drum treatments (track 8)"
+      },
+      {
+        "name": "Chris Vrenna",
+        "roles": "Drums (track 14), programming, continuity, additional sampling and sound design, additional drums (on \"Burn\"), additional engineering"
+      },
+      {
+        "name": "Adrian Belew",
+        "roles": "Texture generating guitar (track 1), ring mod guitar (track 7)"
+      },
+      {
+        "name": "Danny Lohner",
+        "roles": "Additional guitar (track 9)"
+      },
+      {
+        "name": "Andy Kubiszewski",
+        "roles": "Drums (track 13)"
+      },
+      {
+        "name": "Stephen Perkins",
+        "roles": "Drum performance (track 8)"
+      },
+      {
+        "name": "Charlie Clouser",
+        "roles": "Programming, continuity"
+      },
+      {
+        "name": "David Buckland",
+        "roles": "Photography"
+      },
+      {
+        "name": "Rob Sheridan",
+        "roles": "Package, additional photography (reissue)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Alan Moulder",
+        "roles": "Mixing engineer (tracks 1–8, 10–13), additional engineering"
+      },
+      {
+        "name": "Sean Beavan",
+        "roles": "Mixing engineer (track 9), additional engineering"
+      },
+      {
+        "name": "Bill Kennedy",
+        "roles": "Mixing engineer (track 9), additional engineering"
+      },
+      {
+        "name": "John Aguto",
+        "roles": "Additional engineering"
+      },
+      {
+        "name": "Brian Pollack",
+        "roles": "Additional engineering"
+      },
+      {
+        "name": "Tom Baker",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Bob Ludwig",
+        "roles": "High-resolution mastering (reissue)"
+      },
+      {
+        "name": "James Brown",
+        "roles": "5.1 mix (reissue)"
+      },
+      {
+        "name": "Neal Ferrazzani",
+        "roles": "Assistance (reissue)"
+      },
+      {
+        "name": "Russell Mills",
+        "roles": "Paintings"
+      },
+      {
+        "name": "Gary Talpas",
+        "roles": "Package"
+      }
+    ]
+  }
+}

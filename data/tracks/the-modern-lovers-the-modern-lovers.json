@@ -1,0 +1,189 @@
+{
+  "slug": "the-modern-lovers-the-modern-lovers",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Roadrunner",
+      "duration": "4:04",
+      "writer": "Jonathan Richman",
+      "credit": "Richman"
+    },
+    {
+      "number": 2,
+      "title": "Astral Plane",
+      "duration": "3:00",
+      "writer": "Jonathan Richman",
+      "credit": "Richman"
+    },
+    {
+      "number": 3,
+      "title": "Old World",
+      "duration": "4:00",
+      "writer": "Jonathan Richman",
+      "credit": "Richman"
+    },
+    {
+      "number": 4,
+      "title": "Pablo Picasso",
+      "duration": "4:15",
+      "writer": "Jonathan Richman",
+      "credit": "Richman"
+    },
+    {
+      "number": 5,
+      "title": "",
+      "duration": "",
+      "writer": "Jonathan Richman",
+      "credit": "Richman"
+    },
+    {
+      "number": 6,
+      "title": "She Cracked",
+      "duration": "2:53",
+      "writer": "Jonathan Richman",
+      "credit": "Richman"
+    },
+    {
+      "number": 7,
+      "title": "Hospital",
+      "duration": "5:31",
+      "writer": "Jonathan Richman",
+      "credit": "Richman"
+    },
+    {
+      "number": 8,
+      "title": "Someone I Care About",
+      "duration": "3:37",
+      "writer": "Jonathan Richman",
+      "credit": "Richman"
+    },
+    {
+      "number": 9,
+      "title": "Girl Friend",
+      "duration": "3:51",
+      "writer": "Jonathan Richman",
+      "credit": "Richman"
+    },
+    {
+      "number": 10,
+      "title": "Modern World",
+      "duration": "3:40",
+      "writer": "Jonathan Richman",
+      "credit": "Richman"
+    },
+    {
+      "number": 11,
+      "title": "",
+      "duration": "",
+      "writer": "Jonathan Richman",
+      "credit": "Richman"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Ernie Brooks",
+        "roles": "Bass guitar, background vocals"
+      },
+      {
+        "name": "Jerry Harrison",
+        "roles": "Piano, organ, background vocals, track 6 musical director"
+      },
+      {
+        "name": "Jonathan Richman",
+        "roles": "Vocals, guitars"
+      },
+      {
+        "name": "David Robinson",
+        "roles": "Drums, background vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "John Cale",
+        "roles": "Producer (tracks 1–5, 7)"
+      },
+      {
+        "name": "Robert Appère",
+        "roles": "Co-engineer (tracks 8–9, \"Dignified & Old\")"
+      },
+      {
+        "name": "Allan Mason",
+        "roles": "Co-engineer (tracks 8–9, \"Dignified & Old\")"
+      },
+      {
+        "name": "Gary Phillips",
+        "roles": "Remixing"
+      },
+      {
+        "name": "Matthew King Kaufman",
+        "roles": "Remixing, compilation"
+      },
+      {
+        "name": "Glen Kolotkin",
+        "roles": "Remixing"
+      },
+      {
+        "name": "Jim Blodgett",
+        "roles": "LP co-ordination"
+      },
+      {
+        "name": "T. Lubin",
+        "roles": "LP assistance"
+      },
+      {
+        "name": "George Horn",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Kim Fowley",
+        "roles": "Producer (\"I'm Straight\", \"Government Center\", \"I Wanna Sleep in Your Arms\", \"Dance with Me\" and alternate versions)"
+      },
+      {
+        "name": "Gary Stewart",
+        "roles": "Reissue coordination (1986 edition)"
+      },
+      {
+        "name": "Philip Milstein",
+        "roles": "Research, assistance (1986 edition)"
+      },
+      {
+        "name": "Geoff Gans",
+        "roles": "Repackage art direction (1986 edition)"
+      },
+      {
+        "name": "Monster X",
+        "roles": "Repackage design (1986 edition)"
+      },
+      {
+        "name": "Richard P. Rodgers",
+        "roles": "Front cover photo (1986 edition)"
+      },
+      {
+        "name": "Kevin J. Cummiskey",
+        "roles": "Booklet photos (1986 edition)"
+      },
+      {
+        "name": "Bill Inglot",
+        "roles": "Digital remastering (1986 edition)"
+      },
+      {
+        "name": "Ken Perry",
+        "roles": "Digital remastering (1986 edition)"
+      },
+      {
+        "name": "David Wells",
+        "roles": "Compilation, annotation (2003 edition)"
+      },
+      {
+        "name": "The Town House",
+        "roles": "Remastering (2003 edition)"
+      },
+      {
+        "name": "Antony Amos",
+        "roles": "Coordination (2003 edition)"
+      }
+    ]
+  }
+}

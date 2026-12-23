@@ -1,0 +1,224 @@
+{
+  "slug": "electric-ladyland-the-jimi-hendrix-experience",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "...And the Gods Made Love",
+      "duration": "1:19",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 2,
+      "title": "Have You Ever Been (To Electric Ladyland)",
+      "duration": "2:08",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 3,
+      "title": "Crosstown Traffic",
+      "duration": "2:25",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 4,
+      "title": "Voodoo Chile",
+      "duration": "14:50",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 5,
+      "title": "Little Miss Strange",
+      "duration": "2:47",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 6,
+      "title": "Long Hot Summer Night",
+      "duration": "3:21",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 7,
+      "title": "Come On (Part 1)",
+      "duration": "4:04",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 8,
+      "title": "Gypsy Eyes",
+      "duration": "3:38",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 9,
+      "title": "Burning of the Midnight Lamp",
+      "duration": "3:33",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 10,
+      "title": "Rainy Day, Dream Away",
+      "duration": "3:39",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 11,
+      "title": "1983....(A Merman I Should Turn to Be)",
+      "duration": "13:25",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 12,
+      "title": "Moon, Turn the Tides....Gently Gently Away",
+      "duration": "0:58",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 13,
+      "title": "Still Raining, Still Dreaming",
+      "duration": "4:19",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 14,
+      "title": "House Burning Down",
+      "duration": "4:26",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 15,
+      "title": "All Along the Watchtower",
+      "duration": "3:54",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 16,
+      "title": "Voodoo Child (Slight Return)",
+      "duration": "5:06",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Jimi Hendrix",
+        "roles": "Vocals, guitars, piano, percussion, electric harpsichord; bass guitar on \"Have You Ever Been (To Electric Ladyland)\", \"Long Hot Summer Night\", \"Gypsy Eyes\", \"1983...\", \"House Burning Down\", and \"All Along the Watchtower\"; comb and paper on \"Crosstown Traffic\""
+      },
+      {
+        "name": "Noel Redding",
+        "roles": "Bass guitar, backing vocals on \"Crosstown Traffic\", \"Little Miss Strange\", \"Come On\", \"Burning of the Midnight Lamp\", and \"Voodoo Child (Slight Return)\"; acoustic guitar and lead vocals on \"Little Miss Strange\""
+      },
+      {
+        "name": "Mitch Mitchell",
+        "roles": "Drums, percussion, backing vocals on all tracks except \"Rainy Day, Dream Away\" and \"Still Raining, Still Dreaming\"; lead vocals on \"Little Miss Strange\""
+      },
+      {
+        "name": "Al Kooper",
+        "roles": "Piano on \"Long Hot Summer Night\""
+      },
+      {
+        "name": "Dave Mason",
+        "roles": "Twelve-string guitar on \"All Along the Watchtower\", backing vocals on \"Crosstown Traffic\""
+      },
+      {
+        "name": "Steve Winwood",
+        "roles": "Hammond organ on \"Voodoo Chile\""
+      },
+      {
+        "name": "Jack Casady",
+        "roles": "Bass guitar on \"Voodoo Chile\""
+      },
+      {
+        "name": "Freddie Smith",
+        "roles": "Tenor saxophone on \"Rainy Day, Dream Away\" and \"Still Raining, Still Dreaming\""
+      },
+      {
+        "name": "Mike Finnigan",
+        "roles": "Organ on \"Rainy Day, Dream Away\" and \"Still Raining, Still Dreaming\""
+      },
+      {
+        "name": "Buddy Miles",
+        "roles": "Drums on \"Rainy Day, Dream Away\" and \"Still Raining, Still Dreaming\""
+      },
+      {
+        "name": "Larry Faucette",
+        "roles": "Congas on \"Rainy Day, Dream Away\" and \"Still Raining, Still Dreaming\""
+      },
+      {
+        "name": "Chris Wood",
+        "roles": "Flute on \"1983... (A Merman I Should Turn to Be)\""
+      },
+      {
+        "name": "Brian Jones",
+        "roles": "Percussion on \"All Along the Watchtower\""
+      },
+      {
+        "name": "The Sweet Inspirations",
+        "roles": "Backing vocals on \"Burning of the Midnight Lamp\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Jimi Hendrix",
+        "roles": "Producer, mixing, arrangements, US LP issue liner notes"
+      },
+      {
+        "name": "Eddie Kramer, Gary Kellgren",
+        "roles": "Engineers, mixing"
+      },
+      {
+        "name": "David King",
+        "roles": "UK album sleeve design"
+      },
+      {
+        "name": "David Montgomery",
+        "roles": "UK outer sleeve and inside photography"
+      },
+      {
+        "name": "Karl Ferris",
+        "roles": "US cover design"
+      },
+      {
+        "name": "Ed Thrasher",
+        "roles": "US art direction"
+      },
+      {
+        "name": "Linda Eastman, David Sygall",
+        "roles": "US cover photography"
+      },
+      {
+        "name": "Lee Herschberg",
+        "roles": "Initial compact disc release"
+      },
+      {
+        "name": "Joe Gastwirt",
+        "roles": "1989 compact disc release"
+      },
+      {
+        "name": "Eddie Kramer, George Marino",
+        "roles": "1997 compact disc release"
+      },
+      {
+        "name": "Bernie Grundman, Scott Sedilo",
+        "roles": "2018 anniversary compact disc release"
+      }
+    ]
+  }
+}

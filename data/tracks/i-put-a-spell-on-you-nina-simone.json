@@ -1,0 +1,112 @@
+{
+  "slug": "i-put-a-spell-on-you-nina-simone",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "I Put a Spell on You",
+      "duration": "2:34",
+      "writer": "Jalacy Hawkins",
+      "credit": "Hawkins"
+    },
+    {
+      "number": 2,
+      "title": "Tomorrow Is My Turn",
+      "duration": "2:48",
+      "writer": "Charles Aznavour, Marcel Stellman, Yves Stéphane",
+      "credit": "Aznavour, Stellman, Stéphane"
+    },
+    {
+      "number": 3,
+      "title": "Ne me quitte pas",
+      "duration": "3:34",
+      "writer": "Jacques Brel",
+      "credit": "Brel"
+    },
+    {
+      "number": 4,
+      "title": "Marriage Is for Old Folks",
+      "duration": "3:29",
+      "writer": "Leon Carr, Earl Shuman",
+      "credit": "Carr–Shuman"
+    },
+    {
+      "number": 5,
+      "title": "July Tree",
+      "duration": "2:41",
+      "writer": "Irma Jurist, Eve Merriam",
+      "credit": "Jurist–Merriam"
+    },
+    {
+      "number": 6,
+      "title": "Gimme Some",
+      "duration": "2:57",
+      "writer": "Andy Stroud",
+      "credit": "Stroud"
+    },
+    {
+      "number": 7,
+      "title": "Feeling Good",
+      "duration": "2:53",
+      "writer": "Leslie Bricusse, Anthony Newley",
+      "credit": "Bricusse–Newley"
+    },
+    {
+      "number": 8,
+      "title": "One September Day",
+      "duration": "2:48",
+      "writer": "Rudy Stevenson",
+      "credit": "Stevenson"
+    },
+    {
+      "number": 9,
+      "title": "Blues on Purpose",
+      "duration": "3:16",
+      "writer": "Rudy Stevenson",
+      "credit": "Stevenson"
+    },
+    {
+      "number": 10,
+      "title": "Beautiful Land",
+      "duration": "1:54",
+      "writer": "Leslie Bricusse, Anthony Newley",
+      "credit": "Bricusse–Newley"
+    },
+    {
+      "number": 11,
+      "title": "You've Got to Learn",
+      "duration": "2:41",
+      "writer": "Charles Aznavour, Marcel Stellman",
+      "credit": "Aznavour–Stellman"
+    },
+    {
+      "number": 12,
+      "title": "Take Care of Business",
+      "duration": "2:03",
+      "writer": "Andy Stroud",
+      "credit": "Stroud"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Nina Simone",
+        "roles": "Piano, vocals"
+      },
+      {
+        "name": "Rudy Stevenson",
+        "roles": "Guitar"
+      }
+    ],
+    "production": [
+      {
+        "name": "Hal Mooney",
+        "roles": "Arrangement, conducting"
+      },
+      {
+        "name": "Horace Ott",
+        "roles": "Arrangement, conducting"
+      }
+    ]
+  }
+}

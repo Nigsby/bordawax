@@ -1,0 +1,141 @@
+{
+  "slug": "dry-pj-harvey",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Oh My Lover",
+      "duration": "3:57",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 2,
+      "title": "O Stella",
+      "duration": "2:36",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 3,
+      "title": "Dress",
+      "duration": "3:16",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 4,
+      "title": "Victory",
+      "duration": "3:16",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 5,
+      "title": "Happy and Bleeding",
+      "duration": "4:50",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 6,
+      "title": "Sheela-Na-Gig",
+      "duration": "3:11",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 7,
+      "title": "Hair",
+      "duration": "3:45",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 8,
+      "title": "Joe",
+      "duration": "2:33",
+      "writer": "PJ Harvey, Rob Ellis",
+      "credit": "Harvey–Ellis"
+    },
+    {
+      "number": 9,
+      "title": "Plants and Rags",
+      "duration": "4:09",
+      "writer": "PJ Harvey, Rob Ellis",
+      "credit": "Harvey–Ellis"
+    },
+    {
+      "number": 10,
+      "title": "Fountain",
+      "duration": "3:52",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    },
+    {
+      "number": 11,
+      "title": "Water",
+      "duration": "4:32",
+      "writer": "PJ Harvey",
+      "credit": "Harvey"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "PJ Harvey",
+        "roles": "Vocals, guitar, violin"
+      },
+      {
+        "name": "Steve Vaughan",
+        "roles": "Bass"
+      },
+      {
+        "name": "Rob Ellis",
+        "roles": "Drums, vocals, harmonium"
+      },
+      {
+        "name": "Ian Olliver",
+        "roles": "Bass (3, 5)"
+      },
+      {
+        "name": "Ben Groenevelt",
+        "roles": "Double bass (3)"
+      },
+      {
+        "name": "Mike Paine",
+        "roles": "Guitar (9)"
+      },
+      {
+        "name": "Chas Dickie",
+        "roles": "Cello (9)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Head",
+        "roles": "Production, engineering"
+      },
+      {
+        "name": "PJ Harvey",
+        "roles": "Production"
+      },
+      {
+        "name": "Rob Ellis",
+        "roles": "Production, mixing (5)"
+      },
+      {
+        "name": "Mark Vernon",
+        "roles": "Production (3, 5)"
+      },
+      {
+        "name": "Foothold",
+        "roles": "Layout"
+      },
+      {
+        "name": "Maria Mochnacz",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

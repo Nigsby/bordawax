@@ -1,0 +1,240 @@
+{
+  "slug": "the-great-twenty-eight-chuck-berry",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Maybellene",
+      "duration": "2:18",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 2,
+      "title": "Thirty Days",
+      "duration": "2:24",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 3,
+      "title": "You Can't Catch Me",
+      "duration": "2:42",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 4,
+      "title": "Too Much Monkey Business",
+      "duration": "2:53",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 5,
+      "title": "Brown Eyed Handsome Man",
+      "duration": "2:17",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 6,
+      "title": "Roll Over Beethoven",
+      "duration": "2:23",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 7,
+      "title": "Havana Moon",
+      "duration": "3:05",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 8,
+      "title": "School Days",
+      "duration": "2:40",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 9,
+      "title": "Rock and Roll Music",
+      "duration": "2:30",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 10,
+      "title": "Oh Baby Doll",
+      "duration": "2:33",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 11,
+      "title": "Reelin' and Rockin'",
+      "duration": "3:14",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 12,
+      "title": "Sweet Little Sixteen",
+      "duration": "2:55",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 13,
+      "title": "Johnny B. Goode",
+      "duration": "2:38",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 14,
+      "title": "Around and Around",
+      "duration": "2:35",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 15,
+      "title": "Carol",
+      "duration": "2:46",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 16,
+      "title": "Beautiful Delilah",
+      "duration": "2:08",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 17,
+      "title": "Memphis",
+      "duration": "2:12",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 18,
+      "title": "Sweet Little Rock and Roller",
+      "duration": "2:20",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 19,
+      "title": "Little Queenie",
+      "duration": "2:38",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 20,
+      "title": "Almost Grown",
+      "duration": "2:19",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 21,
+      "title": "Back in the U.S.A.",
+      "duration": "2:25",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 22,
+      "title": "Let It Rock",
+      "duration": "1:50",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 23,
+      "title": "Bye Bye Johnny",
+      "duration": "2:03",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 24,
+      "title": "I'm Talking About You",
+      "duration": "1:48",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 25,
+      "title": "Come On",
+      "duration": "1:50",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 26,
+      "title": "Nadine (Is It You?)",
+      "duration": "2:30",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 27,
+      "title": "No Particular Place to Go",
+      "duration": "2:44",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    },
+    {
+      "number": 28,
+      "title": "I Want to Be Your Driver",
+      "duration": "2:15",
+      "writer": "Chuck Berry",
+      "credit": "Berry"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Chuck Berry",
+        "roles": "Vocals, guitars"
+      },
+      {
+        "name": "Matt Murphy, Jimmy Rogers, (Hubert Sumlin)",
+        "roles": "Electric guitars"
+      },
+      {
+        "name": "Johnny Johnson, Lafayette Leake, Otis Spann, Paul Williams",
+        "roles": "Piano"
+      },
+      {
+        "name": "Willie Dixon",
+        "roles": "Double bass"
+      },
+      {
+        "name": "G Smith, (Jules Blattner)",
+        "roles": "Bass"
+      },
+      {
+        "name": "Gene Barge, L.C. Davis, (James Robinson)",
+        "roles": "Saxophones"
+      },
+      {
+        "name": "Martha Berry, (Etta James), Ecuadors, The Moonglows",
+        "roles": "Backing vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "Jerome Green",
+        "roles": "Maracas"
+      }
+    ]
+  }
+}

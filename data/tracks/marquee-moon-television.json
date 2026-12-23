@@ -1,0 +1,120 @@
+{
+  "slug": "marquee-moon-television",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "See No Evil",
+      "duration": "3:56",
+      "writer": "Tom Verlaine",
+      "credit": "Verlaine"
+    },
+    {
+      "number": 2,
+      "title": "Venus",
+      "duration": "3:48",
+      "writer": "Tom Verlaine",
+      "credit": "Verlaine"
+    },
+    {
+      "number": 3,
+      "title": "Friction",
+      "duration": "4:43",
+      "writer": "Tom Verlaine",
+      "credit": "Verlaine"
+    },
+    {
+      "number": 4,
+      "title": "Marquee Moon",
+      "duration": "9:58",
+      "writer": "Tom Verlaine",
+      "credit": "Verlaine"
+    },
+    {
+      "number": 5,
+      "title": "Elevation",
+      "duration": "5:08",
+      "writer": "Tom Verlaine",
+      "credit": "Verlaine"
+    },
+    {
+      "number": 6,
+      "title": "Guiding Light",
+      "duration": "5:36",
+      "writer": "Tom Verlaine",
+      "credit": "Verlaine"
+    },
+    {
+      "number": 7,
+      "title": "Prove It",
+      "duration": "5:04",
+      "writer": "Tom Verlaine",
+      "credit": "Verlaine"
+    },
+    {
+      "number": 8,
+      "title": "Torn Curtain",
+      "duration": "7:00",
+      "writer": "Tom Verlaine",
+      "credit": "Verlaine"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Billy Ficca",
+        "roles": "Drums"
+      },
+      {
+        "name": "Richard Lloyd",
+        "roles": "Electric guitar (solo on \"See No Evil\", \"Marquee Moon\", \"Elevation\", and \"Guiding Light\"), backing vocals"
+      },
+      {
+        "name": "Fred Smith",
+        "roles": "Bass guitar, backing vocals"
+      },
+      {
+        "name": "Tom Verlaine",
+        "roles": "Electric guitar (solo on \"Venus\", \"Friction\", \"Marquee Moon\", \"Prove It\", and \"Torn Curtain\"), keyboards, lead vocals, production"
+      }
+    ],
+    "production": [
+      {
+        "name": "Jim Boyer",
+        "roles": "Assistant engineering"
+      },
+      {
+        "name": "Greg Calbi",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Jimmy Douglass",
+        "roles": "Assistant mixing"
+      },
+      {
+        "name": "Lee Hulko",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Andy Johns",
+        "roles": "Engineering, mixing, production"
+      },
+      {
+        "name": "Tony Lane",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Billy Lobo",
+        "roles": "Back cover artwork"
+      },
+      {
+        "name": "Robert Mapplethorpe",
+        "roles": "Photography"
+      },
+      {
+        "name": "Randy Mason",
+        "roles": "Assistant mixing"
+      }
+    ]
+  }
+}

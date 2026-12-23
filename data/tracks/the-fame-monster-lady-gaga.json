@@ -1,0 +1,256 @@
+{
+  "slug": "the-fame-monster-lady-gaga",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Bad Romance",
+      "duration": "4:54",
+      "writer": "RedOne, Lady Gaga",
+      "credit": "RedOne–Gaga"
+    },
+    {
+      "number": 2,
+      "title": "Alejandro",
+      "duration": "4:34",
+      "writer": "RedOne, Lady Gaga",
+      "credit": "RedOne–Gaga"
+    },
+    {
+      "number": 3,
+      "title": "Monster",
+      "duration": "4:10",
+      "writer": "RedOne, Lady Gaga, Space Cowboy",
+      "credit": "RedOne, Gaga, Cowboy"
+    },
+    {
+      "number": 4,
+      "title": "Speechless",
+      "duration": "4:31",
+      "writer": "Lady Gaga",
+      "credit": "Gaga"
+    },
+    {
+      "number": 5,
+      "title": "Dance in the Dark",
+      "duration": "4:49",
+      "writer": "Lady Gaga, Fernando Garibay",
+      "credit": "Gaga–Garibay"
+    },
+    {
+      "number": 6,
+      "title": "Telephone",
+      "duration": "3:41",
+      "writer": "Lady Gaga, Rodney Jerkins, LaShawn Daniels, Lazonate Franklin, Beyoncé",
+      "credit": "Gaga, Jerkins, Daniels, Franklin, Beyoncé"
+    },
+    {
+      "number": 7,
+      "title": "So Happy I Could Die",
+      "duration": "3:55",
+      "writer": "Lady Gaga, RedOne, Space Cowboy",
+      "credit": "Gaga, RedOne, Cowboy"
+    },
+    {
+      "number": 8,
+      "title": "Teeth",
+      "duration": "3:41",
+      "writer": "Lady Gaga, Taja Riley, Pete Wyoming Bender, Teddy Riley",
+      "credit": "Gaga, Riley, Bender, Riley"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Lady Gaga",
+        "roles": "Vocals (all tracks); vocal arrangement, background vocals (tracks 1–3, 7); piano (track 4); additional instrumentation, arrangement (track 5); all instruments, programming (track 7)"
+      },
+      {
+        "name": "RedOne",
+        "roles": "All instruments, programming, vocal arrangement, background vocals (tracks 1–3, 7)"
+      },
+      {
+        "name": "Space Cowboy",
+        "roles": "Background vocals (track 3); all instruments, programming (track 7)"
+      },
+      {
+        "name": "Abraham Laboriel Jr.",
+        "roles": "Drums (track 4)"
+      },
+      {
+        "name": "Tal Herzberg",
+        "roles": "Bass (track 4)"
+      },
+      {
+        "name": "John Goux",
+        "roles": "All guitars (track 4)"
+      },
+      {
+        "name": "Fernando Garibay",
+        "roles": "Instrumentation, programming, arrangement (track 5)"
+      },
+      {
+        "name": "Beyoncé",
+        "roles": "Vocals (track 6)"
+      },
+      {
+        "name": "horn (track 8)",
+        "roles": "The Regiment Horns"
+      },
+      {
+        "name": "Eric Jackson",
+        "roles": "Guitars (track 8)"
+      },
+      {
+        "name": "Teyonie",
+        "roles": "Background vocals (track 8)"
+      },
+      {
+        "name": "Stacy Dulan",
+        "roles": "Background vocals (track 8)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Ron Fair",
+        "roles": "Arrangement, conducting (track 4)"
+      },
+      {
+        "name": "Rodney \"Darkchild\" Jerkins",
+        "roles": "All music (track 6)"
+      },
+      {
+        "name": "RedOne",
+        "roles": "Production, vocal editing, recording, engineering (tracks 1–3, 7)"
+      },
+      {
+        "name": "Lady Gaga",
+        "roles": "Co-production (tracks 1–6, 8); production (track 7)"
+      },
+      {
+        "name": "Johnny Severin",
+        "roles": "Vocal editing (tracks 1–3, 7); engineering (tracks 3, 7)"
+      },
+      {
+        "name": "Dave Russell",
+        "roles": "Engineering (tracks 1, 3, 7); tracking engineering, mixing (track 8)"
+      },
+      {
+        "name": "Eelco Bakker",
+        "roles": "Engineering (tracks 1, 2)"
+      },
+      {
+        "name": "Mark \"Spike\" Stent",
+        "roles": "Mixing (tracks 1, 6)"
+      },
+      {
+        "name": "Matty Green",
+        "roles": "Mixing assistance (tracks 1, 6)"
+      },
+      {
+        "name": "Robert Orton",
+        "roles": "Mixing (tracks 2, 3, 5, 7)"
+      },
+      {
+        "name": "Space Cowboy",
+        "roles": "Recording (track 3); production (track 7)"
+      },
+      {
+        "name": "Ron Fair",
+        "roles": "Production (track 4)"
+      },
+      {
+        "name": "Tal Herzberg",
+        "roles": "Co-production, recording engineering (track 4)"
+      },
+      {
+        "name": "Jack Joseph Puig",
+        "roles": "Mixing {track 4)"
+      },
+      {
+        "name": "Frank Wolff",
+        "roles": "Recording engineering (track 4)"
+      },
+      {
+        "name": "Ryan Kennedy",
+        "roles": "Engineering assistance (track 4)"
+      },
+      {
+        "name": "Tal Oz",
+        "roles": "Engineering assistance (track 4)"
+      },
+      {
+        "name": "Joe Cory",
+        "roles": "Engineering assistance (track 4)"
+      },
+      {
+        "name": "Fernando Garibay",
+        "roles": "Production (track 5)"
+      },
+      {
+        "name": "Jonas Wetling",
+        "roles": "Recording engineering, tracking engineering (track 5)"
+      },
+      {
+        "name": "Dan Parry",
+        "roles": "Recording engineering, tracking engineering (track 5)"
+      },
+      {
+        "name": "Christian Delano",
+        "roles": "Recording engineering, tracking engineering (track 5)"
+      },
+      {
+        "name": "Rodney \"Darkchild\" Jerkins",
+        "roles": "Production, mixing (track 6)"
+      },
+      {
+        "name": "Paul Foley",
+        "roles": "Recording (track 6)"
+      },
+      {
+        "name": "Mike \"Handz\" Donaldson",
+        "roles": "Recording (Lady Gaga's vocals), additional vocal production, special effects (track 6)"
+      },
+      {
+        "name": "Hisashi Mizoguchi",
+        "roles": "Recording (Beyoncé's vocals) (track 6)"
+      },
+      {
+        "name": "Takayuki Matsushima",
+        "roles": "Recording assistance (Beyoncé's vocals) (track 6)"
+      },
+      {
+        "name": "Teddy Riley",
+        "roles": "Production, mixing (track 8)"
+      },
+      {
+        "name": "Mike Daly",
+        "roles": "Mixing assistance (track 8)"
+      },
+      {
+        "name": "Vincent Herbert",
+        "roles": "Executive production"
+      },
+      {
+        "name": "Lisa Einhorn Gilder",
+        "roles": "Production coordination"
+      },
+      {
+        "name": "Andrea Ruffalo",
+        "roles": "Production coordination"
+      },
+      {
+        "name": "Gretchen Anderson",
+        "roles": "Production"
+      },
+      {
+        "name": "Julian Peploe Studio",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Hedi Slimane",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

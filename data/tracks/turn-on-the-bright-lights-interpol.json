@@ -1,0 +1,113 @@
+{
+  "slug": "turn-on-the-bright-lights-interpol",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Untitled",
+      "duration": "3:56",
+      "writer": "Paul Banks, Daniel Kessler, Carlos Dengler, Sam Fogarino.",
+      "credit": "Banks, Kessler, Dengler, Fogarino."
+    },
+    {
+      "number": 2,
+      "title": "Obstacle 1",
+      "duration": "4:11",
+      "writer": "Paul Banks, Daniel Kessler, Carlos Dengler, Sam Fogarino.",
+      "credit": "Banks, Kessler, Dengler, Fogarino."
+    },
+    {
+      "number": 3,
+      "title": "NYC",
+      "duration": "4:20",
+      "writer": "Paul Banks, Daniel Kessler, Carlos Dengler, Sam Fogarino.",
+      "credit": "Banks, Kessler, Dengler, Fogarino."
+    },
+    {
+      "number": 4,
+      "title": "PDA",
+      "duration": "4:59",
+      "writer": "Paul Banks, Daniel Kessler, Carlos Dengler, Sam Fogarino.",
+      "credit": "Banks, Kessler, Dengler, Fogarino."
+    },
+    {
+      "number": 5,
+      "title": "Say Hello to the Angels",
+      "duration": "4:28",
+      "writer": "Paul Banks, Daniel Kessler, Carlos Dengler, Sam Fogarino.",
+      "credit": "Banks, Kessler, Dengler, Fogarino."
+    },
+    {
+      "number": 6,
+      "title": "Hands Away",
+      "duration": "3:05",
+      "writer": "Paul Banks, Daniel Kessler, Carlos Dengler, Sam Fogarino.",
+      "credit": "Banks, Kessler, Dengler, Fogarino."
+    },
+    {
+      "number": 7,
+      "title": "Obstacle 2",
+      "duration": "3:47",
+      "writer": "Paul Banks, Daniel Kessler, Carlos Dengler, Sam Fogarino.",
+      "credit": "Banks, Kessler, Dengler, Fogarino."
+    },
+    {
+      "number": 8,
+      "title": "Stella Was a Diver and She Was Always Down",
+      "duration": "6:28",
+      "writer": "Paul Banks, Daniel Kessler, Carlos Dengler, Sam Fogarino.",
+      "credit": "Banks, Kessler, Dengler, Fogarino."
+    },
+    {
+      "number": 9,
+      "title": "Roland",
+      "duration": "3:35",
+      "writer": "Paul Banks, Daniel Kessler, Carlos Dengler, Sam Fogarino.",
+      "credit": "Banks, Kessler, Dengler, Fogarino."
+    },
+    {
+      "number": 10,
+      "title": "The New",
+      "duration": "6:07",
+      "writer": "Paul Banks, Daniel Kessler, Carlos Dengler, Sam Fogarino.",
+      "credit": "Banks, Kessler, Dengler, Fogarino."
+    },
+    {
+      "number": 11,
+      "title": "Leif Erikson",
+      "duration": "4:00",
+      "writer": "Paul Banks, Daniel Kessler, Carlos Dengler, Sam Fogarino.",
+      "credit": "Banks, Kessler, Dengler, Fogarino."
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Paul Banks",
+        "roles": "Vocals, guitar"
+      },
+      {
+        "name": "Daniel Kessler",
+        "roles": "Guitar, vocals on \"PDA\""
+      },
+      {
+        "name": "Carlos D",
+        "roles": "Bass guitar, keyboards"
+      },
+      {
+        "name": "Samuel Fogarino",
+        "roles": "Drums, percussion"
+      }
+    ],
+    "production": [
+      {
+        "name": "Sean McCabe",
+        "roles": "Photography, design"
+      },
+      {
+        "name": "Andrew Zaeh",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

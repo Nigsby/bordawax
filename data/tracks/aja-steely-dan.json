@@ -1,0 +1,145 @@
+{
+  "slug": "aja-steely-dan",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Black Cow",
+      "duration": "5:10",
+      "writer": "Walter Becker, Donald Fagen",
+      "credit": "Becker–Fagen"
+    },
+    {
+      "number": 2,
+      "title": "Aja",
+      "duration": "7:57",
+      "writer": "Walter Becker, Donald Fagen",
+      "credit": "Becker–Fagen"
+    },
+    {
+      "number": 3,
+      "title": "Deacon Blues",
+      "duration": "7:35",
+      "writer": "Walter Becker, Donald Fagen",
+      "credit": "Becker–Fagen"
+    },
+    {
+      "number": 4,
+      "title": "Peg",
+      "duration": "3:57",
+      "writer": "Walter Becker, Donald Fagen",
+      "credit": "Becker–Fagen"
+    },
+    {
+      "number": 5,
+      "title": "Home at Last",
+      "duration": "5:35",
+      "writer": "Walter Becker, Donald Fagen",
+      "credit": "Becker–Fagen"
+    },
+    {
+      "number": 6,
+      "title": "I Got the News",
+      "duration": "5:07",
+      "writer": "Walter Becker, Donald Fagen",
+      "credit": "Becker–Fagen"
+    },
+    {
+      "number": 7,
+      "title": "Josie",
+      "duration": "4:33",
+      "writer": "Walter Becker, Donald Fagen",
+      "credit": "Becker–Fagen"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Tom Scott",
+        "roles": "Horn arrangements and conducting of horns"
+      }
+    ],
+    "production": [
+      {
+        "name": "Chuck Findley, Lou McCreary, Dick \"Slyde\" Hyde",
+        "roles": "Brass"
+      },
+      {
+        "name": "Stephen Diener",
+        "roles": "Executive producer"
+      },
+      {
+        "name": "Gary Katz",
+        "roles": "Producer"
+      },
+      {
+        "name": "Roger Nichols",
+        "roles": "Executive engineer, engineer"
+      },
+      {
+        "name": "Elliot Scheiner, Bill Schnee, Al Schmitt",
+        "roles": "Engineers"
+      },
+      {
+        "name": "Bernie Grundman",
+        "roles": "Mastering engineer"
+      },
+      {
+        "name": "Barbara Miller",
+        "roles": "Production coordinator"
+      },
+      {
+        "name": "Stuart \"Dinky\" Dawson",
+        "roles": "Sound consultant"
+      },
+      {
+        "name": "Irving Azoff",
+        "roles": "Management"
+      },
+      {
+        "name": "Leonard Freedman",
+        "roles": "Bagman"
+      },
+      {
+        "name": "Karen Stanley",
+        "roles": "Covert operations"
+      },
+      {
+        "name": "Oz Studios",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Patricia Mitsui, Geoff Westen",
+        "roles": "Design"
+      },
+      {
+        "name": "Hideki Fujii",
+        "roles": "Cover photo"
+      },
+      {
+        "name": "Walter Becker, Dorothy A. White",
+        "roles": "Inside photos of Donald Fagen and Walter Becker"
+      },
+      {
+        "name": "Roger Nichols",
+        "roles": "Remastering engineer"
+      },
+      {
+        "name": "Beth Stempel",
+        "roles": "Coordinator"
+      },
+      {
+        "name": "Vartan",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Mike Diehl",
+        "roles": "Design"
+      },
+      {
+        "name": "Daniel Levitin",
+        "roles": "Consultant"
+      }
+    ]
+  }
+}

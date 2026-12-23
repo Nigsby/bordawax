@@ -1,0 +1,145 @@
+{
+  "slug": "franz-ferdinand-franz-ferdinand",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Jacqueline",
+      "duration": "3:49",
+      "writer": "Alex Kapranos, Nick McCarthy, Bob Hardy",
+      "credit": "Kapranos, McCarthy, Hardy"
+    },
+    {
+      "number": 2,
+      "title": "Tell Her Tonight",
+      "duration": "2:17",
+      "writer": "Alex Kapranos, Nick McCarthy",
+      "credit": "Kapranos–McCarthy"
+    },
+    {
+      "number": 3,
+      "title": "Take Me Out",
+      "duration": "3:57",
+      "writer": "Alex Kapranos, Nick McCarthy",
+      "credit": "Kapranos–McCarthy"
+    },
+    {
+      "number": 4,
+      "title": "The Dark of the Matinée",
+      "duration": "4:03",
+      "writer": "Alex Kapranos, Nick McCarthy, Bob Hardy",
+      "credit": "Kapranos, McCarthy, Hardy"
+    },
+    {
+      "number": 5,
+      "title": "Auf Achse",
+      "duration": "4:19",
+      "writer": "Alex Kapranos, Nick McCarthy",
+      "credit": "Kapranos–McCarthy"
+    },
+    {
+      "number": 6,
+      "title": "Cheating on You",
+      "duration": "2:36",
+      "writer": "Alex Kapranos, Nick McCarthy",
+      "credit": "Kapranos–McCarthy"
+    },
+    {
+      "number": 7,
+      "title": "This Fire",
+      "duration": "4:14",
+      "writer": "Alex Kapranos, Nick McCarthy",
+      "credit": "Kapranos–McCarthy"
+    },
+    {
+      "number": 8,
+      "title": "Darts of Pleasure",
+      "duration": "2:59",
+      "writer": "Alex Kapranos, Nick McCarthy",
+      "credit": "Kapranos–McCarthy"
+    },
+    {
+      "number": 9,
+      "title": "Michael",
+      "duration": "3:21",
+      "writer": "Alex Kapranos, Nick McCarthy",
+      "credit": "Kapranos–McCarthy"
+    },
+    {
+      "number": 10,
+      "title": "Come on Home",
+      "duration": "3:46",
+      "writer": "Alex Kapranos, Nick McCarthy",
+      "credit": "Kapranos–McCarthy"
+    },
+    {
+      "number": 11,
+      "title": "40'",
+      "duration": "3:24",
+      "writer": "Alex Kapranos, Nick McCarthy",
+      "credit": "Kapranos–McCarthy"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Alex Kapranos",
+        "roles": "Lead vocals, guitar"
+      },
+      {
+        "name": "Nick McCarthy",
+        "roles": "Guitar, backing vocals, keyboards"
+      },
+      {
+        "name": "Bob Hardy",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Paul Thomson",
+        "roles": "Drums"
+      }
+    ],
+    "production": [
+      {
+        "name": "Vivian Lewis",
+        "roles": "Back cover"
+      },
+      {
+        "name": "Joe Dilworth",
+        "roles": "Band photo"
+      },
+      {
+        "name": "Roxanne Clifford",
+        "roles": "Black and white photo"
+      },
+      {
+        "name": "Martin Clark",
+        "roles": "Label photo"
+      },
+      {
+        "name": "Franz Ferdinand and Matthew Cooper",
+        "roles": "Other artwork"
+      },
+      {
+        "name": "Tore Johansson",
+        "roles": "Producer"
+      },
+      {
+        "name": "Franz Ferdinand",
+        "roles": "Producer (2, 7)"
+      },
+      {
+        "name": "Jens Lindgård",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Stefan Kvarnström",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Steve Rooke",
+        "roles": "Mastering (Abbey Road)"
+      }
+    ]
+  }
+}

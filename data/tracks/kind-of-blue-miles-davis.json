@@ -1,0 +1,79 @@
+{
+  "slug": "kind-of-blue-miles-davis",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "So What",
+      "duration": "9:22",
+      "writer": "Miles Davis",
+      "credit": "Davis"
+    },
+    {
+      "number": 2,
+      "title": "Freddie Freeloader",
+      "duration": "9:46",
+      "writer": "Miles Davis",
+      "credit": "Davis"
+    },
+    {
+      "number": 3,
+      "title": "Blue in Green",
+      "duration": "5:27",
+      "writer": "Miles Davis, Bill Evans",
+      "credit": "Davis–Evans"
+    },
+    {
+      "number": 4,
+      "title": "All Blues",
+      "duration": "11:33",
+      "writer": "Miles Davis",
+      "credit": "Davis"
+    },
+    {
+      "number": 5,
+      "title": "Flamenco Sketches",
+      "duration": "9:26",
+      "writer": "Miles Davis, Bill Evans",
+      "credit": "Davis–Evans"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Miles Davis",
+        "roles": "Trumpet"
+      },
+      {
+        "name": "Julian \"Cannonball\" Adderley",
+        "roles": "Alto saxophone except on \"Blue in Green\" and live version of \"So What\""
+      },
+      {
+        "name": "John Coltrane",
+        "roles": "Tenor saxophone"
+      },
+      {
+        "name": "Bill Evans",
+        "roles": "Piano except on \"Freddie Freeloader\" and live version of \"So What\""
+      },
+      {
+        "name": "Wynton Kelly",
+        "roles": "Piano on \"Freddie Freeloader\" and live version of \"So What\""
+      },
+      {
+        "name": "Paul Chambers",
+        "roles": "Double bass"
+      },
+      {
+        "name": "Jimmy Cobb",
+        "roles": "Drums"
+      }
+    ],
+    "production": [
+      {
+        "name": "Fred Plaut",
+        "roles": "Recording engineer (not credited on liner notes)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "slug": "the-velvet-underground-nico-the-velvet-underground-and-nico",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Sunday Morning",
+      "duration": "2:53",
+      "writer": "Lou Reed",
+      "credit": "Reed"
+    },
+    {
+      "number": 2,
+      "title": "I'm Waiting for the Man",
+      "duration": "4:37",
+      "writer": "Lou Reed",
+      "credit": "Reed"
+    },
+    {
+      "number": 3,
+      "title": "Femme Fatale",
+      "duration": "2:35",
+      "writer": "Lou Reed",
+      "credit": "Reed"
+    },
+    {
+      "number": 4,
+      "title": "Venus in Furs",
+      "duration": "5:07",
+      "writer": "Lou Reed",
+      "credit": "Reed"
+    },
+    {
+      "number": 5,
+      "title": "Run Run Run",
+      "duration": "4:18",
+      "writer": "Lou Reed",
+      "credit": "Reed"
+    },
+    {
+      "number": 6,
+      "title": "All Tomorrow's Parties",
+      "duration": "5:55",
+      "writer": "Lou Reed",
+      "credit": "Reed"
+    },
+    {
+      "number": 7,
+      "title": "Heroin",
+      "duration": "7:05",
+      "writer": "Lou Reed",
+      "credit": "Reed"
+    },
+    {
+      "number": 8,
+      "title": "There She Goes Again",
+      "duration": "2:30",
+      "writer": "Lou Reed",
+      "credit": "Reed"
+    },
+    {
+      "number": 9,
+      "title": "I'll Be Your Mirror",
+      "duration": "2:16",
+      "writer": "Lou Reed",
+      "credit": "Reed"
+    },
+    {
+      "number": 10,
+      "title": "The Black Angel's Death Song",
+      "duration": "3:10",
+      "writer": "Lou Reed",
+      "credit": "Reed"
+    },
+    {
+      "number": 11,
+      "title": "European Son",
+      "duration": "7:40",
+      "writer": "Lou Reed",
+      "credit": "Reed"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Lou Reed",
+        "roles": "Lead guitar, ostrich guitar, vocals"
+      },
+      {
+        "name": "John Cale",
+        "roles": "Electric viola, bass guitar, piano, celeste on \"Sunday Morning\""
+      },
+      {
+        "name": "Sterling Morrison",
+        "roles": "Rhythm guitar, bass guitar, backing vocals"
+      },
+      {
+        "name": "Maureen Tucker",
+        "roles": "Percussion"
+      }
+    ],
+    "production": [
+      {
+        "name": "Nico",
+        "roles": "Chanteuse"
+      },
+      {
+        "name": "Andy Warhol",
+        "roles": "Producer (all tracks except \"Sunday Morning\")"
+      },
+      {
+        "name": "Tom Wilson",
+        "roles": "Producer on \"Sunday Morning\""
+      },
+      {
+        "name": "Norman Dolph",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Omi Haden",
+        "roles": "Engineer"
+      },
+      {
+        "name": "John Licata",
+        "roles": "Engineer"
+      }
+    ]
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "slug": "the-bends-radiohead",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Planet Telex",
+      "duration": "4:19",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 2,
+      "title": "The Bends",
+      "duration": "4:06",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 3,
+      "title": "High and Dry",
+      "duration": "4:17",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 4,
+      "title": "Fake Plastic Trees",
+      "duration": "4:50",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 5,
+      "title": "Bones",
+      "duration": "3:09",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 6,
+      "title": "(Nice Dream)",
+      "duration": "3:53",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 7,
+      "title": "Just",
+      "duration": "3:54",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 8,
+      "title": "My Iron Lung",
+      "duration": "4:36",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 9,
+      "title": "Bullet Proof... I Wish I Was",
+      "duration": "3:28",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 10,
+      "title": "Black Star",
+      "duration": "4:07",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 11,
+      "title": "Sulk",
+      "duration": "3:42",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    },
+    {
+      "number": 12,
+      "title": "Street Spirit (Fade Out)",
+      "duration": "4:12",
+      "writer": "Radiohead",
+      "credit": "Radiohead"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Thom Yorke",
+        "roles": "Voice, guitar, piano; string arrangements"
+      },
+      {
+        "name": "Jonny Greenwood",
+        "roles": "Guitar, organ, recorder, synthesiser, piano; string arrangements"
+      },
+      {
+        "name": "Ed O'Brien",
+        "roles": "Guitar, voice"
+      },
+      {
+        "name": "Colin Greenwood",
+        "roles": "Bass"
+      },
+      {
+        "name": "Philip Selway",
+        "roles": "Drums"
+      },
+      {
+        "name": "Caroline Lavelle",
+        "roles": "Cello"
+      },
+      {
+        "name": "John Matthias",
+        "roles": "Viola, violin"
+      }
+    ],
+    "production": [
+      {
+        "name": "John Leckie",
+        "roles": "Production (all except 3 and 10), mixing (tracks 8, 12), engineering, additional mixing (track 2)"
+      },
+      {
+        "name": "Radiohead",
+        "roles": "Production (tracks 3, 10), mixing (track 8)"
+      },
+      {
+        "name": "Nigel Godrich",
+        "roles": "Production (track 10), engineering"
+      },
+      {
+        "name": "Jim Warren",
+        "roles": "Production (track 3)"
+      },
+      {
+        "name": "Sean Slade",
+        "roles": "Mixing (tracks 1–7, 9–11)"
+      },
+      {
+        "name": "Paul Q. Kolderie",
+        "roles": "Mixing (tracks 1–7, 9–11)"
+      },
+      {
+        "name": "Chris Brown",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Guy Massey",
+        "roles": "Engineering assistance"
+      },
+      {
+        "name": "Shelley Saunders",
+        "roles": "Engineering assistance"
+      },
+      {
+        "name": "Chris Blair",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Stanley Donwood",
+        "roles": "Artwork"
+      },
+      {
+        "name": "The White Chocolate Farm",
+        "roles": "Artwork"
+      },
+      {
+        "name": "Green Ink",
+        "roles": "Painting"
+      }
+    ]
+  }
+}

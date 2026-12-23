@@ -1,0 +1,121 @@
+{
+  "slug": "are-you-experienced-the-jimi-hendrix-experience",
+  "source": "canonical",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Foxy Lady",
+      "duration": "3:10",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 2,
+      "title": "Manic Depression",
+      "duration": "3:31",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 3,
+      "title": "Red House",
+      "duration": "3:45",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 4,
+      "title": "Can You See Me",
+      "duration": "2:35",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 5,
+      "title": "Love or Confusion",
+      "duration": "3:05",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 6,
+      "title": "I Don't Live Today",
+      "duration": "3:48",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 7,
+      "title": "May This Be Love",
+      "duration": "2:55",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 8,
+      "title": "Fire",
+      "duration": "2:30",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 9,
+      "title": "3rd Stone from the Sun",
+      "duration": "6:30",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 10,
+      "title": "Remember",
+      "duration": "2:43",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    },
+    {
+      "number": 11,
+      "title": "Are You Experienced",
+      "duration": "4:02",
+      "writer": "Jimi Hendrix",
+      "credit": "Hendrix"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Jimi Hendrix",
+        "roles": "Guitars, vocals; piano on \"Are You Experienced?\""
+      },
+      {
+        "name": "Noel Redding",
+        "roles": "Bass guitar (except on \"Red House\"); rhythm guitar on \"Red House\"; backing vocals on \"Foxy Lady,\" \"Fire\" and \"Purple Haze\""
+      },
+      {
+        "name": "Mitch Mitchell",
+        "roles": "Drums; percussion on \"Stone Free\" and \"Can You See Me\"; backing vocals on \"Fire\""
+      },
+      {
+        "name": "The Breakaways",
+        "roles": "Backing vocals on \"Hey Joe\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Chas Chandler",
+        "roles": "Producer"
+      },
+      {
+        "name": "Dave Siddle",
+        "roles": "Engineering on \"Manic Depression\", \"Can You See Me\", \"Love or Confusion\", \"I Don't Live Today\", \"Fire\", \"Remember\", \"Hey Joe\", \"Stone Free\", \"Purple Haze\", \"51st Anniversary\", and \"The Wind Cries Mary\""
+      },
+      {
+        "name": "Eddie Kramer",
+        "roles": "Engineering on \"The Wind Cries Mary\", \"Are You Experienced?\", and \"Red House\"; additional engineering on \"Love or Confusion\", \"Fire\", \"Third Stone from the Sun\", and \"Highway Chile\""
+      },
+      {
+        "name": "Mike Ross",
+        "roles": "Engineering on \"Foxy Lady\", \"Red House\", and \"Third Stone from the Sun\""
+      }
+    ]
+  }
+}

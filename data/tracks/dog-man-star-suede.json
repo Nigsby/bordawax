@@ -1,0 +1,204 @@
+{
+  "slug": "dog-man-star-suede",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Introducing the Band",
+      "duration": "2:38",
+      "writer": "Brett Anderson, Bernard Butler",
+      "credit": "Anderson–Butler"
+    },
+    {
+      "number": 2,
+      "title": "We Are the Pigs",
+      "duration": "4:19",
+      "writer": "Brett Anderson, Bernard Butler",
+      "credit": "Anderson–Butler"
+    },
+    {
+      "number": 3,
+      "title": "Heroine",
+      "duration": "3:22",
+      "writer": "Brett Anderson, Bernard Butler",
+      "credit": "Anderson–Butler"
+    },
+    {
+      "number": 4,
+      "title": "The Wild Ones",
+      "duration": "4:50",
+      "writer": "Brett Anderson, Bernard Butler",
+      "credit": "Anderson–Butler"
+    },
+    {
+      "number": 5,
+      "title": "Daddy's Speeding",
+      "duration": "5:22",
+      "writer": "Brett Anderson, Bernard Butler",
+      "credit": "Anderson–Butler"
+    },
+    {
+      "number": 6,
+      "title": "The Power",
+      "duration": "4:31",
+      "writer": "Brett Anderson, Bernard Butler",
+      "credit": "Anderson–Butler"
+    },
+    {
+      "number": 7,
+      "title": "New Generation",
+      "duration": "4:37",
+      "writer": "Brett Anderson, Bernard Butler",
+      "credit": "Anderson–Butler"
+    },
+    {
+      "number": 8,
+      "title": "This Hollywood Life",
+      "duration": "3:50",
+      "writer": "Brett Anderson, Bernard Butler",
+      "credit": "Anderson–Butler"
+    },
+    {
+      "number": 9,
+      "title": "The 2 of Us",
+      "duration": "5:45",
+      "writer": "Brett Anderson, Bernard Butler",
+      "credit": "Anderson–Butler"
+    },
+    {
+      "number": 10,
+      "title": "Black or Blue",
+      "duration": "3:48",
+      "writer": "Brett Anderson, Bernard Butler",
+      "credit": "Anderson–Butler"
+    },
+    {
+      "number": 11,
+      "title": "The Asphalt World",
+      "duration": "9:25",
+      "writer": "Brett Anderson, Bernard Butler",
+      "credit": "Anderson–Butler"
+    },
+    {
+      "number": 12,
+      "title": "Still Life",
+      "duration": "5:23",
+      "writer": "Brett Anderson, Bernard Butler",
+      "credit": "Anderson–Butler"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Brett Anderson",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Bernard Butler",
+        "roles": "Guitars, piano, additional instrumentation (credited as \"things\")"
+      },
+      {
+        "name": "Simon Gilbert",
+        "roles": "Drums"
+      },
+      {
+        "name": "Mat Osman",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Phil Overhead",
+        "roles": "Percussion"
+      },
+      {
+        "name": "Simon Clarke",
+        "roles": "Trumpet"
+      },
+      {
+        "name": "Roddy Lorimer",
+        "roles": "Saxophone, flute"
+      },
+      {
+        "name": "Richard Edwards",
+        "roles": "Trombone"
+      },
+      {
+        "name": "Andrew Cronshaw",
+        "roles": "Cimbalon, ba-wu flute"
+      },
+      {
+        "name": "Tessa Niles",
+        "roles": "Additional vocals"
+      },
+      {
+        "name": "The Tricycle Theatre Workshop",
+        "roles": "Children vocals"
+      }
+    ],
+    "production": [
+      {
+        "name": "Ed Buller",
+        "roles": "Production, engineering"
+      },
+      {
+        "name": "Gary Stout",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Tracii Sherman",
+        "roles": "Assistance"
+      },
+      {
+        "name": "Bob Ludwig",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Sinfonia of London",
+        "roles": "Orchestra"
+      },
+      {
+        "name": "Brian Gascoigne",
+        "roles": "Arrangements, conducting"
+      },
+      {
+        "name": "Brett Anderson",
+        "roles": "Sleeve concept, art direction"
+      },
+      {
+        "name": "Brian Cannon",
+        "roles": "Sleeve design"
+      },
+      {
+        "name": "Karen Davies",
+        "roles": "Sleeve co-ordination"
+      },
+      {
+        "name": "Joanne Leonard",
+        "roles": "Sleeve photography"
+      },
+      {
+        "name": "Jo Spence and Terry Dennett",
+        "roles": "Additional photography"
+      },
+      {
+        "name": "Karlheinz Poll",
+        "roles": "Additional photography"
+      },
+      {
+        "name": "David Loehr",
+        "roles": "Additional photography"
+      },
+      {
+        "name": "Philip Jones Griffiths",
+        "roles": "Additional photography"
+      },
+      {
+        "name": "Della Grace",
+        "roles": "Additional photography"
+      },
+      {
+        "name": "Christian Vogt",
+        "roles": "Additional photography"
+      }
+    ]
+  }
+}

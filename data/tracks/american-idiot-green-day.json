@@ -1,0 +1,179 @@
+{
+  "slug": "american-idiot-green-day",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "American Idiot",
+      "duration": "2:54",
+      "writer": "Billie Joe Armstrong, Green Day",
+      "credit": "Armstrong–Day"
+    },
+    {
+      "number": 2,
+      "title": "Jesus of Suburbia\", I. \"Jesus of Suburbia\" (1:51), II. \"City of the Damned\" (1:51), III. \"I Don't Care\" (1:43), IV. \"Dearly Beloved\" (1:05), V. \"Tales of Another Broken Home",
+      "duration": "9:08",
+      "writer": "Billie Joe Armstrong, Green Day",
+      "credit": "Armstrong–Day"
+    },
+    {
+      "number": 3,
+      "title": "Holiday",
+      "duration": "3:52",
+      "writer": "Billie Joe Armstrong, Green Day",
+      "credit": "Armstrong–Day"
+    },
+    {
+      "number": 4,
+      "title": "Boulevard of Broken Dreams",
+      "duration": "4:22",
+      "writer": "Billie Joe Armstrong, Green Day",
+      "credit": "Armstrong–Day"
+    },
+    {
+      "number": 5,
+      "title": "Are We the Waiting",
+      "duration": "2:42",
+      "writer": "Billie Joe Armstrong, Green Day",
+      "credit": "Armstrong–Day"
+    },
+    {
+      "number": 6,
+      "title": "St. Jimmy",
+      "duration": "2:56",
+      "writer": "Billie Joe Armstrong, Green Day",
+      "credit": "Armstrong–Day"
+    },
+    {
+      "number": 7,
+      "title": "Give Me Novacaine",
+      "duration": "3:25",
+      "writer": "Billie Joe Armstrong, Green Day",
+      "credit": "Armstrong–Day"
+    },
+    {
+      "number": 8,
+      "title": "She's a Rebel",
+      "duration": "2:00",
+      "writer": "Billie Joe Armstrong, Green Day",
+      "credit": "Armstrong–Day"
+    },
+    {
+      "number": 9,
+      "title": "Extraordinary Girl",
+      "duration": "3:33",
+      "writer": "Billie Joe Armstrong, Green Day",
+      "credit": "Armstrong–Day"
+    },
+    {
+      "number": 10,
+      "title": "Letterbomb",
+      "duration": "4:05",
+      "writer": "Billie Joe Armstrong, Green Day",
+      "credit": "Armstrong–Day"
+    },
+    {
+      "number": 11,
+      "title": "Wake Me Up When September Ends",
+      "duration": "4:45",
+      "writer": "Billie Joe Armstrong, Green Day",
+      "credit": "Armstrong–Day"
+    },
+    {
+      "number": 12,
+      "title": "Homecoming\", I. \"The Death of St. Jimmy\" (2:24), II. \"East 12th St.\" (1:38), III. \"Nobody Likes You\" (Mike Dirnt) (1:21), IV. \"Rock and Roll Girlfriend\" (Tré Cool) (0:44), V. \"We're Coming Home Again",
+      "duration": "9:18",
+      "writer": "Billie Joe Armstrong, Green Day",
+      "credit": "Armstrong–Day"
+    },
+    {
+      "number": 13,
+      "title": "Whatsername",
+      "duration": "4:14",
+      "writer": "Billie Joe Armstrong, Green Day",
+      "credit": "Armstrong–Day"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Billie Joe Armstrong",
+        "roles": "Guitar, lead vocals"
+      },
+      {
+        "name": "Mike Dirnt",
+        "roles": "Bass, backing vocals; lead vocals on \"Nobody Likes You\" (section in \"Homecoming\") and \"Governator\" (deluxe bonus track)"
+      },
+      {
+        "name": "Tré Cool",
+        "roles": "Drums, percussion; lead vocals on \"Rock and Roll Girlfriend\" (section in \"Homecoming\")"
+      },
+      {
+        "name": "Rob Cavallo",
+        "roles": "Piano"
+      },
+      {
+        "name": "Jason Freese",
+        "roles": "Saxophone"
+      },
+      {
+        "name": "Kathleen Hanna",
+        "roles": "Guest vocals on \"Letterbomb\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Rob Cavallo",
+        "roles": "Producer"
+      },
+      {
+        "name": "Green Day",
+        "roles": "Producers"
+      },
+      {
+        "name": "Doug McKean",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Brian \"Dr. Vibb\" Vibberts",
+        "roles": "Assistant engineer (Ocean Way Recording)"
+      },
+      {
+        "name": "Greg \"Stimie\" Burns",
+        "roles": "Assistant engineer (Ocean Way Recording)"
+      },
+      {
+        "name": "Jimmy Hoyson",
+        "roles": "Assistant engineer (Capitol)"
+      },
+      {
+        "name": "Joe Brown",
+        "roles": "Assistant engineer (Capitol)"
+      },
+      {
+        "name": "Chris Dugan",
+        "roles": "Additional engineering (880)"
+      },
+      {
+        "name": "Reto Peter",
+        "roles": "Additional engineering (880)"
+      },
+      {
+        "name": "Chris Lord-Alge",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Dmitar \"Dim-e\" Krnjaic",
+        "roles": "Assistant mix engineer"
+      },
+      {
+        "name": "Ted Jensen",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Chris Bilheimer",
+        "roles": "Art direction and design"
+      }
+    ]
+  }
+}

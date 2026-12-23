@@ -1,0 +1,110 @@
+{
+  "slug": "paid-in-full-eric-b-rakim",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "I Ain't No Joke",
+      "duration": "3:54",
+      "writer": "Eric B",
+      "credit": "B"
+    },
+    {
+      "number": 2,
+      "title": "Eric B. Is on the Cut",
+      "duration": "3:48",
+      "writer": "Eric B",
+      "credit": "B"
+    },
+    {
+      "number": 3,
+      "title": "My Melody",
+      "duration": "6:46",
+      "writer": "Eric B",
+      "credit": "B"
+    },
+    {
+      "number": 4,
+      "title": "I Know You Got Soul",
+      "duration": "4:45",
+      "writer": "Eric B",
+      "credit": "B"
+    },
+    {
+      "number": 5,
+      "title": "Move the Crowd",
+      "duration": "3:49",
+      "writer": "Eric B",
+      "credit": "B"
+    },
+    {
+      "number": 6,
+      "title": "Paid in Full",
+      "duration": "3:50",
+      "writer": "Eric B",
+      "credit": "B"
+    },
+    {
+      "number": 7,
+      "title": "As the Rhyme Goes On",
+      "duration": "4:00",
+      "writer": "Eric B",
+      "credit": "B"
+    },
+    {
+      "number": 8,
+      "title": "Chinese Arithmetic",
+      "duration": "4:07",
+      "writer": "Eric B",
+      "credit": "B"
+    },
+    {
+      "number": 9,
+      "title": "Eric B. Is President",
+      "duration": "6:20",
+      "writer": "Eric B",
+      "credit": "B"
+    },
+    {
+      "number": 10,
+      "title": "Extended Beat",
+      "duration": "3:49",
+      "writer": "Eric B",
+      "credit": "B"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Ron Contarsy",
+        "roles": "Photography"
+      }
+    ],
+    "production": [
+      {
+        "name": "Ruth Kaplan",
+        "roles": "Art direction"
+      },
+      {
+        "name": "Patrick Adams",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Robert Hill",
+        "roles": "Executive producer"
+      },
+      {
+        "name": "Herb Powers",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Eric B. & Rakim",
+        "roles": "Producers"
+      },
+      {
+        "name": "Marley Marl",
+        "roles": "Remixing"
+      }
+    ]
+  }
+}

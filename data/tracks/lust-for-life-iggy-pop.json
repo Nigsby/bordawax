@@ -1,0 +1,135 @@
+{
+  "slug": "lust-for-life-iggy-pop",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Lust for Life",
+      "duration": "5:13",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 2,
+      "title": "Sixteen",
+      "duration": "2:26",
+      "writer": "Iggy Pop",
+      "credit": "Pop"
+    },
+    {
+      "number": 3,
+      "title": "Some Weird Sin",
+      "duration": "3:42",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 4,
+      "title": "The Passenger",
+      "duration": "4:44",
+      "writer": "Ricky Gardiner",
+      "credit": "Gardiner"
+    },
+    {
+      "number": 5,
+      "title": "Tonight",
+      "duration": "3:39",
+      "writer": "David Bowie",
+      "credit": "Bowie"
+    },
+    {
+      "number": 6,
+      "title": "Success",
+      "duration": "4:25",
+      "writer": "David Bowie, Ricky Gardiner",
+      "credit": "Bowie–Gardiner"
+    },
+    {
+      "number": 7,
+      "title": "Turn Blue",
+      "duration": "6:56",
+      "writer": "David Bowie, Warren Peace",
+      "credit": "Bowie–Peace"
+    },
+    {
+      "number": 8,
+      "title": "Neighborhood Threat",
+      "duration": "3:25",
+      "writer": "David Bowie, Ricky Gardiner",
+      "credit": "Bowie–Gardiner"
+    },
+    {
+      "number": 9,
+      "title": "Fall in Love with Me",
+      "duration": "6:30",
+      "writer": "David Bowie, Hunt Sales, Tony Sales",
+      "credit": "Bowie, Sales, Sales"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Iggy Pop",
+        "roles": "Vocals"
+      },
+      {
+        "name": "David Bowie",
+        "roles": "Keyboards, piano, organ, backing vocals"
+      },
+      {
+        "name": "Carlos Alomar",
+        "roles": "Rhythm guitar, backing vocals, lead guitar (\"Lust for Life\", \"Turn Blue\")"
+      },
+      {
+        "name": "Ricky Gardiner",
+        "roles": "Lead guitar, backing vocals, drums (\"Fall in Love with Me\")"
+      },
+      {
+        "name": "Warren Peace",
+        "roles": "Keyboards and backing vocals (\"Turn Blue\")"
+      },
+      {
+        "name": "Tony Fox Sales",
+        "roles": "Bass, backing vocals, guitar (\"Fall in Love with Me\")"
+      },
+      {
+        "name": "Hunt Sales",
+        "roles": "Drums, backing vocals, bass (\"Fall in Love with Me\")"
+      }
+    ],
+    "production": [
+      {
+        "name": "Iggy Pop",
+        "roles": "Producer (as Bewlay Bros.)"
+      },
+      {
+        "name": "David Bowie",
+        "roles": "Producer (as Bewlay Bros.)"
+      },
+      {
+        "name": "Colin Thurston",
+        "roles": "Producer (as Bewlay Bros.), engineer, mastering engineer (UK)"
+      },
+      {
+        "name": "Eduard Meyer",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Ian Cooper",
+        "roles": "Mastering engineer (UK)"
+      },
+      {
+        "name": "Greg Calbi",
+        "roles": "Mastering engineer (US)"
+      },
+      {
+        "name": "Richard Robinson",
+        "roles": "Mastering engineer (US)"
+      },
+      {
+        "name": "Andrew Kent",
+        "roles": "Cover photography"
+      }
+    ]
+  }
+}

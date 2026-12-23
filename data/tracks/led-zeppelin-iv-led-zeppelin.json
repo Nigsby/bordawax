@@ -1,0 +1,116 @@
+{
+  "slug": "led-zeppelin-iv-led-zeppelin",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Black Dog",
+      "duration": "4:55",
+      "writer": "Jimmy Page, Robert Plant, John Paul Jones",
+      "credit": "Page, Plant, Jones"
+    },
+    {
+      "number": 2,
+      "title": "Rock and Roll",
+      "duration": "3:40",
+      "writer": "Jimmy Page, Robert Plant, John Paul Jones, John Bonham",
+      "credit": "Page, Plant, Jones, Bonham"
+    },
+    {
+      "number": 3,
+      "title": "The Battle of Evermore",
+      "duration": "5:51",
+      "writer": "Jimmy Page, Robert Plant",
+      "credit": "Page–Plant"
+    },
+    {
+      "number": 4,
+      "title": "Stairway to Heaven",
+      "duration": "8:02",
+      "writer": "Jimmy Page, Robert Plant",
+      "credit": "Page–Plant"
+    },
+    {
+      "number": 5,
+      "title": "Misty Mountain Hop",
+      "duration": "4:38",
+      "writer": "Jimmy Page, Robert Plant, John Paul Jones",
+      "credit": "Page, Plant, Jones"
+    },
+    {
+      "number": 6,
+      "title": "Four Sticks",
+      "duration": "4:45",
+      "writer": "Jimmy Page, Robert Plant",
+      "credit": "Page–Plant"
+    },
+    {
+      "number": 7,
+      "title": "Going to California",
+      "duration": "3:32",
+      "writer": "Jimmy Page, Robert Plant",
+      "credit": "Page–Plant"
+    },
+    {
+      "number": 8,
+      "title": "When the Levee Breaks",
+      "duration": "7:08",
+      "writer": "Jimmy Page, Robert Plant, John Paul Jones, John Bonham, Memphis Minnie",
+      "credit": "Page, Plant, Jones, Bonham, Minnie"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Jimmy Page",
+        "roles": "Electric and acoustic guitars, mandolin on \"The Battle of Evermore\", production, mastering, digital remastering"
+      },
+      {
+        "name": "Robert Plant",
+        "roles": "Vocals, harmonica on \"When the Levee Breaks\""
+      },
+      {
+        "name": "John Paul Jones",
+        "roles": "Bass, electric piano, mandolin, recorders, synthesiser"
+      },
+      {
+        "name": "John Bonham",
+        "roles": "Drums"
+      },
+      {
+        "name": "Sandy Denny",
+        "roles": "Duet vocals on \"The Battle of Evermore\""
+      },
+      {
+        "name": "Ian Stewart",
+        "roles": "Piano on \"Rock and Roll\""
+      }
+    ],
+    "production": [
+      {
+        "name": "George Chkiantz",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Andy Johns",
+        "roles": "Engineering, mixing"
+      },
+      {
+        "name": "Peter Grant",
+        "roles": "Executive production"
+      },
+      {
+        "name": "Barrington Colby M.O.M.",
+        "roles": "The Hermit illustration"
+      },
+      {
+        "name": "Keith Morris",
+        "roles": "Photography"
+      },
+      {
+        "name": "Graphreaks",
+        "roles": "Design coordination"
+      }
+    ]
+  }
+}

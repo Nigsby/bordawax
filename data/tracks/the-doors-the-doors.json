@@ -1,0 +1,129 @@
+{
+  "slug": "the-doors-the-doors",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Break On Through (To the Other Side)",
+      "duration": "2:25",
+      "writer": "the Doors",
+      "credit": "Doors"
+    },
+    {
+      "number": 2,
+      "title": "Soul Kitchen",
+      "duration": "3:30",
+      "writer": "the Doors",
+      "credit": "Doors"
+    },
+    {
+      "number": 3,
+      "title": "The Crystal Ship",
+      "duration": "2:30",
+      "writer": "the Doors",
+      "credit": "Doors"
+    },
+    {
+      "number": 4,
+      "title": "Twentieth Century Fox",
+      "duration": "2:30",
+      "writer": "the Doors",
+      "credit": "Doors"
+    },
+    {
+      "number": 5,
+      "title": "Alabama Song (Whisky Bar)",
+      "duration": "3:15",
+      "writer": "Bertolt Brecht, Kurt Weill",
+      "credit": "Brecht–Weill"
+    },
+    {
+      "number": 6,
+      "title": "Light My Fire",
+      "duration": "7:06",
+      "writer": "the Doors",
+      "credit": "Doors"
+    },
+    {
+      "number": 7,
+      "title": "Back Door Man",
+      "duration": "3:30",
+      "writer": "Willie Dixon",
+      "credit": "Dixon"
+    },
+    {
+      "number": 8,
+      "title": "I Looked at You",
+      "duration": "2:18",
+      "writer": "the Doors",
+      "credit": "Doors"
+    },
+    {
+      "number": 9,
+      "title": "End of the Night",
+      "duration": "2:49",
+      "writer": "the Doors",
+      "credit": "Doors"
+    },
+    {
+      "number": 10,
+      "title": "Take It as It Comes",
+      "duration": "2:13",
+      "writer": "the Doors",
+      "credit": "Doors"
+    },
+    {
+      "number": 11,
+      "title": "The End",
+      "duration": "11:35",
+      "writer": "the Doors",
+      "credit": "Doors"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Jim Morrison",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Ray Manzarek",
+        "roles": "Organ, piano, keyboard bass; backing vocals and marxophone on \"Alabama Song (Whisky Bar)\""
+      },
+      {
+        "name": "Robby Krieger",
+        "roles": "Guitar; bass guitar on \"Soul Kitchen\" and \"Back Door Man\"; backing vocals on \"Alabama Song (Whisky Bar)\""
+      },
+      {
+        "name": "John Densmore",
+        "roles": "Drums, backing vocals on \"Alabama Song (Whisky Bar)\", tambourine on \"The End\""
+      },
+      {
+        "name": "Larry Knechtel",
+        "roles": "Bass guitar on \"Soul Kitchen\", \"Twentieth Century Fox\", \"Light My Fire\", \"I Looked at You\" and \"Take It as It Comes\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Paul A. Rothchild",
+        "roles": "Production; backing vocals on \"Alabama Song (Whisky Bar)\""
+      },
+      {
+        "name": "Bruce Botnick",
+        "roles": "Engineering"
+      },
+      {
+        "name": "Joel Brodsky",
+        "roles": "Back cover photography"
+      },
+      {
+        "name": "Guy Webster",
+        "roles": "Front cover photography"
+      },
+      {
+        "name": "William S. Harvey",
+        "roles": "Art direction and design"
+      }
+    ]
+  }
+}

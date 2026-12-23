@@ -1,0 +1,184 @@
+{
+  "slug": "hatful-of-hollow-the-smiths",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "William, It Was Really Nothing",
+      "duration": "2:09",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 2,
+      "title": "What Difference Does It Make?",
+      "duration": "3:11",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 3,
+      "title": "These Things Take Time",
+      "duration": "2:32",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 4,
+      "title": "This Charming Man",
+      "duration": "2:42",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 5,
+      "title": "How Soon Is Now?",
+      "duration": "6:44",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 6,
+      "title": "Handsome Devil",
+      "duration": "2:47",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 7,
+      "title": "Hand in Glove",
+      "duration": "3:13",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 8,
+      "title": "Still Ill",
+      "duration": "3:32",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 9,
+      "title": "Heaven Knows I'm Miserable Now",
+      "duration": "3:33",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 10,
+      "title": "This Night Has Opened My Eyes",
+      "duration": "3:39",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 11,
+      "title": "You've Got Everything Now",
+      "duration": "4:18",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 12,
+      "title": "Accept Yourself",
+      "duration": "4:01",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 13,
+      "title": "Girl Afraid",
+      "duration": "2:48",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 14,
+      "title": "Back to the Old House",
+      "duration": "3:02",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 15,
+      "title": "Reel Around the Fountain",
+      "duration": "5:51",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    },
+    {
+      "number": 16,
+      "title": "Please Please Please Let Me Get What I Want",
+      "duration": "1:50",
+      "writer": "Morrissey, Johnny Marr",
+      "credit": "Morrissey–Marr"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Morrissey",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Johnny Marr",
+        "roles": "Guitars, harmonica, mandolins; slide guitar on \"How Soon Is Now?\""
+      },
+      {
+        "name": "Andy Rourke",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Mike Joyce",
+        "roles": "Drums; tambourine"
+      },
+      {
+        "name": "John Porter",
+        "roles": "Electronic percussion on \"How Soon Is Now?\""
+      }
+    ],
+    "production": [
+      {
+        "name": "Roger Pusey",
+        "roles": "Producer (2, 4, 6, 8, 10, 14, 15)"
+      },
+      {
+        "name": "Dale Griffin",
+        "roles": "Producer (3, 11)"
+      },
+      {
+        "name": "John Porter",
+        "roles": "Producer (1, 5, 9, 12, 13, 16)"
+      },
+      {
+        "name": "The Smiths",
+        "roles": "Producers (7)"
+      },
+      {
+        "name": "Morrissey",
+        "roles": "Sleeve"
+      },
+      {
+        "name": "Caryn Gough",
+        "roles": "Layout"
+      },
+      {
+        "name": "Martin Colley",
+        "roles": "Engineer (3, 11)"
+      },
+      {
+        "name": "Mike Robinson",
+        "roles": "Engineer (12)"
+      },
+      {
+        "name": "Gilles Decroix",
+        "roles": "Cover photographer"
+      },
+      {
+        "name": "Fabrice Colette",
+        "roles": "Cover model"
+      }
+    ]
+  }
+}

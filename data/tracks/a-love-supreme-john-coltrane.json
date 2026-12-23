@@ -1,0 +1,168 @@
+{
+  "slug": "a-love-supreme-john-coltrane",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Acknowledgement",
+      "duration": "7:42",
+      "writer": "John Coltrane, published by Jowcol Music",
+      "credit": "Coltrane–Music"
+    },
+    {
+      "number": 2,
+      "title": "Resolution",
+      "duration": "7:20",
+      "writer": "John Coltrane, published by Jowcol Music",
+      "credit": "Coltrane–Music"
+    },
+    {
+      "number": 3,
+      "title": "Pursuance",
+      "duration": "10:41",
+      "writer": "John Coltrane, published by Jowcol Music",
+      "credit": "Coltrane–Music"
+    },
+    {
+      "number": 4,
+      "title": "Psalm",
+      "duration": "7:05",
+      "writer": "John Coltrane, published by Jowcol Music",
+      "credit": "Coltrane–Music"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "John Coltrane",
+        "roles": "Bandleader, liner notes, vocals, tenor saxophone"
+      },
+      {
+        "name": "McCoy Tyner",
+        "roles": "Piano"
+      },
+      {
+        "name": "Jimmy Garrison",
+        "roles": "Double bass"
+      },
+      {
+        "name": "Elvin Jones",
+        "roles": "Drums, gong, timpani"
+      },
+      {
+        "name": "Joe Alper",
+        "roles": "Photography (CD reissue)"
+      },
+      {
+        "name": "Jason Claiborne",
+        "roles": "Graphics (CD reissue)"
+      },
+      {
+        "name": "Lee Tanner",
+        "roles": "Photography (CD reissue)"
+      },
+      {
+        "name": "Esmond Edwards",
+        "roles": "Photography (deluxe edition)"
+      },
+      {
+        "name": "Chuck Stewart",
+        "roles": "Photography (deluxe edition)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Archie Shepp",
+        "roles": "Tenor saxophone on alternate takes of \"Acknowledgement\""
+      },
+      {
+        "name": "Art Davis",
+        "roles": "Double bass on alternate takes of \"Acknowledgement\""
+      },
+      {
+        "name": "Rudy Van Gelder",
+        "roles": "Engineering and mastering"
+      },
+      {
+        "name": "Bob Thiele",
+        "roles": "Production and cover photo"
+      },
+      {
+        "name": "George Gray / Viceroy",
+        "roles": "Cover design"
+      },
+      {
+        "name": "Victor Kalin",
+        "roles": "Gatefold illustration"
+      },
+      {
+        "name": "Joe Lebow",
+        "roles": "Liner design"
+      },
+      {
+        "name": "Erick Labson",
+        "roles": "Digital remastering (CD reissue)"
+      },
+      {
+        "name": "Kevin Reeves",
+        "roles": "Mastering (SACD)"
+      },
+      {
+        "name": "Michael Cuscuna",
+        "roles": "Liner notes, production, and remastering (deluxe edition)"
+      },
+      {
+        "name": "Hollis King",
+        "roles": "Art direction (CD reissue)"
+      },
+      {
+        "name": "Ken Druker",
+        "roles": "Production (deluxe edition)"
+      },
+      {
+        "name": "Ashley Kahn",
+        "roles": "Liner notes and production (deluxe edition)"
+      },
+      {
+        "name": "Peter Keepnews",
+        "roles": "Notes editing (deluxe edition)"
+      },
+      {
+        "name": "Hollis King",
+        "roles": "Art direction (deluxe edition)"
+      },
+      {
+        "name": "Bryan Koniarz",
+        "roles": "Production (deluxe edition)"
+      },
+      {
+        "name": "Edward O'Dowd",
+        "roles": "Design (deluxe edition)"
+      },
+      {
+        "name": "Mark Smith",
+        "roles": "Production assistance (deluxe edition)"
+      },
+      {
+        "name": "Sherniece Smith",
+        "roles": "Art coordination and production (deluxe edition)"
+      },
+      {
+        "name": "Bill Levenson",
+        "roles": "Reissue supervisor (SACD)"
+      },
+      {
+        "name": "Cameron Mizell",
+        "roles": "Production coordination (SACD)"
+      },
+      {
+        "name": "Ron Warwell",
+        "roles": "Design (SACD)"
+      },
+      {
+        "name": "Isabelle Wong",
+        "roles": "Package design (SACD)"
+      }
+    ]
+  }
+}

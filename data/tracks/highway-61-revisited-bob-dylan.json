@@ -1,0 +1,143 @@
+{
+  "slug": "highway-61-revisited-bob-dylan",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Like a Rolling Stone",
+      "duration": "6:13",
+      "writer": "Bob Dylan. The timings are for the stereo mix – the mono mix totals nearly 3 minutes less, with most of the difference accounted for by songs 3, 6, 8.",
+      "credit": "less, 3, 6, 8."
+    },
+    {
+      "number": 2,
+      "title": "Tombstone Blues",
+      "duration": "5:56",
+      "writer": "Bob Dylan. The timings are for the stereo mix – the mono mix totals nearly 3 minutes less, with most of the difference accounted for by songs 3, 6, 8.",
+      "credit": "less, 3, 6, 8."
+    },
+    {
+      "number": 3,
+      "title": "It Takes a Lot to Laugh, It Takes a Train to Cry",
+      "duration": "4:09",
+      "writer": "Bob Dylan. The timings are for the stereo mix – the mono mix totals nearly 3 minutes less, with most of the difference accounted for by songs 3, 6, 8.",
+      "credit": "less, 3, 6, 8."
+    },
+    {
+      "number": 4,
+      "title": "From a Buick 6",
+      "duration": "3:19",
+      "writer": "Bob Dylan. The timings are for the stereo mix – the mono mix totals nearly 3 minutes less, with most of the difference accounted for by songs 3, 6, 8.",
+      "credit": "less, 3, 6, 8."
+    },
+    {
+      "number": 5,
+      "title": "Ballad of a Thin Man",
+      "duration": "5:58",
+      "writer": "Bob Dylan. The timings are for the stereo mix – the mono mix totals nearly 3 minutes less, with most of the difference accounted for by songs 3, 6, 8.",
+      "credit": "less, 3, 6, 8."
+    },
+    {
+      "number": 6,
+      "title": "Queen Jane Approximately",
+      "duration": "5:31",
+      "writer": "Bob Dylan. The timings are for the stereo mix – the mono mix totals nearly 3 minutes less, with most of the difference accounted for by songs 3, 6, 8.",
+      "credit": "less, 3, 6, 8."
+    },
+    {
+      "number": 7,
+      "title": "Highway 61 Revisited",
+      "duration": "3:30",
+      "writer": "Bob Dylan. The timings are for the stereo mix – the mono mix totals nearly 3 minutes less, with most of the difference accounted for by songs 3, 6, 8.",
+      "credit": "less, 3, 6, 8."
+    },
+    {
+      "number": 8,
+      "title": "Just Like Tom Thumb's Blues",
+      "duration": "5:32",
+      "writer": "Bob Dylan. The timings are for the stereo mix – the mono mix totals nearly 3 minutes less, with most of the difference accounted for by songs 3, 6, 8.",
+      "credit": "less, 3, 6, 8."
+    },
+    {
+      "number": 9,
+      "title": "Desolation Row",
+      "duration": "11:21",
+      "writer": "Bob Dylan. The timings are for the stereo mix – the mono mix totals nearly 3 minutes less, with most of the difference accounted for by songs 3, 6, 8.",
+      "credit": "less, 3, 6, 8."
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Bob Dylan",
+        "roles": "Vocals, guitars, harmonica; piano (track 5), Acme siren (track 7)"
+      },
+      {
+        "name": "Mike Bloomfield",
+        "roles": "Electric guitar"
+      },
+      {
+        "name": "Charlie McCoy",
+        "roles": "Guitar (track 9)"
+      },
+      {
+        "name": "Al Kooper",
+        "roles": "Organ, piano"
+      },
+      {
+        "name": "Paul Griffin",
+        "roles": "Piano, organ"
+      },
+      {
+        "name": "Frank Owens",
+        "roles": "Piano"
+      },
+      {
+        "name": "Harvey Brooks",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Russ Savakus",
+        "roles": "Bass guitar; upright bass (track 9)"
+      },
+      {
+        "name": "Joe Macho Jr.",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "Bobby Gregg",
+        "roles": "Drums"
+      },
+      {
+        "name": "Sam Lay",
+        "roles": "Drums (track 6)"
+      },
+      {
+        "name": "Bruce Langhorne",
+        "roles": "Tambourine (track 1)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Bob Johnston",
+        "roles": "Producer"
+      },
+      {
+        "name": "Tom Wilson",
+        "roles": "Producer (\"Like a Rolling Stone\")"
+      },
+      {
+        "name": "Daniel Kramer, Don Hunstein",
+        "roles": "Photography"
+      },
+      {
+        "name": "Steve Berkowitz",
+        "roles": "Hybrid SACD reissue production"
+      },
+      {
+        "name": "Greg Calbi",
+        "roles": "Hybrid SACD reissue remastering"
+      }
+    ]
+  }
+}

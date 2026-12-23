@@ -1,0 +1,228 @@
+{
+  "slug": "the-chronic-dr-dre",
+  "source": "canonical",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "The Chronic (Intro)",
+      "duration": "1:57",
+      "writer": "Andre Young, Calvin Broadus, Colin Wolfe",
+      "credit": "Young, Broadus, Wolfe"
+    },
+    {
+      "number": 2,
+      "title": "Fuck wit Dre Day (And Everybody's Celebratin')",
+      "duration": "4:52",
+      "writer": "Andre Young, Calvin Broadus, Colin Wolfe, David Spradley, Garry Shider, George Clinton",
+      "credit": "Young, Broadus, Wolfe, Spradley, Shider, Clinton"
+    },
+    {
+      "number": 3,
+      "title": "Let Me Ride",
+      "duration": "4:21",
+      "writer": "Andre Young, Calvin Broadus, George Clinton, Bernie Worrell, Eric Collins, William Collins",
+      "credit": "Young, Broadus, Clinton, Worrell, Collins, Collins"
+    },
+    {
+      "number": 4,
+      "title": "The Day the Niggaz Took Over",
+      "duration": "4:33",
+      "writer": "Andre Young, Calvin Broadus, Eric Collins, Delmar Arnaud, Lawrence Parker, Toni Colandreo",
+      "credit": "Young, Broadus, Collins, Arnaud, Parker, Colandreo"
+    },
+    {
+      "number": 5,
+      "title": "Nuthin' but a 'G' Thang",
+      "duration": "3:58",
+      "writer": "Andre Young, Calvin Broadus, Frederick Knight, Leon Haywood, Tracy Curry",
+      "credit": "Young, Broadus, Knight, Haywood, Curry"
+    },
+    {
+      "number": 6,
+      "title": "Deeez Nuuuts",
+      "duration": "5:06",
+      "writer": "Andre Young, Calvin Broadus, Delmar Arnaud, Colin Wolfe, Nathaniel Hale",
+      "credit": "Young, Broadus, Arnaud, Wolfe, Hale"
+    },
+    {
+      "number": 7,
+      "title": "Lil' Ghetto Boy",
+      "duration": "5:27",
+      "writer": "Andre Young, Calvin Broadus, Tracy Curry",
+      "credit": "Young, Broadus, Curry"
+    },
+    {
+      "number": 8,
+      "title": "A Nigga Witta Gun",
+      "duration": "3:52",
+      "writer": "Andre Young, Calvin Broadus, Tracy Curry, Callie Cheek, Dennis White, Johnny Smith, Kevin Bell, Kevin Lassiter, Michael Cheek, Peter Duarte, Ray Wright, Ronald Bell, Wilson Beckett",
+      "credit": "Young, Broadus, Curry, Cheek, White, Smith, Bell, Lassiter, Cheek, Duarte, Wright, Bell, Beckett"
+    },
+    {
+      "number": 9,
+      "title": "Rat-Tat-Tat-Tat",
+      "duration": "3:48",
+      "writer": "Andre Young, Calvin Broadus",
+      "credit": "Young–Broadus"
+    },
+    {
+      "number": 10,
+      "title": "The $20 Sack Pyramid (skit)",
+      "duration": "2:53",
+      "writer": "Andre Young, Calvin Broadus, Tracy Curry",
+      "credit": "Young, Broadus, Curry"
+    },
+    {
+      "number": 11,
+      "title": "Lyrical Gangbang",
+      "duration": "4:04",
+      "writer": "Andre Young, Calvin Broadus, Tracy Curry, Delmar Arnaud, Eric Collins, Yvette Allen, Donny Hathaway, Ricardo Brown",
+      "credit": "Young, Broadus, Curry, Arnaud, Collins, Allen, Hathaway, Brown"
+    },
+    {
+      "number": 12,
+      "title": "High Powered",
+      "duration": "2:44",
+      "writer": "Andre Young, Colin Wolfe, Eric Collins",
+      "credit": "Young, Wolfe, Collins"
+    },
+    {
+      "number": 13,
+      "title": "The Doctor's Office (skit)",
+      "duration": "1:04",
+      "writer": "Andre Young, Yvette Allen, Jewell Peyton, Kevin Lewis",
+      "credit": "Young, Allen, Peyton, Lewis"
+    },
+    {
+      "number": 14,
+      "title": "Stranded on Death Row",
+      "duration": "4:47",
+      "writer": "Andre Young, Ricardo Brown, Eric Collins, Calvin Broadus, Yvette Allen, Isaac Hayes",
+      "credit": "Young, Brown, Collins, Broadus, Allen, Hayes"
+    },
+    {
+      "number": 15,
+      "title": "The Roach (The Chronic Outro)",
+      "duration": "4:36",
+      "writer": "Andre Young, Delmar Arnaud, Eric Collins, Yvette Allen, William Collins, Bernie Worrell, George Clinton",
+      "credit": "Young, Arnaud, Collins, Allen, Collins, Worrell, Clinton"
+    },
+    {
+      "number": 16,
+      "title": "Bitches Ain't Shit",
+      "duration": "4:48",
+      "writer": "Andre Young, Calvin Broadus, Colin Wolfe, Delmar Arnaud, Ricardo Brown, Tracy Curry",
+      "credit": "Young, Broadus, Wolfe, Arnaud, Brown, Curry"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Dr. Dre",
+        "roles": "Vocals, synthesizers, producer, drum programming, mixing, programming, video director, writer"
+      },
+      {
+        "name": "Snoop Doggy Dogg",
+        "roles": "Vocals, co-writer"
+      },
+      {
+        "name": "RBX",
+        "roles": "Vocals, composer, co-writer"
+      },
+      {
+        "name": "Lady of Rage",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Warren G",
+        "roles": "Vocals, drum programming, composer"
+      },
+      {
+        "name": "The D.O.C.",
+        "roles": "Co-writer, vocals"
+      },
+      {
+        "name": "Nate Dogg",
+        "roles": "Vocals, composer"
+      },
+      {
+        "name": "Dat Nigga Daz",
+        "roles": "Vocals, drum programming, composer, producer (tracks 7, 9, 12)"
+      },
+      {
+        "name": "Kurupt",
+        "roles": "Vocals, composer"
+      },
+      {
+        "name": "Jewell",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Colin Wolfe",
+        "roles": "Bass guitar, bass keyboard, co-writer, keyboards, strings, rhodes piano"
+      },
+      {
+        "name": "Justin Reinhardt",
+        "roles": "Keyboards"
+      },
+      {
+        "name": "Katisse Buckingham",
+        "roles": "Flute, saxophone"
+      },
+      {
+        "name": "Eric \"The Drunk\" Borders",
+        "roles": "Guitar"
+      },
+      {
+        "name": "Chris Clairmont",
+        "roles": "Guitar"
+      },
+      {
+        "name": "Cheron Moore",
+        "roles": "Drums"
+      },
+      {
+        "name": "Rudy Ray Moore",
+        "roles": "Vocal samples"
+      }
+    ],
+    "production": [
+      {
+        "name": "Bernie Grundman",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Greg \"Gregski\" Royal",
+        "roles": "Mixing"
+      },
+      {
+        "name": "Chris \"The Glove\" Taylor",
+        "roles": "Mixing, drum programming"
+      },
+      {
+        "name": "Willie Will",
+        "roles": "Assistant mixing engineer"
+      },
+      {
+        "name": "Ben Butler",
+        "roles": "Producer"
+      },
+      {
+        "name": "Suge Knight",
+        "roles": "Executive producer"
+      },
+      {
+        "name": "Kimberly Brown",
+        "roles": "Project coordinator"
+      },
+      {
+        "name": "Kimberly Holt–Unleashed",
+        "roles": "Art direction, graphic design"
+      },
+      {
+        "name": "Daniel Jordan",
+        "roles": "Photography"
+      }
+    ]
+  }
+}

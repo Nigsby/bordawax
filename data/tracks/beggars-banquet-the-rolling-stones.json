@@ -1,0 +1,130 @@
+{
+  "slug": "beggars-banquet-the-rolling-stones",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Sympathy for the Devil",
+      "duration": "6:18",
+      "writer": "Mick Jagger, Keith Richards",
+      "credit": "Jagger–Richards"
+    },
+    {
+      "number": 2,
+      "title": "No Expectations",
+      "duration": "3:56",
+      "writer": "Mick Jagger, Keith Richards",
+      "credit": "Jagger–Richards"
+    },
+    {
+      "number": 3,
+      "title": "Dear Doctor",
+      "duration": "3:28",
+      "writer": "Mick Jagger, Keith Richards",
+      "credit": "Jagger–Richards"
+    },
+    {
+      "number": 4,
+      "title": "Parachute Woman",
+      "duration": "2:20",
+      "writer": "Mick Jagger, Keith Richards",
+      "credit": "Jagger–Richards"
+    },
+    {
+      "number": 5,
+      "title": "Jigsaw Puzzle",
+      "duration": "6:06",
+      "writer": "Mick Jagger, Keith Richards",
+      "credit": "Jagger–Richards"
+    },
+    {
+      "number": 6,
+      "title": "Street Fighting Man",
+      "duration": "3:16",
+      "writer": "Mick Jagger, Keith Richards",
+      "credit": "Jagger–Richards"
+    },
+    {
+      "number": 7,
+      "title": "Prodigal Son",
+      "duration": "2:51",
+      "writer": "Mick Jagger, Keith Richards",
+      "credit": "Jagger–Richards"
+    },
+    {
+      "number": 8,
+      "title": "Stray Cat Blues",
+      "duration": "4:38",
+      "writer": "Mick Jagger, Keith Richards",
+      "credit": "Jagger–Richards"
+    },
+    {
+      "number": 9,
+      "title": "Factory Girl",
+      "duration": "2:09",
+      "writer": "Mick Jagger, Keith Richards",
+      "credit": "Jagger–Richards"
+    },
+    {
+      "number": 10,
+      "title": "Salt of the Earth",
+      "duration": "4:48",
+      "writer": "Mick Jagger, Keith Richards",
+      "credit": "Jagger–Richards"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Mick Jagger",
+        "roles": "Lead vocals (all tracks), hand drum (1), backing vocals (3, 6), harmonica (4), maracas (6, 8)"
+      },
+      {
+        "name": "Keith Richards",
+        "roles": "Electric guitars (1, 4, 8), acoustic guitars (2–3, 6–7, 9–10), electric slide guitar (5, 10), bass guitar (1, 6, 8), backing vocals (1, 3, 10), opening lead vocals (10)"
+      },
+      {
+        "name": "Brian Jones",
+        "roles": "Acoustic slide guitar (2), acoustic guitar (1, 4), harmonica (3–4, 7), Mellotron (5, 8), sitar (6), tambura (6), backing vocals (1)"
+      },
+      {
+        "name": "Bill Wyman",
+        "roles": "Bass guitar (2, 4–5, 10), double bass (3), backing vocals (1), shekere (1)"
+      },
+      {
+        "name": "Charlie Watts",
+        "roles": "Drums (1, 3–8, 10), claves (2), tambourine (3), tabla (9), backing vocals (1)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Nicky Hopkins",
+        "roles": "Piano (1–3, 5–6, 8, 10), Mellotron, Farfisa organ (2)"
+      },
+      {
+        "name": "Rocky Dzidzornu",
+        "roles": "Congas (1, 8–9), cowbell (1)"
+      },
+      {
+        "name": "Ric Grech",
+        "roles": "Fiddle (9)"
+      },
+      {
+        "name": "Dave Mason",
+        "roles": "Shehnai (6)"
+      },
+      {
+        "name": "Michael Cooper, Marianne Faithfull, Anita Pallenberg",
+        "roles": "Backing vocals (1)"
+      },
+      {
+        "name": "Watts Street Gospel Choir",
+        "roles": "Backing vocals (10)"
+      },
+      {
+        "name": "Barry Feinstein",
+        "roles": "Photography and art design"
+      }
+    ]
+  }
+}

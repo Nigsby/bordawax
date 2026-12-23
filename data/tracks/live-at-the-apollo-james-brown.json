@@ -1,0 +1,160 @@
+{
+  "slug": "live-at-the-apollo-james-brown",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Introduction to James Brown and The Famous Flames",
+      "duration": "1:49",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 2,
+      "title": "I'll Go Crazy",
+      "duration": "2:05",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 3,
+      "title": "Try Me",
+      "duration": "2:27",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 4,
+      "title": "Think",
+      "duration": "1:58",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 5,
+      "title": "I Don't Mind",
+      "duration": "2:28",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 6,
+      "title": "Lost Someone",
+      "duration": "10:43",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 7,
+      "title": "Medley: Please, Please, Please/You've Got the Power/I Found Someone/Why Do You Do Me/I Want You So Bad/I Love You, Yes I Do/Strange Things Happen/Bewildered/Please, Please, Please",
+      "duration": "6:27",
+      "writer": "",
+      "credit": ""
+    },
+    {
+      "number": 8,
+      "title": "Night Train",
+      "duration": "3:26",
+      "writer": "",
+      "credit": ""
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "James Brown",
+        "roles": "Lead vocals"
+      },
+      {
+        "name": "Bobby Byrd",
+        "roles": "Baritone/bass vocals (and keyboards on \"Lost Someone\")"
+      },
+      {
+        "name": "Bobby Bennett",
+        "roles": "First tenor vocals"
+      },
+      {
+        "name": "Lloyd Stallworth",
+        "roles": "Second tenor vocals"
+      },
+      {
+        "name": "Lewis Hamlin",
+        "roles": "Music director, trumpet"
+      },
+      {
+        "name": "Hubert Perry",
+        "roles": "Bass"
+      },
+      {
+        "name": "Clayton Fillyau",
+        "roles": "Drums"
+      },
+      {
+        "name": "Les Buie",
+        "roles": "Guitar, road manager"
+      },
+      {
+        "name": "Lucas \"Fats\" Gonder",
+        "roles": "Organ, MC"
+      },
+      {
+        "name": "Clifford MacMillan",
+        "roles": "Tenor saxophone"
+      },
+      {
+        "name": "St. Clair Pinckney",
+        "roles": "Tenor saxophone"
+      },
+      {
+        "name": "Al \"Brisco\" Clark",
+        "roles": "Tenor saxophone, baritone saxophone"
+      },
+      {
+        "name": "William Burgess",
+        "roles": "Alto saxophone"
+      },
+      {
+        "name": "Dickie Wells",
+        "roles": "Trombone"
+      },
+      {
+        "name": "Roscoe Patrick",
+        "roles": "Trumpet"
+      },
+      {
+        "name": "Teddy Washington",
+        "roles": "Trumpet"
+      },
+      {
+        "name": "Sam Lathan",
+        "roles": "Drums"
+      }
+    ],
+    "production": [
+      {
+        "name": "Dan Quest",
+        "roles": "Art and cover (original LP)"
+      },
+      {
+        "name": "Hal Neely",
+        "roles": "Liner notes (original sleeve)"
+      },
+      {
+        "name": "Tom Nola",
+        "roles": "Location engineer"
+      },
+      {
+        "name": "Chuck Seitz",
+        "roles": "Editing, mastering (original LP)"
+      },
+      {
+        "name": "Gene Redd",
+        "roles": "Editing (original LP)"
+      },
+      {
+        "name": "James Brown",
+        "roles": "Producer"
+      }
+    ]
+  }
+}

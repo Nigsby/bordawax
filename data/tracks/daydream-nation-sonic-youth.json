@@ -1,0 +1,132 @@
+{
+  "slug": "daydream-nation-sonic-youth",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Teen Age Riot",
+      "duration": "6:57",
+      "writer": "Sonic Youth (Thurston Moore, Kim Gordon, Lee Ranaldo, Steve Shelley)",
+      "credit": "Moore, Gordon, Ranaldo, Shelley)"
+    },
+    {
+      "number": 2,
+      "title": "Silver Rocket",
+      "duration": "3:47",
+      "writer": "Sonic Youth (Thurston Moore, Kim Gordon, Lee Ranaldo, Steve Shelley)",
+      "credit": "Moore, Gordon, Ranaldo, Shelley)"
+    },
+    {
+      "number": 3,
+      "title": "The Sprawl",
+      "duration": "7:42",
+      "writer": "Sonic Youth (Thurston Moore, Kim Gordon, Lee Ranaldo, Steve Shelley)",
+      "credit": "Moore, Gordon, Ranaldo, Shelley)"
+    },
+    {
+      "number": 4,
+      "title": "'Cross the Breeze",
+      "duration": "7:00",
+      "writer": "Sonic Youth (Thurston Moore, Kim Gordon, Lee Ranaldo, Steve Shelley)",
+      "credit": "Moore, Gordon, Ranaldo, Shelley)"
+    },
+    {
+      "number": 5,
+      "title": "Eric's Trip",
+      "duration": "3:48",
+      "writer": "Sonic Youth (Thurston Moore, Kim Gordon, Lee Ranaldo, Steve Shelley)",
+      "credit": "Moore, Gordon, Ranaldo, Shelley)"
+    },
+    {
+      "number": 6,
+      "title": "Total Trash",
+      "duration": "7:33",
+      "writer": "Sonic Youth (Thurston Moore, Kim Gordon, Lee Ranaldo, Steve Shelley)",
+      "credit": "Moore, Gordon, Ranaldo, Shelley)"
+    },
+    {
+      "number": 7,
+      "title": "Hey Joni",
+      "duration": "4:23",
+      "writer": "Sonic Youth (Thurston Moore, Kim Gordon, Lee Ranaldo, Steve Shelley)",
+      "credit": "Moore, Gordon, Ranaldo, Shelley)"
+    },
+    {
+      "number": 8,
+      "title": "Providence",
+      "duration": "2:41",
+      "writer": "Sonic Youth (Thurston Moore, Kim Gordon, Lee Ranaldo, Steve Shelley)",
+      "credit": "Moore, Gordon, Ranaldo, Shelley)"
+    },
+    {
+      "number": 9,
+      "title": "Candle",
+      "duration": "4:58",
+      "writer": "Sonic Youth (Thurston Moore, Kim Gordon, Lee Ranaldo, Steve Shelley)",
+      "credit": "Moore, Gordon, Ranaldo, Shelley)"
+    },
+    {
+      "number": 10,
+      "title": "Rain King",
+      "duration": "4:39",
+      "writer": "Sonic Youth (Thurston Moore, Kim Gordon, Lee Ranaldo, Steve Shelley)",
+      "credit": "Moore, Gordon, Ranaldo, Shelley)"
+    },
+    {
+      "number": 11,
+      "title": "Kissability",
+      "duration": "3:08",
+      "writer": "Sonic Youth (Thurston Moore, Kim Gordon, Lee Ranaldo, Steve Shelley)",
+      "credit": "Moore, Gordon, Ranaldo, Shelley)"
+    },
+    {
+      "number": 12,
+      "title": "Trilogy\" * a) \"The Wonder\" * b) \"Hyperstation\" * z) \"Eliminator Jr.",
+      "duration": "14:07 * 4:16 * 7:13 * 2:38",
+      "writer": "Sonic Youth (Thurston Moore, Kim Gordon, Lee Ranaldo, Steve Shelley)",
+      "credit": "Moore, Gordon, Ranaldo, Shelley)"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Thurston Moore",
+        "roles": "Guitar, vocals, piano, production"
+      },
+      {
+        "name": "Kim Gordon",
+        "roles": "Bass guitar, guitar, vocals, production"
+      },
+      {
+        "name": "Lee Ranaldo",
+        "roles": "Guitar, vocals, production"
+      },
+      {
+        "name": "Steve Shelley",
+        "roles": "Drums, production"
+      }
+    ],
+    "production": [
+      {
+        "name": "Nick Sansano",
+        "roles": "Production, engineering"
+      },
+      {
+        "name": "Howie Weinberg",
+        "roles": "Mastering"
+      },
+      {
+        "name": "Dave Swanson",
+        "roles": "Engineering assistance"
+      },
+      {
+        "name": "Michael Lavine",
+        "roles": "Photography"
+      },
+      {
+        "name": "Matt Tritto",
+        "roles": "Engineering assistance"
+      }
+    ]
+  }
+}
