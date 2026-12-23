@@ -4,3 +4,16 @@
 README.md
 wrangler.jsonc
 .assetsignore
+.gitignore
+
+# Server-side code, tooling and local state (never publicly served)
+src/
+migrations/
+scripts/
+tests/
+node_modules/
+package.json
+package-lock.json
+.wrangler/
+.dev.vars
+.dev.vars.*

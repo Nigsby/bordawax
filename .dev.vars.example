@@ -1,0 +1,17 @@
+# Copy to .dev.vars for local development (`npx wrangler dev`). Never commit .dev.vars.
+# In production set each secret with: npx wrangler secret put <NAME>
+
+# Localhost-only test login at /api/auth/dev/login?name=Alice (ignored unless this is "1")
+DEV_LOGIN=1
+
+# OAuth apps (callback URLs: https://bordawax.com/api/auth/google/callback and /api/auth/github/callback)
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+GITHUB_CLIENT_ID=
+GITHUB_CLIENT_SECRET=
+
+# Bearer token used by scripts/import_albums.py (generate with: openssl rand -base64 32)
+ADMIN_IMPORT_TOKEN=
+
+# Cloudflare Turnstile secret for album submissions (leave blank locally to skip the check)
+TURNSTILE_SECRET=

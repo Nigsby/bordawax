@@ -1,7 +1,28 @@
 {
+  "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "bordawax",
+  "main": "src/worker.js",
   "compatibility_date": "2026-12-22",
   "assets": {
-    "directory": "."
+    "directory": ".",
+    "binding": "ASSETS",
+    // Only the API runs the Worker first; every other path is served straight from static assets.
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "bordawax",
+      // TODO: replace with the id printed by `npx wrangler d1 create bordawax` before deploying.
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "triggers": {
+    // Rebuild the Community ranking snapshot at the top of every hour (UTC).
+    "crons": ["0 * * * *"]
+  },
+  "observability": {
+    "enabled": true
   }
 }
