@@ -1,0 +1,32 @@
+{
+  "slug": "nevermind-nirvana",
+  "source": "canonical",
+  "tracks": [
+    { "number": 1, "title": "Smells Like Teen Spirit", "duration": "5:01", "writer": "Kurt Cobain", "credit": "Cobain / Grohl / Novoselic" },
+    { "number": 2, "title": "In Bloom", "duration": "4:14", "writer": "Kurt Cobain", "credit": "Nirvana" },
+    { "number": 3, "title": "Come as You Are", "duration": "3:39", "writer": "Kurt Cobain", "credit": "Nirvana" },
+    { "number": 4, "title": "Breed", "duration": "3:03", "writer": "Kurt Cobain", "credit": "Nirvana" },
+    { "number": 5, "title": "Lithium", "duration": "4:17", "writer": "Kurt Cobain", "credit": "Nirvana" },
+    { "number": 6, "title": "Polly", "duration": "2:57", "writer": "Kurt Cobain", "credit": "Nirvana" },
+    { "number": 7, "title": "Territorial Pissings", "duration": "2:22", "writer": "Kurt Cobain", "credit": "Nirvana" },
+    { "number": 8, "title": "Drain You", "duration": "3:43", "writer": "Kurt Cobain", "credit": "Nirvana" },
+    { "number": 9, "title": "Lounge Act", "duration": "2:36", "writer": "Kurt Cobain", "credit": "Nirvana" },
+    { "number": 10, "title": "Stay Away", "duration": "3:32", "writer": "Kurt Cobain", "credit": "Nirvana" },
+    { "number": 11, "title": "On a Plain", "duration": "3:16", "writer": "Kurt Cobain", "credit": "Nirvana" },
+    { "number": 12, "title": "Something in the Way", "duration": "3:52", "writer": "Kurt Cobain", "credit": "Nirvana" }
+  ],
+  "personnel": {
+    "musicians": [
+      { "name": "Kurt Cobain", "roles": "Lead & backing vocals, guitars" },
+      { "name": "Krist Novoselic", "roles": "Bass" },
+      { "name": "Dave Grohl", "roles": "Drums, percussion, backing vocals" },
+      { "name": "Chad Channing", "roles": "Cymbals (\"Polly\")" }
+    ],
+    "production": [
+      { "name": "Butch Vig", "roles": "Producer, sound & recording engineer" },
+      { "name": "Andy Wallace", "roles": "Mixing engineer" },
+      { "name": "Craig Montgomery", "roles": "Recording engineer" },
+      { "name": "Howie Weinberg", "roles": "Mastering engineer" }
+    ]
+  }
+}
