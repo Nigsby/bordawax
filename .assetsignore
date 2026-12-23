@@ -1,0 +1,6 @@
+.git
+.DS_Store
+.Rhistory
+README.md
+wrangler.jsonc
+.assetsignore
