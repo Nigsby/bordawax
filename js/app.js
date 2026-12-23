@@ -59,6 +59,12 @@ function rerender() {
       el.decadeFilter.value = state.decade;
       rerender();
     },
+    onGenreToggle: (genre) => {
+      state.genre = state.genre === genre ? "all" : genre;
+      state.page = 1;
+      el.genreFilter.value = state.genre;
+      rerender();
+    },
   });
 }
 

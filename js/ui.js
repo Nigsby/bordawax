@@ -35,6 +35,7 @@ export const el = {
   statFiltered: document.getElementById("statFiltered"),
   statTopArtists: document.getElementById("statTopArtists"),
   decadeBreakdown: document.getElementById("decadeBreakdown"),
+  genreBreakdown: document.getElementById("genreBreakdown"),
   // Detail Modal
   detailModal: document.getElementById("detailModal"),
   closeDetailBtn: document.getElementById("closeDetailBtn"),
@@ -223,17 +224,18 @@ function renderRankBadges(album) {
 }
 
 /**
- * Updates summary stats, top multi-album artists, and decade filter pills.
+ * Updates summary stats, top multi-album artists, and decade/genre filter pills.
  * When filters are active, the primary stat card reflects the filtered slice
  * count; when unfiltered, it shows multi-list overlap (Consensus) or average
  * release year (single lists).
  * @param {object} state
  * @param {object[]} filteredList
  * @param {boolean} isFiltered
- * @param {(decade: string) => void} [onDecadeToggle]
+ * @param {{ onDecadeToggle?: (decade: string) => void, onGenreToggle?: (genre: string) => void }} [callbacks]
  * @returns {void}
  */
-function updateMetadata(state, filteredList, isFiltered, onDecadeToggle) {
+function updateMetadata(state, filteredList, isFiltered, callbacks = {}) {
+  const { onDecadeToggle, onGenreToggle } = callbacks;
   const active = getActiveListAlbums(state.list);
   const meta = LIST_META[state.list] || LIST_META.consensus;
   el.statBadge.textContent = meta.badge;
@@ -271,10 +273,10 @@ function updateMetadata(state, filteredList, isFiltered, onDecadeToggle) {
     ? multiArtists
         .map(
           ([name, count]) =>
-            `<span class="inline-block mr-2 text-zinc-200">${escapeHtml(name)} <span class="text-[#fa2d48] font-bold">(${count})</span></span>`
+            `<span class="flex min-w-0 items-baseline justify-between gap-2 text-zinc-200"><span class="truncate">${escapeHtml(name)}</span><span class="shrink-0 text-[#fa2d48] font-bold">(${count})</span></span>`
         )
         .join("")
-    : `<span class="text-zinc-500">No repeat artists in view</span>`;
+    : `<span class="col-span-2 text-zinc-500">No repeat artists in view</span>`;
 
   const decadeCounts = {};
   DECADES.forEach((d) => {
@@ -287,7 +289,7 @@ function updateMetadata(state, filteredList, isFiltered, onDecadeToggle) {
 
   el.decadeBreakdown.innerHTML = DECADES.map(
     (d) => `
-      <button data-decade="${d}" class="decade-pill inline-flex items-center gap-1.5 rounded-lg border border-zinc-800 bg-[#09090b] px-2.5 py-1 text-xs transition hover:border-[#fa2d48]/60 hover:text-white">
+      <button data-decade="${d}" class="decade-pill inline-flex items-center justify-between gap-1.5 rounded-lg border border-zinc-800 bg-[#09090b] px-2.5 py-1 text-xs transition hover:border-[#fa2d48]/60 hover:text-white">
         <span class="font-semibold text-zinc-300">${d}</span>
         <span class="rounded bg-zinc-800 px-1.5 py-0.5 text-[10px] font-bold text-[#fa2d48]">${decadeCounts[d]}</span>
       </button>
@@ -301,13 +303,43 @@ function updateMetadata(state, filteredList, isFiltered, onDecadeToggle) {
     btn.classList.toggle("bg-[#fa2d48]/10", activeDec);
     btn.addEventListener("click", () => onDecadeToggle?.(dec));
   });
+
+  const genreCounts = {};
+  ALL_CATALOG.forEach((a) => {
+    if (a.genre) genreCounts[a.genre] = 0;
+  });
+  active.forEach((a) => {
+    if (genreCounts[a.genre] !== undefined) genreCounts[a.genre]++;
+  });
+  const genres = Object.keys(genreCounts).sort(
+    (a, b) => genreCounts[b] - genreCounts[a] || a.localeCompare(b)
+  );
+
+  el.genreBreakdown.innerHTML = genres
+    .map(
+      (g) => `
+      <button data-genre="${escapeHtml(g)}" class="genre-pill inline-flex items-center justify-between gap-1.5 rounded-lg border border-zinc-800 bg-[#09090b] px-2.5 py-1 text-xs transition hover:border-[#fa2d48]/60 hover:text-white">
+        <span class="truncate font-semibold text-zinc-300">${escapeHtml(g)}</span>
+        <span class="rounded bg-zinc-800 px-1.5 py-0.5 text-[10px] font-bold text-[#fa2d48]">${genreCounts[g]}</span>
+      </button>
+    `
+    )
+    .join("");
+
+  document.querySelectorAll(".genre-pill").forEach((btn) => {
+    const genre = btn.getAttribute("data-genre");
+    const activeGenre = genre === state.genre;
+    btn.classList.toggle("border-[#fa2d48]", activeGenre);
+    btn.classList.toggle("bg-[#fa2d48]/10", activeGenre);
+    btn.addEventListener("click", () => onGenreToggle?.(genre));
+  });
 }
 
 /**
  * Renders tabs, metadata, methodology visibility, pagination controls,
  * and the active grid or list view for the current page slice.
  * @param {object} state
- * @param {{ onDecadeToggle?: (decade: string) => void }} [callbacks]
+ * @param {{ onDecadeToggle?: (decade: string) => void, onGenreToggle?: (genre: string) => void }} [callbacks]
  * @returns {void}
  */
 export function renderAll(state, callbacks = {}) {
@@ -321,7 +353,7 @@ export function renderAll(state, callbacks = {}) {
     state.search || state.decade !== "all" || state.genre !== "all" || state.sort !== "rank-asc"
   );
 
-  updateMetadata(state, list, isFiltered, callbacks.onDecadeToggle);
+  updateMetadata(state, list, isFiltered, callbacks);
 
   el.listTabs.forEach((tab) => {
     const isActive = tab.getAttribute("data-list") === state.list;

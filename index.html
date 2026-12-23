@@ -79,7 +79,7 @@
 
       <div class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4">
         <div class="text-xs font-medium uppercase tracking-wider text-zinc-400">Top Artists</div>
-        <div id="statTopArtists" class="mt-2 text-sm font-semibold text-zinc-100 leading-snug">
+        <div id="statTopArtists" class="mt-2 grid grid-cols-2 gap-x-4 gap-y-1 text-sm font-semibold text-zinc-100 leading-snug">
           Loading...
         </div>
       </div>
@@ -89,7 +89,16 @@
           <span class="text-xs font-medium uppercase tracking-wider text-zinc-400">Decade Breakdown</span>
           <span class="text-[11px] text-zinc-500">1959 &ndash; 2023</span>
         </div>
-        <div id="decadeBreakdown" class="flex flex-wrap gap-1.5">
+        <div id="decadeBreakdown" class="grid grid-cols-4 gap-1.5">
+          <!-- Populated dynamically by js/ui.js -->
+        </div>
+      </div>
+
+      <div class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4 sm:col-span-2 lg:col-span-4">
+        <div class="mb-2 flex items-center justify-between">
+          <span class="text-xs font-medium uppercase tracking-wider text-zinc-400">Genre Breakdown</span>
+        </div>
+        <div id="genreBreakdown" class="grid grid-cols-2 gap-1.5 sm:grid-cols-4 lg:grid-cols-6">
           <!-- Populated dynamically by js/ui.js -->
         </div>
       </div>
