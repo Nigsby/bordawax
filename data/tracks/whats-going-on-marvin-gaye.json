@@ -1,0 +1,40 @@
+{
+  "slug": "whats-going-on-marvin-gaye",
+  "source": "canonical",
+  "tracks": [
+    { "number": 1, "title": "What's Going On", "duration": "3:53", "writer": "Al Cleveland / Renaldo Benson / Marvin Gaye", "credit": "Cleveland / Benson / Gaye" },
+    { "number": 2, "title": "What's Happening Brother", "duration": "2:43", "writer": "James Nyx Jr. / Marvin Gaye", "credit": "Nyx / Gaye" },
+    { "number": 3, "title": "Flyin' High (In the Friendly Sky)", "duration": "3:49", "writer": "Marvin Gaye / Anna Gordy Gaye / Elgie Stover", "credit": "Gaye / A. Gaye / Stover" },
+    { "number": 4, "title": "Save the Children", "duration": "4:03", "writer": "Al Cleveland / Renaldo Benson / Marvin Gaye", "credit": "Cleveland / Benson / Gaye" },
+    { "number": 5, "title": "God Is Love", "duration": "1:41", "writer": "Marvin Gaye / Anna Gordy Gaye / Elgie Stover / James Nyx Jr.", "credit": "Gaye / A. Gaye / Stover / Nyx" },
+    { "number": 6, "title": "Mercy Mercy Me (The Ecology)", "duration": "3:16", "writer": "Marvin Gaye", "credit": "Gaye" },
+    { "number": 7, "title": "Right On", "duration": "7:31", "writer": "Earl DeRouen / Marvin Gaye", "credit": "DeRouen / Gaye" },
+    { "number": 8, "title": "Wholy Holy", "duration": "3:08", "writer": "Al Cleveland / Renaldo Benson / Marvin Gaye", "credit": "Cleveland / Benson / Gaye" },
+    { "number": 9, "title": "Inner City Blues (Make Me Wanna Holler)", "duration": "5:26", "writer": "Marvin Gaye / James Nyx Jr.", "credit": "Gaye / Nyx" }
+  ],
+  "personnel": {
+    "musicians": [
+      { "name": "Marvin Gaye", "roles": "Lead & backing vocals, piano, keyboards, box drum" },
+      { "name": "James Jamerson", "roles": "Bass guitar (tracks 1–6)" },
+      { "name": "Bob Babbitt", "roles": "Bass guitar (tracks 7–9)" },
+      { "name": "Chet Forest", "roles": "Drums" },
+      { "name": "Eddie \"Bongo\" Brown", "roles": "Congas, bongos" },
+      { "name": "Jack Ashford", "roles": "Tambourine, percussion" },
+      { "name": "Joe Messina", "roles": "Guitar" },
+      { "name": "Robert White", "roles": "Guitar" },
+      { "name": "Eli Fountain", "roles": "Alto saxophone" },
+      { "name": "Wild Bill Moore", "roles": "Tenor saxophone" },
+      { "name": "The Andantes", "roles": "Backing vocals" },
+      { "name": "Detroit Symphony Orchestra", "roles": "Strings" }
+    ],
+    "production": [
+      { "name": "Marvin Gaye", "roles": "Producer" },
+      { "name": "David Van De Pitte", "roles": "Orchestral arranger & conductor" },
+      { "name": "Kenneth Sands", "roles": "Recording engineer" },
+      { "name": "Lawrence Miles", "roles": "Recording engineer" },
+      { "name": "Steve Smith", "roles": "Mixing engineer" },
+      { "name": "Jim Hendin", "roles": "Cover photography" },
+      { "name": "Curtis McNair", "roles": "Art direction" }
+    ]
+  }
+}
