@@ -1,0 +1,32 @@
+{
+  "slug": "hunky-dory-david-bowie",
+  "source": "canonical",
+  "tracks": [
+    { "number": 1, "title": "Changes", "duration": "3:37", "writer": "David Bowie", "credit": "Bowie" },
+    { "number": 2, "title": "Oh! You Pretty Things", "duration": "3:12", "writer": "David Bowie", "credit": "Bowie" },
+    { "number": 3, "title": "Eight Line Poem", "duration": "2:55", "writer": "David Bowie", "credit": "Bowie" },
+    { "number": 4, "title": "Life on Mars?", "duration": "3:53", "writer": "David Bowie", "credit": "Bowie" },
+    { "number": 5, "title": "Kooks", "duration": "2:53", "writer": "David Bowie", "credit": "Bowie" },
+    { "number": 6, "title": "Quicksand", "duration": "5:08", "writer": "David Bowie", "credit": "Bowie" },
+    { "number": 7, "title": "Fill Your Heart", "duration": "3:07", "writer": "Biff Rose / Paul Williams", "credit": "Rose / Williams" },
+    { "number": 8, "title": "Andy Warhol", "duration": "3:56", "writer": "David Bowie", "credit": "Bowie" },
+    { "number": 9, "title": "Song for Bob Dylan", "duration": "4:12", "writer": "David Bowie", "credit": "Bowie" },
+    { "number": 10, "title": "Queen Bitch", "duration": "3:19", "writer": "David Bowie", "credit": "Bowie" },
+    { "number": 11, "title": "The Bewlay Brothers", "duration": "5:22", "writer": "David Bowie", "credit": "Bowie" }
+  ],
+  "personnel": {
+    "musicians": [
+      { "name": "David Bowie", "roles": "Lead & backing vocals, guitars, alto & tenor saxophones, piano" },
+      { "name": "Mick Ronson", "roles": "Guitars, backing vocals, Mellotron, string & horn arrangements" },
+      { "name": "Trevor Bolder", "roles": "Bass guitar, trumpet" },
+      { "name": "Mick Woodmansey", "roles": "Drums" },
+      { "name": "Rick Wakeman", "roles": "Piano" }
+    ],
+    "production": [
+      { "name": "Ken Scott", "roles": "Producer, recording & mixing engineer, ARP synthesizer (\"Andy Warhol\")" },
+      { "name": "David Bowie", "roles": "Co-producer (credited on sleeve as \"the actor\")" },
+      { "name": "Brian Ward", "roles": "Photography" },
+      { "name": "Terry Pastor", "roles": "Cover design" }
+    ]
+  }
+}

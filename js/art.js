@@ -32,10 +32,10 @@ export const VERIFIED_ORIGINAL_COVERS = {
   [normKey("The Queen Is Dead The Smiths")]: "./assets/covers/the-queen-is-dead-the-smiths.png",
   [normKey("Pet Sounds The Beach Boys")]: "./assets/covers/pet-sounds-the-beach-boys.jpg",
   [normKey("Revolver The Beatles")]: "./assets/covers/revolver-the-beatles.jpg",
+  [normKey("What's Going On Marvin Gaye")]: "./assets/covers/whats-going-on-marvin-gaye.jpg",
+  [normKey("Songs in the Key of Life Stevie Wonder")]: "./assets/covers/songs-in-the-key-of-life-stevie-wonder.png",
+  [normKey("Hunky Dory David Bowie")]: "./assets/covers/hunky-dory-david-bowie.jpg",	
   
-  [normKey("What's Going On")]: "https://upload.wikimedia.org/wikipedia/en/8/84/MarvinGayeWhat%27sGoingOnalbumcover.jpg",
-  [normKey("Songs in the Key of Life")]: "https://upload.wikimedia.org/wikipedia/en/e/e2/Songs_in_the_key_of_life.jpg",
-  [normKey("Hunky Dory")]: "https://upload.wikimedia.org/wikipedia/en/4/40/David_Bowie_-_Hunky_Dory.jpg",
   [normKey("Is This It")]: "https://upload.wikimedia.org/wikipedia/en/0/09/The_Strokes_-_Is_This_It_cover.png",
   [normKey("The Stone Roses")]: "https://upload.wikimedia.org/wikipedia/en/f/ff/The_Stone_Roses_album_cover.jpg",
   [normKey("Different Class")]: "https://upload.wikimedia.org/wikipedia/en/c/c8/Pulp_-_Different_Class.png",
@@ -435,6 +435,9 @@ const TRACK_PILOT_SLUGS = new Set([
 	"nevermind-nirvana",
 	"the-queen-is-dead-the-smiths",
 	"pet-sounds-the-beach-boys",
+	"whats-going-on-marvin-gaye",
+	"songs-in-the-key-of-life-stevie-wonder",
+	"hunky-dory-david-bowie",
 	
 ]);
 
@@ -444,6 +447,9 @@ const TRACK_SLUG_ALIASES = {
   "nevermind": "nevermind-nirvana",
   "the-queen-is-dead": "the-queen-is-dead-the-smiths",
   "pet-sounds": "pet-sounds-the-beach-boys",
+  "whats-going-on": "whats-going-on-marvin-gaye",
+  "songs-in-the-key-of-life": "songs-in-the-key-of-life-stevie-wonder",
+  "hunky-dory": "hunky-dory-david-bowie",
 };
 
 /**
