@@ -9,6 +9,7 @@ import { applyArtToDOM, setArtResolvedCallback } from "./art.js";
 import {
   closeAllModals,
   closeDetailModal,
+  applyListYears,
   el,
   initGenres,
   openDetailModal,
@@ -253,6 +254,7 @@ async function init() {
 
   try {
     await loadCatalog();
+    applyListYears();
     initGenres();
     rerender();
   } catch (err) {

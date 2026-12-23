@@ -11,6 +11,9 @@ export const CATALOG = new Map();
 /** Flat array mirror of CATALOG for iteration and sorting. */
 export let ALL_CATALOG = [];
 
+/** Publication year per internal list slot, read from lists.json. */
+export const LIST_YEARS = {};
+
 /** Maps external list identifiers in lists.json to internal rank slots. */
 const LIST_SLOT_MAP = {
   "bordawax-top-100": "apple",
@@ -103,6 +106,7 @@ export async function loadCatalog() {
   for (const [listKey, listObj] of Object.entries(listsObj)) {
     const slot = LIST_SLOT_MAP[listKey];
     if (!slot || !Array.isArray(listObj?.ranks)) continue;
+    if (listObj.year) LIST_YEARS[slot] = listObj.year;
 
     listObj.ranks.forEach((slug, idx) => {
       let entry = CATALOG.get(slug);

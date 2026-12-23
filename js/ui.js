@@ -10,6 +10,7 @@ import {
   getActiveListAlbums,
   getDisplayRank,
   getFilteredAlbums,
+  LIST_YEARS,
 } from "./data.js";
 import { applyArtToDOM, getAlbumDetails, getCoverUrl, queueArtFetch } from "./art.js";
 
@@ -38,6 +39,7 @@ export const el = {
   insightsBody: document.getElementById("insightsBody"),
   insightsChevron: document.getElementById("insightsChevron"),
   decadeBreakdown: document.getElementById("decadeBreakdown"),
+  decadeRange: document.getElementById("decadeRange"),
   genreBreakdown: document.getElementById("genreBreakdown"),
   // Detail Modal
   detailModal: document.getElementById("detailModal"),
@@ -225,7 +227,7 @@ function updateMetadata(state, filteredList, isFiltered, callbacks = {}) {
   const { onDecadeToggle, onGenreToggle } = callbacks;
   const active = getActiveListAlbums(state.list);
   const meta = LIST_META[state.list] || LIST_META.consensus;
-  el.statBadge.textContent = meta.badge;
+  el.statBadge.textContent = LIST_YEARS[state.list] ? `${meta.badge} ${LIST_YEARS[state.list]}` : meta.badge;
   el.statBadge.className = `rounded-full px-2 py-0.5 text-[10px] font-semibold ${meta.color}`;
 
   if (isFiltered) {
@@ -274,6 +276,11 @@ function updateMetadata(state, filteredList, isFiltered, callbacks = {}) {
     if (decadeCounts[d] !== undefined) decadeCounts[d]++;
   });
 
+  const years = active.map((a) => Number(a.year)).filter(Number.isFinite);
+  el.decadeRange.textContent = years.length
+    ? `${Math.min(...years)} – ${Math.max(...years)}`
+    : "";
+
   el.decadeBreakdown.innerHTML = DECADES.map(
     (d) => `
       <button data-decade="${d}" class="decade-pill inline-flex items-center justify-between gap-1.5 rounded-lg border border-zinc-800 bg-[#09090b] px-2.5 py-1 text-xs transition hover:border-[#fa2d48]/60 hover:text-white">
@@ -319,6 +326,19 @@ function updateMetadata(state, filteredList, isFiltered, callbacks = {}) {
     btn.classList.toggle("ring-2", activeGenre);
     btn.classList.toggle("ring-white/70", activeGenre);
     btn.addEventListener("click", () => onGenreToggle?.(genre));
+  });
+}
+
+/**
+ * Fills every `[data-list-year]` label with that list's year from lists.json,
+ * hiding labels for lists without a year.
+ * @returns {void}
+ */
+export function applyListYears() {
+  document.querySelectorAll("[data-list-year]").forEach((node) => {
+    const year = LIST_YEARS[node.getAttribute("data-list-year")];
+    node.textContent = year ? (node.hasAttribute("data-year-parens") ? `(${year})` : year) : "";
+    node.classList.toggle("hidden", !year);
   });
 }
 

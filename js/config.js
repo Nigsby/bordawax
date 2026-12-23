@@ -41,8 +41,8 @@ export const LIST_META = {
     tabIdle: "border-transparent text-cyan-300/80 hover:bg-cyan-500/10 hover:text-cyan-200",
   },
   nme: {
-    name: "NME Top 100 (2013)",
-    badge: "NME 2013",
+    name: "NME Top 100",
+    badge: "NME",
     short: "NME",
     color: "bg-violet-500/15 text-violet-300",
     pill: "bg-violet-500/15 text-violet-300 border border-violet-500/25",

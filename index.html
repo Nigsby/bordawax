@@ -47,19 +47,19 @@
         </button>
         <button data-list="apple" class="list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm border-transparent text-rose-300/80 hover:bg-rose-500/10 hover:text-rose-200">
           Apple Music 100
-          <span class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300">2024</span>
+          <span data-list-year="apple" class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300"></span>
         </button>
         <button data-list="rs" class="list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm border-transparent text-amber-300/80 hover:bg-amber-500/10 hover:text-amber-200">
           Rolling Stone 100
-          <span class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300">2020/23</span>
+          <span data-list-year="rs" class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300"></span>
         </button>
         <button data-list="cos" class="list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm border-transparent text-cyan-300/80 hover:bg-cyan-500/10 hover:text-cyan-200">
           Consequence 100
-          <span class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300">CoS</span>
+          <span data-list-year="cos" class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300"></span>
         </button>
         <button data-list="nme" class="list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm border-transparent text-violet-300/80 hover:bg-violet-500/10 hover:text-violet-200">
           NME Top 100
-          <span class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300">2013</span>
+          <span data-list-year="nme" class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300"></span>
         </button>
       </div>
     </section>
@@ -97,7 +97,7 @@
       <div class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4">
         <div class="mb-2 flex items-center justify-between">
           <span class="text-xs font-medium uppercase tracking-wider text-zinc-400">Decade Breakdown</span>
-          <span class="text-[11px] text-zinc-500">1959 &ndash; 2023</span>
+          <span id="decadeRange" class="text-[11px] text-zinc-500"></span>
         </div>
         <div id="decadeBreakdown" class="grid grid-cols-4 gap-1.5">
           <!-- Populated dynamically by js/ui.js -->
@@ -325,28 +325,28 @@
           <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
             <label class="flex flex-col gap-1">
               <div class="flex items-center justify-between text-[11px] font-semibold">
-                <span class="text-rose-400">Apple Music (2024)</span>
+                <span class="text-rose-400">Apple Music <span data-list-year="apple" data-year-parens></span></span>
                 <span id="wAMLabel" class="font-mono text-zinc-200">1.0×</span>
               </div>
               <input id="wAMSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-[#fa2d48]" />
             </label>
             <label class="flex flex-col gap-1">
               <div class="flex items-center justify-between text-[11px] font-semibold">
-                <span class="text-amber-400">Rolling Stone (20/23)</span>
+                <span class="text-amber-400">Rolling Stone <span data-list-year="rs" data-year-parens></span></span>
                 <span id="wRSLabel" class="font-mono text-zinc-200">1.0×</span>
               </div>
               <input id="wRSSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-amber-400" />
             </label>
             <label class="flex flex-col gap-1">
               <div class="flex items-center justify-between text-[11px] font-semibold">
-                <span class="text-cyan-400">Consequence (CoS)</span>
+                <span class="text-cyan-400">Consequence <span data-list-year="cos" data-year-parens></span></span>
                 <span id="wCoSLabel" class="font-mono text-zinc-200">1.0×</span>
               </div>
               <input id="wCoSSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-cyan-400" />
             </label>
             <label class="flex flex-col gap-1">
               <div class="flex items-center justify-between text-[11px] font-semibold">
-                <span class="text-violet-400">NME (2013)</span>
+                <span class="text-violet-400">NME <span data-list-year="nme" data-year-parens></span></span>
                 <span id="wNMELabel" class="font-mono text-zinc-200">1.0×</span>
               </div>
               <input id="wNMESlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-violet-400" />
@@ -395,7 +395,7 @@
               <div id="modalPtsCoS" class="mt-0.5 text-[10px] font-mono text-zinc-400">0 pts</div>
             </div>
             <div class="rounded-xl border border-zinc-800/80 bg-[#121216] p-2.5 text-center">
-              <div class="text-[10px] font-semibold uppercase tracking-wider text-violet-400">NME (2013)</div>
+              <div class="text-[10px] font-semibold uppercase tracking-wider text-violet-400">NME <span data-list-year="nme" data-year-parens></span></div>
               <div id="modalRankNME" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
               <div id="modalPtsNME" class="mt-0.5 text-[10px] font-mono text-zinc-400">0 pts</div>
             </div>
