@@ -1,0 +1,42 @@
+{
+  "slug": "revolver-the-beatles",
+  "source": "canonical",
+  "tracks": [
+    { "number": 1, "title": "Taxman", "duration": "2:39", "writer": "George Harrison", "credit": "Harrison" },
+    { "number": 2, "title": "Eleanor Rigby", "duration": "2:07", "writer": "Paul McCartney", "credit": "Lennon–McCartney" },
+    { "number": 3, "title": "I'm Only Sleeping", "duration": "3:01", "writer": "John Lennon", "credit": "Lennon–McCartney" },
+    { "number": 4, "title": "Love You To", "duration": "3:01", "writer": "George Harrison", "credit": "Harrison" },
+    { "number": 5, "title": "Here, There and Everywhere", "duration": "2:25", "writer": "Paul McCartney", "credit": "Lennon–McCartney" },
+    { "number": 6, "title": "Yellow Submarine", "duration": "2:40", "writer": "Paul McCartney", "credit": "Lennon–McCartney" },
+    { "number": 7, "title": "She Said She Said", "duration": "2:37", "writer": "John Lennon", "credit": "Lennon–McCartney" },
+    { "number": 8, "title": "Good Day Sunshine", "duration": "2:09", "writer": "Paul McCartney", "credit": "Lennon–McCartney" },
+    { "number": 9, "title": "And Your Bird Can Sing", "duration": "2:01", "writer": "John Lennon", "credit": "Lennon–McCartney" },
+    { "number": 10, "title": "For No One", "duration": "2:01", "writer": "Paul McCartney", "credit": "Lennon–McCartney" },
+    { "number": 11, "title": "Doctor Robert", "duration": "2:15", "writer": "John Lennon", "credit": "Lennon–McCartney" },
+    { "number": 12, "title": "I Want to Tell You", "duration": "2:29", "writer": "George Harrison", "credit": "Harrison" },
+    { "number": 13, "title": "Got to Get You into My Life", "duration": "2:30", "writer": "Paul McCartney", "credit": "Lennon–McCartney" },
+    { "number": 14, "title": "Tomorrow Never Knows", "duration": "2:57", "writer": "John Lennon", "credit": "Lennon–McCartney" }
+  ],
+  "personnel": {
+    "musicians": [
+      { "name": "John Lennon", "roles": "Lead, harmony & backing vocals; guitars, keyboards, tape loops" },
+      { "name": "Paul McCartney", "roles": "Lead, harmony & backing vocals; bass, guitars, piano, clavichord, tape loops" },
+      { "name": "George Harrison", "roles": "Lead, harmony & backing vocals; guitars, sitar, tambourine, maracas, tape loops" },
+      { "name": "Ringo Starr", "roles": "Drums, percussion, lead vocal (\"Yellow Submarine\"), tape loops" },
+      { "name": "Anil Bhagwat", "roles": "Tabla (\"Love You To\")" },
+      { "name": "Alan Civil", "roles": "French horn (\"For No One\")" },
+      { "name": "Tony Gilbert, Sidney Sax, John Sharpe, Jurgen Hess", "roles": "Violins (\"Eleanor Rigby\")" },
+      { "name": "Stephen Shingles, John Underwood", "roles": "Violas (\"Eleanor Rigby\")" },
+      { "name": "Derek Simpson, Norman Jones", "roles": "Cellos (\"Eleanor Rigby\")" },
+      { "name": "Eddie Thornton, Ian Hamer, Les Condon", "roles": "Trumpets (\"Got to Get You into My Life\")" },
+      { "name": "Peter Coe, Alan Branscombe", "roles": "Tenor saxophones (\"Got to Get You into My Life\")" }
+    ],
+    "production": [
+      { "name": "George Martin", "roles": "Producer, piano, arranger" },
+      { "name": "Geoff Emerick", "roles": "Recording engineer" },
+      { "name": "Ken Townsend", "roles": "Technical engineer (ADT)" },
+      { "name": "Klaus Voormann", "roles": "Cover design & illustration" },
+      { "name": "Robert Whitaker", "roles": "Back cover photography" }
+    ]
+  }
+}
