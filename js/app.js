@@ -102,6 +102,7 @@ function resetFilters() {
  * @returns {void}
  */
 function bindEvents() {
+  // List tab switching resets decade and pagination
   el.listTabs.forEach((tab) => {
     tab.addEventListener("click", () => {
       state.list = tab.getAttribute("data-list");
@@ -112,6 +113,7 @@ function bindEvents() {
     });
   });
 
+  // Search & filter controls
   el.searchInput.addEventListener("input", (e) => {
     state.search = e.target.value;
     state.page = 1;
@@ -147,6 +149,7 @@ function bindEvents() {
   el.resetFiltersBtn.addEventListener("click", resetFilters);
   el.emptyResetBtn.addEventListener("click", resetFilters);
 
+  // View & pagination controls
   el.gridViewBtn.addEventListener("click", () => {
     state.view = "grid";
     rerender();
@@ -177,6 +180,7 @@ function bindEvents() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
+  // Delegated card/row clicks for the detail modal
   const handleCardClick = (e) => {
     const target = e.target.closest("[data-album-key]");
     if (!target) return;
@@ -185,9 +189,9 @@ function bindEvents() {
   el.gridView.addEventListener("click", handleCardClick);
   el.listTableBody.addEventListener("click", handleCardClick);
 
-  el.closeDetailBtn.addEventListener("click", closeDetailModal);
+  el.closeDetailBtn.addEventListener("click", () => closeDetailModal(state));
   el.detailModal.addEventListener("click", (e) => {
-    if (e.target === el.detailModal) closeDetailModal();
+    if (e.target === el.detailModal) closeDetailModal(state);
   });
 
   el.copyAlbumJsonBtn.addEventListener("click", () => {
@@ -198,6 +202,7 @@ function bindEvents() {
     );
   });
 
+  // Borda consensus weight presets & sliders
   el.weightPresets.forEach((btn) => {
     btn.addEventListener("click", () => {
       const key = btn.getAttribute("data-preset");
@@ -222,13 +227,16 @@ function bindEvents() {
     [el.wNMESlider, "nme"],
   ].forEach(([slider, key]) => {
     slider.addEventListener("input", (e) => {
-      state.weights[key] = parseFloat(e.target.value);
+      const next = parseFloat(e.target.value);
+      if (!Number.isFinite(next)) return;
+      state.weights[key] = next;
       state.page = 1;
       syncWeightUI(state);
       rerender();
     });
   });
 
+  // Cover art cache refresh actions
   el.refreshArtBtn.addEventListener("click", () => {
     clearArtCache();
     showToast("Cleared cached covers — refetching originals...");
@@ -247,6 +255,7 @@ function bindEvents() {
     }
   });
 
+  // Export modal & JSON/CSV actions
   el.openExportBtn.addEventListener("click", openExportModal);
   el.closeExportBtn.addEventListener("click", closeExportModal);
   el.exportModal.addEventListener("click", (e) => {
@@ -288,7 +297,7 @@ function bindEvents() {
   });
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeAllModals();
+    if (e.key === "Escape") closeAllModals(state);
   });
 }
 

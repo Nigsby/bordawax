@@ -27,7 +27,7 @@ const EXCLUDE_ART_TERMS = [
 // Direct verified original studio cover URLs (keyed by normalized title;
 // composite title+artist lookups are checked first in getVerifiedCoverUrl).
 export const VERIFIED_ORIGINAL_COVERS = {
-  [normKey("Nevermind")]: "https://upload.wikimedia.org/wikipedia/en/b/b7/NirvanaNevermindalbumcover.jpg",
+  [normKey("Nevermind Nirvana")]: "https://upload.wikimedia.org/wikipedia/en/b/b7/NirvanaNevermindalbumcover.jpg",
   [normKey("The Queen Is Dead")]: "https://upload.wikimedia.org/wikipedia/en/e/ed/The-Queen-is-Dead-cover.png",
   [normKey("Revolver")]: "https://upload.wikimedia.org/wikipedia/en/e/ec/Revolver_%28album_cover%29.jpg",
   [normKey("Abbey Road")]: "https://upload.wikimedia.org/wikipedia/en/4/42/Beatles_-_Abbey_Road.jpg",
@@ -428,9 +428,14 @@ export function refetchAlbumArt(album) {
 }
 
 const TRACK_CACHE_PREFIX = "bordawax_album_details_v1_";
-const TRACK_PILOT_SLUGS = new Set(["abbey-road-the-beatles"]);
+const TRACK_PILOT_SLUGS = new Set([
+	"abbey-road-the-beatles"],
+	"nevermind-nirvana",
+);
+
 const TRACK_SLUG_ALIASES = {
   "abbey-road": "abbey-road-the-beatles",
+  "nevermind": "nevermind-nirvana",
 };
 
 /**
