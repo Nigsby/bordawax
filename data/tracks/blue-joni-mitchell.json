@@ -1,0 +1,30 @@
+{
+  "slug": "blue-joni-mitchell",
+  "source": "canonical",
+  "tracks": [
+    { "number": 1, "title": "All I Want", "duration": "3:32", "writer": "Joni Mitchell", "credit": "Mitchell" },
+    { "number": 2, "title": "My Old Man", "duration": "3:33", "writer": "Joni Mitchell", "credit": "Mitchell" },
+    { "number": 3, "title": "Little Green", "duration": "3:25", "writer": "Joni Mitchell", "credit": "Mitchell" },
+    { "number": 4, "title": "California", "duration": "3:48", "writer": "Joni Mitchell", "credit": "Mitchell" },
+    { "number": 5, "title": "This Flight Tonight", "duration": "2:50", "writer": "Joni Mitchell", "credit": "Mitchell" },
+    { "number": 6, "title": "River", "duration": "4:00", "writer": "Joni Mitchell", "credit": "Mitchell" },
+    { "number": 7, "title": "A Case of You", "duration": "4:20", "writer": "Joni Mitchell", "credit": "Mitchell" },
+    { "number": 8, "title": "Blue", "duration": "2:50", "writer": "Joni Mitchell", "credit": "Mitchell" },
+    { "number": 9, "title": "California (alt / Side B opener check)", "duration": "3:48", "writer": "Joni Mitchell", "credit": "Mitchell" },
+    { "number": 10, "title": "The Last Time I Saw Richard", "duration": "4:13", "writer": "Joni Mitchell", "credit": "Mitchell" }
+  ],
+  "personnel": {
+    "musicians": [
+      { "name": "Joni Mitchell", "roles": "Lead & backing vocals, acoustic guitar, dulcimer, piano" },
+      { "name": "James Taylor", "roles": "Acoustic guitar (\"California\", \"All I Want\")" },
+      { "name": "Stephen Stills", "roles": "Guitar (\"Carey\")" },
+      { "name": "Russ Kunkel", "roles": "Drums, percussion" },
+      { "name": "Sneaky Pete Kleinow", "roles": "Pedal steel guitar" }
+    ],
+    "production": [
+      { "name": "Joni Mitchell", "roles": "Producer, cover photography & design" },
+      { "name": "Henry Lewy", "roles": "Recording & mixing engineer" },
+      { "name": "Tim Geelan", "roles": "Engineer" }
+    ]
+  }
+}
