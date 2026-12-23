@@ -120,8 +120,12 @@ async function uniqueListSlug(env, userId, title, excludeId = null) {
 
 async function getMe(request, env) {
   const user = await currentUser(request, env);
-  if (!user) return json({ user: null });
-  return json({ user: { handle: user.handle, name: user.name, avatarUrl: user.avatar_url, isAdmin: Boolean(user.is_admin) } });
+  const turnstileSiteKey = env.TURNSTILE_SITE_KEY || null;
+  if (!user) return json({ user: null, turnstileSiteKey });
+  return json({
+    user: { handle: user.handle, name: user.name, avatarUrl: user.avatar_url, isAdmin: Boolean(user.is_admin) },
+    turnstileSiteKey,
+  });
 }
 
 async function getMyLists(request, env) {
@@ -133,6 +137,19 @@ async function getMyLists(request, env) {
   )
     .bind(user.id)
     .all();
+  // Compact items per list (album slug or submission id), so the album modal can show membership.
+  const { results: itemRows } = await env.DB.prepare(
+    `SELECT li.list_id, li.album_slug, li.submission_id
+       FROM list_items li JOIN lists l ON l.id = li.list_id
+      WHERE l.user_id = ? ORDER BY li.list_id, li.position`
+  )
+    .bind(user.id)
+    .all();
+  const itemsByList = new Map();
+  for (const row of itemRows) {
+    if (!itemsByList.has(row.list_id)) itemsByList.set(row.list_id, []);
+    itemsByList.get(row.list_id).push(row.album_slug ? { album: row.album_slug } : { submission: row.submission_id });
+  }
   return json({
     lists: results.map((l) => ({
       id: l.id,
@@ -144,7 +161,9 @@ async function getMyLists(request, env) {
       catalogAlbums: l.catalog_count,
       eligible: l.catalog_count >= COMMUNITY_DEFAULTS.minLength,
       updatedAt: l.updated_at,
+      items: itemsByList.get(l.id) || [],
     })),
+    minLength: COMMUNITY_DEFAULTS.minLength,
   });
 }
 

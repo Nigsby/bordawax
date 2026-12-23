@@ -3,7 +3,15 @@
  * for the Top 100 Albums of All Time archive.
  */
 
-import { WEIGHT_PRESETS, defaultWeights } from "./config.js";
+import { WEIGHT_PRESETS, defaultWeights, enableList } from "./config.js";
+import {
+  closeListPicker,
+  fetchCommunity,
+  initAccount,
+  isSignedIn,
+  openListPicker,
+  syncModalListButton,
+} from "./account.js";
 import { loadCatalog, recomputeConsensus } from "./data.js";
 import { applyArtToDOM, setArtResolvedCallback } from "./art.js";
 import {
@@ -184,18 +192,30 @@ function bindEvents() {
   const handleCardClick = (e) => {
     const target = e.target.closest("[data-album-key]");
     if (!target) return;
-    openDetailModal(target.getAttribute("data-album-key"), state);
+    openAlbum(target.getAttribute("data-album-key"));
   };
   el.gridView.addEventListener("click", handleCardClick);
   el.listTableBody.addEventListener("click", handleCardClick);
 
-  el.closeDetailBtn.addEventListener("click", () => closeDetailModal(state));
+  el.closeDetailBtn.addEventListener("click", () => {
+    closeListPicker();
+    closeDetailModal(state);
+  });
   el.detailModal.addEventListener("click", (e) => {
-    if (e.target === el.detailModal) closeDetailModal(state);
+    if (e.target === el.detailModal) {
+      closeListPicker();
+      closeDetailModal(state);
+    }
   });
 
   // Album modal: My List, comments, weights toggle, tracklist fade
-  el.myListBtn.addEventListener("click", () => {
+  el.myListBtn.addEventListener("click", (e) => {
+    if (isSignedIn()) {
+      e.stopPropagation();
+      if (document.getElementById("listPicker")) return closeListPicker();
+      if (state.selectedAlbum) openListPicker(state.selectedAlbum, el.myListBtn);
+      return;
+    }
     const added = toggleMyList(state);
     if (state.selectedAlbum) {
       showToast(added ? `Added ${state.selectedAlbum.title} to My List` : `Removed ${state.selectedAlbum.title} from My List`);
@@ -254,8 +274,22 @@ function bindEvents() {
   });
 
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") closeAllModals(state);
+    if (e.key === "Escape") {
+      if (document.getElementById("listPicker")) return closeListPicker();
+      closeAllModals(state);
+    }
   });
+}
+
+/**
+ * Opens the album modal and, for signed-in users, shows which lists contain it.
+ * @param {string} key album slug
+ * @returns {void}
+ */
+function openAlbum(key) {
+  closeListPicker();
+  openDetailModal(key, state);
+  if (state.selectedAlbum) syncModalListButton(state.selectedAlbum);
 }
 
 /**
@@ -267,12 +301,19 @@ async function init() {
     applyArtToDOM(key, url, el.modalArtImg, state.selectedAlbum?.key);
   });
 
+  // The Community list joins the consensus only once it's published (>= 5 counted lists).
+  const community = await fetchCommunity();
+  if (community) {
+    enableList("community");
+    state.weights = defaultWeights(state.weights);
+  }
+
   buildListControls();
   bindEvents();
   syncWeightUI(state);
 
   try {
-    await loadCatalog();
+    await loadCatalog(community ? { community: community.ranks } : {});
     applyListYears();
     initGenres();
     rerender();
@@ -280,6 +321,8 @@ async function init() {
     console.error(err);
     showToast("Failed to load archive data JSON files.");
   }
+
+  await initAccount({ onOpenAlbum: openAlbum });
 }
 
 init();

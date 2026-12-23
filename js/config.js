@@ -63,6 +63,18 @@ export const LIST_META = {
     tabActive: "border-violet-500/60 bg-violet-500/20 text-violet-100 shadow-lg shadow-violet-950/40",
     tabIdle: "border-transparent text-violet-300/80 hover:bg-violet-500/10 hover:text-violet-200",
   },
+  // Bordawax users' counted lists (added to LIST_KEYS at load time once published).
+  community: {
+    name: "Bordawax Community",
+    badge: "Community",
+    short: "COM",
+    column: "Community",
+    hue: "fuchsia",
+    color: "bg-fuchsia-500/15 text-fuchsia-300",
+    pill: "bg-fuchsia-500/15 text-fuchsia-300 border border-fuchsia-500/25",
+    tabActive: "border-fuchsia-500/60 bg-fuchsia-500/20 text-fuchsia-100 shadow-lg shadow-fuchsia-950/40",
+    tabIdle: "border-transparent text-fuchsia-300/80 hover:bg-fuchsia-500/10 hover:text-fuchsia-200",
+  },
   consensus: {
     name: "Unified Consensus",
     badge: "All Lists",
@@ -81,6 +93,16 @@ export const WEIGHT_PRESETS = {
   modern: { apple: 1.8, rs: 0.9, cos: 0.8, nme: 0.7 },
   ukindie: { apple: 0.5, rs: 0.8, cos: 1.3, nme: 1.8 },
 };
+
+/**
+ * Adds an optional list (e.g. "community") to LIST_KEYS. Must run before
+ * loadCatalog() and buildListControls() so every entry and control includes it.
+ * @param {string} key
+ * @returns {void}
+ */
+export function enableList(key) {
+  if (LIST_META[key] && !LIST_KEYS.includes(key)) LIST_KEYS.push(key);
+}
 
 /**
  * Returns a weight of 1.0× for every list in LIST_KEYS, overlaid with any

@@ -17,7 +17,7 @@
   <header class="sticky top-0 z-40 border-b border-zinc-800/80 bg-[#09090b]/85 backdrop-blur-xl">
     <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3.5 sm:px-6 lg:px-8">
       <!-- Brand -->
-      <div class="flex items-center gap-3">
+      <a href="#/" class="flex items-center gap-3">
         <div class="relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#fa2d48] to-rose-700 shadow-lg shadow-rose-950/50">
           <!-- Vinyl SVG Icon -->
           <svg class="h-6 w-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
@@ -30,13 +30,15 @@
           <h1 class="text-base font-extrabold tracking-tight text-white sm:text-lg">Top 100 Albums of All Time</h1>
           <p class="text-[11px] font-medium uppercase tracking-wider text-zinc-400">Multi-List Canonical Archive &middot; AM &middot; RS &middot; CoS &middot; NME</p>
         </div>
-      </div>
+      </a>
 
+      <!-- Account menu (populated by js/account.js; stays empty when the API is unavailable) -->
+      <div id="accountArea" class="relative flex items-center gap-2"></div>
     </div>
   </header>
 
   <!-- Main Workspace -->
-  <main class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+  <main id="archiveView" class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
 
     <!-- Canonical List Switcher Bar -->
     <section class="mb-6">
@@ -260,6 +262,9 @@
     </div>
 
   </main>
+
+  <!-- Account pages: My Lists, list editor, public lists, admin review (rendered by js/account.js) -->
+  <main id="accountView" class="mx-auto hidden max-w-4xl px-4 py-6 sm:px-6 lg:px-8"></main>
 
   <!-- Footer -->
   <footer class="mt-12 border-t border-zinc-800/80 bg-[#09090b] py-8">

@@ -13,5 +13,7 @@ GITHUB_CLIENT_SECRET=
 # Bearer token used by scripts/import_albums.py (generate with: openssl rand -base64 32)
 ADMIN_IMPORT_TOKEN=
 
-# Cloudflare Turnstile secret for album submissions (leave blank locally to skip the check)
+# Cloudflare Turnstile for album submissions (leave both blank locally to skip the check).
+# TURNSTILE_SITE_KEY is public (shown to browsers); TURNSTILE_SECRET must be a secret.
+TURNSTILE_SITE_KEY=
 TURNSTILE_SECRET=

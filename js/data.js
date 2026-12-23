@@ -76,9 +76,11 @@ function compareConsensus(a, b, descending = false) {
 
 /**
  * Fetches album metadata and source list rankings, hydrating CATALOG and ALL_CATALOG.
+ * @param {Record<string, string[]>} [extraLists] ranked slugs for lists not in lists.json
+ *   (e.g. { community: [...] } from /api/community); keys must already be in LIST_KEYS
  * @returns {Promise<object[]>}
  */
-export async function loadCatalog() {
+export async function loadCatalog(extraLists = {}) {
   const [albumsRes, listsRes] = await Promise.all([
     fetch(DATA_PATHS.albums),
     fetch(DATA_PATHS.lists),
@@ -115,6 +117,14 @@ export async function loadCatalog() {
         CATALOG.set(slug, entry);
       }
       entry.ranks[slot] = idx + 1;
+    });
+  }
+
+  for (const [slot, ranks] of Object.entries(extraLists)) {
+    if (!LIST_KEYS.includes(slot) || !Array.isArray(ranks)) continue;
+    ranks.forEach((slug, idx) => {
+      const entry = CATALOG.get(slug);
+      if (entry) entry.ranks[slot] = idx + 1;
     });
   }
 
