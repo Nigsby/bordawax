@@ -30,9 +30,10 @@ export const VERIFIED_ORIGINAL_COVERS = {
   [normKey("Abbey Road The Beatles")]: "./assets/covers/abbey-road-the-beatles.jpg",	
   [normKey("Nevermind Nirvana")]: "./assets/covers/nevermind-nirvana.jpg",
   [normKey("The Queen Is Dead The Smiths")]: "./assets/covers/the-queen-is-dead-the-smiths.png",
+  [normKey("Pet Sounds The Beach Boys")]: "./assets/covers/pet-sounds-the-beach-boys.jpg",
+  
   [normKey("Revolver")]: "https://upload.wikimedia.org/wikipedia/en/e/ec/Revolver_%28album_cover%29.jpg",
-  [normKey("Abbey Road")]: "https://upload.wikimedia.org/wikipedia/en/4/42/Beatles_-_Abbey_Road.jpg",
-  [normKey("Pet Sounds")]: "https://upload.wikimedia.org/wikipedia/en/b/bb/PetSoundsCover.jpg",
+  
   [normKey("What's Going On")]: "https://upload.wikimedia.org/wikipedia/en/8/84/MarvinGayeWhat%27sGoingOnalbumcover.jpg",
   [normKey("Songs in the Key of Life")]: "https://upload.wikimedia.org/wikipedia/en/e/e2/Songs_in_the_key_of_life.jpg",
   [normKey("Hunky Dory")]: "https://upload.wikimedia.org/wikipedia/en/4/40/David_Bowie_-_Hunky_Dory.jpg",
@@ -433,12 +434,15 @@ const TRACK_PILOT_SLUGS = new Set([
 	"abbey-road-the-beatles",
 	"nevermind-nirvana",
 	"the-queen-is-dead-the-smiths",
+	"pet-sounds-the-beach-boys",
+	
 ]);
 
 const TRACK_SLUG_ALIASES = {
   "abbey-road": "abbey-road-the-beatles",
   "nevermind": "nevermind-nirvana",
   "the-queen-is-dead": "the-queen-is-dead-the-smiths",
+  "pet-sounds": "pet-sounds-the-beach-boys",
 };
 
 /**

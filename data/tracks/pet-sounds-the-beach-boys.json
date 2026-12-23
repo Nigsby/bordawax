@@ -1,0 +1,39 @@
+{
+  "slug": "pet-sounds-the-beach-boys",
+  "source": "canonical",
+  "tracks": [
+    { "number": 1, "title": "Wouldn't It Be Nice", "duration": "2:33", "writer": "Brian Wilson / Tony Asher", "credit": "Wilson / Asher (music: Brian Wilson; lyrics: Tony Asher)" },
+    { "number": 2, "title": "You Still Believe in Me", "duration": "2:36", "writer": "Brian Wilson / Tony Asher", "credit": "Wilson / Asher" },
+    { "number": 3, "title": "That's Not Me", "duration": "2:32", "writer": "Brian Wilson / Tony Asher", "credit": "Wilson / Asher" },
+    { "number": 4, "title": "Don't Talk (Put Your Head on My Shoulder)", "duration": "2:58", "writer": "Brian Wilson / Tony Asher", "credit": "Wilson / Asher" },
+    { "number": 5, "title": "I'm Waiting for the Day", "duration": "3:08", "writer": "Brian Wilson / Mike Love", "credit": "Wilson / Love" },
+    { "number": 6, "title": "Let's Go Away for Awhile", "duration": "2:24", "writer": "Brian Wilson", "credit": "Wilson" },
+    { "number": 7, "title": "Sloop John B", "duration": "3:01", "writer": "Traditional (arr. Brian Wilson)", "credit": "Traditional / arr. Wilson" },
+    { "number": 8, "title": "God Only Knows", "duration": "2:55", "writer": "Brian Wilson / Tony Asher", "credit": "Wilson / Asher" },
+    { "number": 9, "title": "I Know There's an Answer", "duration": "3:13", "writer": "Brian Wilson / Terry Sachen / Mike Love", "credit": "Wilson / Sachen / Love" },
+    { "number": 10, "title": "Here Today", "duration": "3:12", "writer": "Brian Wilson / Tony Asher", "credit": "Wilson / Asher" },
+    { "number": 11, "title": "I Just Wasn't Made for These Times", "duration": "3:17", "writer": "Brian Wilson / Tony Asher", "credit": "Wilson / Asher" },
+    { "number": 12, "title": "Pet Sounds", "duration": "2:37", "writer": "Brian Wilson", "credit": "Wilson" },
+    { "number": 13, "title": "Caroline, No", "duration": "2:52", "writer": "Brian Wilson / Tony Asher", "credit": "Wilson / Asher" }
+  ],
+  "personnel": {
+    "musicians": [
+      { "name": "Brian Wilson", "roles": "Lead, harmony & backing vocals; bass, organ, piano, tack piano, percussion" },
+      { "name": "Mike Love", "roles": "Lead, harmony & backing vocals; electro-theremin" },
+      { "name": "Carl Wilson", "roles": "Lead, harmony & backing vocals; guitars, bass" },
+      { "name": "Al Jardine", "roles": "Lead, harmony & backing vocals; guitars, tambourine" },
+      { "name": "Bruce Johnston", "roles": "Harmony & backing vocals; bass, piano, harpsichord" },
+      { "name": "Dennis Wilson", "roles": "Harmony & backing vocals; drums, timpani" },
+      { "name": "Hal Blaine", "roles": "Drums, timpani, percussion" },
+      { "name": "Carol Kaye", "roles": "Electric bass" },
+      { "name": "Tommy Tedesco", "roles": "Guitars" },
+      { "name": "Leon Russell", "roles": "Keyboards" }
+    ],
+    "production": [
+      { "name": "Brian Wilson", "roles": "Producer, arranger, conductor" },
+      { "name": "Chuck Britz", "roles": "Chief recording engineer" },
+      { "name": "Bruce Botnick", "roles": "Engineer (selected sessions)" },
+      { "name": "George Jerman", "roles": "Cover photography (San Diego Zoo)" }
+    ]
+  }
+}
