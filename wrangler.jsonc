@@ -13,8 +13,7 @@
     {
       "binding": "DB",
       "database_name": "bordawax",
-      // TODO: replace with the id printed by `npx wrangler d1 create bordawax` before deploying.
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "40c6369d-0d42-4b62-8170-9f8a06dd3cc3",
       "migrations_dir": "migrations"
     }
   ],
