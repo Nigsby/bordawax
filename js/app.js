@@ -4,37 +4,22 @@
  */
 
 import { WEIGHT_PRESETS } from "./config.js";
-import {
-  formatExportRecords,
-  generateCSV,
-  loadCatalog,
-  recomputeConsensus,
-} from "./data.js";
-import {
-  applyArtToDOM,
-  clearArtCache,
-  refetchAlbumArt,
-  setArtResolvedCallback,
-} from "./art.js";
+import { loadCatalog, recomputeConsensus } from "./data.js";
+import { applyArtToDOM, setArtResolvedCallback } from "./art.js";
 import {
   closeAllModals,
   closeDetailModal,
-  closeExportModal,
-  copyText,
-  downloadFile,
   el,
   initGenres,
   openDetailModal,
-  openExportModal,
   renderAll,
   showToast,
-  syncExportScopeUI,
   syncWeightUI,
 } from "./ui.js";
 
 /**
  * Shared client-side state for the active list, filters, pagination,
- * consensus weighting, exports, and modal selection.
+ * consensus weighting, and modal selection.
  * @type {{
  *   list: string,
  *   search: string,
@@ -45,7 +30,6 @@ import {
  *   page: number,
  *   pageSize: number | "all",
  *   selectedAlbum: object | null,
- *   exportScope: "current" | "unified",
  *   weights: { am: number, rs: number, cos: number, nme: number }
  * }}
  */
@@ -59,7 +43,6 @@ export const state = {
   page: 1,
   pageSize: 20,
   selectedAlbum: null,
-  exportScope: "current",
   weights: { am: 1.0, rs: 1.0, cos: 1.0, nme: 1.0 },
 };
 
@@ -194,14 +177,6 @@ function bindEvents() {
     if (e.target === el.detailModal) closeDetailModal(state);
   });
 
-  el.copyAlbumJsonBtn.addEventListener("click", () => {
-    if (!state.selectedAlbum) return;
-    copyText(
-      JSON.stringify(state.selectedAlbum, null, 2),
-      `Copied JSON for ${state.selectedAlbum.title}`
-    );
-  });
-
   // Borda consensus weight presets & sliders
   el.weightPresets.forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -236,66 +211,6 @@ function bindEvents() {
     });
   });
 
-  // Cover art cache refresh actions
-  el.refreshArtBtn.addEventListener("click", () => {
-    clearArtCache();
-    showToast("Cleared cached covers — refetching originals...");
-    rerender();
-  });
-
-  el.refetchCoverBtn.addEventListener("click", () => {
-    if (!state.selectedAlbum) return;
-    const album = state.selectedAlbum;
-    const result = refetchAlbumArt(album);
-    if (result.verified) {
-      applyArtToDOM(album.key, result.url, el.modalArtImg, state.selectedAlbum?.key);
-      showToast(`Verified original cover restored for ${album.title}`);
-    } else {
-      showToast(`Refetching cover for ${album.title}...`);
-    }
-  });
-
-  // Export modal & JSON/CSV actions
-  el.openExportBtn.addEventListener("click", openExportModal);
-  el.closeExportBtn.addEventListener("click", closeExportModal);
-  el.exportModal.addEventListener("click", (e) => {
-    if (e.target === el.exportModal) closeExportModal();
-  });
-
-  el.exportScopeCurrent.addEventListener("click", () => {
-    state.exportScope = "current";
-    syncExportScopeUI(state);
-  });
-
-  el.exportScopeUnified.addEventListener("click", () => {
-    state.exportScope = "unified";
-    syncExportScopeUI(state);
-  });
-
-  const activeScope = () => (state.exportScope === "unified" ? "unified" : state.list);
-
-  el.downloadJsonBtn.addEventListener("click", () => {
-    const scope = activeScope();
-    const records = formatExportRecords(scope);
-    downloadFile(JSON.stringify(records, null, 2), `top-albums-${scope}.json`, "application/json");
-  });
-
-  el.copyJsonBtn.addEventListener("click", () => {
-    const scope = activeScope();
-    const records = formatExportRecords(scope);
-    copyText(JSON.stringify(records, null, 2), `Copied ${records.length}-album JSON (${scope})!`);
-  });
-
-  el.downloadCsvBtn.addEventListener("click", () => {
-    const scope = activeScope();
-    downloadFile(generateCSV(scope), `top-albums-${scope}.csv`, "text/csv;charset=utf-8;");
-  });
-
-  el.copyCsvBtn.addEventListener("click", () => {
-    const scope = activeScope();
-    copyText(generateCSV(scope), `Copied CSV database (${scope})!`);
-  });
-
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") closeAllModals(state);
   });
@@ -312,7 +227,6 @@ async function init() {
 
   bindEvents();
   syncWeightUI(state);
-  syncExportScopeUI(state);
 
   try {
     await loadCatalog();

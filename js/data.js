@@ -1,6 +1,6 @@
 /**
  * @fileoverview Catalog loading, weighted Borda consensus calculation,
- * filtering/sorting, and JSON/CSV export helpers for the archive.
+ * and filtering/sorting for the archive.
  */
 
 import { DATA_PATHS, getDecade, normKey } from "./config.js";
@@ -233,61 +233,4 @@ export function getFilteredAlbums(state) {
   }
 
   return list;
-}
-
-/**
- * Formats records for JSON/CSV export from either a single list or the unified consensus.
- * @param {string} listKey
- * @returns {object[]}
- */
-export function formatExportRecords(listKey) {
-  const source = listKey === "unified" ? getActiveListAlbums("consensus") : getActiveListAlbums(listKey);
-  return source.map((a, idx) => ({
-    position: idx + 1,
-    slug: a.slug,
-    title: a.title,
-    artist: a.artist,
-    year: a.year,
-    decade: getDecade(a.year),
-    genre: a.genre,
-    label: a.label,
-    apple_music_rank: a.ranks.apple ?? "",
-    rolling_stone_rank: a.ranks.rs ?? "",
-    cos_rank: a.ranks.cos ?? "",
-    nme_rank: a.ranks.nme ?? "",
-    list_count: a.listCount,
-    avg_rank: a.avgRank ?? "",
-    consensus_score: a.consensusScore,
-    note: a.note,
-  }));
-}
-
-/**
- * Serializes export records into RFC-4180-style CSV text.
- * @param {string} listKey
- * @returns {string}
- */
-export function generateCSV(listKey) {
-  const records = formatExportRecords(listKey);
-  const headers = [
-    "position",
-    "slug",
-    "title",
-    "artist",
-    "year",
-    "decade",
-    "genre",
-    "label",
-    "apple_music_rank",
-    "rolling_stone_rank",
-    "cos_rank",
-    "nme_rank",
-    "list_count",
-    "avg_rank",
-    "consensus_score",
-    "note",
-  ];
-  const escapeCell = (val) => `"${String(val).replace(/"/g, '""')}"`;
-  const rows = records.map((r) => headers.map((h) => escapeCell(r[h])).join(","));
-  return [headers.join(","), ...rows].join("\n");
 }

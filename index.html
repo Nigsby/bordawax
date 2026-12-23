@@ -32,25 +32,6 @@
         </div>
       </div>
 
-      <!-- Header Actions -->
-      <div class="flex items-center gap-2">
-        <button id="refreshArtBtn" class="inline-flex items-center gap-1.5 rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs font-semibold text-zinc-300 transition hover:border-zinc-600 hover:bg-zinc-800 hover:text-white active:scale-95 sm:text-sm" title="Clear cached album art and refetch original covers">
-          <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <polyline points="23 4 23 10 17 10"></polyline>
-            <polyline points="1 20 1 14 7 14"></polyline>
-            <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
-          </svg>
-          <span class="hidden sm:inline">Refresh Art</span>
-        </button>
-        <button id="openExportBtn" class="inline-flex items-center gap-2 rounded-xl bg-zinc-100 px-3.5 py-2 text-xs font-semibold text-zinc-950 transition hover:bg-white active:scale-95 sm:text-sm">
-          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-            <polyline points="7 10 12 15 17 10"/>
-            <line x1="12" y1="15" x2="12" y2="3"/>
-          </svg>
-          <span>Export Database</span>
-        </button>
-      </div>
     </div>
   </header>
 
@@ -282,7 +263,7 @@
   <footer class="mt-12 border-t border-zinc-800/80 bg-[#09090b] py-8">
     <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 text-xs text-zinc-500 sm:flex-row sm:px-6 lg:px-8">
       <p>Top 100 Albums of All Time &middot; Multi-List Archive (Apple Music, Rolling Stone, Consequence, NME).</p>
-      <p>Click any album card or row to inspect rank comparisons &amp; copy JSON.</p>
+      <p>Click any album card or row to inspect rank comparisons, tracks &amp; credits.</p>
     </div>
   </footer>
 
@@ -437,77 +418,12 @@
           </div>
         </div>
 
-        <!-- Modal Actions -->
-        <div class="flex flex-wrap items-center justify-end gap-2.5">
-          <button id="refetchCoverBtn" class="inline-flex items-center gap-2 rounded-xl border border-zinc-700 bg-zinc-900 px-3.5 py-2.5 text-xs font-semibold text-zinc-200 transition hover:bg-zinc-800 hover:text-white active:scale-95 sm:text-sm">
-            <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <polyline points="23 4 23 10 17 10"></polyline>
-              <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
-            </svg>
-            Refetch Cover
-          </button>
-          <button id="copyAlbumJsonBtn" class="inline-flex items-center gap-2 rounded-xl bg-zinc-100 px-4 py-2.5 text-xs font-semibold text-zinc-950 transition hover:bg-white active:scale-95 sm:text-sm">
-            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-            </svg>
-            Copy Album JSON
-          </button>
-        </div>
       </div>
     </div>
   </div>
 
-  <!-- Export Database Modal -->
-  <div id="exportModal" role="dialog" aria-modal="true" aria-labelledby="exportModalTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
-    <div class="relative w-full max-w-md rounded-3xl border border-zinc-800 bg-[#121216] p-6 shadow-2xl animate-fade-in">
-      <button id="closeExportBtn" class="absolute right-4 top-4 flex h-8 w-8 items-center justify-center rounded-full bg-zinc-800 text-zinc-300 transition hover:bg-zinc-700 hover:text-white" aria-label="Close export modal">
-        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-          <line x1="18" y1="6" x2="6" y2="18"></line>
-          <line x1="6" y1="6" x2="18" y2="18"></line>
-        </svg>
-      </button>
 
-      <h3 id="exportModalTitle" class="text-lg font-extrabold text-white">Export Database</h3>
-      <p class="mt-1 text-sm text-zinc-400">Download or copy either the currently selected list or the unified multi-list database.</p>
-
-      <!-- Export Scope Toggle -->
-      <div class="mt-4 flex rounded-xl border border-zinc-800 bg-[#09090b] p-1">
-        <button id="exportScopeCurrent" class="flex-1 rounded-lg bg-zinc-800 px-3 py-1.5 text-xs font-semibold text-white transition">Current List</button>
-        <button id="exportScopeUnified" class="flex-1 rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-400 transition hover:text-white">Unified All-Lists</button>
-      </div>
-
-      <div class="mt-4 space-y-3">
-        <!-- JSON Section -->
-        <div class="rounded-2xl border border-zinc-800 bg-[#09090b] p-4">
-          <div class="mb-2.5 flex items-center justify-between">
-            <span class="text-sm font-bold text-white">JSON Format</span>
-            <span class="rounded-md bg-zinc-800 px-2 py-0.5 text-[10px] font-semibold text-zinc-400">.json</span>
-          </div>
-          <div class="flex gap-2">
-            <button id="downloadJsonBtn" class="flex-1 rounded-xl bg-zinc-100 px-3 py-2 text-xs font-semibold text-zinc-950 transition hover:bg-white">Download JSON</button>
-            <button id="copyJsonBtn" class="flex-1 rounded-xl border border-zinc-700 bg-zinc-900 px-3 py-2 text-xs font-semibold text-zinc-200 transition hover:bg-zinc-800">Copy JSON</button>
-          </div>
-        </div>
-
-        <!-- CSV Section -->
-        <div class="rounded-2xl border border-zinc-800 bg-[#09090b] p-4">
-          <div class="mb-2.5 flex items-center justify-between">
-            <span class="text-sm font-bold text-white">CSV Format</span>
-            <span class="rounded-md bg-zinc-800 px-2 py-0.5 text-[10px] font-semibold text-zinc-400">.csv</span>
-          </div>
-          <div class="flex gap-2">
-            <button id="downloadCsvBtn" class="flex-1 rounded-xl bg-zinc-100 px-3 py-2 text-xs font-semibold text-zinc-950 transition hover:bg-white">Download CSV</button>
-            <button id="copyCsvBtn" class="flex-1 rounded-xl border border-zinc-700 bg-zinc-900 px-3 py-2 text-xs font-semibold text-zinc-200 transition hover:bg-zinc-800">Copy CSV</button>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Toast Notification -->
   <div id="toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-6 left-1/2 z-[60] -translate-x-1/2 translate-y-4 rounded-xl border border-zinc-700 bg-zinc-900/95 px-4 py-2.5 text-xs font-semibold text-white opacity-0 shadow-xl backdrop-blur transition-all duration-300 sm:text-sm">
-    Copied to clipboard!
   </div>
 
   <!-- Application Entry Point -->

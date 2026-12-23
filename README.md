@@ -14,7 +14,7 @@ bordawax/
 ├── js/
 │   ├── app.js            # Entry point: shared UI/filter state and event wiring
 │   ├── config.js         # Data paths, cache keys, list metadata, weight presets, helpers
-│   ├── data.js           # Catalog loading, weighted Borda consensus, filter/sort, JSON/CSV export
+│   ├── data.js           # Catalog loading, weighted Borda consensus, filter/sort
 │   ├── ui.js             # DOM references, rendering, modals, notifications
 │   └── art.js            # Cover art resolution, iTunes lookup queue, localStorage cache, album detail loader
 ├── styles/

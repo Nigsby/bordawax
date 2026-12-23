@@ -1,6 +1,6 @@
 /**
  * @fileoverview DOM element references, rendering helpers, modals, and
- * export/notification utilities for the Top 100 Albums archive.
+ * notification utilities for the Top 100 Albums archive.
  */
 
 import { DECADES, LIST_META, getDecade, getGenreStyle, getInitials } from "./config.js";
@@ -64,9 +64,6 @@ export const el = {
   modalPersonnelSection: document.getElementById("modalPersonnelSection"),
   modalMusiciansList: document.getElementById("modalMusiciansList"),
   modalProductionList: document.getElementById("modalProductionList"),
-  refetchCoverBtn: document.getElementById("refetchCoverBtn"),
-  copyAlbumJsonBtn: document.getElementById("copyAlbumJsonBtn"),
-  refreshArtBtn: document.getElementById("refreshArtBtn"),
   // Weights Controls
   weightsPanel: document.getElementById("weightsPanel"),
   weightPresets: document.querySelectorAll(".weight-preset"),
@@ -78,16 +75,6 @@ export const el = {
   wRSLabel: document.getElementById("wRSLabel"),
   wCoSLabel: document.getElementById("wCoSLabel"),
   wNMELabel: document.getElementById("wNMELabel"),
-  // Export Modal
-  openExportBtn: document.getElementById("openExportBtn"),
-  exportModal: document.getElementById("exportModal"),
-  closeExportBtn: document.getElementById("closeExportBtn"),
-  exportScopeCurrent: document.getElementById("exportScopeCurrent"),
-  exportScopeUnified: document.getElementById("exportScopeUnified"),
-  downloadJsonBtn: document.getElementById("downloadJsonBtn"),
-  copyJsonBtn: document.getElementById("copyJsonBtn"),
-  downloadCsvBtn: document.getElementById("downloadCsvBtn"),
-  copyCsvBtn: document.getElementById("copyCsvBtn"),
   toast: document.getElementById("toast"),
   // Methodology & Pagination
   methodologySection: document.getElementById("methodologySection"),
@@ -156,49 +143,6 @@ export function showToast(message) {
 }
 
 /**
- * Copies plain text to the clipboard using a temporary textarea fallback.
- * @param {string} text
- * @param {string} [successMsg]
- * @returns {void}
- */
-export function copyText(text, successMsg) {
-  try {
-    const textarea = document.createElement("textarea");
-    textarea.value = text;
-    textarea.style.position = "fixed";
-    textarea.style.opacity = "0";
-    document.body.appendChild(textarea);
-    textarea.focus();
-    textarea.select();
-    document.execCommand("copy");
-    document.body.removeChild(textarea);
-    showToast(successMsg || "Copied to clipboard!");
-  } catch (_) {
-    showToast("Unable to copy automatically.");
-  }
-}
-
-/**
- * Triggers a browser download for generated export content.
- * @param {string} content
- * @param {string} filename
- * @param {string} mimeType
- * @returns {void}
- */
-export function downloadFile(content, filename, mimeType) {
-  const blob = new Blob([content], { type: mimeType });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
-  a.href = url;
-  a.download = filename;
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
-  URL.revokeObjectURL(url);
-  showToast(`Downloaded ${filename}`);
-}
-
-/**
  * Populates the genre filter dropdown from the loaded catalog.
  * @returns {void}
  */
@@ -245,25 +189,6 @@ export function syncViewButtons(state) {
       "inline-flex items-center gap-1.5 rounded-lg bg-zinc-800 px-3 py-1.5 text-xs font-semibold text-white transition";
     el.gridViewBtn.className =
       "inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-400 transition hover:text-white";
-  }
-}
-
-/**
- * Updates active styling for the export modal scope toggle.
- * @param {object} state
- * @returns {void}
- */
-export function syncExportScopeUI(state) {
-  if (state.exportScope === "unified") {
-    el.exportScopeUnified.className =
-      "flex-1 rounded-lg bg-zinc-800 px-3 py-1.5 text-xs font-semibold text-white transition";
-    el.exportScopeCurrent.className =
-      "flex-1 rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-400 transition hover:text-white";
-  } else {
-    el.exportScopeCurrent.className =
-      "flex-1 rounded-lg bg-zinc-800 px-3 py-1.5 text-xs font-semibold text-white transition";
-    el.exportScopeUnified.className =
-      "flex-1 rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-400 transition hover:text-white";
   }
 }
 
@@ -640,31 +565,10 @@ export function closeDetailModal(state) {
 }
 
 /**
- * Opens the database export modal.
- * @returns {void}
- */
-export function openExportModal() {
-  el.exportModal.classList.remove("hidden");
-  el.exportModal.classList.add("flex");
-  document.body.style.overflow = "hidden";
-}
-
-/**
- * Closes the database export modal.
- * @returns {void}
- */
-export function closeExportModal() {
-  el.exportModal.classList.add("hidden");
-  el.exportModal.classList.remove("flex");
-  document.body.style.overflow = "";
-}
-
-/**
- * Closes both detail and export modals.
+ * Closes any open modal.
  * @param {object} [state]
  * @returns {void}
  */
 export function closeAllModals(state) {
   closeDetailModal(state);
-  closeExportModal();
 }

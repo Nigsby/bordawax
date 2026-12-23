@@ -485,39 +485,6 @@ export function queueArtFetch(album, prioritize = false, force = false) {
   processArtQueue();
 }
 
-/**
- * Clears in-memory and persisted cover lookup caches and pending queue entries.
- * @returns {void}
- */
-export function clearArtCache() {
-  artCache = {};
-  queuedKeys.clear();
-  fetchQueue.length = 0;
-  try {
-    localStorage.removeItem(ART_CACHE_KEY);
-  } catch (_) {}
-}
-
-/**
- * Invalidates cached artwork for a single album and restores verified or refetched art.
- * @param {object} album
- * @returns {{ verified: boolean, url: string }}
- */
-export function refetchAlbumArt(album) {
-  if (!album) return { verified: false, url: "" };
-  delete artCache[album.key];
-  queuedKeys.delete(album.key);
-  saveArtCache();
-
-  const verifiedUrl = getVerifiedCoverUrl(album);
-  if (verifiedUrl) {
-    applyArtToDOM(album.key, verifiedUrl);
-    return { verified: true, url: verifiedUrl };
-  }
-  queueArtFetch(album, true, true);
-  return { verified: false, url: "" };
-}
-
 const TRACK_CACHE_PREFIX = "bordawax_album_details_v1_";
 const TRACK_SLUGS = new Set([
   "abbey-road-the-beatles",
