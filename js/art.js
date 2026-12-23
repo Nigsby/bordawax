@@ -429,9 +429,9 @@ export function refetchAlbumArt(album) {
 
 const TRACK_CACHE_PREFIX = "bordawax_album_details_v1_";
 const TRACK_PILOT_SLUGS = new Set([
-	"abbey-road-the-beatles"],
+	"abbey-road-the-beatles",
 	"nevermind-nirvana",
-);
+]);
 
 const TRACK_SLUG_ALIASES = {
   "abbey-road": "abbey-road-the-beatles",
