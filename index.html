@@ -40,27 +40,8 @@
 
     <!-- Canonical List Switcher Bar -->
     <section class="mb-6">
-      <div class="flex flex-wrap items-center gap-2 rounded-2xl border border-zinc-800/80 bg-[#121216] p-2">
-        <button data-list="consensus" class="list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm border-emerald-500/60 bg-emerald-500/20 text-emerald-100 shadow-lg shadow-emerald-950/40">
-          Unified Consensus
-          <span class="ml-1.5 rounded-full bg-black/25 px-1.5 py-0.5 text-[10px] font-semibold">All Lists</span>
-        </button>
-        <button data-list="apple" class="list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm border-transparent text-rose-300/80 hover:bg-rose-500/10 hover:text-rose-200">
-          Apple Music 100
-          <span data-list-year="apple" class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300"></span>
-        </button>
-        <button data-list="rs" class="list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm border-transparent text-amber-300/80 hover:bg-amber-500/10 hover:text-amber-200">
-          Rolling Stone 100
-          <span data-list-year="rs" class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300"></span>
-        </button>
-        <button data-list="cos" class="list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm border-transparent text-cyan-300/80 hover:bg-cyan-500/10 hover:text-cyan-200">
-          Consequence 100
-          <span data-list-year="cos" class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300"></span>
-        </button>
-        <button data-list="nme" class="list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm border-transparent text-violet-300/80 hover:bg-violet-500/10 hover:text-violet-200">
-          NME Top 100
-          <span data-list-year="nme" class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300"></span>
-        </button>
+      <div id="listTabs" class="flex flex-wrap items-center gap-2 rounded-2xl border border-zinc-800/80 bg-[#121216] p-2">
+        <!-- Populated from LIST_META by js/ui.js -->
       </div>
     </section>
 
@@ -126,7 +107,7 @@
         </span>
       </div>
       <p class="mt-2.5 text-sm leading-relaxed text-zinc-300">
-        The Unified Consensus ranking uses a <strong class="text-white">weighted Borda count</strong> across the four source lists (Apple Music, Rolling Stone, Consequence, and NME). Each #1 placement earns 100 base points, #2 earns 99, down to #100 earning 1 point (unranked albums score 0 on that list). Each list&rsquo;s points are multiplied by your active weight (0.0&times;&ndash;2.0&times;), summed into a consensus score, sorted descending, and truncated to the <strong class="text-white">Top 100 albums</strong>. Ties break by higher list count, then lower average rank, then alphabetical title.
+        The Unified Consensus ranking uses a <strong class="text-white">weighted Borda count</strong> across the <span id="methodologyLists">source lists</span>. Each #1 placement earns 100 base points, #2 earns 99, down to #100 earning 1 point (unranked albums score 0 on that list). Each list&rsquo;s points are multiplied by your active weight (0.0&times;&ndash;2.0&times;), averaged and scaled by the number of lists into a consensus score, sorted descending, and truncated to the <strong class="text-white">Top 100 albums</strong>. Ties break by higher list count, then lower average rank, then alphabetical title.
       </p>
     </section>
       </div>
@@ -345,27 +326,8 @@
             </div>
             <span id="modalListCount" class="text-[11px] text-zinc-400"></span>
           </div>
-          <div class="mt-2 grid grid-cols-2 divide-zinc-800/80 sm:grid-cols-4 sm:divide-x">
-              <div class="px-2 py-2 text-center">
-                <div class="whitespace-nowrap text-[10px] font-semibold uppercase tracking-wider text-rose-400">Apple Music</div>
-                <div id="modalRankAM" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
-                <div id="modalPtsAM" class="text-[10px] font-mono text-zinc-500">0 pts</div>
-              </div>
-              <div class="px-2 py-2 text-center">
-                <div class="whitespace-nowrap text-[10px] font-semibold uppercase tracking-wider text-amber-400">Rolling Stone</div>
-                <div id="modalRankRS" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
-                <div id="modalPtsRS" class="text-[10px] font-mono text-zinc-500">0 pts</div>
-              </div>
-              <div class="px-2 py-2 text-center">
-                <div class="whitespace-nowrap text-[10px] font-semibold uppercase tracking-wider text-cyan-400">Consequence</div>
-                <div id="modalRankCoS" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
-                <div id="modalPtsCoS" class="text-[10px] font-mono text-zinc-500">0 pts</div>
-              </div>
-              <div class="px-2 py-2 text-center">
-                <div class="whitespace-nowrap text-[10px] font-semibold uppercase tracking-wider text-violet-400">NME</div>
-                <div id="modalRankNME" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
-                <div id="modalPtsNME" class="text-[10px] font-mono text-zinc-500">0 pts</div>
-              </div>
+          <div id="modalRankGrid" class="mt-2 grid grid-cols-2 divide-zinc-800/80 sm:divide-x">
+            <!-- Populated from LIST_META by js/ui.js -->
           </div>
 
           <div id="weightsPanel" class="hidden mt-3">
@@ -382,35 +344,8 @@
                 <button data-preset="modern" class="weight-preset whitespace-nowrap rounded-lg border px-2 py-1 text-[11px] font-semibold transition border-zinc-800 bg-zinc-900 text-zinc-400 hover:text-white">Modern Focus</button>
                 <button data-preset="ukindie" class="weight-preset whitespace-nowrap rounded-lg border px-2 py-1 text-[11px] font-semibold transition border-zinc-800 bg-zinc-900 text-zinc-400 hover:text-white">UK / Indie</button>
               </div>
-              <div class="grid grid-cols-2 gap-x-4 gap-y-3 sm:grid-cols-4">
-                <label class="flex flex-col gap-1.5">
-                  <span class="flex h-4 items-baseline justify-between gap-2 whitespace-nowrap text-[11px] font-semibold">
-                    <span class="text-rose-400">AM <span data-list-year="apple" class="font-normal text-zinc-500"></span></span>
-                    <span id="wAMLabel" class="font-mono text-zinc-200">1.0×</span>
-                  </span>
-                  <input id="wAMSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-rose-400" />
-                </label>
-                <label class="flex flex-col gap-1.5">
-                  <span class="flex h-4 items-baseline justify-between gap-2 whitespace-nowrap text-[11px] font-semibold">
-                    <span class="text-amber-400">RS <span data-list-year="rs" class="font-normal text-zinc-500"></span></span>
-                    <span id="wRSLabel" class="font-mono text-zinc-200">1.0×</span>
-                  </span>
-                  <input id="wRSSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-amber-400" />
-                </label>
-                <label class="flex flex-col gap-1.5">
-                  <span class="flex h-4 items-baseline justify-between gap-2 whitespace-nowrap text-[11px] font-semibold">
-                    <span class="text-cyan-400">CoS <span data-list-year="cos" class="font-normal text-zinc-500"></span></span>
-                    <span id="wCoSLabel" class="font-mono text-zinc-200">1.0×</span>
-                  </span>
-                  <input id="wCoSSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-cyan-400" />
-                </label>
-                <label class="flex flex-col gap-1.5">
-                  <span class="flex h-4 items-baseline justify-between gap-2 whitespace-nowrap text-[11px] font-semibold">
-                    <span class="text-violet-400">NME <span data-list-year="nme" class="font-normal text-zinc-500"></span></span>
-                    <span id="wNMELabel" class="font-mono text-zinc-200">1.0×</span>
-                  </span>
-                  <input id="wNMESlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-violet-400" />
-                </label>
+              <div id="weightSliders" class="grid grid-cols-2 gap-x-4 gap-y-3">
+                <!-- Populated from LIST_META by js/ui.js -->
               </div>
             </div>
           </div>

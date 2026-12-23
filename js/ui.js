@@ -16,7 +16,10 @@ import { applyArtToDOM, getAlbumDetails, getCoverUrl, queueArtFetch } from "./ar
 
 /** Cached DOM element handles used across UI rendering and event binding. */
 export const el = {
-  listTabs: document.querySelectorAll(".list-tab"),
+  listTabs: document.getElementById("listTabs"),
+  modalRankGrid: document.getElementById("modalRankGrid"),
+  weightSliders: document.getElementById("weightSliders"),
+  methodologyLists: document.getElementById("methodologyLists"),
   statLabel: document.getElementById("statLabel"),
   statBadge: document.getElementById("statBadge"),
   statTotal: document.getElementById("statTotal"),
@@ -61,14 +64,6 @@ export const el = {
   modalMetaYear: document.getElementById("modalMetaYear"),
   modalMetaDecade: document.getElementById("modalMetaDecade"),
   modalListCount: document.getElementById("modalListCount"),
-  modalRankAM: document.getElementById("modalRankAM"),
-  modalRankRS: document.getElementById("modalRankRS"),
-  modalRankCoS: document.getElementById("modalRankCoS"),
-  modalRankNME: document.getElementById("modalRankNME"),
-  modalPtsAM: document.getElementById("modalPtsAM"),
-  modalPtsRS: document.getElementById("modalPtsRS"),
-  modalPtsCoS: document.getElementById("modalPtsCoS"),
-  modalPtsNME: document.getElementById("modalPtsNME"),
   modalLabel: document.getElementById("modalLabel"),
   modalNote: document.getElementById("modalNote"),
   modalTrackCount: document.getElementById("modalTrackCount"),
@@ -82,14 +77,6 @@ export const el = {
   weightsBody: document.getElementById("weightsBody"),
   weightsChevron: document.getElementById("weightsChevron"),
   weightPresets: document.querySelectorAll(".weight-preset"),
-  wAMSlider: document.getElementById("wAMSlider"),
-  wRSSlider: document.getElementById("wRSSlider"),
-  wCoSSlider: document.getElementById("wCoSSlider"),
-  wNMESlider: document.getElementById("wNMESlider"),
-  wAMLabel: document.getElementById("wAMLabel"),
-  wRSLabel: document.getElementById("wRSLabel"),
-  wCoSLabel: document.getElementById("wCoSLabel"),
-  wNMELabel: document.getElementById("wNMELabel"),
   toast: document.getElementById("toast"),
   // Methodology & Pagination
   methodologySection: document.getElementById("methodologySection"),
@@ -178,14 +165,61 @@ export function initGenres() {
  * @returns {void}
  */
 export function syncWeightUI(state) {
-  el.wAMSlider.value = state.weights.am;
-  el.wRSSlider.value = state.weights.rs;
-  el.wCoSSlider.value = state.weights.cos;
-  el.wNMESlider.value = state.weights.nme;
-  el.wAMLabel.textContent = `${Number(state.weights.am).toFixed(1)}×`;
-  el.wRSLabel.textContent = `${Number(state.weights.rs).toFixed(1)}×`;
-  el.wCoSLabel.textContent = `${Number(state.weights.cos).toFixed(1)}×`;
-  el.wNMELabel.textContent = `${Number(state.weights.nme).toFixed(1)}×`;
+  LIST_KEYS.forEach((key) => {
+    const value = Number(state.weights[key] ?? 1);
+    const slider = el.weightSliders.querySelector(`input[data-weight-key="${key}"]`);
+    const label = el.weightSliders.querySelector(`[data-weight-label="${key}"]`);
+    if (slider) slider.value = value;
+    if (label) label.textContent = `${value.toFixed(1)}×`;
+  });
+}
+
+/**
+ * Builds the list switcher tabs, modal rank comparison columns, and weight
+ * sliders from LIST_KEYS / LIST_META, so adding a list needs no markup changes.
+ * Call once before the first render (and again if LIST_KEYS changes).
+ * @returns {void}
+ */
+export function buildListControls() {
+  const tabBase =
+    "list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm";
+  LIST_META.consensus.badge = `All ${LIST_KEYS.length} Lists`;
+  el.listTabs.innerHTML = [
+    `<button data-list="consensus" class="${tabBase} ${LIST_META.consensus.tabIdle}">
+      ${escapeHtml(LIST_META.consensus.name)}
+      <span class="ml-1.5 rounded-full bg-black/25 px-1.5 py-0.5 text-[10px] font-semibold">All Lists</span>
+    </button>`,
+    ...LIST_KEYS.map(
+      (key) => `<button data-list="${key}" class="${tabBase} ${LIST_META[key].tabIdle}">
+      ${escapeHtml(LIST_META[key].name)}
+      <span data-list-year="${key}" class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300"></span>
+    </button>`
+    ),
+  ].join("");
+
+  el.modalRankGrid.classList.add(`sm:grid-cols-${LIST_KEYS.length}`);
+  el.modalRankGrid.innerHTML = LIST_KEYS.map(
+    (key) => `<div class="px-2 py-2 text-center">
+      <div class="whitespace-nowrap text-[10px] font-semibold uppercase tracking-wider text-${LIST_META[key].hue}-400">${escapeHtml(LIST_META[key].column)}</div>
+      <div data-rank-key="${key}" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
+      <div data-pts-key="${key}" class="text-[10px] font-mono text-zinc-500">0 pts</div>
+    </div>`
+  ).join("");
+
+  el.weightSliders.classList.add(`sm:grid-cols-${LIST_KEYS.length}`);
+  el.weightSliders.innerHTML = LIST_KEYS.map(
+    (key) => `<label class="flex flex-col gap-1.5">
+      <span class="flex h-4 items-baseline justify-between gap-2 whitespace-nowrap text-[11px] font-semibold">
+        <span class="text-${LIST_META[key].hue}-400">${escapeHtml(LIST_META[key].short)} <span data-list-year="${key}" class="font-normal text-zinc-500"></span></span>
+        <span data-weight-label="${key}" class="font-mono text-zinc-200">1.0×</span>
+      </span>
+      <input data-weight-key="${key}" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-${LIST_META[key].hue}-400" aria-label="${escapeHtml(LIST_META[key].name)} weight" />
+    </label>`
+  ).join("");
+
+  const names = LIST_KEYS.map((key) => LIST_META[key].column);
+  const joined = names.length > 1 ? `${names.slice(0, -1).join(", ")}, and ${names[names.length - 1]}` : names.join("");
+  el.methodologyLists.textContent = `${LIST_KEYS.length} source lists (${joined})`;
 }
 
 /**
@@ -382,7 +416,7 @@ export function renderAll(state, callbacks = {}) {
 
   updateMetadata(state, list, isFiltered, callbacks);
 
-  el.listTabs.forEach((tab) => {
+  el.listTabs.querySelectorAll(".list-tab").forEach((tab) => {
     const key = tab.getAttribute("data-list");
     const meta = LIST_META[key] || LIST_META.consensus;
     tab.className = `list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm ${
@@ -656,15 +690,13 @@ export function openDetailModal(key, state) {
   el.modalArtist.textContent = album.artist;
   el.modalMetaYear.textContent = album.year;
   el.modalMetaDecade.textContent = getDecade(album.year);
-  el.modalListCount.textContent = `${album.listCount} of 4 lists · avg #${album.avgRank ?? "—"}`;
-  el.modalRankAM.textContent = album.ranks.apple ? `#${album.ranks.apple}` : "—";
-  el.modalRankRS.textContent = album.ranks.rs ? `#${album.ranks.rs}` : "—";
-  el.modalRankCoS.textContent = album.ranks.cos ? `#${album.ranks.cos}` : "—";
-  el.modalRankNME.textContent = album.ranks.nme ? `#${album.ranks.nme}` : "—";
-  el.modalPtsAM.textContent = `${album.bordaRaw.apple} pts`;
-  el.modalPtsRS.textContent = `${album.bordaRaw.rs} pts`;
-  el.modalPtsCoS.textContent = `${album.bordaRaw.cos} pts`;
-  el.modalPtsNME.textContent = `${album.bordaRaw.nme} pts`;
+  el.modalListCount.textContent = `${album.listCount} of ${LIST_KEYS.length} lists · avg #${album.avgRank ?? "—"}`;
+  LIST_KEYS.forEach((key) => {
+    const rankEl = el.modalRankGrid.querySelector(`[data-rank-key="${key}"]`);
+    const ptsEl = el.modalRankGrid.querySelector(`[data-pts-key="${key}"]`);
+    if (rankEl) rankEl.textContent = album.ranks[key] ? `#${album.ranks[key]}` : "—";
+    if (ptsEl) ptsEl.textContent = `${album.bordaRaw[key]} pts`;
+  });
   el.modalLabel.textContent = album.label;
   el.modalLabel.title = album.label || "";
   el.modalNote.textContent = album.note;

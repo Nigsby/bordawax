@@ -3,7 +3,7 @@
  * and filtering/sorting for the archive.
  */
 
-import { DATA_PATHS, getDecade, normKey } from "./config.js";
+import { DATA_PATHS, LIST_KEYS, getDecade, normKey } from "./config.js";
 
 /** Lookup map of album entries keyed by slug. */
 export const CATALOG = new Map();
@@ -47,9 +47,9 @@ function createEntry(slug, album = {}) {
     note: album.note || "",
     tracks: Array.isArray(album.tracks) ? album.tracks : null,
     personnel: album.personnel || null,
-    ranks: { apple: null, rs: null, cos: null, nme: null },
+    ranks: Object.fromEntries(LIST_KEYS.map((key) => [key, null])),
     listCount: 0,
-    bordaRaw: { apple: 0, rs: 0, cos: 0, nme: 0 },
+    bordaRaw: Object.fromEntries(LIST_KEYS.map((key) => [key, 0])),
     bordaSum: 0,
     consensusScore: 0,
     avgRank: null,
@@ -123,35 +123,25 @@ export async function loadCatalog() {
 }
 
 /**
- * Recomputes Borda points, list counts, average ranks, and weighted consensus scores.
- * @param {{ am?: number, rs?: number, cos?: number, nme?: number }} [weights]
+ * Recomputes Borda points, list counts, average ranks, and weighted consensus scores
+ * across every list in LIST_KEYS. Each #1 earns 100 points down to 1 for #100; the
+ * weighted average is scaled by the number of lists (0 to 100 × lists).
+ * @param {Record<string, number>} [weights] weight per list key (missing keys = 1.0×)
  * @returns {void}
  */
-export function recomputeConsensus(weights = { am: 1, rs: 1, cos: 1, nme: 1 }) {
-  const wAM = Number(weights.am ?? 1);
-  const wRS = Number(weights.rs ?? 1);
-  const wCoS = Number(weights.cos ?? 1);
-  const wNME = Number(weights.nme ?? 1);
-  const wSum = wAM + wRS + wCoS + wNME || 1;
+export function recomputeConsensus(weights = {}) {
+  const w = LIST_KEYS.map((key) => Number(weights[key] ?? 1));
+  const wSum = w.reduce((sum, v) => sum + v, 0) || 1;
 
   for (const entry of ALL_CATALOG) {
-    const ptsAM = entry.ranks.apple !== null ? 101 - entry.ranks.apple : 0;
-    const ptsRS = entry.ranks.rs !== null ? 101 - entry.ranks.rs : 0;
-    const ptsCoS = entry.ranks.cos !== null ? 101 - entry.ranks.cos : 0;
-    const ptsNME = entry.ranks.nme !== null ? 101 - entry.ranks.nme : 0;
-
-    const presentRanks = [
-      entry.ranks.apple,
-      entry.ranks.rs,
-      entry.ranks.cos,
-      entry.ranks.nme,
-    ].filter((v) => v !== null);
+    const pts = LIST_KEYS.map((key) => (entry.ranks[key] !== null ? 101 - entry.ranks[key] : 0));
+    const presentRanks = LIST_KEYS.map((key) => entry.ranks[key]).filter((v) => v !== null);
 
     entry.listCount = presentRanks.length;
-    entry.bordaRaw = { apple: ptsAM, rs: ptsRS, cos: ptsCoS, nme: ptsNME };
-    entry.bordaSum = ptsAM + ptsRS + ptsCoS + ptsNME;
+    entry.bordaRaw = Object.fromEntries(LIST_KEYS.map((key, i) => [key, pts[i]]));
+    entry.bordaSum = pts.reduce((sum, v) => sum + v, 0);
     entry.consensusScore =
-      Math.round(((wAM * ptsAM + wRS * ptsRS + wCoS * ptsCoS + wNME * ptsNME) / wSum) * 4 * 10) / 10;
+      Math.round((pts.reduce((sum, v, i) => sum + w[i] * v, 0) / wSum) * LIST_KEYS.length * 10) / 10;
     entry.avgRank = presentRanks.length
       ? Math.round((presentRanks.reduce((a, b) => a + b, 0) / presentRanks.length) * 10) / 10
       : null;
@@ -180,10 +170,7 @@ export function getActiveListAlbums(listKey) {
  * @returns {number | null}
  */
 export function getDisplayRank(album, listKey = "consensus") {
-  if (listKey === "apple") return album.ranks.apple;
-  if (listKey === "rs") return album.ranks.rs;
-  if (listKey === "cos") return album.ranks.cos;
-  if (listKey === "nme") return album.ranks.nme;
+  if (LIST_KEYS.includes(listKey)) return album.ranks[listKey];
   return album.consensusScore;
 }
 
@@ -198,7 +185,7 @@ export function getFilteredAlbums(state) {
     if (state.decade !== "all" && getDecade(a.year) !== state.decade) return false;
     if (state.genre !== "all" && a.genre !== state.genre) return false;
     if (q) {
-      const hay = `${a.title} ${a.artist} ${a.genre} ${a.year} ${a.label} ${a.ranks.apple || ""} ${a.ranks.rs || ""} ${a.ranks.cos || ""} ${a.ranks.nme || ""}`.toLowerCase();
+      const hay = `${a.title} ${a.artist} ${a.genre} ${a.year} ${a.label} ${LIST_KEYS.map((key) => a.ranks[key] || "").join(" ")}`.toLowerCase();
       return hay.includes(q);
     }
     return true;

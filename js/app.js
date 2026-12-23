@@ -3,13 +3,14 @@
  * for the Top 100 Albums of All Time archive.
  */
 
-import { WEIGHT_PRESETS } from "./config.js";
+import { WEIGHT_PRESETS, defaultWeights } from "./config.js";
 import { loadCatalog, recomputeConsensus } from "./data.js";
 import { applyArtToDOM, setArtResolvedCallback } from "./art.js";
 import {
   closeAllModals,
   closeDetailModal,
   applyListYears,
+  buildListControls,
   el,
   initGenres,
   openDetailModal,
@@ -37,7 +38,7 @@ import {
  *   page: number,
  *   pageSize: number | "all",
  *   selectedAlbum: object | null,
- *   weights: { am: number, rs: number, cos: number, nme: number }
+ *   weights: Record<string, number>
  * }}
  */
 export const state = {
@@ -50,7 +51,7 @@ export const state = {
   page: 1,
   pageSize: 20,
   selectedAlbum: null,
-  weights: { am: 1.0, rs: 1.0, cos: 1.0, nme: 1.0 },
+  weights: defaultWeights(),
 };
 
 const INSIGHTS_COLLAPSED_KEY = "bordawax_insights_collapsed";
@@ -102,14 +103,14 @@ function resetFilters() {
  */
 function bindEvents() {
   // List tab switching resets decade and pagination
-  el.listTabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      state.list = tab.getAttribute("data-list");
-      state.decade = "all";
-      state.page = 1;
-      el.decadeFilter.value = "all";
-      rerender();
-    });
+  el.listTabs.addEventListener("click", (e) => {
+    const tab = e.target.closest(".list-tab");
+    if (!tab) return;
+    state.list = tab.getAttribute("data-list");
+    state.decade = "all";
+    state.page = 1;
+    el.decadeFilter.value = "all";
+    rerender();
   });
 
   // Search & filter controls
@@ -214,7 +215,7 @@ function bindEvents() {
     btn.addEventListener("click", () => {
       const key = btn.getAttribute("data-preset");
       if (!WEIGHT_PRESETS[key]) return;
-      state.weights = { ...WEIGHT_PRESETS[key] };
+      state.weights = defaultWeights(WEIGHT_PRESETS[key]);
       state.page = 1;
       el.weightPresets.forEach((b) => {
         const active = b === btn;
@@ -227,20 +228,15 @@ function bindEvents() {
     });
   });
 
-  [
-    [el.wAMSlider, "am"],
-    [el.wRSSlider, "rs"],
-    [el.wCoSSlider, "cos"],
-    [el.wNMESlider, "nme"],
-  ].forEach(([slider, key]) => {
-    slider.addEventListener("input", (e) => {
-      const next = parseFloat(e.target.value);
-      if (!Number.isFinite(next)) return;
-      state.weights[key] = next;
-      state.page = 1;
-      syncWeightUI(state);
-      rerender();
-    });
+  el.weightSliders.addEventListener("input", (e) => {
+    const key = e.target.getAttribute("data-weight-key");
+    if (!key) return;
+    const next = parseFloat(e.target.value);
+    if (!Number.isFinite(next)) return;
+    state.weights[key] = next;
+    state.page = 1;
+    syncWeightUI(state);
+    rerender();
   });
 
   // Collapsible stats & methodology panel (state persisted across visits)
@@ -271,6 +267,7 @@ async function init() {
     applyArtToDOM(key, url, el.modalArtImg, state.selectedAlbum?.key);
   });
 
+  buildListControls();
   bindEvents();
   syncWeightUI(state);
 

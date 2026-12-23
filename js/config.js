@@ -6,17 +6,25 @@ export const DATA_PATHS = {
 export const OLD_ART_CACHE_KEY = "top100_album_art_cache_v1";
 export const ART_CACHE_KEY = "top100_album_art_cache_v2";
 
+/**
+ * Source lists feeding the consensus, in display order. Add a key here (with a
+ * LIST_META entry and lists.json data) to bring another list into every
+ * calculation, tab, rank column and weight slider.
+ */
 export const LIST_KEYS = ["apple", "rs", "cos", "nme"];
 
 /**
- * Display metadata per list. `pill` is shared by the album-tile rank badges, and
- * `tabActive` / `tabIdle` colour the list switcher tabs to match.
+ * Display metadata per list. `pill` is shared by the album-tile rank badges,
+ * `tabActive` / `tabIdle` colour the list switcher tabs, `column` labels the
+ * modal rank comparison and `hue` tints its heading and the weight slider.
  */
 export const LIST_META = {
   apple: {
     name: "Apple Music 100",
     badge: "Apple Music",
     short: "AM",
+    column: "Apple Music",
+    hue: "rose",
     color: "bg-rose-500/15 text-rose-300",
     pill: "bg-rose-500/15 text-rose-300 border border-rose-500/25",
     tabActive: "border-rose-500/60 bg-rose-500/20 text-rose-100 shadow-lg shadow-rose-950/40",
@@ -26,6 +34,8 @@ export const LIST_META = {
     name: "Rolling Stone 100",
     badge: "Rolling Stone",
     short: "RS",
+    column: "Rolling Stone",
+    hue: "amber",
     color: "bg-amber-500/15 text-amber-300",
     pill: "bg-amber-500/15 text-amber-300 border border-amber-500/25",
     tabActive: "border-amber-500/60 bg-amber-500/20 text-amber-100 shadow-lg shadow-amber-950/40",
@@ -35,6 +45,8 @@ export const LIST_META = {
     name: "Consequence 100",
     badge: "Consequence",
     short: "CoS",
+    column: "Consequence",
+    hue: "cyan",
     color: "bg-cyan-500/15 text-cyan-300",
     pill: "bg-cyan-500/15 text-cyan-300 border border-cyan-500/25",
     tabActive: "border-cyan-500/60 bg-cyan-500/20 text-cyan-100 shadow-lg shadow-cyan-950/40",
@@ -44,6 +56,8 @@ export const LIST_META = {
     name: "NME Top 100",
     badge: "NME",
     short: "NME",
+    column: "NME",
+    hue: "violet",
     color: "bg-violet-500/15 text-violet-300",
     pill: "bg-violet-500/15 text-violet-300 border border-violet-500/25",
     tabActive: "border-violet-500/60 bg-violet-500/20 text-violet-100 shadow-lg shadow-violet-950/40",
@@ -51,7 +65,8 @@ export const LIST_META = {
   },
   consensus: {
     name: "Unified Consensus",
-    badge: "All 4 Lists",
+    badge: "All Lists",
+    hue: "emerald",
     short: "All",
     color: "bg-emerald-500/15 text-emerald-300",
     pill: "bg-emerald-500/15 text-emerald-300 border border-emerald-500/25",
@@ -61,11 +76,21 @@ export const LIST_META = {
 };
 
 export const WEIGHT_PRESETS = {
-  equal: { am: 1.0, rs: 1.0, cos: 1.0, nme: 1.0 },
-  classic: { am: 0.6, rs: 1.6, cos: 1.1, nme: 1.0 },
-  modern: { am: 1.8, rs: 0.9, cos: 0.8, nme: 0.7 },
-  ukindie: { am: 0.5, rs: 0.8, cos: 1.3, nme: 1.8 },
+  equal: { apple: 1.0, rs: 1.0, cos: 1.0, nme: 1.0 },
+  classic: { apple: 0.6, rs: 1.6, cos: 1.1, nme: 1.0 },
+  modern: { apple: 1.8, rs: 0.9, cos: 0.8, nme: 0.7 },
+  ukindie: { apple: 0.5, rs: 0.8, cos: 1.3, nme: 1.8 },
 };
+
+/**
+ * Returns a weight of 1.0× for every list in LIST_KEYS, overlaid with any
+ * provided values (lists missing from a preset default to 1.0×).
+ * @param {Record<string, number>} [overrides]
+ * @returns {Record<string, number>}
+ */
+export function defaultWeights(overrides = {}) {
+  return Object.fromEntries(LIST_KEYS.map((key) => [key, Number(overrides[key] ?? 1)]));
+}
 
 export const GENRE_STYLES = {
   "Hip-Hop": {
