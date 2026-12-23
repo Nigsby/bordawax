@@ -3,7 +3,7 @@
  * notification utilities for the Top 100 Albums archive.
  */
 
-import { DECADES, LIST_META, getDecade, getGenreStyle, getInitials } from "./config.js";
+import { DECADES, LIST_KEYS, LIST_META, getDecade, getGenreStyle, getInitials } from "./config.js";
 import {
   CATALOG,
   ALL_CATALOG,
@@ -34,6 +34,9 @@ export const el = {
   emptyState: document.getElementById("emptyState"),
   statFiltered: document.getElementById("statFiltered"),
   statTopArtists: document.getElementById("statTopArtists"),
+  insightsToggle: document.getElementById("insightsToggle"),
+  insightsBody: document.getElementById("insightsBody"),
+  insightsChevron: document.getElementById("insightsChevron"),
   decadeBreakdown: document.getElementById("decadeBreakdown"),
   genreBreakdown: document.getElementById("genreBreakdown"),
   // Detail Modal
@@ -199,28 +202,12 @@ export function syncViewButtons(state) {
  * @returns {string}
  */
 function renderRankBadges(album) {
-  const badges = [];
-  if (album.ranks.apple !== null) {
-    badges.push(
-      `<span class="rounded-md bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-bold text-rose-300 border border-rose-500/25">AM #${album.ranks.apple}</span>`
-    );
-  }
-  if (album.ranks.rs !== null) {
-    badges.push(
-      `<span class="rounded-md bg-amber-500/15 px-1.5 py-0.5 text-[10px] font-bold text-amber-300 border border-amber-500/25">RS #${album.ranks.rs}</span>`
-    );
-  }
-  if (album.ranks.cos !== null) {
-    badges.push(
-      `<span class="rounded-md bg-cyan-500/15 px-1.5 py-0.5 text-[10px] font-bold text-cyan-300 border border-cyan-500/25">CoS #${album.ranks.cos}</span>`
-    );
-  }
-  if (album.ranks.nme !== null) {
-    badges.push(
-      `<span class="rounded-md bg-violet-500/15 px-1.5 py-0.5 text-[10px] font-bold text-violet-300 border border-violet-500/25">NME #${album.ranks.nme}</span>`
-    );
-  }
-  return badges.join("");
+  return LIST_KEYS.filter((key) => album.ranks[key] !== null)
+    .map(
+      (key) =>
+        `<span class="rounded-md px-1.5 py-0.5 text-[10px] font-bold ${LIST_META[key].pill}">${LIST_META[key].short} #${album.ranks[key]}</span>`
+    )
+    .join("");
 }
 
 /**
@@ -318,9 +305,9 @@ function updateMetadata(state, filteredList, isFiltered, callbacks = {}) {
   el.genreBreakdown.innerHTML = genres
     .map(
       (g) => `
-      <button data-genre="${escapeHtml(g)}" class="genre-pill inline-flex items-center justify-between gap-1.5 rounded-lg border border-zinc-800 bg-[#09090b] px-2.5 py-1 text-xs transition hover:border-[#fa2d48]/60 hover:text-white">
-        <span class="truncate font-semibold text-zinc-300">${escapeHtml(g)}</span>
-        <span class="rounded bg-zinc-800 px-1.5 py-0.5 text-[10px] font-bold text-[#fa2d48]">${genreCounts[g]}</span>
+      <button data-genre="${escapeHtml(g)}" class="genre-pill inline-flex items-center justify-between gap-1.5 rounded-lg px-2.5 py-1 text-xs transition hover:brightness-125 ${getGenreStyle(g).pill}">
+        <span class="truncate font-semibold">${escapeHtml(g)}</span>
+        <span class="rounded bg-black/30 px-1.5 py-0.5 text-[10px] font-bold">${genreCounts[g]}</span>
       </button>
     `
     )
@@ -329,10 +316,21 @@ function updateMetadata(state, filteredList, isFiltered, callbacks = {}) {
   document.querySelectorAll(".genre-pill").forEach((btn) => {
     const genre = btn.getAttribute("data-genre");
     const activeGenre = genre === state.genre;
-    btn.classList.toggle("border-[#fa2d48]", activeGenre);
-    btn.classList.toggle("bg-[#fa2d48]/10", activeGenre);
+    btn.classList.toggle("ring-2", activeGenre);
+    btn.classList.toggle("ring-white/70", activeGenre);
     btn.addEventListener("click", () => onGenreToggle?.(genre));
   });
+}
+
+/**
+ * Shows or hides the stats & methodology panel above the grid.
+ * @param {boolean} collapsed
+ * @returns {void}
+ */
+export function setInsightsCollapsed(collapsed) {
+  el.insightsBody.classList.toggle("hidden", collapsed);
+  el.insightsToggle.setAttribute("aria-expanded", String(!collapsed));
+  el.insightsChevron.classList.toggle("-rotate-90", collapsed);
 }
 
 /**
@@ -356,10 +354,11 @@ export function renderAll(state, callbacks = {}) {
   updateMetadata(state, list, isFiltered, callbacks);
 
   el.listTabs.forEach((tab) => {
-    const isActive = tab.getAttribute("data-list") === state.list;
-    tab.className = isActive
-      ? "list-tab flex-1 min-w-[140px] rounded-xl bg-[#fa2d48] px-3.5 py-2.5 text-xs font-bold text-white shadow-lg shadow-rose-950/40 transition sm:text-sm"
-      : "list-tab flex-1 min-w-[140px] rounded-xl bg-transparent px-3.5 py-2.5 text-xs font-bold text-zinc-400 transition hover:bg-zinc-800/70 hover:text-white sm:text-sm";
+    const key = tab.getAttribute("data-list");
+    const meta = LIST_META[key] || LIST_META.consensus;
+    tab.className = `list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm ${
+      key === state.list ? meta.tabActive : meta.tabIdle
+    }`;
   });
 
   el.resetFiltersBtn.classList.toggle("hidden", !isFiltered);
@@ -405,8 +404,8 @@ export function renderAll(state, callbacks = {}) {
         const cachedUrl = getCoverUrl(a);
         const initials = getInitials(a.title, a.artist);
         return `
-          <article data-album-key="${a.key}" class="album-card group relative flex cursor-pointer flex-col rounded-2xl border border-zinc-800/80 bg-[#121216] p-4 transition duration-200 hover:border-zinc-600/80 hover:bg-[#17171c]">
-            <div class="mb-4 flex items-center justify-between gap-2">
+          <article data-album-key="${a.key}" class="album-card group relative flex cursor-pointer flex-col rounded-2xl border border-zinc-800/80 bg-[#121216] p-3 transition duration-200 hover:border-zinc-600/80 hover:bg-[#17171c]">
+            <div class="mb-2.5 flex items-center justify-between gap-2">
               <div class="relative flex h-20 w-20 shrink-0 items-center">
                 <div class="vinyl-disc absolute left-3 h-16 w-16 rounded-full">
                   <div class="absolute inset-0 m-auto h-5 w-5 rounded-full bg-gradient-to-br ${style.gradient} opacity-90"></div>
@@ -424,14 +423,14 @@ export function renderAll(state, callbacks = {}) {
               </div>
             </div>
 
-            <h3 class="line-clamp-2 text-base font-bold leading-snug text-white group-hover:text-[#fa2d48] transition">${escapeHtml(a.title)}</h3>
-            <p class="mt-1 line-clamp-1 text-sm text-zinc-400">${escapeHtml(a.artist)}</p>
+            <h3 class="line-clamp-2 text-sm font-bold leading-snug text-white group-hover:text-[#fa2d48] transition">${escapeHtml(a.title)}</h3>
+            <p class="mt-0.5 line-clamp-1 text-xs text-zinc-400">${escapeHtml(a.artist)}</p>
 
-            <div class="mt-3 flex flex-wrap gap-1.5">
+            <div class="mt-2 flex flex-wrap gap-1">
               ${renderRankBadges(a)}
             </div>
 
-            <div class="mt-auto flex items-center justify-between pt-3.5 text-xs text-zinc-500">
+            <div class="mt-auto flex items-center justify-between pt-2.5 text-[11px] text-zinc-500">
               <span class="font-semibold text-zinc-300">${a.year}</span>
               <span class="truncate pl-2">${escapeHtml(a.label)}</span>
             </div>

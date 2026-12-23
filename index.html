@@ -41,31 +41,41 @@
     <!-- Canonical List Switcher Bar -->
     <section class="mb-6">
       <div class="flex flex-wrap items-center gap-2 rounded-2xl border border-zinc-800/80 bg-[#121216] p-2">
-        <button data-list="consensus" class="list-tab flex-1 min-w-[155px] rounded-xl bg-[#fa2d48] px-3.5 py-2.5 text-xs font-bold text-white shadow-lg shadow-rose-950/40 transition sm:text-sm">
+        <button data-list="consensus" class="list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm border-emerald-500/60 bg-emerald-500/20 text-emerald-100 shadow-lg shadow-emerald-950/40">
           Unified Consensus
           <span class="ml-1.5 rounded-full bg-black/25 px-1.5 py-0.5 text-[10px] font-semibold">All Lists</span>
         </button>
-        <button data-list="apple" class="list-tab flex-1 min-w-[140px] rounded-xl bg-transparent px-3.5 py-2.5 text-xs font-bold text-zinc-400 transition hover:bg-zinc-800/70 hover:text-white sm:text-sm">
+        <button data-list="apple" class="list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm border-transparent text-rose-300/80 hover:bg-rose-500/10 hover:text-rose-200">
           Apple Music 100
           <span class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300">2024</span>
         </button>
-        <button data-list="rs" class="list-tab flex-1 min-w-[140px] rounded-xl bg-transparent px-3.5 py-2.5 text-xs font-bold text-zinc-400 transition hover:bg-zinc-800/70 hover:text-white sm:text-sm">
+        <button data-list="rs" class="list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm border-transparent text-amber-300/80 hover:bg-amber-500/10 hover:text-amber-200">
           Rolling Stone 100
           <span class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300">2020/23</span>
         </button>
-        <button data-list="cos" class="list-tab flex-1 min-w-[140px] rounded-xl bg-transparent px-3.5 py-2.5 text-xs font-bold text-zinc-400 transition hover:bg-zinc-800/70 hover:text-white sm:text-sm">
+        <button data-list="cos" class="list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm border-transparent text-cyan-300/80 hover:bg-cyan-500/10 hover:text-cyan-200">
           Consequence 100
           <span class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300">CoS</span>
         </button>
-        <button data-list="nme" class="list-tab flex-1 min-w-[140px] rounded-xl bg-transparent px-3.5 py-2.5 text-xs font-bold text-zinc-400 transition hover:bg-zinc-800/70 hover:text-white sm:text-sm">
+        <button data-list="nme" class="list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm border-transparent text-violet-300/80 hover:bg-violet-500/10 hover:text-violet-200">
           NME Top 100
           <span class="ml-1.5 rounded-full bg-zinc-800 px-1.5 py-0.5 text-[10px] font-semibold text-zinc-300">2013</span>
         </button>
       </div>
     </section>
 
+    <!-- Collapsible Stats & Methodology Panel -->
+    <section class="mb-6">
+      <button id="insightsToggle" type="button" aria-expanded="true" aria-controls="insightsBody" class="flex w-full items-center justify-between rounded-xl border border-zinc-800/80 bg-[#121216] px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-zinc-400 transition hover:border-zinc-700 hover:text-white">
+        <span>Stats &amp; Methodology</span>
+        <svg id="insightsChevron" class="h-4 w-4 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </button>
+
+      <div id="insightsBody" class="mt-3 space-y-3">
     <!-- Summary Stats Bar -->
-    <section id="statsSection" class="mb-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+    <section id="statsSection" class="grid grid-cols-1 gap-3 sm:grid-cols-2">
       <div class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4">
         <div class="flex items-center justify-between">
           <span id="statLabel" class="text-xs font-medium uppercase tracking-wider text-zinc-400">Multi-List Overlap</span>
@@ -105,7 +115,7 @@
     </section>
 
     <!-- Consensus Methodology Section (shown only on Unified Consensus tab) -->
-    <section id="methodologySection" class="mb-6 rounded-2xl border border-zinc-800/80 bg-[#121216] p-4 sm:p-5">
+    <section id="methodologySection" class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4 sm:p-5">
       <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
         <div>
           <span class="text-[11px] font-bold uppercase tracking-wider text-[#fa2d48]">Methodology</span>
@@ -118,6 +128,8 @@
       <p class="mt-2.5 text-sm leading-relaxed text-zinc-300">
         The Unified Consensus ranking uses a <strong class="text-white">weighted Borda count</strong> across the four source lists (Apple Music, Rolling Stone, Consequence, and NME). Each #1 placement earns 100 base points, #2 earns 99, down to #100 earning 1 point (unranked albums score 0 on that list). Each list&rsquo;s points are multiplied by your active weight (0.0&times;&ndash;2.0&times;), summed into a consensus score, sorted descending, and truncated to the <strong class="text-white">Top 100 albums</strong>. Ties break by higher list count, then lower average rank, then alphabetical title.
       </p>
+    </section>
+      </div>
     </section>
 
     <!-- Search, Filters, Sort & View Switcher -->
@@ -207,7 +219,7 @@
     </section>
 
     <!-- Results: Grid & Table Views -->
-    <section id="gridView" class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></section>
+    <section id="gridView" class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"></section>
 
     <section id="listView" class="hidden overflow-hidden rounded-2xl border border-zinc-800/80 bg-[#121216]">
       <div class="overflow-x-auto">

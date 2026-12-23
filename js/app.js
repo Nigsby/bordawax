@@ -13,6 +13,7 @@ import {
   initGenres,
   openDetailModal,
   renderAll,
+  setInsightsCollapsed,
   showToast,
   syncWeightUI,
 } from "./ui.js";
@@ -45,6 +46,8 @@ export const state = {
   selectedAlbum: null,
   weights: { am: 1.0, rs: 1.0, cos: 1.0, nme: 1.0 },
 };
+
+const INSIGHTS_COLLAPSED_KEY = "bordawax_insights_collapsed";
 
 /**
  * Recomputes Borda consensus scores using current weights and renders the view.
@@ -215,6 +218,20 @@ function bindEvents() {
       syncWeightUI(state);
       rerender();
     });
+  });
+
+  // Collapsible stats & methodology panel (state persisted across visits)
+  let insightsCollapsed = false;
+  try {
+    insightsCollapsed = localStorage.getItem(INSIGHTS_COLLAPSED_KEY) === "1";
+  } catch (_) {}
+  setInsightsCollapsed(insightsCollapsed);
+  el.insightsToggle.addEventListener("click", () => {
+    insightsCollapsed = !insightsCollapsed;
+    setInsightsCollapsed(insightsCollapsed);
+    try {
+      localStorage.setItem(INSIGHTS_COLLAPSED_KEY, insightsCollapsed ? "1" : "0");
+    } catch (_) {}
   });
 
   document.addEventListener("keydown", (e) => {

@@ -8,31 +8,55 @@ export const ART_CACHE_KEY = "top100_album_art_cache_v2";
 
 export const LIST_KEYS = ["apple", "rs", "cos", "nme"];
 
+/**
+ * Display metadata per list. `pill` is shared by the album-tile rank badges, and
+ * `tabActive` / `tabIdle` colour the list switcher tabs to match.
+ */
 export const LIST_META = {
   apple: {
     name: "Apple Music 100",
     badge: "Apple Music",
-    color: "bg-[#fa2d48]/15 text-[#fa2d48]",
+    short: "AM",
+    color: "bg-rose-500/15 text-rose-300",
+    pill: "bg-rose-500/15 text-rose-300 border border-rose-500/25",
+    tabActive: "border-rose-500/60 bg-rose-500/20 text-rose-100 shadow-lg shadow-rose-950/40",
+    tabIdle: "border-transparent text-rose-300/80 hover:bg-rose-500/10 hover:text-rose-200",
   },
   rs: {
     name: "Rolling Stone 100",
     badge: "Rolling Stone",
-    color: "bg-amber-500/15 text-amber-400",
+    short: "RS",
+    color: "bg-amber-500/15 text-amber-300",
+    pill: "bg-amber-500/15 text-amber-300 border border-amber-500/25",
+    tabActive: "border-amber-500/60 bg-amber-500/20 text-amber-100 shadow-lg shadow-amber-950/40",
+    tabIdle: "border-transparent text-amber-300/80 hover:bg-amber-500/10 hover:text-amber-200",
   },
   cos: {
     name: "Consequence 100",
     badge: "Consequence",
-    color: "bg-cyan-500/15 text-cyan-400",
+    short: "CoS",
+    color: "bg-cyan-500/15 text-cyan-300",
+    pill: "bg-cyan-500/15 text-cyan-300 border border-cyan-500/25",
+    tabActive: "border-cyan-500/60 bg-cyan-500/20 text-cyan-100 shadow-lg shadow-cyan-950/40",
+    tabIdle: "border-transparent text-cyan-300/80 hover:bg-cyan-500/10 hover:text-cyan-200",
   },
   nme: {
     name: "NME Top 100 (2013)",
     badge: "NME 2013",
-    color: "bg-violet-500/15 text-violet-400",
+    short: "NME",
+    color: "bg-violet-500/15 text-violet-300",
+    pill: "bg-violet-500/15 text-violet-300 border border-violet-500/25",
+    tabActive: "border-violet-500/60 bg-violet-500/20 text-violet-100 shadow-lg shadow-violet-950/40",
+    tabIdle: "border-transparent text-violet-300/80 hover:bg-violet-500/10 hover:text-violet-200",
   },
   consensus: {
     name: "Unified Consensus",
     badge: "All 4 Lists",
-    color: "bg-emerald-500/15 text-emerald-400",
+    short: "All",
+    color: "bg-emerald-500/15 text-emerald-300",
+    pill: "bg-emerald-500/15 text-emerald-300 border border-emerald-500/25",
+    tabActive: "border-emerald-500/60 bg-emerald-500/20 text-emerald-100 shadow-lg shadow-emerald-950/40",
+    tabIdle: "border-transparent text-emerald-300/80 hover:bg-emerald-500/10 hover:text-emerald-200",
   },
 };
 
