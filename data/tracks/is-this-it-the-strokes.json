@@ -1,0 +1,31 @@
+{
+  "slug": "is-this-it-the-strokes",
+  "source": "canonical",
+  "tracks": [
+    { "number": 1, "title": "Is This It", "duration": "2:35", "writer": "Julian Casablancas", "credit": "Casablancas" },
+    { "number": 2, "title": "The Modern Age", "duration": "3:32", "writer": "Julian Casablancas", "credit": "Casablancas" },
+    { "number": 3, "title": "Soma", "duration": "2:38", "writer": "Julian Casablancas", "credit": "Casablancas" },
+    { "number": 4, "title": "Barely Legal", "duration": "3:58", "writer": "Julian Casablancas", "credit": "Casablancas" },
+    { "number": 5, "title": "Someday", "duration": "3:07", "writer": "Julian Casablancas", "credit": "Casablancas" },
+    { "number": 6, "title": "Alone, Together", "duration": "3:12", "writer": "Julian Casablancas", "credit": "Casablancas" },
+    { "number": 7, "title": "Last Nite", "duration": "3:18", "writer": "Julian Casablancas", "credit": "Casablancas" },
+    { "number": 8, "title": "Hard to Explain", "duration": "3:49", "writer": "Julian Casablancas", "credit": "Casablancas" },
+    { "number": 9, "title": "New York City Cops", "duration": "3:36", "writer": "Julian Casablancas", "credit": "Casablancas" },
+    { "number": 10, "title": "Trying Your Luck", "duration": "3:28", "writer": "Julian Casablancas", "credit": "Casablancas" },
+    { "number": 11, "title": "Take It or Leave It", "duration": "3:16", "writer": "Julian Casablancas", "credit": "Casablancas" }
+  ],
+  "personnel": {
+    "musicians": [
+      { "name": "Julian Casablancas", "roles": "Lead vocals" },
+      { "name": "Nick Valensi", "roles": "Lead & rhythm guitars, backing vocals" },
+      { "name": "Albert Hammond Jr.", "roles": "Rhythm & lead guitars, backing vocals" },
+      { "name": "Nikolai Fraiture", "roles": "Bass guitar" },
+      { "name": "Fabrizio Moretti", "roles": "Drums, percussion" }
+    ],
+    "production": [
+      { "name": "Gordon Raphael", "roles": "Producer, recording & mixing engineer" },
+      { "name": "Greg Calbi", "roles": "Mastering engineer" },
+      { "name": "Colin Lane", "roles": "Cover photography" }
+    ]
+  }
+}
