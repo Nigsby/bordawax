@@ -289,144 +289,156 @@
   </footer>
 
   <!-- Album Detail Modal (tracks & personnel populated asynchronously by js/ui.js) -->
-  <div id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
-    <div id="detailModalContent" class="relative max-h-[90vh] w-full max-w-xl overflow-y-auto rounded-3xl border border-zinc-800 bg-[#121216] shadow-2xl animate-fade-in">
+  <div id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-3 backdrop-blur-sm sm:p-4">
+    <div id="detailModalContent" class="relative max-h-[92vh] w-full max-w-xl overflow-y-auto rounded-3xl border border-zinc-800 bg-[#121216] shadow-2xl animate-fade-in">
       <!-- Close Button -->
-      <button id="closeDetailBtn" class="absolute right-4 top-4 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-black/50 text-zinc-300 backdrop-blur transition hover:bg-black/80 hover:text-white" aria-label="Close modal">
+      <button id="closeDetailBtn" class="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full border border-white/30 bg-black/70 text-white shadow-lg backdrop-blur transition hover:border-white hover:bg-white hover:text-black focus:outline-none focus-visible:ring-2 focus-visible:ring-white" aria-label="Close modal">
         <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
           <line x1="18" y1="6" x2="6" y2="18"></line>
           <line x1="6" y1="6" x2="18" y2="18"></line>
         </svg>
       </button>
 
-      <!-- Modal Banner -->
-      <div id="modalBanner" class="relative flex items-end gap-5 p-6 pb-5 pt-10">
-        <div id="modalVinyl" class="relative flex h-24 w-24 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-white/20 shadow-2xl sm:h-28 sm:w-28">
+      <!-- Modal Banner: unobstructed cover, genre + score pills, title, My List action -->
+      <div id="modalBanner" class="relative flex items-end gap-4 p-5 pt-10 sm:gap-5 sm:p-6 sm:pt-10">
+        <div id="modalVinyl" class="relative h-24 w-24 shrink-0 overflow-hidden rounded-2xl border border-white/20 shadow-2xl sm:h-28 sm:w-28">
           <img id="modalArtImg" src="" alt="" class="album-art-img absolute inset-0 h-full w-full object-cover" />
-          <span id="modalRankBadge" class="relative z-10 rounded-lg bg-black/55 px-2 py-0.5 text-2xl font-black text-white backdrop-blur-sm drop-shadow">#1</span>
         </div>
-        <div class="min-w-0 flex-1 pb-1">
-          <div id="modalGenrePill" class="mb-2 inline-flex rounded-full px-2.5 py-0.5 text-[11px] font-semibold uppercase tracking-wider"></div>
+        <div class="min-w-0 flex-1">
+          <div class="mb-2 flex flex-wrap items-center gap-1.5">
+            <span id="modalGenrePill" class="inline-flex rounded-full px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider"></span>
+            <span id="modalScorePill" class="inline-flex whitespace-nowrap rounded-full border border-white/20 bg-black/45 px-2.5 py-0.5 text-[10px] font-bold text-white"></span>
+          </div>
           <h2 id="modalTitle" class="text-xl font-black leading-tight text-white sm:text-2xl"></h2>
           <p id="modalArtist" class="mt-1 text-sm font-medium text-zinc-200"></p>
+          <button id="myListBtn" type="button" aria-pressed="false" class="mt-2.5 inline-flex items-center gap-1.5 rounded-full border border-white/25 bg-black/30 px-2.5 py-1 text-[11px] font-semibold text-white/90 transition hover:border-white/60 hover:bg-black/50 hover:text-white">
+            <span id="myListIcon" aria-hidden="true">+</span>
+            <span id="myListLabel">Add to My List</span>
+          </button>
         </div>
       </div>
 
-      <!-- Weighted Borda Count Controls (visible in Unified Consensus mode) -->
-      <div id="weightsPanel" class="hidden mt-3.5 border-t border-zinc-800/80 pt-3.5 px-6">
-        <div class="flex flex-col gap-3">
-          <div class="flex flex-wrap items-center gap-2">
-            <span class="text-[11px] font-bold uppercase tracking-wider text-zinc-400">Borda Weights (0&ndash;400)</span>
-            <button data-preset="equal" class="weight-preset rounded-lg bg-[#fa2d48]/20 border border-[#fa2d48]/50 px-2.5 py-1 text-[11px] font-semibold text-white transition">Equal (1×)</button>
-            <button data-preset="classic" class="weight-preset rounded-lg bg-zinc-900 border border-zinc-800 px-2.5 py-1 text-[11px] font-semibold text-zinc-400 hover:text-white transition">Classic Focus</button>
-            <button data-preset="modern" class="weight-preset rounded-lg bg-zinc-900 border border-zinc-800 px-2.5 py-1 text-[11px] font-semibold text-zinc-400 hover:text-white transition">Modern Focus</button>
-            <button data-preset="ukindie" class="weight-preset rounded-lg bg-zinc-900 border border-zinc-800 px-2.5 py-1 text-[11px] font-semibold text-zinc-400 hover:text-white transition">UK / Indie Focus</button>
+      <!-- Modal Body: flat sections separated by hairlines -->
+      <div class="divide-y divide-zinc-800/80 px-5 sm:px-6">
+        <!-- Facts -->
+        <dl class="grid grid-cols-3 gap-3 py-4 text-sm">
+          <div>
+            <dt class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Released</dt>
+            <dd id="modalMetaYear" class="mt-0.5 font-bold text-white"></dd>
           </div>
-          <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            <label class="flex flex-col gap-1">
-              <div class="flex items-center justify-between text-[11px] font-semibold">
-                <span class="text-rose-400">Apple Music <span data-list-year="apple" data-year-parens></span></span>
-                <span id="wAMLabel" class="font-mono text-zinc-200">1.0×</span>
-              </div>
-              <input id="wAMSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-[#fa2d48]" />
-            </label>
-            <label class="flex flex-col gap-1">
-              <div class="flex items-center justify-between text-[11px] font-semibold">
-                <span class="text-amber-400">Rolling Stone <span data-list-year="rs" data-year-parens></span></span>
-                <span id="wRSLabel" class="font-mono text-zinc-200">1.0×</span>
-              </div>
-              <input id="wRSSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-amber-400" />
-            </label>
-            <label class="flex flex-col gap-1">
-              <div class="flex items-center justify-between text-[11px] font-semibold">
-                <span class="text-cyan-400">Consequence <span data-list-year="cos" data-year-parens></span></span>
-                <span id="wCoSLabel" class="font-mono text-zinc-200">1.0×</span>
-              </div>
-              <input id="wCoSSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-cyan-400" />
-            </label>
-            <label class="flex flex-col gap-1">
-              <div class="flex items-center justify-between text-[11px] font-semibold">
-                <span class="text-violet-400">NME <span data-list-year="nme" data-year-parens></span></span>
-                <span id="wNMELabel" class="font-mono text-zinc-200">1.0×</span>
-              </div>
-              <input id="wNMESlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-violet-400" />
-            </label>
+          <div>
+            <dt class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Decade</dt>
+            <dd id="modalMetaDecade" class="mt-0.5 font-bold text-white"></dd>
           </div>
-        </div>
-      </div>
+          <div class="min-w-0">
+            <dt class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Label</dt>
+            <dd id="modalLabel" class="mt-0.5 truncate font-bold text-white"></dd>
+          </div>
+        </dl>
 
-      <!-- Modal Body -->
-      <div class="space-y-5 p-6 pt-4">
-        <div class="grid grid-cols-3 gap-3">
-          <div class="rounded-2xl border border-zinc-800/80 bg-[#09090b] p-3">
-            <div class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Consensus</div>
-            <div id="modalMetaRank" class="mt-0.5 text-base font-bold text-white"></div>
+        <!-- Consensus & Rank Comparison (weights tucked behind a toggle) -->
+        <section class="py-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-baseline gap-2">
+              <span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Consensus</span>
+              <span id="modalConsensusScore" class="text-sm font-bold text-white"></span>
+            </div>
+            <span id="modalListCount" class="text-[11px] text-zinc-400"></span>
           </div>
-          <div class="rounded-2xl border border-zinc-800/80 bg-[#09090b] p-3">
-            <div class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Release Year</div>
-            <div id="modalMetaYear" class="mt-0.5 text-base font-bold text-white"></div>
+          <div class="mt-2 grid grid-cols-2 divide-zinc-800/80 sm:grid-cols-4 sm:divide-x">
+              <div class="px-2 py-2 text-center">
+                <div class="whitespace-nowrap text-[10px] font-semibold uppercase tracking-wider text-rose-400">Apple Music</div>
+                <div id="modalRankAM" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
+                <div id="modalPtsAM" class="text-[10px] font-mono text-zinc-500">0 pts</div>
+              </div>
+              <div class="px-2 py-2 text-center">
+                <div class="whitespace-nowrap text-[10px] font-semibold uppercase tracking-wider text-amber-400">Rolling Stone</div>
+                <div id="modalRankRS" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
+                <div id="modalPtsRS" class="text-[10px] font-mono text-zinc-500">0 pts</div>
+              </div>
+              <div class="px-2 py-2 text-center">
+                <div class="whitespace-nowrap text-[10px] font-semibold uppercase tracking-wider text-cyan-400">Consequence</div>
+                <div id="modalRankCoS" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
+                <div id="modalPtsCoS" class="text-[10px] font-mono text-zinc-500">0 pts</div>
+              </div>
+              <div class="px-2 py-2 text-center">
+                <div class="whitespace-nowrap text-[10px] font-semibold uppercase tracking-wider text-violet-400">NME</div>
+                <div id="modalRankNME" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
+                <div id="modalPtsNME" class="text-[10px] font-mono text-zinc-500">0 pts</div>
+              </div>
           </div>
-          <div class="rounded-2xl border border-zinc-800/80 bg-[#09090b] p-3">
-            <div class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Decade</div>
-            <div id="modalMetaDecade" class="mt-0.5 text-base font-bold text-white"></div>
-          </div>
-        </div>
 
-        <!-- Rank Comparison Block -->
-        <div class="rounded-2xl border border-zinc-800/80 bg-[#09090b] p-4">
-          <div class="mb-2.5 flex items-center justify-between">
-            <span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Rank Comparison</span>
-            <span id="modalListCount" class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] font-semibold text-zinc-300"></span>
+          <div id="weightsPanel" class="hidden mt-3">
+            <button id="weightsToggle" type="button" aria-expanded="false" aria-controls="weightsBody" class="inline-flex items-center gap-1.5 text-[11px] font-semibold text-zinc-400 transition hover:text-white">
+              <svg id="weightsChevron" class="h-3.5 w-3.5 -rotate-90 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+              Adjust Weights
+            </button>
+            <div id="weightsBody" class="hidden mt-3 space-y-3">
+              <div class="grid grid-cols-2 gap-1.5 sm:grid-cols-4">
+                <button data-preset="equal" class="weight-preset whitespace-nowrap rounded-lg border px-2 py-1 text-[11px] font-semibold transition border-[#fa2d48]/50 bg-[#fa2d48]/20 text-white">Equal (1×)</button>
+                <button data-preset="classic" class="weight-preset whitespace-nowrap rounded-lg border px-2 py-1 text-[11px] font-semibold transition border-zinc-800 bg-zinc-900 text-zinc-400 hover:text-white">Classic Focus</button>
+                <button data-preset="modern" class="weight-preset whitespace-nowrap rounded-lg border px-2 py-1 text-[11px] font-semibold transition border-zinc-800 bg-zinc-900 text-zinc-400 hover:text-white">Modern Focus</button>
+                <button data-preset="ukindie" class="weight-preset whitespace-nowrap rounded-lg border px-2 py-1 text-[11px] font-semibold transition border-zinc-800 bg-zinc-900 text-zinc-400 hover:text-white">UK / Indie</button>
+              </div>
+              <div class="grid grid-cols-2 gap-x-4 gap-y-3 sm:grid-cols-4">
+                <label class="flex flex-col gap-1.5">
+                  <span class="flex h-4 items-baseline justify-between gap-2 whitespace-nowrap text-[11px] font-semibold">
+                    <span class="text-rose-400">AM <span data-list-year="apple" class="font-normal text-zinc-500"></span></span>
+                    <span id="wAMLabel" class="font-mono text-zinc-200">1.0×</span>
+                  </span>
+                  <input id="wAMSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-rose-400" />
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="flex h-4 items-baseline justify-between gap-2 whitespace-nowrap text-[11px] font-semibold">
+                    <span class="text-amber-400">RS <span data-list-year="rs" class="font-normal text-zinc-500"></span></span>
+                    <span id="wRSLabel" class="font-mono text-zinc-200">1.0×</span>
+                  </span>
+                  <input id="wRSSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-amber-400" />
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="flex h-4 items-baseline justify-between gap-2 whitespace-nowrap text-[11px] font-semibold">
+                    <span class="text-cyan-400">CoS <span data-list-year="cos" class="font-normal text-zinc-500"></span></span>
+                    <span id="wCoSLabel" class="font-mono text-zinc-200">1.0×</span>
+                  </span>
+                  <input id="wCoSSlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-cyan-400" />
+                </label>
+                <label class="flex flex-col gap-1.5">
+                  <span class="flex h-4 items-baseline justify-between gap-2 whitespace-nowrap text-[11px] font-semibold">
+                    <span class="text-violet-400">NME <span data-list-year="nme" class="font-normal text-zinc-500"></span></span>
+                    <span id="wNMELabel" class="font-mono text-zinc-200">1.0×</span>
+                  </span>
+                  <input id="wNMESlider" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-violet-400" />
+                </label>
+              </div>
+            </div>
           </div>
-          <div class="grid grid-cols-2 gap-2 sm:grid-cols-4">
-            <div class="rounded-xl border border-zinc-800/80 bg-[#121216] p-2.5 text-center">
-              <div class="text-[10px] font-semibold uppercase tracking-wider text-rose-400">Apple Music</div>
-              <div id="modalRankAM" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
-              <div id="modalPtsAM" class="mt-0.5 text-[10px] font-mono text-zinc-400">0 pts</div>
-            </div>
-            <div class="rounded-xl border border-zinc-800/80 bg-[#121216] p-2.5 text-center">
-              <div class="text-[10px] font-semibold uppercase tracking-wider text-amber-400">Rolling Stone</div>
-              <div id="modalRankRS" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
-              <div id="modalPtsRS" class="mt-0.5 text-[10px] font-mono text-zinc-400">0 pts</div>
-            </div>
-            <div class="rounded-xl border border-zinc-800/80 bg-[#121216] p-2.5 text-center">
-              <div class="text-[10px] font-semibold uppercase tracking-wider text-cyan-400">Consequence</div>
-              <div id="modalRankCoS" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
-              <div id="modalPtsCoS" class="mt-0.5 text-[10px] font-mono text-zinc-400">0 pts</div>
-            </div>
-            <div class="rounded-xl border border-zinc-800/80 bg-[#121216] p-2.5 text-center">
-              <div class="text-[10px] font-semibold uppercase tracking-wider text-violet-400">NME <span data-list-year="nme" data-year-parens></span></div>
-              <div id="modalRankNME" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
-              <div id="modalPtsNME" class="mt-0.5 text-[10px] font-mono text-zinc-400">0 pts</div>
-            </div>
-          </div>
-        </div>
+        </section>
 
-        <!-- Label & Archive Note -->
-        <div class="rounded-2xl border border-zinc-800/80 bg-[#09090b] p-4">
-          <div class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Record Label</div>
-          <div id="modalLabel" class="mt-1 text-sm font-semibold text-zinc-100"></div>
-          <div class="mt-3 text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Archive Note</div>
+        <!-- Archive Note -->
+        <section class="py-4">
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Archive Note</div>
           <p id="modalNote" class="mt-1 text-sm leading-relaxed text-zinc-300"></p>
-        </div>
+        </section>
 
-        <!-- Track Listing -->
-        <div class="rounded-2xl border border-zinc-800/80 bg-[#09090b] p-4">
-          <div class="mb-2.5 flex items-center justify-between">
+        <!-- Track Listing (scrolls independently) -->
+        <section class="py-4">
+          <div class="mb-2 flex items-center justify-between">
             <span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Track Listing</span>
-            <span id="modalTrackCount" class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] font-semibold text-zinc-300">&mdash;</span>
+            <span id="modalTrackCount" class="text-[11px] text-zinc-400">&mdash;</span>
           </div>
-          <ol id="modalTrackList" class="max-h-56 space-y-1 overflow-y-auto pr-1 text-xs text-zinc-300">
-            <li class="text-zinc-500">Select an album to view tracks.</li>
-          </ol>
-        </div>
+          <div class="relative border-y border-zinc-800">
+            <ol id="modalTrackList" class="max-h-64 space-y-0.5 overflow-y-auto py-1.5 pr-1 text-xs text-zinc-300">
+              <li class="text-zinc-500">Select an album to view tracks.</li>
+            </ol>
+            <div id="modalTrackFade" class="pointer-events-none absolute inset-x-0 bottom-0 hidden h-8 bg-gradient-to-t from-[#121216] to-transparent"></div>
+          </div>
+        </section>
 
         <!-- Personnel Credits (hidden when an album has no musician/production data) -->
-        <div id="modalPersonnelSection" class="hidden rounded-2xl border border-zinc-800/80 bg-[#09090b] p-4">
-          <div class="mb-3 flex items-center justify-between">
-            <span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Personnel</span>
-            <span class="rounded-full bg-zinc-800 px-2 py-0.5 text-[10px] font-semibold text-zinc-300">Credits</span>
-          </div>
+        <section id="modalPersonnelSection" class="hidden py-4">
+          <div class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Personnel</div>
           <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div>
               <div class="mb-1.5 text-[10px] font-semibold uppercase tracking-wider text-zinc-400">Musicians</div>
@@ -437,12 +449,22 @@
               <ul id="modalProductionList" class="space-y-1.5 text-xs text-zinc-300"></ul>
             </div>
           </div>
-        </div>
+        </section>
 
+        <!-- Comments (collapsed below credits; saved in this browser) -->
+        <details id="modalComments" class="group py-4">
+          <summary class="flex cursor-pointer list-none items-center justify-between text-[10px] font-semibold uppercase tracking-wider text-zinc-500 transition hover:text-zinc-300">
+            <span>Comments <span id="modalCommentFlag" class="ml-1 hidden normal-case tracking-normal text-zinc-400">&middot; saved</span></span>
+            <svg class="h-3.5 w-3.5 -rotate-90 transition-transform group-open:rotate-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </summary>
+          <textarea id="modalCommentInput" rows="3" placeholder="Your thoughts on this album&hellip;" class="mt-2.5 w-full resize-y rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2 text-sm text-zinc-100 placeholder-zinc-500 outline-none transition focus:border-zinc-600"></textarea>
+          <p class="mt-1 text-[11px] text-zinc-500">Saved in this browser only.</p>
+        </details>
       </div>
     </div>
   </div>
-
 
   <div id="toast" role="status" aria-live="polite" class="pointer-events-none fixed bottom-6 left-1/2 z-[60] -translate-x-1/2 translate-y-4 rounded-xl border border-zinc-700 bg-zinc-900/95 px-4 py-2.5 text-xs font-semibold text-white opacity-0 shadow-xl backdrop-blur transition-all duration-300 sm:text-sm">
   </div>

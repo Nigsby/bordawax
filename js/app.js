@@ -13,7 +13,12 @@ import {
   el,
   initGenres,
   openDetailModal,
+  refreshModalScores,
   renderAll,
+  saveComment,
+  setWeightsExpanded,
+  toggleMyList,
+  updateTrackFade,
   setInsightsCollapsed,
   showToast,
   syncWeightUI,
@@ -56,6 +61,7 @@ const INSIGHTS_COLLAPSED_KEY = "bordawax_insights_collapsed";
  */
 function rerender() {
   recomputeConsensus(state.weights);
+  refreshModalScores(state);
   renderAll(state, {
     onDecadeToggle: (dec) => {
       state.decade = state.decade === dec ? "all" : dec;
@@ -187,6 +193,22 @@ function bindEvents() {
     if (e.target === el.detailModal) closeDetailModal(state);
   });
 
+  // Album modal: My List, comments, weights toggle, tracklist fade
+  el.myListBtn.addEventListener("click", () => {
+    const added = toggleMyList(state);
+    if (state.selectedAlbum) {
+      showToast(added ? `Added ${state.selectedAlbum.title} to My List` : `Removed ${state.selectedAlbum.title} from My List`);
+    }
+  });
+  el.modalCommentInput.addEventListener("input", (e) => saveComment(state, e.target.value));
+  let weightsExpanded = false;
+  setWeightsExpanded(weightsExpanded);
+  el.weightsToggle.addEventListener("click", () => {
+    weightsExpanded = !weightsExpanded;
+    setWeightsExpanded(weightsExpanded);
+  });
+  el.modalTrackList.addEventListener("scroll", updateTrackFade, { passive: true });
+
   // Borda consensus weight presets & sliders
   el.weightPresets.forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -197,8 +219,8 @@ function bindEvents() {
       el.weightPresets.forEach((b) => {
         const active = b === btn;
         b.className = active
-          ? "weight-preset rounded-lg bg-[#fa2d48]/20 border border-[#fa2d48]/50 px-2.5 py-1 text-[11px] font-semibold text-white transition"
-          : "weight-preset rounded-lg bg-zinc-900 border border-zinc-800 px-2.5 py-1 text-[11px] font-semibold text-zinc-400 hover:text-white transition";
+          ? "weight-preset whitespace-nowrap rounded-lg border px-2 py-1 text-[11px] font-semibold transition border-[#fa2d48]/50 bg-[#fa2d48]/20 text-white"
+          : "weight-preset whitespace-nowrap rounded-lg border px-2 py-1 text-[11px] font-semibold transition border-zinc-800 bg-zinc-900 text-zinc-400 hover:text-white";
       });
       syncWeightUI(state);
       rerender();

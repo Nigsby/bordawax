@@ -45,13 +45,19 @@ export const el = {
   detailModal: document.getElementById("detailModal"),
   closeDetailBtn: document.getElementById("closeDetailBtn"),
   modalBanner: document.getElementById("modalBanner"),
-  modalVinyl: document.getElementById("modalVinyl"),
   modalArtImg: document.getElementById("modalArtImg"),
-  modalRankBadge: document.getElementById("modalRankBadge"),
+  modalScorePill: document.getElementById("modalScorePill"),
+  modalConsensusScore: document.getElementById("modalConsensusScore"),
+  myListBtn: document.getElementById("myListBtn"),
+  myListIcon: document.getElementById("myListIcon"),
+  myListLabel: document.getElementById("myListLabel"),
+  modalComments: document.getElementById("modalComments"),
+  modalCommentInput: document.getElementById("modalCommentInput"),
+  modalCommentFlag: document.getElementById("modalCommentFlag"),
+  modalTrackFade: document.getElementById("modalTrackFade"),
   modalGenrePill: document.getElementById("modalGenrePill"),
   modalTitle: document.getElementById("modalTitle"),
   modalArtist: document.getElementById("modalArtist"),
-  modalMetaRank: document.getElementById("modalMetaRank"),
   modalMetaYear: document.getElementById("modalMetaYear"),
   modalMetaDecade: document.getElementById("modalMetaDecade"),
   modalListCount: document.getElementById("modalListCount"),
@@ -72,6 +78,9 @@ export const el = {
   modalProductionList: document.getElementById("modalProductionList"),
   // Weights Controls
   weightsPanel: document.getElementById("weightsPanel"),
+  weightsToggle: document.getElementById("weightsToggle"),
+  weightsBody: document.getElementById("weightsBody"),
+  weightsChevron: document.getElementById("weightsChevron"),
   weightPresets: document.querySelectorAll(".weight-preset"),
   wAMSlider: document.getElementById("wAMSlider"),
   wRSSlider: document.getElementById("wRSSlider"),
@@ -123,7 +132,7 @@ function renderPersonnelGroup(listEl, items) {
   listEl.innerHTML = items
     .map(
       (person) => `
-        <li class="rounded-lg bg-zinc-900/70 px-2.5 py-1.5">
+        <li>
           <div class="font-semibold text-zinc-100">${escapeHtml(person.name)}</div>
           <div class="text-[11px] text-zinc-400">${escapeHtml(person.roles)}</div>
         </li>
@@ -501,6 +510,121 @@ export function renderAll(state, callbacks = {}) {
   pageItems.forEach((a) => queueArtFetch(a));
 }
 
+const MY_LIST_KEY = "bordawax_my_list";
+const COMMENTS_KEY = "bordawax_comments";
+
+/** Reads a JSON value from localStorage, falling back when missing or unreadable. */
+function readStore(key, fallback) {
+  try {
+    const raw = localStorage.getItem(key);
+    return raw ? JSON.parse(raw) : fallback;
+  } catch (_) {
+    return fallback;
+  }
+}
+
+/** Writes a JSON value to localStorage, ignoring quota/privacy errors. */
+function writeStore(key, value) {
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+  } catch (_) {
+    // Ignore storage errors
+  }
+}
+
+/**
+ * Updates the banner score pill and consensus line for the open album, so they
+ * track weight changes live while the modal is open.
+ * @param {object} state
+ * @returns {void}
+ */
+export function refreshModalScores(state) {
+  const album = state.selectedAlbum;
+  if (!album) return;
+  const consensusPos = getActiveListAlbums("consensus").indexOf(album) + 1;
+  const consensusText = consensusPos
+    ? `#${consensusPos} · ${album.consensusScore} pts`
+    : `${album.consensusScore} pts · outside Top 100`;
+  el.modalConsensusScore.textContent = consensusText;
+  el.modalScorePill.textContent =
+    state.list === "consensus"
+      ? consensusText
+      : `#${getDisplayRank(album, state.list)} · ${(LIST_META[state.list] || LIST_META.consensus).badge}`;
+}
+
+/**
+ * Reflects whether the album is saved in My List on the banner action.
+ * @param {object} album
+ * @returns {void}
+ */
+function syncMyListButton(album) {
+  const saved = readStore(MY_LIST_KEY, []).includes(album.slug);
+  el.myListBtn.setAttribute("aria-pressed", String(saved));
+  el.myListIcon.textContent = saved ? "✓" : "+";
+  el.myListLabel.textContent = saved ? "In My List" : "Add to My List";
+}
+
+/**
+ * Adds or removes the open album from My List (stored in this browser).
+ * @param {object} state
+ * @returns {boolean} whether the album is now in My List
+ */
+export function toggleMyList(state) {
+  const album = state.selectedAlbum;
+  if (!album) return false;
+  const list = readStore(MY_LIST_KEY, []);
+  const idx = list.indexOf(album.slug);
+  if (idx === -1) list.push(album.slug);
+  else list.splice(idx, 1);
+  writeStore(MY_LIST_KEY, list);
+  syncMyListButton(album);
+  return idx === -1;
+}
+
+/** Loads the saved comment for an album into the collapsed Comments section. */
+function loadComment(album) {
+  const text = readStore(COMMENTS_KEY, {})[album.slug] || "";
+  el.modalCommentInput.value = text;
+  el.modalCommentFlag.classList.toggle("hidden", !text);
+  el.modalComments.open = false;
+}
+
+/**
+ * Saves (or clears) the comment for the open album.
+ * @param {object} state
+ * @param {string} text
+ * @returns {void}
+ */
+export function saveComment(state, text) {
+  const album = state.selectedAlbum;
+  if (!album) return;
+  const comments = readStore(COMMENTS_KEY, {});
+  const trimmed = text.trim();
+  if (trimmed) comments[album.slug] = text;
+  else delete comments[album.slug];
+  writeStore(COMMENTS_KEY, comments);
+  el.modalCommentFlag.classList.toggle("hidden", !trimmed);
+}
+
+/** Shows the tracklist bottom fade only while more tracks are hidden below. */
+export function updateTrackFade() {
+  const list = el.modalTrackList;
+  if (!list || !el.modalTrackFade) return;
+  const moreBelow = list.scrollHeight - list.scrollTop - list.clientHeight > 4;
+  el.modalTrackFade.classList.toggle("hidden", !moreBelow);
+}
+
+/**
+ * Expands or collapses the Adjust Weights controls in the album modal.
+ * @param {boolean} expanded
+ * @returns {void}
+ */
+export function setWeightsExpanded(expanded) {
+  el.weightsBody.classList.toggle("hidden", !expanded);
+  el.weightsToggle.setAttribute("aria-expanded", String(expanded));
+  el.weightsChevron.classList.toggle("-rotate-90", !expanded);
+}
+
 /**
  * Opens the album detail modal, populates rank comparisons and metadata,
  * and asynchronously loads track listings and personnel credits.
@@ -514,12 +638,7 @@ export function openDetailModal(key, state) {
   state.selectedAlbum = album;
 
   const style = getGenreStyle(album.genre);
-  const displayRank =
-    state.list === "consensus" ? `${album.consensusScore}` : `#${getDisplayRank(album, state.list)}`;
-
-  el.modalBanner.className = `relative flex items-end gap-5 p-6 pb-5 pt-10 bg-gradient-to-br ${style.gradient}`;
-  el.modalVinyl.className =
-    "sleeve-placeholder relative flex h-24 w-24 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-white/20 bg-black/30 backdrop-blur-md shadow-2xl sm:h-28 sm:w-28";
+  el.modalBanner.className = `relative flex items-end gap-4 p-5 pt-10 sm:gap-5 sm:p-6 sm:pt-10 bg-gradient-to-br ${style.gradient}`;
 
   const cachedUrl = getCoverUrl(album);
   el.modalArtImg.classList.remove("loaded");
@@ -530,26 +649,29 @@ export function openDetailModal(key, state) {
     queueArtFetch(album, true);
   }
 
-  el.modalRankBadge.textContent = displayRank;
   el.modalGenrePill.className =
-    "mb-2 inline-flex rounded-full bg-black/35 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white border border-white/20";
+    "inline-flex rounded-full bg-black/35 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white border border-white/20";
   el.modalGenrePill.textContent = album.genre;
   el.modalTitle.textContent = album.title;
   el.modalArtist.textContent = album.artist;
-  el.modalMetaRank.textContent = `${album.consensusScore} pts`;
   el.modalMetaYear.textContent = album.year;
   el.modalMetaDecade.textContent = getDecade(album.year);
   el.modalListCount.textContent = `${album.listCount} of 4 lists · avg #${album.avgRank ?? "—"}`;
-  el.modalRankAM.textContent = album.ranks.apple ? `#${album.ranks.apple}` : "Not in Top 100";
-  el.modalRankRS.textContent = album.ranks.rs ? `#${album.ranks.rs}` : "Not in Top 100";
-  el.modalRankCoS.textContent = album.ranks.cos ? `#${album.ranks.cos}` : "Not in Top 100";
-  el.modalRankNME.textContent = album.ranks.nme ? `#${album.ranks.nme}` : "Not in Top 100";
-  el.modalPtsAM.textContent = `${album.bordaRaw.apple} Borda pts`;
-  el.modalPtsRS.textContent = `${album.bordaRaw.rs} Borda pts`;
-  el.modalPtsCoS.textContent = `${album.bordaRaw.cos} Borda pts`;
-  el.modalPtsNME.textContent = `${album.bordaRaw.nme} Borda pts`;
+  el.modalRankAM.textContent = album.ranks.apple ? `#${album.ranks.apple}` : "—";
+  el.modalRankRS.textContent = album.ranks.rs ? `#${album.ranks.rs}` : "—";
+  el.modalRankCoS.textContent = album.ranks.cos ? `#${album.ranks.cos}` : "—";
+  el.modalRankNME.textContent = album.ranks.nme ? `#${album.ranks.nme}` : "—";
+  el.modalPtsAM.textContent = `${album.bordaRaw.apple} pts`;
+  el.modalPtsRS.textContent = `${album.bordaRaw.rs} pts`;
+  el.modalPtsCoS.textContent = `${album.bordaRaw.cos} pts`;
+  el.modalPtsNME.textContent = `${album.bordaRaw.nme} pts`;
   el.modalLabel.textContent = album.label;
+  el.modalLabel.title = album.label || "";
   el.modalNote.textContent = album.note;
+  refreshModalScores(state);
+  syncMyListButton(album);
+  loadComment(album);
+  el.modalTrackFade?.classList.add("hidden");
 
   // Reset tracklist & personnel sections before async fetch
   if (el.modalTrackCount) el.modalTrackCount.textContent = "Loading...";
@@ -573,6 +695,7 @@ export function openDetailModal(key, state) {
         el.modalTrackList.innerHTML = `<li class="text-zinc-500">No track listing available for this album yet.</li>`;
       } else {
         el.modalTrackCount.textContent = `${tracks.length} tracks`;
+        requestAnimationFrame(updateTrackFade);
         el.modalTrackList.innerHTML = tracks
           .map((t, idx) => {
             const num = String(t.number ?? idx + 1).padStart(2, "0");
