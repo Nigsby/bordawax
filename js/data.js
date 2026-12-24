@@ -14,6 +14,9 @@ export let ALL_CATALOG = [];
 /** Publication year per internal list slot, read from lists.json. */
 export const LIST_YEARS = {};
 
+/** Display name per internal list slot, read from lists.json (e.g. "Rolling Stone Top 100"). */
+export const LIST_NAMES = {};
+
 /** Maps external list identifiers in lists.json to internal rank slots. */
 const LIST_SLOT_MAP = {
   "bordawax-top-100": "apple",
@@ -119,6 +122,7 @@ export function buildCatalog(albumsPayload, listsPayload, extraLists = {}) {
     const slot = LIST_SLOT_MAP[listKey];
     if (!slot || !Array.isArray(listObj?.ranks)) continue;
     if (listObj.year) LIST_YEARS[slot] = listObj.year;
+    if (listObj.name) LIST_NAMES[slot] = listObj.name;
 
     listObj.ranks.forEach((slug, idx) => {
       let entry = CATALOG.get(slug);

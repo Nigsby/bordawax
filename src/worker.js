@@ -1,13 +1,14 @@
 /**
  * @fileoverview Bordawax Worker entry point. Static assets are served by
- * Workers Static Assets; only /api/*, the server-rendered album pages
- * (/album/<slug>) and /sitemap.xml run this code first (see
+ * Workers Static Assets; only /api/*, the server-rendered album and list pages
+ * (/album/<slug>, /list/<slug>) and /sitemap.xml run this code first (see
  * `assets.run_worker_first` in wrangler.jsonc). The hourly cron rebuilds the
  * Community ranking snapshot and removes expired sessions and sign-in tokens.
  */
 
 import { cleanupExpired } from "./auth.js";
 import { handleAlbumPage } from "./pages/album.js";
+import { handleListPage } from "./pages/list.js";
 import { handleSitemap } from "./pages/sitemap.js";
 import { handleApi, rebuildCommunity } from "./routes.js";
 
@@ -24,6 +25,7 @@ export default {
     }
     if (request.method === "GET" || request.method === "HEAD") {
       if (url.pathname.startsWith("/album/")) return handleAlbumPage(request, env);
+      if (url.pathname.startsWith("/list/")) return handleListPage(request, env);
       if (url.pathname === "/sitemap.xml") return handleSitemap(env);
     }
     return env.ASSETS.fetch(request);

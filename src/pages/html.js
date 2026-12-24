@@ -117,7 +117,7 @@ ${page.body}
   <footer class="mt-12 border-t border-zinc-800/80 bg-[#09090b] py-8">
     <div class="mx-auto flex max-w-5xl flex-col items-center justify-between gap-2 px-4 text-xs text-zinc-500 sm:flex-row sm:px-6">
       <p>Bordawax &middot; The Community Consensus Top 100 Albums of All Time</p>
-      <p><a href="/" class="underline hover:text-zinc-300">Top 100</a> &middot; <a href="/privacy" class="underline hover:text-zinc-300">Privacy</a></p>
+      <p><a href="/list/consensus" class="underline hover:text-zinc-300">Top 100</a> &middot; <a href="/list/apple-music" class="underline hover:text-zinc-300">Apple Music</a> &middot; <a href="/list/rolling-stone" class="underline hover:text-zinc-300">Rolling Stone</a> &middot; <a href="/list/consequence" class="underline hover:text-zinc-300">Consequence</a> &middot; <a href="/list/nme" class="underline hover:text-zinc-300">NME</a> &middot; <a href="/privacy" class="underline hover:text-zinc-300">Privacy</a></p>
     </div>
   </footer>
 </body>

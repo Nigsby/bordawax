@@ -5,7 +5,7 @@
 
 import { getGenreStyle } from "../../js/config.js";
 import { VISIBLE_SQL } from "../comments.js";
-import { coverPath, getAlbumView } from "./catalog.js";
+import { coverPath, getAlbumView, listSlug } from "./catalog.js";
 import { SITE_ORIGIN, escapeHtml, isoDuration, pageShell, truncate } from "./html.js";
 
 const COMMENTS_SHOWN = 5;
@@ -137,7 +137,7 @@ export function albumBody(view, tracksDoc, comments) {
   const rankRows = lists
     .map(
       (l) => `<li class="flex items-center justify-between gap-3 py-2">
-          <span class="text-sm text-zinc-300">${escapeHtml(l.name)}${l.year ? ` <span class="text-zinc-500">(${escapeHtml(l.year)})</span>` : ""}</span>
+          <a href="/list/${listSlug(l.key)}" class="text-sm text-zinc-300 underline-offset-2 hover:text-white hover:underline">${escapeHtml(l.name)}${l.year ? ` <span class="text-zinc-500">(${escapeHtml(l.year)})</span>` : ""}</a>
           ${l.rank ? `<span class="text-sm font-bold text-white">${ordinal(l.rank)}</span>` : `<span class="text-xs text-zinc-500">Not on this list</span>`}
         </li>`
     )
