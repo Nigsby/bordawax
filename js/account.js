@@ -152,6 +152,8 @@ function signInButtons(redirect) {
  * Rendered in the header menu and on sign-in-required pages; bind with
  * bindSignInPanel (all lookups are scoped, so two panels can coexist).
  */
+const RESEND_COOLDOWN_SECONDS = 60;
+
 function signInPanel(redirect) {
   const tab = "flex-1 rounded-lg px-2 py-1.5 text-[11px] font-semibold text-zinc-400 transition hover:text-white";
   return `<div data-signin>
@@ -180,6 +182,11 @@ function signInPanel(redirect) {
       <button type="submit" class="${primaryBtn} w-full">Email me a link</button>
     </form>
     <p data-message class="mt-2 hidden text-xs" role="status" aria-live="polite"></p>
+    <div data-sent class="mt-2 hidden rounded-xl border border-zinc-800 bg-zinc-950/60 p-2.5 text-[11px] text-zinc-400">
+      <p>Can't find it? Check your <strong class="text-zinc-200">Junk</strong> or <strong class="text-zinc-200">Spam</strong> folder for an email from <span class="text-zinc-200">noreply@bordawax.com</span>, and mark it as not junk.</p>
+      <p class="mt-1">Sending another email cancels the link in the previous one, so always use the newest.</p>
+      <button type="button" data-resend class="mt-2 rounded-lg border border-zinc-700 px-2.5 py-1 text-[11px] font-semibold text-zinc-200 transition hover:text-white disabled:cursor-not-allowed disabled:opacity-50">Resend email</button>
+    </div>
   </div>`;
 }
 
@@ -203,8 +210,51 @@ function bindSignInPanel(root) {
   const el = root.querySelector("[data-signin]");
   if (!el) return;
   const message = el.querySelector("[data-message]");
+  const sent = el.querySelector("[data-sent]");
+  const resendBtn = el.querySelector("[data-resend]");
   let turnstileToken = null;
   let turnstileMounted = false;
+  // The last email request (register or forgot), kept only in memory so "Resend email" can repeat it.
+  let lastEmailRequest = null;
+  let cooldownTimer = null;
+
+  const startCooldown = (seconds = RESEND_COOLDOWN_SECONDS) => {
+    clearInterval(cooldownTimer);
+    let left = seconds;
+    resendBtn.disabled = true;
+    resendBtn.textContent = `Resend email (${left}s)`;
+    cooldownTimer = setInterval(() => {
+      left -= 1;
+      if (left > 0) {
+        resendBtn.textContent = `Resend email (${left}s)`;
+        return;
+      }
+      clearInterval(cooldownTimer);
+      resendBtn.disabled = false;
+      resendBtn.textContent = "Resend email";
+    }, 1000);
+  };
+  const showSent = (request) => {
+    lastEmailRequest = request;
+    sent.classList.remove("hidden");
+    startCooldown();
+    // Turnstile tokens are single-use: fetch a fresh one so a resend can pass the check.
+    if (window.turnstile && request.path === "/api/auth/register") window.turnstile.reset();
+  };
+  resendBtn.addEventListener("click", async () => {
+    if (!lastEmailRequest) return;
+    resendBtn.disabled = true;
+    try {
+      const body = { ...lastEmailRequest.body };
+      if (lastEmailRequest.path === "/api/auth/register") body.turnstileToken = turnstileToken;
+      await api(lastEmailRequest.path, { method: "POST", body });
+      setMessage(message, "Sent again. Use the link in the newest email.", "text-emerald-300");
+      showSent(lastEmailRequest);
+    } catch (err) {
+      setMessage(message, err.message);
+      startCooldown(err.status === 429 ? RESEND_COOLDOWN_SECONDS : 5);
+    }
+  });
   const select = (name) => {
     for (const b of el.querySelectorAll("[data-tab]")) {
       const on = b.dataset.tab === name;
@@ -214,6 +264,9 @@ function bindSignInPanel(root) {
     }
     for (const f of el.querySelectorAll("[data-form]")) f.classList.toggle("hidden", f.dataset.form !== name);
     message.classList.add("hidden");
+    sent.classList.add("hidden");
+    lastEmailRequest = null;
+    clearInterval(cooldownTimer);
     if (name === "register" && !turnstileMounted) {
       turnstileMounted = true;
       mountTurnstile(el.querySelector("[data-turnstile]"), (token) => (turnstileToken = token));
@@ -247,11 +300,13 @@ function bindSignInPanel(root) {
     const data = await api("/api/auth/register", { method: "POST", body: { name, email, password, turnstileToken } });
     form.reset();
     setMessage(message, `${data.message} Open the link on this device and enter your password to finish.`, "text-emerald-300");
+    showSent({ path: "/api/auth/register", body: { name, email, password } });
   });
   submit("forgot", async ({ email }, form) => {
     const data = await api("/api/auth/password/forgot", { method: "POST", body: { email } });
     form.reset();
     setMessage(message, data.message, "text-emerald-300");
+    showSent({ path: "/api/auth/password/forgot", body: { email } });
   });
 }
 
