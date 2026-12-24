@@ -1,7 +1,7 @@
 /**
  * @fileoverview Bordawax API routes: account, lists, album submissions, admin
- * review, the import queue used by scripts/import_albums.py, and the Community
- * ranking.
+ * review, the import queue used by scripts/import_albums.py, the Community
+ * ranking, and album comments (handlers in comments.js).
  */
 
 import { GENRE_STYLES } from "../js/config.js";
@@ -22,6 +22,7 @@ import {
   resetPassword,
   startLogin,
 } from "./auth.js";
+import { commentRoutes } from "./comments.js";
 import { buildCommunityRanking, COMMUNITY_DEFAULTS } from "./community.js";
 import { HttpError, cleanText, error, isSameOrigin, json, randomId, readJson, safeEqual, sha256, slugify } from "./http.js";
 import { authKeys, rateLimit } from "./ratelimit.js";
@@ -650,6 +651,7 @@ const ROUTES = [
   ["GET", "/api/admin/import-queue", importQueue],
   ["POST", "/api/admin/import-queue/:id/imported", markImported],
   ["GET", "/api/community", getCommunity],
+  ...commentRoutes({ currentUser, requireUser, requireAdmin, getCatalog }),
 ];
 
 /** Routes the import script calls with a bearer token (exempt from the browser Origin check). */

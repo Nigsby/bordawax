@@ -16,6 +16,8 @@ bordawax/
 │   ├── config.js         # Data paths, cache keys, list metadata, weight presets, helpers
 │   ├── data.js           # Catalog loading, weighted Borda consensus, filter/sort
 │   ├── ui.js             # DOM references, rendering, modals, notifications
+│   ├── account.js        # Sign-in, My Lists, public lists, account page, admin area (hash router)
+│   ├── comments.js       # Album modal comments thread, composer and private notes
 │   └── art.js            # Cover art resolution, iTunes lookup queue, localStorage cache, album detail loader
 ├── styles/
 │   ├── tokens.css        # Design tokens (colours, fonts)
@@ -59,6 +61,24 @@ The Worker in `src/` (API under `/api/*`, D1 database `bordawax`) supports sever
 - Users connect/disconnect providers, set or change a password, and delete their account (`#/account`).
 - Sign-in endpoints are rate limited by the `AUTH_LIMITER` binding (10 per minute per IP and per email/token, per Cloudflare location).
 
+### Comments
+
+Signed-in users can post public, plain-text comments (1–1000 characters) on any catalogue album from the album modal (`src/comments.js`, `js/comments.js`). Bodies are never interpreted as HTML and always rendered escaped.
+
+- Authors delete their own comments (soft delete). Anyone signed in can report a comment once; at 3 reports it is hidden from the public until an admin reviews it. An admin restore marks it reviewed, so further reports no longer hide it.
+- Posting is limited to 5 per minute per user (`COMMENT_LIMITER` binding) and 30 per user per 24 hours (checked in D1, including deleted comments).
+- Deleting an account deletes the user's comments and reports (`ON DELETE CASCADE`).
+- Pre-account comments saved in `localStorage` (`bordawax_comments`) are never uploaded automatically. The modal shows them as a private note with **Post publicly** (prefills the composer) and **Delete**.
+
+### Admin area
+
+Admins (`users.is_admin = 1`) get **Admin** in the account menu, `#/admin/<tab>`:
+
+- **Submissions**: approve or reject suggested albums; rebuild the Community ranking.
+- **Imports**: approved submissions waiting for `scripts/import_albums.py`, with the commands to run locally.
+- **Comments**: recent or reported (`#/admin/comments/reported`); remove with a reason, restore, or keep (mark reviewed).
+- **Users**: search by handle or name (`#/admin/users/<query>`), see comment counts and recent comments, block or unblock commenting.
+
 ### Secrets
 
 Set each with `npx wrangler secret put <NAME>` (local values go in `.dev.vars`; see `.dev.vars.example`):
@@ -92,6 +112,8 @@ npm run db:migrate:remote   # production: note a Time Travel bookmark first (wra
 ```
 
 `0002_identities_passwords.sql` rebuilds `users` and its child tables without triggering `ON DELETE CASCADE` (see the comments in the file). The new Worker code needs it applied, and the old code does not work against the new schema, so apply it immediately before the deploy that ships it.
+
+`0003_comments.sql` only adds the `comments` and `comment_reports` tables and the `users.comments_blocked` column, so it is safe to apply before the deploy that ships comments (the current code ignores them).
 
 ## Local Workflow
 

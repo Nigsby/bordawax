@@ -24,13 +24,19 @@
       "allowed_sender_addresses": ["noreply@bordawax.com"]
     }
   ],
-  // Sign-in rate limits, keyed per IP and per email/token in src/ratelimit.js.
+  // Sign-in rate limits (per IP and per email/token) and comment posting (per user),
+  // used via src/ratelimit.js.
   // Approximate and per Cloudflare location; period must be 10 or 60 seconds.
   "ratelimits": [
     {
       "name": "AUTH_LIMITER",
       "namespace_id": "1001",
       "simple": { "limit": 10, "period": 60 }
+    },
+    {
+      "name": "COMMENT_LIMITER",
+      "namespace_id": "1002",
+      "simple": { "limit": 5, "period": 60 }
     }
   ],
   "triggers": {

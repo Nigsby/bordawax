@@ -9,9 +9,11 @@ import {
   fetchCommunity,
   initAccount,
   isSignedIn,
+  onSessionChange,
   openListPicker,
   syncModalListButton,
 } from "./account.js";
+import { initComments, loadModalComments } from "./comments.js";
 import { loadCatalog, recomputeConsensus } from "./data.js";
 import { applyArtToDOM, setArtResolvedCallback } from "./art.js";
 import {
@@ -24,7 +26,6 @@ import {
   openDetailModal,
   refreshModalScores,
   renderAll,
-  saveComment,
   setWeightsExpanded,
   toggleMyList,
   updateTrackFade,
@@ -208,7 +209,7 @@ function bindEvents() {
     }
   });
 
-  // Album modal: My List, comments, weights toggle, tracklist fade
+  // Album modal: My List, weights toggle, tracklist fade
   el.myListBtn.addEventListener("click", (e) => {
     if (isSignedIn()) {
       e.stopPropagation();
@@ -221,7 +222,6 @@ function bindEvents() {
       showToast(added ? `Added ${state.selectedAlbum.title} to My List` : `Removed ${state.selectedAlbum.title} from My List`);
     }
   });
-  el.modalCommentInput.addEventListener("input", (e) => saveComment(state, e.target.value));
   let weightsExpanded = false;
   setWeightsExpanded(weightsExpanded);
   el.weightsToggle.addEventListener("click", () => {
@@ -289,7 +289,10 @@ function bindEvents() {
 function openAlbum(key) {
   closeListPicker();
   openDetailModal(key, state);
-  if (state.selectedAlbum) syncModalListButton(state.selectedAlbum);
+  if (state.selectedAlbum) {
+    syncModalListButton(state.selectedAlbum);
+    loadModalComments(state.selectedAlbum);
+  }
 }
 
 /**
@@ -323,6 +326,9 @@ async function init() {
   }
 
   await initAccount({ onOpenAlbum: openAlbum });
+  initComments({ getAlbum: () => state.selectedAlbum });
+  // Signing in from the modal re-renders its comments with the composer.
+  onSessionChange(() => state.selectedAlbum && loadModalComments(state.selectedAlbum));
 }
 
 init();

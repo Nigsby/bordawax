@@ -1,7 +1,7 @@
 /**
- * @fileoverview Workers Rate Limiting wrapper for sign-in endpoints. Degrades
- * gracefully: with no AUTH_LIMITER binding (or if the binding errors) requests
- * are allowed, so a misconfiguration never locks everyone out.
+ * @fileoverview Workers Rate Limiting wrapper for sign-in and comment
+ * endpoints. Degrades gracefully: with no limiter binding (or if the binding
+ * errors) requests are allowed, so a misconfiguration never locks everyone out.
  */
 
 import { HttpError } from "./http.js";
@@ -10,10 +10,11 @@ import { HttpError } from "./http.js";
  * Consumes one unit from each key; throws 429 if any key is over its limit.
  * @param {object} env
  * @param {string[]} keys e.g. ["login:ip:1.2.3.4", "login:email:a@b.c"]
+ * @param {{ binding?: string, message?: string }} [options] defaults to AUTH_LIMITER
  * @returns {Promise<void>}
  */
-export async function rateLimit(env, keys) {
-  const limiter = env.AUTH_LIMITER;
+export async function rateLimit(env, keys, { binding = "AUTH_LIMITER", message = "Too many attempts. Please wait a minute and try again." } = {}) {
+  const limiter = env[binding];
   if (!limiter || typeof limiter.limit !== "function") return;
   for (const key of keys) {
     let success = true;
@@ -23,7 +24,7 @@ export async function rateLimit(env, keys) {
       console.error("Rate limiter failed:", err?.message);
       continue;
     }
-    if (!success) throw new HttpError(429, "Too many attempts. Please wait a minute and try again.");
+    if (!success) throw new HttpError(429, message);
   }
 }
 

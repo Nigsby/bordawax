@@ -1,7 +1,7 @@
 /**
  * @fileoverview Accounts and user lists: API client, header sign-in panel
  * (Google / GitHub / Facebook, email + password), hash routes (#/my-lists,
- * #/my-lists/:id, #/u/:handle/:slug, #/admin, #/account, #/verify/:token,
+ * #/my-lists/:id, #/u/:handle/:slug, #/admin[/:tab], #/account, #/verify/:token,
  * #/reset/:token, #/auth-error/:code), the list editor, album suggestions,
  * admin review, and the album-modal list picker.
  *
@@ -45,7 +45,7 @@ class ApiError extends Error {
  * @param {{ method?: string, body?: unknown }} [options]
  * @returns {Promise<any>}
  */
-async function api(path, { method = "GET", body } = {}) {
+export async function api(path, { method = "GET", body } = {}) {
   const res = await fetch(path, {
     method,
     credentials: "same-origin",
@@ -76,6 +76,25 @@ export async function fetchCommunity() {
 /** True when a user is signed in. */
 export function isSignedIn() {
   return Boolean(account.user);
+}
+
+/**
+ * The account state the album modal needs.
+ * @returns {{ available: boolean, user: { handle: string, name: string, avatarUrl: string | null, isAdmin: boolean } | null }}
+ */
+export function currentAccount() {
+  return { available: account.available, user: account.user };
+}
+
+const sessionListeners = new Set();
+
+/**
+ * Calls back after the user signs in without a page reload.
+ * @param {() => void} callback
+ * @returns {void}
+ */
+export function onSessionChange(callback) {
+  sessionListeners.add(callback);
 }
 
 // ---------------------------------------------------------------------------
@@ -175,6 +194,7 @@ async function refreshSession(nextHash) {
   account.user = me.user;
   account.lists = null;
   renderAccountArea();
+  sessionListeners.forEach((cb) => cb());
   if (nextHash && location.hash !== nextHash) location.hash = nextHash;
   else route();
 }
@@ -233,6 +253,16 @@ function bindSignInPanel(root) {
     form.reset();
     setMessage(message, data.message, "text-emerald-300");
   });
+}
+
+/**
+ * Renders a bound sign-in panel into a container (used by the album modal).
+ * @param {HTMLElement} container
+ * @returns {void}
+ */
+export function mountSignIn(container) {
+  container.innerHTML = signInPanel(currentPath());
+  bindSignInPanel(container);
 }
 
 function currentPath() {
@@ -302,7 +332,7 @@ function renderAccountArea() {
       <div id="accountMenu" class="${menu}">
         <a href="#/my-lists" class="${item}">My Lists</a>
         <a href="#/account" class="${item}">Account</a>
-        ${u.isAdmin ? `<a href="#/admin" class="${item}">Review submissions</a>` : ""}
+        ${u.isAdmin ? `<a href="#/admin" class="${item}">Admin</a>` : ""}
         <button id="signOutBtn" type="button" class="${item} w-full text-left">Sign out</button>
       </div>`;
     document.getElementById("signOutBtn").addEventListener("click", async () => {
@@ -852,18 +882,52 @@ async function renderPublicList(handle, slug) {
 }
 
 // ---------------------------------------------------------------------------
-// Admin review
+// Admin area: #/admin/submissions | imports | comments[/reported] | users[/:query]
 // ---------------------------------------------------------------------------
 
-async function renderAdmin(status = "pending") {
-  if (!account.user) return requireSignInView("Review submissions");
-  if (!account.user.isAdmin) return showAccountView(panel(`<p class="text-sm text-zinc-400">Only the site admin can review submissions.</p>`));
-  showAccountView(panel(`<p class="text-sm text-zinc-400">Loading submissions&hellip;</p>`));
+const ADMIN_TABS = [
+  ["submissions", "Submissions"],
+  ["imports", "Imports"],
+  ["comments", "Comments"],
+  ["users", "Users"],
+];
+
+/** Shows an admin page with the tab bar above it. */
+function showAdminView(active, html) {
+  const tabs = ADMIN_TABS.map(
+    ([key, label]) =>
+      `<a href="#/admin/${key}" data-admin-tab="${key}" class="rounded-lg px-3 py-1.5 text-xs font-semibold transition ${key === active ? "bg-zinc-800 text-white" : "text-zinc-400 hover:text-white"}">${label}</a>`
+  ).join("");
+  showAccountView(`
+    <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
+      <h2 class="text-xl font-black text-white">Admin</h2>
+      <nav class="inline-flex rounded-xl border border-zinc-800 bg-[#09090b] p-1" aria-label="Admin sections">${tabs}</nav>
+    </div>
+    ${html}`);
+}
+
+/**
+ * Routes #/admin/:tab/:arg to the right admin page.
+ * @param {string} [tab]
+ * @param {string} [arg] comments filter or users search query
+ * @returns {Promise<void> | void}
+ */
+function renderAdmin(tab = "submissions", arg = "") {
+  if (!account.user) return requireSignInView("Admin");
+  if (!account.user.isAdmin) return showAccountView(panel(`<p class="text-sm text-zinc-400">Only the site admin can see this page.</p>`));
+  if (tab === "imports") return renderAdminImports();
+  if (tab === "comments") return renderAdminComments(arg === "reported" ? "reported" : "recent");
+  if (tab === "users") return renderAdminUsers(arg);
+  return renderAdminSubmissions();
+}
+
+async function renderAdminSubmissions(status = "pending") {
+  showAdminView("submissions", panel(`<p class="text-sm text-zinc-400">Loading submissions&hellip;</p>`));
   let data;
   try {
     data = await api(`/api/admin/submissions?status=${encodeURIComponent(status)}`);
   } catch (err) {
-    return showAccountView(panel(`<p class="text-sm text-rose-300">${escapeHtml(err.message)}</p>`));
+    return showAdminView("submissions", panel(`<p class="text-sm text-rose-300">${escapeHtml(err.message)}</p>`));
   }
   const genres = data.genres || Object.keys(GENRE_STYLES);
   const input =
@@ -910,10 +974,10 @@ async function renderAdmin(status = "pending") {
         .join("")
     : `<p class="text-sm text-zinc-400">Nothing ${escapeHtml(status)}.</p>`;
 
-  showAccountView(`
+  showAdminView("submissions", `
     <div class="mb-4 flex flex-wrap items-end justify-between gap-3">
       <div>
-        <h2 class="text-xl font-black text-white">Review submissions</h2>
+        <h3 class="text-base font-bold text-white">Review submissions</h3>
         <p class="mt-1 text-sm text-zinc-400">Approved albums are imported with <code class="text-zinc-300">scripts/import_albums.py</code>, which fetches the cover, tracks and credits, validates them and updates the catalogue.</p>
       </div>
       <button id="rebuildCommunityBtn" type="button" class="rounded-xl border border-fuchsia-500/40 bg-fuchsia-500/10 px-3 py-2 text-xs font-semibold text-fuchsia-200 hover:bg-fuchsia-500/20">Rebuild Community now</button>
@@ -924,7 +988,7 @@ async function renderAdmin(status = "pending") {
     <div class="space-y-3">${cards}</div>`);
 
   view.account.querySelectorAll("[data-status]").forEach((btn) =>
-    btn.addEventListener("click", () => renderAdmin(btn.dataset.status))
+    btn.addEventListener("click", () => renderAdminSubmissions(btn.dataset.status))
   );
   document.getElementById("rebuildCommunityBtn").addEventListener("click", async () => {
     try {
@@ -944,7 +1008,7 @@ async function renderAdmin(status = "pending") {
           body: { albumSlug: form.albumSlug.value, genre: form.genre.value, label: form.label.value, note: form.note.value },
         });
         showToast(`Approved as ${r.albumSlug}`);
-        renderAdmin(status);
+        renderAdminSubmissions(status);
       } catch (err) {
         showToast(err.message);
       }
@@ -955,7 +1019,250 @@ async function renderAdmin(status = "pending") {
       try {
         await api(`/api/admin/submissions/${encodeURIComponent(id)}/reject`, { method: "POST", body: { reason } });
         showToast("Rejected");
-        renderAdmin(status);
+        renderAdminSubmissions(status);
+      } catch (err) {
+        showToast(err.message);
+      }
+    });
+  });
+}
+
+// --- Imports: approved submissions waiting for scripts/import_albums.py ---
+
+const IMPORT_COMMANDS = [
+  ["Preview (no changes)", "cortex secret run --map bordawax_import_token=BORDAWAX_IMPORT_TOKEN -- python3 scripts/import_albums.py --dry-run"],
+  ["Import into data/ (then commit, push and deploy)", "cortex secret run --map bordawax_import_token=BORDAWAX_IMPORT_TOKEN -- python3 scripts/import_albums.py"],
+  ["After the deploy is live, mark them imported", "cortex secret run --map bordawax_import_token=BORDAWAX_IMPORT_TOKEN -- python3 scripts/import_albums.py --mark-imported"],
+];
+
+async function renderAdminImports() {
+  showAdminView("imports", panel(`<p class="text-sm text-zinc-400">Loading the import queue&hellip;</p>`));
+  let data;
+  try {
+    data = await api("/api/admin/submissions?status=approved");
+  } catch (err) {
+    return showAdminView("imports", panel(`<p class="text-sm text-rose-300">${escapeHtml(err.message)}</p>`));
+  }
+  const rows = data.submissions.length
+    ? data.submissions
+        .map(
+          (s) => `<li class="flex flex-wrap items-baseline justify-between gap-2 border-b border-zinc-800/70 py-2 last:border-0">
+            <span class="text-sm text-white">${escapeHtml(s.title)} <span class="text-zinc-400">&middot; ${escapeHtml(s.artist)}</span></span>
+            <span class="text-[11px] text-zinc-500"><code class="text-zinc-300">${escapeHtml(s.album_slug || "")}</code> &middot; ${escapeHtml(s.genre || "")}</span>
+          </li>`
+        )
+        .join("")
+    : `<li class="py-2 text-sm text-zinc-400">Nothing approved is waiting to be imported.</li>`;
+  const commands = IMPORT_COMMANDS.map(
+    ([label, cmd]) => `<div>
+      <div class="mb-1 text-[11px] font-semibold text-zinc-400">${escapeHtml(label)}</div>
+      <div class="flex items-start gap-2">
+        <code class="block flex-1 overflow-x-auto whitespace-pre rounded-lg border border-zinc-800 bg-[#09090b] px-3 py-2 font-mono text-[11px] text-zinc-200">${escapeHtml(cmd)}</code>
+        <button type="button" data-copy="${escapeHtml(cmd)}" class="shrink-0 rounded-lg border border-zinc-700 px-2.5 py-1.5 text-[11px] font-semibold text-zinc-300 hover:text-white">Copy</button>
+      </div>
+    </div>`
+  ).join("");
+  showAdminView(
+    "imports",
+    `<div class="space-y-4">
+      ${panel(`<h3 class="text-base font-bold text-white">Approved, waiting to import (${data.submissions.length})</h3><ul class="mt-2">${rows}</ul>`)}
+      ${panel(`<h3 class="text-base font-bold text-white">Run the importer locally</h3>
+        <p class="mt-1 text-xs text-zinc-400">From the repository root. The script fetches covers, tracks and credits, validates them and updates the catalogue.</p>
+        <div class="mt-3 space-y-3">${commands}</div>`)}
+    </div>`
+  );
+  view.account.querySelectorAll("[data-copy]").forEach((btn) =>
+    btn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(btn.dataset.copy);
+        showToast("Copied");
+      } catch (_) {
+        showToast("Copy failed; select the command instead");
+      }
+    })
+  );
+}
+
+// --- Comments moderation ---
+
+const smallBtn = "rounded-lg border border-zinc-700 px-2.5 py-1 text-[11px] font-semibold text-zinc-300 transition hover:text-white";
+
+function formatDateTime(ms) {
+  return new Date(ms).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" });
+}
+
+/** One comment card for the moderation lists (all user content escaped). */
+function adminCommentCard(c) {
+  const album = CATALOG.get(c.albumSlug);
+  const status = c.deletedAt
+    ? `<span class="text-rose-300">${c.deletedByAuthor ? "Deleted by author" : `Removed: ${escapeHtml(c.deleteReason || "")}`}</span>`
+    : c.hidden
+      ? `<span class="text-amber-300">Hidden pending review</span>`
+      : `<span class="text-emerald-300">Visible</span>`;
+  const reports = c.reportCount
+    ? `<span class="text-amber-200">${c.reportCount} report${c.reportCount === 1 ? "" : "s"}${c.reviewedAt ? " &middot; reviewed" : ""}</span>${
+        c.reportReasons.length ? `<span class="block text-zinc-400">“${c.reportReasons.map(escapeHtml).join("” · “")}”</span>` : ""
+      }`
+    : "";
+  return `<article data-comment-id="${escapeHtml(c.id)}" class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4">
+    <div class="flex flex-wrap items-baseline justify-between gap-2 text-[11px] text-zinc-500">
+      <span><a href="#/admin/users/${encodeURIComponent(c.author.handle)}" class="font-semibold text-zinc-200 hover:text-white">${escapeHtml(c.author.name)} @${escapeHtml(c.author.handle)}</a>${c.author.commentsBlocked ? ` <span class="text-rose-300">(blocked)</span>` : ""}
+        on <button type="button" data-open-album="${escapeHtml(c.albumSlug)}" class="text-zinc-300 underline-offset-2 hover:underline">${escapeHtml(album ? album.title : c.albumSlug)}</button></span>
+      <span>${escapeHtml(formatDateTime(c.createdAt))}</span>
+    </div>
+    <p class="mt-2 whitespace-pre-wrap break-words text-sm text-zinc-100">${escapeHtml(c.body)}</p>
+    <div class="mt-2 flex flex-wrap items-center justify-between gap-2 text-[11px]">
+      <span class="space-x-2">${status} ${reports}</span>
+      <span class="flex gap-2">
+        ${c.deletedAt || c.hidden || c.reportCount ? `<button type="button" data-action="restore" class="${smallBtn}">${c.deletedAt ? "Restore" : "Keep (mark reviewed)"}</button>` : ""}
+        ${c.deletedAt ? "" : `<button type="button" data-action="delete" class="${smallBtn} hover:border-rose-500/50 hover:text-rose-300">Delete</button>`}
+      </span>
+    </div>
+  </article>`;
+}
+
+/** Wires restore/delete/open-album buttons inside a container; calls reload after a change. */
+function bindAdminCommentActions(root, reload) {
+  root.querySelectorAll("[data-open-album]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      location.hash = "#/";
+      account.onOpenAlbum?.(btn.dataset.openAlbum);
+    })
+  );
+  root.querySelectorAll("[data-comment-id] [data-action]").forEach((btn) =>
+    btn.addEventListener("click", async () => {
+      const id = btn.closest("[data-comment-id]").dataset.commentId;
+      try {
+        if (btn.dataset.action === "delete") {
+          const reason = prompt("Reason for removing this comment (kept for the record):", "");
+          if (reason === null) return;
+          if (!reason.trim()) return showToast("A reason is required");
+          await api(`/api/admin/comments/${encodeURIComponent(id)}`, { method: "DELETE", body: { reason } });
+          showToast("Comment removed");
+        } else {
+          await api(`/api/admin/comments/${encodeURIComponent(id)}/restore`, { method: "POST" });
+          showToast("Comment restored");
+        }
+        reload();
+      } catch (err) {
+        showToast(err.message);
+      }
+    })
+  );
+}
+
+async function renderAdminComments(filter = "recent") {
+  const filterTab = (f, label) =>
+    `<a href="#/admin/comments${f === "reported" ? "/reported" : ""}" data-filter="${f}" class="rounded-lg px-3 py-1.5 text-xs font-semibold transition ${f === filter ? "bg-zinc-800 text-white" : "text-zinc-400 hover:text-white"}">${label}</a>`;
+  const header = `<div class="mb-3 inline-flex rounded-xl border border-zinc-800 bg-[#09090b] p-1">${filterTab("recent", "Recent")}${filterTab("reported", "Reported")}</div>`;
+  showAdminView("comments", `${header}${panel(`<p class="text-sm text-zinc-400">Loading comments&hellip;</p>`)}`);
+  const comments = [];
+  let nextBefore = null;
+  const load = async () => {
+    const q = new URLSearchParams({ filter });
+    if (nextBefore) q.set("before", String(nextBefore));
+    const data = await api(`/api/admin/comments?${q}`);
+    comments.push(...data.comments);
+    nextBefore = data.nextBefore;
+  };
+  const draw = () => {
+    const cards = comments.length
+      ? comments.map(adminCommentCard).join("")
+      : `<p class="text-sm text-zinc-400">${filter === "reported" ? "No reported comments." : "No comments yet."}</p>`;
+    showAdminView(
+      "comments",
+      `${header}<div class="space-y-3">${cards}</div>${nextBefore ? `<button id="adminCommentsMore" type="button" class="${smallBtn} mt-3">Load more</button>` : ""}`
+    );
+    bindAdminCommentActions(view.account, () => renderAdminComments(filter));
+    document.getElementById("adminCommentsMore")?.addEventListener("click", async () => {
+      try {
+        await load();
+        draw();
+      } catch (err) {
+        showToast(err.message);
+      }
+    });
+  };
+  try {
+    await load();
+  } catch (err) {
+    return showAdminView("comments", `${header}${panel(`<p class="text-sm text-rose-300">${escapeHtml(err.message)}</p>`)}`);
+  }
+  draw();
+}
+
+// --- Users: search, comment counts, blocking ---
+
+async function renderAdminUsers(query = "") {
+  const input =
+    "w-full max-w-xs rounded-lg border border-zinc-800 bg-[#09090b] px-2.5 py-1.5 text-xs text-zinc-100 placeholder-zinc-500 outline-none focus:border-zinc-600";
+  showAdminView(
+    "users",
+    `<form id="adminUserSearch" class="mb-3 flex gap-2">
+      <input name="q" value="${escapeHtml(query)}" maxlength="80" placeholder="Search by handle or name" aria-label="Search users" class="${input}" />
+      <button class="${smallBtn}">Search</button>
+    </form>
+    <div id="adminUserResults">${panel(`<p class="text-sm text-zinc-400">Loading users&hellip;</p>`)}</div>`
+  );
+  document.getElementById("adminUserSearch").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const q = e.currentTarget.q.value.trim();
+    const next = q ? `#/admin/users/${encodeURIComponent(q)}` : "#/admin/users";
+    if (location.hash === next) renderAdminUsers(q);
+    else location.hash = next;
+  });
+  const results = document.getElementById("adminUserResults");
+  let data;
+  try {
+    data = await api(`/api/admin/users?q=${encodeURIComponent(query)}`);
+  } catch (err) {
+    results.innerHTML = panel(`<p class="text-sm text-rose-300">${escapeHtml(err.message)}</p>`);
+    return;
+  }
+  if (!data.users.length) {
+    results.innerHTML = panel(`<p class="text-sm text-zinc-400">No users found.</p>`);
+    return;
+  }
+  results.innerHTML = `<div class="space-y-3">${data.users
+    .map(
+      (u) => `<article data-user-id="${escapeHtml(u.id)}" class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="text-sm text-white">${escapeHtml(u.name)} <span class="text-zinc-400">@${escapeHtml(u.handle)}</span>${u.isAdmin ? ` <span class="text-[10px] font-semibold uppercase text-fuchsia-300">admin</span>` : ""}
+            <span class="block text-[11px] text-zinc-500">${u.commentCount} comment${u.commentCount === 1 ? "" : "s"} &middot; joined ${escapeHtml(new Date(u.createdAt).toLocaleDateString())}${u.commentsBlocked ? ` &middot; <span class="text-rose-300">blocked from commenting</span>` : ""}</span>
+          </div>
+          <div class="flex gap-2">
+            <button type="button" data-action="comments" class="${smallBtn}">View comments</button>
+            <button type="button" data-action="block" data-blocked="${u.commentsBlocked ? "1" : "0"}" class="${smallBtn} ${u.commentsBlocked ? "" : "hover:border-rose-500/50 hover:text-rose-300"}">${u.commentsBlocked ? "Unblock commenting" : "Block commenting"}</button>
+          </div>
+        </div>
+        <div data-user-comments class="mt-3 hidden space-y-3"></div>
+      </article>`
+    )
+    .join("")}</div>`;
+
+  results.querySelectorAll("[data-user-id]").forEach((card) => {
+    const id = card.dataset.userId;
+    const list = card.querySelector("[data-user-comments]");
+    const showComments = async () => {
+      try {
+        const r = await api(`/api/admin/users/${encodeURIComponent(id)}/comments`);
+        list.innerHTML = r.comments.length ? r.comments.map(adminCommentCard).join("") : `<p class="text-xs text-zinc-400">No comments.</p>`;
+        list.classList.remove("hidden");
+        bindAdminCommentActions(list, showComments);
+      } catch (err) {
+        showToast(err.message);
+      }
+    };
+    card.querySelector('[data-action="comments"]').addEventListener("click", () => {
+      if (!list.classList.contains("hidden")) return list.classList.add("hidden");
+      showComments();
+    });
+    card.querySelector('[data-action="block"]').addEventListener("click", async (e) => {
+      const blocked = e.currentTarget.dataset.blocked !== "1";
+      try {
+        await api(`/api/admin/users/${encodeURIComponent(id)}/comments-blocked`, { method: "POST", body: { blocked } });
+        showToast(blocked ? "Blocked from commenting" : "Can comment again");
+        renderAdminUsers(query);
       } catch (err) {
         showToast(err.message);
       }
@@ -1265,7 +1572,7 @@ function route() {
   if (parts[0] === "my-lists" && parts.length === 1) return renderMyLists();
   if (parts[0] === "my-lists" && parts.length === 2) return renderEditor(parts[1]);
   if (parts[0] === "u" && parts.length === 3) return renderPublicList(parts[1], parts[2]);
-  if (parts[0] === "admin") return renderAdmin();
+  if (parts[0] === "admin") return renderAdmin(parts[1], parts[2]);
   if (parts[0] === "account" && parts.length === 1) return renderAccount();
   if (parts[0] === "verify" && parts.length === 2) return renderVerify(parts[1]);
   if (parts[0] === "reset" && parts.length === 2) return renderReset(parts[1]);

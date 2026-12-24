@@ -702,7 +702,14 @@ export async function disconnectIdentity(env, user, provider) {
  */
 export async function deleteAccount(request, env, user, body) {
   if (body?.confirm !== "DELETE") throw new HttpError(400, 'Type DELETE to confirm');
-  await env.DB.prepare("DELETE FROM users WHERE id = ?").bind(user.id).run();
+  await env.DB.batch([
+    // The user's reports cascade away with them; keep other people's report counts in step.
+    env.DB.prepare(
+      "UPDATE comments SET report_count = MAX(report_count - 1, 0) WHERE id IN (SELECT comment_id FROM comment_reports WHERE user_id = ?)"
+    ).bind(user.id),
+    // Comments, reports, lists, sessions and identities cascade from users.
+    env.DB.prepare("DELETE FROM users WHERE id = ?").bind(user.id),
+  ]);
   return json({ ok: true }, 200, { "Set-Cookie": clearSessionCookie(new URL(request.url)) });
 }
 

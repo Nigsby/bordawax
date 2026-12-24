@@ -54,9 +54,6 @@ export const el = {
   myListBtn: document.getElementById("myListBtn"),
   myListIcon: document.getElementById("myListIcon"),
   myListLabel: document.getElementById("myListLabel"),
-  modalComments: document.getElementById("modalComments"),
-  modalCommentInput: document.getElementById("modalCommentInput"),
-  modalCommentFlag: document.getElementById("modalCommentFlag"),
   modalTrackFade: document.getElementById("modalTrackFade"),
   modalGenrePill: document.getElementById("modalGenrePill"),
   modalTitle: document.getElementById("modalTitle"),
@@ -545,7 +542,6 @@ export function renderAll(state, callbacks = {}) {
 }
 
 const MY_LIST_KEY = "bordawax_my_list";
-const COMMENTS_KEY = "bordawax_comments";
 
 /** Reads a JSON value from localStorage, falling back when missing or unreadable. */
 function readStore(key, fallback) {
@@ -615,31 +611,6 @@ export function toggleMyList(state) {
   return idx === -1;
 }
 
-/** Loads the saved comment for an album into the collapsed Comments section. */
-function loadComment(album) {
-  const text = readStore(COMMENTS_KEY, {})[album.slug] || "";
-  el.modalCommentInput.value = text;
-  el.modalCommentFlag.classList.toggle("hidden", !text);
-  el.modalComments.open = false;
-}
-
-/**
- * Saves (or clears) the comment for the open album.
- * @param {object} state
- * @param {string} text
- * @returns {void}
- */
-export function saveComment(state, text) {
-  const album = state.selectedAlbum;
-  if (!album) return;
-  const comments = readStore(COMMENTS_KEY, {});
-  const trimmed = text.trim();
-  if (trimmed) comments[album.slug] = text;
-  else delete comments[album.slug];
-  writeStore(COMMENTS_KEY, comments);
-  el.modalCommentFlag.classList.toggle("hidden", !trimmed);
-}
-
 /** Shows the tracklist bottom fade only while more tracks are hidden below. */
 export function updateTrackFade() {
   const list = el.modalTrackList;
@@ -702,7 +673,6 @@ export function openDetailModal(key, state) {
   el.modalNote.textContent = album.note;
   refreshModalScores(state);
   syncMyListButton(album);
-  loadComment(album);
   el.modalTrackFade?.classList.add("hidden");
 
   // Reset tracklist & personnel sections before async fetch
