@@ -222,7 +222,7 @@ function setMessage(el, text, tone = "text-rose-300") {
 async function refreshSession(nextHash) {
   const me = await api("/api/me");
   account.user = me.user;
-  account.lists = null;
+  listsChanged();
   renderAccountArea();
   sessionListeners.forEach((cb) => cb());
   if (nextHash && location.hash !== nextHash) location.hash = nextHash;
@@ -356,6 +356,42 @@ function requireSignInView(title) {
       <div class="mt-4 max-w-sm">${signInPanel(currentPath())}</div>`)
   );
   bindSignInPanel(view.account);
+}
+
+/** Drops the cached lists after a change and refreshes the header's My Lists badge. */
+function listsChanged() {
+  account.lists = null;
+  refreshListBadge();
+}
+
+let badgeTimer = null;
+
+/**
+ * Updates the header My Lists badge: albums saved in this browser when signed out,
+ * or distinct albums across your lists when signed in. Debounced; safe to call often.
+ * @returns {void}
+ */
+export function refreshListBadge() {
+  clearTimeout(badgeTimer);
+  badgeTimer = setTimeout(async () => {
+    const badge = document.getElementById("myListsBadge");
+    const link = document.getElementById("myListsBtn");
+    if (!badge || !link) return;
+    let count = 0;
+    try {
+      if (account.user) {
+        const lists = await loadLists();
+        count = new Set(lists.flatMap((l) => l.items.filter((i) => i.album).map((i) => i.album))).size;
+      } else {
+        count = readLocalList().length;
+      }
+    } catch (_) {
+      count = 0;
+    }
+    badge.textContent = count > 99 ? "99+" : String(count);
+    badge.classList.toggle("hidden", count === 0);
+    link.setAttribute("aria-label", count ? `My Lists (${count} album${count === 1 ? "" : "s"} saved)` : "My Lists");
+  }, 150);
 }
 
 async function loadLists(force = false) {
@@ -583,7 +619,7 @@ async function renderMyLists() {
     if (!title) return;
     try {
       const { list } = await api("/api/lists", { method: "POST", body: { title } });
-      account.lists = null;
+      listsChanged();
       location.hash = `#/my-lists/${encodeURIComponent(list.id)}`;
     } catch (err) {
       showToast(err.message);
@@ -598,7 +634,7 @@ async function renderMyLists() {
         body: { items: local.slice(0, MAX_LIST_LENGTH).map((album) => ({ album })) },
       });
       localStorage.removeItem(LOCAL_LIST_KEY);
-      account.lists = null;
+      listsChanged();
       showToast(`Imported ${Math.min(local.length, MAX_LIST_LENGTH)} albums`);
       location.hash = `#/my-lists/${encodeURIComponent(list.id)}`;
     } catch (err) {
@@ -650,7 +686,7 @@ async function saveItems() {
     if (editor.list?.id !== saved.id) return;
     // Keep the local order: the user may have kept editing while this save was in flight.
     editor.list = { ...saved, items: editor.list.items };
-    account.lists = null;
+    listsChanged();
     setSaveStatus("Saved");
     renderEditorMeta();
   } catch (err) {
@@ -673,7 +709,7 @@ async function patchList(changes) {
   try {
     const { list } = await api(`/api/lists/${encodeURIComponent(editor.list.id)}`, { method: "PATCH", body: changes });
     editor.list = list;
-    account.lists = null;
+    listsChanged();
     renderEditorMeta();
     setSaveStatus("Saved");
   } catch (err) {
@@ -723,7 +759,7 @@ function renderEditorMeta() {
         body: { counted: !list.counted },
       });
       editor.list = saved;
-      account.lists = null;
+      listsChanged();
       renderEditorMeta();
       showToast(saved.counted ? "This list now counts towards the Community ranking" : "This list no longer counts");
     } catch (err) {
@@ -906,7 +942,7 @@ async function renderEditor(id) {
     if (!confirm(`Delete “${editor.list.title}”? This can't be undone.`)) return;
     try {
       await api(`/api/lists/${encodeURIComponent(editor.list.id)}`, { method: "DELETE" });
-      account.lists = null;
+      listsChanged();
       editor.list = null;
       showToast("List deleted");
       location.hash = "#/my-lists";
@@ -1446,6 +1482,7 @@ async function toggleAlbumInList(list, album, add) {
   }
   await api(`/api/lists/${encodeURIComponent(list.id)}/items`, { method: "PUT", body: { items } });
   list.items = items;
+  refreshListBadge();
 }
 
 /**
@@ -1511,7 +1548,7 @@ export async function openListPicker(album, anchor) {
       try {
         const { list } = await api("/api/lists", { method: "POST", body: { title } });
         await api(`/api/lists/${encodeURIComponent(list.id)}/items`, { method: "PUT", body: { items: [{ album: album.slug }] } });
-        account.lists = null;
+        listsChanged();
         render(await loadLists());
         syncModalListButton(album);
         showToast(`Created “${list.title}”`);
@@ -1695,7 +1732,7 @@ async function renderAccount() {
     if (confirm !== "DELETE") return setMessage(message, "Type DELETE (in capitals) to confirm");
     await api("/api/account", { method: "DELETE", body: { confirm } });
     account.user = null;
-    account.lists = null;
+    listsChanged();
     renderAccountArea();
     showToast("Your account has been deleted");
     location.hash = "#/";
@@ -1740,6 +1777,7 @@ export async function initAccount({ onOpenAlbum } = {}) {
     account.available = false;
   }
   renderAccountArea();
+  refreshListBadge();
   window.addEventListener("hashchange", () => {
     closeListPicker();
     route();

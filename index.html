@@ -18,22 +18,31 @@
     <div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3.5 sm:px-6 lg:px-8">
       <!-- Brand -->
       <a href="#/" class="flex items-center gap-3">
-        <div class="relative flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#fa2d48] to-rose-700 shadow-lg shadow-rose-950/50">
-          <!-- Vinyl SVG Icon -->
-          <svg class="h-6 w-6 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-            <circle cx="12" cy="12" r="9"></circle>
-            <circle cx="12" cy="12" r="3"></circle>
-            <path d="M12 3a9 9 0 0 1 9 9" stroke-opacity="0.5"></path>
-          </svg>
-        </div>
+        <!-- Logo mark: the record from assets/logo.jpeg (full logo with wordmark) -->
+        <img src="./assets/logo-mark.jpg" alt="Bordawax" width="40" height="40" class="h-10 w-10 shrink-0 rounded-xl shadow-lg shadow-black/50 ring-1 ring-white/10" />
         <div>
           <h1 class="text-base font-extrabold tracking-tight text-white sm:text-lg">Top 100 Albums of All Time</h1>
           <p class="text-[11px] font-medium uppercase tracking-wider text-zinc-400">Multi-List Canonical Archive &middot; AM &middot; RS &middot; CoS &middot; NME</p>
         </div>
       </a>
 
-      <!-- Account menu (populated by js/account.js; stays empty when the API is unavailable) -->
-      <div id="accountArea" class="relative flex items-center gap-2"></div>
+      <div class="ml-auto flex items-center gap-1.5">
+        <!-- Quick actions: search, My Lists (with saved-album badge), ranking methodology (js/app.js, js/account.js) -->
+        <nav aria-label="Quick actions" class="flex items-center gap-1">
+          <button id="searchJumpBtn" type="button" class="header-icon" aria-label="Search albums" title="Search albums (press / or &#8984;K)">
+            <svg class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"></circle><path d="m20.5 20.5-4.2-4.2"></path></svg>
+          </button>
+          <a id="myListsBtn" href="#/my-lists" class="header-icon relative" aria-label="My Lists" title="My Lists">
+            <svg class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h12M3 12h12M3 18h8M18 15v6M15 18h6"></path></svg>
+            <span id="myListsBadge" class="absolute -right-1 -top-1 hidden min-w-[18px] rounded-full bg-[#fa2d48] px-1 text-center text-[10px] font-bold leading-[18px] text-white ring-2 ring-[#09090b]"></span>
+          </a>
+          <button id="infoBtn" type="button" class="header-icon" aria-label="How the ranking works" title="How the ranking works">
+            <svg class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5.5M12 7.6v.01"></path></svg>
+          </button>
+        </nav>
+        <!-- Account menu (populated by js/account.js; stays empty when the API is unavailable) -->
+        <div id="accountArea" class="relative ml-1 flex items-center gap-2"></div>
+      </div>
     </div>
   </header>
 
@@ -98,7 +107,7 @@
     </section>
 
     <!-- Consensus Methodology Section (shown only on Unified Consensus tab) -->
-    <section id="methodologySection" class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4 sm:p-5">
+    <section id="methodologySection" class="scroll-mt-24 rounded-2xl border border-zinc-800/80 bg-[#121216] p-4 sm:p-5">
       <div class="flex flex-col gap-2 sm:flex-row sm:items-start sm:justify-between">
         <div>
           <span class="text-[11px] font-bold uppercase tracking-wider text-[#fa2d48]">Methodology</span>
@@ -119,7 +128,7 @@
     <section class="mb-6 rounded-2xl border border-zinc-800/80 bg-[#121216] p-3.5 sm:p-4">
       <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
         <!-- Search Input -->
-        <div class="relative flex-1">
+        <div id="searchBox" class="relative flex-1 scroll-mt-28">
           <svg class="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-zinc-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="11" cy="11" r="8"></circle>
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>

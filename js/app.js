@@ -11,6 +11,7 @@ import {
   isSignedIn,
   onSessionChange,
   openListPicker,
+  refreshListBadge,
   syncModalListButton,
 } from "./account.js";
 import { initComments, loadModalComments } from "./comments.js";
@@ -218,6 +219,7 @@ function bindEvents() {
       return;
     }
     const added = toggleMyList(state);
+    refreshListBadge();
     if (state.selectedAlbum) {
       showToast(added ? `Added ${state.selectedAlbum.title} to My List` : `Removed ${state.selectedAlbum.title} from My List`);
     }
@@ -265,12 +267,51 @@ function bindEvents() {
     insightsCollapsed = localStorage.getItem(INSIGHTS_COLLAPSED_KEY) === "1";
   } catch (_) {}
   setInsightsCollapsed(insightsCollapsed);
-  el.insightsToggle.addEventListener("click", () => {
-    insightsCollapsed = !insightsCollapsed;
-    setInsightsCollapsed(insightsCollapsed);
+  const saveInsightsCollapsed = () => {
     try {
       localStorage.setItem(INSIGHTS_COLLAPSED_KEY, insightsCollapsed ? "1" : "0");
     } catch (_) {}
+  };
+  el.insightsToggle.addEventListener("click", () => {
+    insightsCollapsed = !insightsCollapsed;
+    setInsightsCollapsed(insightsCollapsed);
+    saveInsightsCollapsed();
+  });
+
+  // Header quick actions. Both jump back to the archive first if an account page is showing.
+  const onArchive = (then) => {
+    if (document.getElementById("archiveView").classList.contains("hidden")) {
+      location.hash = "#/";
+      requestAnimationFrame(() => requestAnimationFrame(then));
+    } else {
+      then();
+    }
+  };
+  const jumpToSearch = () =>
+    onArchive(() => {
+      document.getElementById("searchBox").scrollIntoView({ behavior: "smooth", block: "start" });
+      el.searchInput.focus({ preventScroll: true });
+      el.searchInput.select();
+    });
+  document.getElementById("searchJumpBtn").addEventListener("click", jumpToSearch);
+  document.getElementById("infoBtn").addEventListener("click", () =>
+    onArchive(() => {
+      if (insightsCollapsed) {
+        insightsCollapsed = false;
+        setInsightsCollapsed(false);
+        saveInsightsCollapsed();
+      }
+      document.getElementById("methodologySection").scrollIntoView({ behavior: "smooth", block: "start" });
+    })
+  );
+  // "/" or Cmd/Ctrl+K jumps to search from anywhere (but "/" still types normally inside a field).
+  document.addEventListener("keydown", (e) => {
+    const typing = e.target.closest?.("input, textarea, select, [contenteditable='true']");
+    const shortcut = (e.key === "/" && !typing && !e.metaKey && !e.ctrlKey && !e.altKey) || ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k");
+    if (!shortcut) return;
+    if (document.getElementById("signInModal") || !el.detailModal.classList.contains("hidden")) return;
+    e.preventDefault();
+    jumpToSearch();
   });
 
   document.addEventListener("keydown", (e) => {
