@@ -221,6 +221,7 @@ export const VERIFIED_ORIGINAL_COVERS = {
   [normKey("When We All Fall Asleep, Where Do We Go? Billie Eilish")]: "./assets/covers/when-we-all-fall-asleep-where-do-we-go-billie-eilish.jpg",
   [normKey("Who's Next The Who")]: "./assets/covers/whos-next-the-who.jpg",
   [normKey("At San Quentin Johnny Cash")]: "./assets/covers/at-san-quentin-johnny-cash.jpg",
+  [normKey("the boatman's call nick cave & the bad seeds")]: "./assets/covers/the-boatmans-call-nick-cave-and-the-bad-seeds.jpg",
 };
 
 // Purge legacy art cache key on module load
@@ -682,6 +683,7 @@ const TRACK_SLUGS = new Set([
   "the-blueprint-2-jay-z",
   "the-chronic-dr-dre",
   "at-san-quentin-johnny-cash",
+  "the-boatmans-call-nick-cave-and-the-bad-seeds",
 ]);
 
 const TRACK_SLUG_ALIASES = {
@@ -879,6 +881,7 @@ const TRACK_SLUG_ALIASES = {
   "the-blueprint-2": "the-blueprint-2-jay-z",
   "the-chronic": "the-chronic-dr-dre",
   "at-san-quentin": "at-san-quentin-johnny-cash",
+  "the-boatmans-call": "the-boatmans-call-nick-cave-and-the-bad-seeds",
 };
 
 /**
