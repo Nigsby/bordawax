@@ -16,7 +16,7 @@ from .wikipedia import get, norm
 
 BAD_RELEASE = re.compile(r"\b(single|ep|best of|greatest hits|very best|live at|tribute|karaoke|instrumental)\b", re.I)
 EDITION_SUFFIX = re.compile(
-    r"\s*[\(\[][^\)\]]*(remaster|version|edition|deluxe|mix|anniversary|expanded|bonus|mono|stereo)[^\)\]]*[\)\]]\s*$",
+    r"\s*[\(\[][^\)\]]*(remaster|version|edition|deluxe|mix|anniversary|expanded|bonus|mono|stereo|live)[^\)\]]*[\)\]]\s*$",
     re.I,
 )
 

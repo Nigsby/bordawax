@@ -104,13 +104,16 @@ class CatalogTests(unittest.TestCase):
         no_tracks = make_plan(slug="no-tracks")
         no_tracks["tracks"]["tracks"] = []
         cases["no tracks"] = no_tracks
-        dupes = make_plan(slug="dupe-tracks")
-        dupes["tracks"]["tracks"][1]["title"] = "One"
-        cases["duplicate tracks"] = dupes
         for name, plan in cases.items():
             with self.subTest(name):
                 self.assertFalse(self.catalog.validate(plan), f"{name} should be rejected")
                 self.assertTrue(plan["errors"])
+
+    def test_repeated_track_title_is_a_warning(self):
+        plan = make_plan(slug="dupe-tracks")
+        plan["tracks"]["tracks"][1]["title"] = "One"
+        self.assertTrue(self.catalog.validate(plan), plan["errors"])
+        self.assertTrue(any("repeated track titles" in w for w in plan["warnings"]))
 
     def test_warnings_do_not_block(self):
         plan = make_plan()
@@ -163,6 +166,15 @@ class CatalogTests(unittest.TestCase):
         self.catalog.validate(plan)
         art = self.catalog.updated_art_js([plan])
         self.assertEqual(art.count('"abbey-road": '), 1)  # existing alias not duplicated
+
+
+class CoverTitleTests(unittest.TestCase):
+    def test_live_and_edition_suffixes_match_original_title(self):
+        from bordawax_import.covers import _title_ok
+        self.assertTrue(_title_ok("At San Quentin (Live)", "At San Quentin"))
+        self.assertTrue(_title_ok("Abbey Road (Remastered)", "Abbey Road"))
+        self.assertFalse(_title_ok("At San Quentin (Legacy Edition) [Live]", "At San Quentin"))
+        self.assertFalse(_title_ok("At Folsom Prison (Live)", "At San Quentin"))
 
 
 class ImageInfoTests(unittest.TestCase):
