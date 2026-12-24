@@ -114,7 +114,8 @@ function page(rows) {
   return { items, nextBefore: more ? items[items.length - 1].created_at : null };
 }
 
-const VISIBLE_SQL = `c.deleted_at IS NULL AND NOT (c.report_count >= ${AUTO_HIDE_REPORTS} AND c.reviewed_at IS NULL)`;
+/** SQL condition matching isPubliclyVisible (also used by the server-rendered album pages). */
+export const VISIBLE_SQL = `c.deleted_at IS NULL AND NOT (c.report_count >= ${AUTO_HIDE_REPORTS} AND c.reviewed_at IS NULL)`;
 
 /**
  * Builds the comment routes. Auth helpers are passed in (rather than imported

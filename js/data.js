@@ -64,7 +64,7 @@ function createEntry(slug, album = {}) {
  * @param {boolean} [descending=false]
  * @returns {number}
  */
-function compareConsensus(a, b, descending = false) {
+export function compareConsensus(a, b, descending = false) {
   const dir = descending ? -1 : 1;
   return (
     dir * (b.consensusScore - a.consensusScore) ||
@@ -93,9 +93,19 @@ export async function loadCatalog(extraLists = {}) {
     throw new Error(`Failed to load ${DATA_PATHS.lists} (${listsRes.status})`);
   }
 
-  const albumsPayload = await albumsRes.json();
-  const listsPayload = await listsRes.json();
+  return buildCatalog(await albumsRes.json(), await listsRes.json(), extraLists);
+}
 
+/**
+ * Hydrates CATALOG and ALL_CATALOG from already-loaded albums.json and lists.json
+ * payloads. Shared by the browser (loadCatalog) and the Worker's album pages, so
+ * both rank albums identically.
+ * @param {object} albumsPayload parsed data/albums.json
+ * @param {object} listsPayload parsed data/lists.json
+ * @param {Record<string, string[]>} [extraLists] see loadCatalog
+ * @returns {object[]}
+ */
+export function buildCatalog(albumsPayload, listsPayload, extraLists = {}) {
   const albumsObj = albumsPayload?.albums || {};
   const listsObj = listsPayload?.lists || {};
 
