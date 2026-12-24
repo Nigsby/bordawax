@@ -52,3 +52,17 @@ test("autoCapitalize title-cases all-lowercase input and leaves styled text alon
   assert.equal(autoCapitalize("dEUS"), "dEUS");
   assert.equal(autoCapitalize("good kid, m.A.A.d city"), "good kid, m.A.A.d city");
 });
+
+test("IndexNow payload only includes https bordawax.com URLs, deduplicated", async () => {
+  const { indexNowPayload, INDEXNOW_KEY } = await import("../src/indexnow.js");
+  const p = indexNowPayload([
+    "https://bordawax.com/album/x",
+    "https://bordawax.com/album/x",
+    "http://bordawax.com/album/y",
+    "https://evil.example/album/z",
+    "not a url",
+  ]);
+  assert.deepEqual(p.urlList, ["https://bordawax.com/album/x"]);
+  assert.equal(p.host, "bordawax.com");
+  assert.equal(p.keyLocation, `https://bordawax.com/${INDEXNOW_KEY}.txt`);
+});

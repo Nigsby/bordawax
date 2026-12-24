@@ -25,6 +25,7 @@ import {
 import { commentRoutes } from "./comments.js";
 import { buildCommunityRanking, COMMUNITY_DEFAULTS } from "./community.js";
 import { HttpError, autoCapitalize, cleanText, error, isSameOrigin, json, randomId, readJson, safeEqual, sha256, slugify } from "./http.js";
+import { submitToIndexNow } from "./indexnow.js";
 import { authKeys, rateLimit } from "./ratelimit.js";
 
 const MAX_LISTS_PER_USER = 50;
@@ -561,7 +562,9 @@ async function markImported(request, env, { id }) {
     env.DB.prepare("UPDATE list_items SET album_slug = ?, submission_id = NULL WHERE submission_id = ?").bind(sub.album_slug, id),
     env.DB.prepare("UPDATE album_submissions SET status = 'imported', imported_at = ? WHERE id = ?").bind(Date.now(), id),
   ]);
-  return json({ ok: true });
+  // The album page is live now (its deploy is), so ask search engines to crawl it.
+  const indexNow = await submitToIndexNow([`https://bordawax.com/album/${sub.album_slug}`]);
+  return json({ ok: true, indexNow });
 }
 
 // --- Community ---
