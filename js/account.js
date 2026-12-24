@@ -366,31 +366,39 @@ function listsChanged() {
 
 let badgeTimer = null;
 
+const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+
 /**
- * Updates the header My Lists badge: albums saved in this browser when signed out,
- * or distinct albums across your lists when signed in. Debounced; safe to call often.
+ * Updates the header My Lists pill label: "12 Albums · 3 Lists" when signed in
+ * (distinct albums across your lists), "4 Albums" for albums saved in this browser
+ * when signed out, or a muted "0 Lists" when nothing is saved. Debounced; safe to call often.
  * @returns {void}
  */
 export function refreshListBadge() {
   clearTimeout(badgeTimer);
   badgeTimer = setTimeout(async () => {
-    const badge = document.getElementById("myListsBadge");
+    const label = document.getElementById("myListsCount");
     const link = document.getElementById("myListsBtn");
-    if (!badge || !link) return;
-    let count = 0;
+    if (!label || !link) return;
+    let albums = 0;
+    let lists = 0;
     try {
       if (account.user) {
-        const lists = await loadLists();
-        count = new Set(lists.flatMap((l) => l.items.filter((i) => i.album).map((i) => i.album))).size;
+        const all = await loadLists();
+        lists = all.length;
+        albums = new Set(all.flatMap((l) => l.items.filter((i) => i.album).map((i) => i.album))).size;
       } else {
-        count = readLocalList().length;
+        albums = readLocalList().length;
       }
     } catch (_) {
-      count = 0;
+      albums = lists = 0;
     }
-    badge.textContent = count > 99 ? "99+" : String(count);
-    badge.classList.toggle("hidden", count === 0);
-    link.setAttribute("aria-label", count ? `My Lists (${count} album${count === 1 ? "" : "s"} saved)` : "My Lists");
+    const parts = [];
+    if (albums) parts.push(plural(albums, "Album"));
+    if (lists || !albums) parts.push(plural(lists, "List"));
+    label.textContent = parts.join(" · ");
+    label.classList.toggle("is-empty", !albums && !lists);
+    link.setAttribute("aria-label", `My Lists (${parts.join(", ")})`);
   }, 150);
 }
 
