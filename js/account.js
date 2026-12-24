@@ -125,6 +125,9 @@ function panel(inner, extra = "") {
 }
 
 const PROVIDER_LABELS = { google: "Google", github: "GitHub", facebook: "Facebook", dev: "Dev login" };
+// Sign-in providers offered to the public. Facebook is configured but hidden: Meta only lets the public use
+// Facebook Login once the app is connected to a verified business portfolio. Add "facebook" here if that changes.
+const PUBLIC_PROVIDERS = ["google", "github"];
 
 /** Messages for refused OAuth sign-ins (#/auth-error/:code); codes come from src/auth.js. */
 const AUTH_ERRORS = {
@@ -157,9 +160,7 @@ function signInButtons(redirect) {
   const pill = (provider, label) =>
     `<a href="/api/auth/${provider}/login${q}" class="${oauthPill}">${BRAND_ICONS[provider]}<span>Continue with ${label}</span></a>`;
   return `<div class="flex flex-col gap-2">
-    ${pill("google", "Google")}
-    ${pill("github", "GitHub")}
-    ${pill("facebook", "Facebook")}
+    ${PUBLIC_PROVIDERS.map((provider) => pill(provider, PROVIDER_LABELS[provider])).join("")}
     ${local ? `<a href="/api/auth/dev/login${q}&name=Dev%20User" class="${oauthPill} border-dashed text-zinc-400">Dev sign-in (localhost)</a>` : ""}
   </div>`;
 }
@@ -198,7 +199,7 @@ function signInPanel(redirect) {
       <button type="submit" class="${authSubmit}">Create account</button>
     </form>
     <form data-form="forgot" class="mt-3 hidden space-y-3">
-      <p class="text-xs text-[#9ca3af]">We'll email you a link to set a new password. This also works if you usually sign in with Google, GitHub or Facebook.</p>
+      <p class="text-xs text-[#9ca3af]">We'll email you a link to set a new password. This also works if you usually sign in with Google or GitHub.</p>
       <label class="${authLabel}">Email<input name="email" type="email" required autocomplete="email" placeholder="you@example.com" class="${authInput}" /></label>
       <button type="submit" class="${authSubmit}">Email me a link</button>
       <button type="button" data-tab="login" class="text-[11px] font-semibold text-[#9ca3af] transition hover:text-white">&larr; Back to sign in</button>
@@ -1615,7 +1616,8 @@ async function renderAccount() {
   }
   const connected = new Set(acct.identities.map((i) => i.provider));
   const methodCount = acct.identities.length + (acct.hasPassword ? 1 : 0);
-  const providers = ["google", "github", "facebook", ...(connected.has("dev") ? ["dev"] : [])];
+  // Public providers, plus any hidden one this account already uses (so it can still be disconnected).
+  const providers = [...new Set([...PUBLIC_PROVIDERS, ...Object.keys(PROVIDER_LABELS).filter((p) => connected.has(p))])];
   const row = "flex flex-wrap items-center justify-between gap-2 rounded-xl border border-zinc-800 bg-zinc-950/60 px-3 py-2.5";
   const smallBtn = "rounded-lg border border-zinc-700 px-2.5 py-1 text-[11px] font-semibold text-zinc-300 transition hover:text-white disabled:opacity-40";
 
