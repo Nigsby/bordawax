@@ -4,13 +4,16 @@ A personal Top 100 Albums archive and listening log published at **[bordawax.com
 
 ## Overview
 
-`bordawax` is built as a lightweight, Git-backed static site so the archive stays fast, portable, and easy to curate over time without heavy server infrastructure. Changes pushed to `main` automatically deploy via Cloudflare Workers Static Assets.
+`bordawax` ranks the 100 greatest albums of all time by combining four all-time lists (Apple Music, Rolling Stone, Consequence, NME) with a weighted Borda count, plus a Community ranking built from signed-in readers' own lists.
+
+It runs on Cloudflare: the archive is static files served by Workers Static Assets, and a Worker in `src/` provides the API (accounts, lists, comments, admin), server-rendered album and list pages for search engines, and the generated sitemap. Data lives in a D1 database (`bordawax`). Changes pushed to `main` on `origin` deploy automatically.
 
 ## Repository Structure
 
 ```
 bordawax/
-├── index.html            # Entry point and page layout
+├── index.html            # Archive entry point and page layout
+├── privacy.html          # Privacy policy (served at /privacy)
 ├── js/
 │   ├── app.js            # Entry point: shared UI/filter state and event wiring
 │   ├── config.js         # Data paths, cache keys, list metadata, weight presets, helpers
@@ -28,7 +31,20 @@ bordawax/
 │   └── tracks/           # Per-album tracklist and credits: <slug>.json
 ├── assets/
 │   └── covers/           # Local cover art: <slug>.jpg / <slug>.png
-├── wrangler.jsonc        # Cloudflare Worker config (serves the repo root as static assets)
+├── src/                  # Worker (not publicly served)
+│   ├── worker.js         # Entry: /api/*, /album/*, /list/*, /sitemap.xml; hourly cron
+│   ├── routes.js         # API routes: lists, submissions, community, admin, import queue
+│   ├── auth.js           # OAuth, email + password, sessions, account linking
+│   ├── comments.js       # Public comments and moderation
+│   ├── community.js      # Community ranking (Borda count over counted lists)
+│   ├── indexnow.js       # IndexNow submissions to Bing and other search engines
+│   └── pages/            # Server-rendered pages: album.js, list.js, sitemap.js, catalog.js, html.js
+├── migrations/           # D1 schema migrations (0001–0003)
+├── scripts/              # Album importer (Python), IndexNow sitemap submitter (not publicly served)
+├── tests/                # node --test suites (consensus, community, auth, comments, pages)
+├── robots.txt, site.webmanifest, favicon.ico, apple-touch-icon.png
+├── <IndexNow key>.txt, BingSiteAuth.xml, google<id>.html   # search engine verification files
+├── wrangler.jsonc        # Cloudflare Worker config (bindings, routes, cron)
 ├── .assetsignore         # Files excluded from the deployed site
 └── README.md
 ```
@@ -41,11 +57,28 @@ bordawax/
 - **`data/tracks/<slug>.json`** holds `slug`, `source`, and a `tracks` array (`number`, `title`, `duration`, `writer`, `credit`).
 - **`assets/covers/<slug>.(jpg|png)`** provides local cover art; albums without a local cover fall back to an iTunes lookup cached in `localStorage`.
 
-### Adding album details
+### Adding albums
 
-1. Add `data/tracks/<slug>.json` using a slug that exists in `albums.json`.
-2. Add the cover to `assets/covers/<slug>.jpg` (or `.png`).
-3. Commit both together, e.g. `Add <Album> cover art and credits JSON`.
+Readers suggest albums from their lists; an admin approves them on **Admin → Submissions** (setting slug, genre, label and note). Approved albums are then imported with the local script, which fetches the cover (iTunes, then Wikipedia), the original-edition tracklist and credits (Wikipedia), validates them and writes the files:
+
+```sh
+cortex secret run --map bordawax_import_token=BORDAWAX_IMPORT_TOKEN -- python3 scripts/import_albums.py --dry-run
+cortex secret run --map bordawax_import_token=BORDAWAX_IMPORT_TOKEN -- python3 scripts/import_albums.py
+git add <the files it lists> && git commit -m "Add <Album>" && git push
+cortex secret run --map bordawax_import_token=BORDAWAX_IMPORT_TOKEN -- python3 scripts/import_albums.py --mark-imported   # once deployed; repeat if "not live yet"
+```
+
+`--mark-imported` turns readers' pending list entries into the catalogue album and submits its new album page to IndexNow. The importer title-cases suggestions typed in lower case and prefers Wikipedia's spelling of the title and artist.
+
+## Album and list pages (SEO)
+
+The Worker renders plain-HTML pages that search engines and link previews can read without JavaScript, using the archive's own ranking code (`js/data.js`) so ranks always match:
+
+- `/album/<slug>`: cover, ranks on every list, consensus score, tracklist, personnel, latest comments, neighbours and more by the artist, with `MusicAlbum` structured data. Unknown slugs return a `noindex` 404.
+- `/list/consensus`, `/list/apple-music`, `/list/rolling-stone`, `/list/consequence`, `/list/nme`: the full ranked list plus facts unique to it. `/list/community` is `noindex` until the Community ranking is published.
+- `/sitemap.xml` is generated from the catalogue (homepage, privacy, list pages, every album).
+- **IndexNow**: `node scripts/indexnow_submit.mjs` submits every sitemap URL (via Bing's endpoint) after bulk changes; new albums are submitted automatically by `--mark-imported`. The key file is `1d6de466fc5876b0e6cc6c8efad89df8.txt` in the repo root.
+- The archive links every album title to its page (a plain click still opens the pop-up), and `/#/album/<slug>` opens the archive with that album's pop-up.
 
 ## Deployment
 
@@ -55,7 +88,7 @@ Pushing to `main` on `origin` deploys automatically via Cloudflare Workers Stati
 
 The Worker in `src/` (API under `/api/*`, D1 database `bordawax`) supports several sign-in methods per account:
 
-- **Google**, **GitHub** and **Facebook** OAuth (`src/auth.js`, one row per connected provider in `identities`).
+- **Google** and **GitHub** OAuth (`src/auth.js`, one row per connected provider in `identities`). **Facebook** is implemented and configured but hidden from the sign-in panel (`PUBLIC_PROVIDERS` in `js/account.js`): Meta only allows public Facebook Login for apps connected to a verified business.
 - **Email + password** (`src/password.js`): PBKDF2-SHA256 (100,000 iterations, the Workers maximum) over an HMAC of the password with the `PASSWORD_PEPPER` secret. Sign-up creates no account until the emailed link is opened and the password re-entered.
 - One account per verified email. Google/GitHub verified emails link automatically to an existing account; Facebook emails are never trusted for linking (connect Facebook from **Account** instead).
 - Users connect/disconnect providers, set or change a password, and delete their account (`#/account`).
@@ -119,19 +152,41 @@ npm run db:migrate:remote   # production: note a Time Travel bookmark first (wra
 
 This repository uses a personal SSH alias (`github-personal`) to keep personal commits and credentials separate from work accounts. The `origin` remote is `git@github-personal:Nigsby/bordawax.git`.
 
-To preview locally, serve the repo root with any static server (ES modules don't load from `file://`), e.g.:
+To run the full site locally (API, sign-in, album and list pages) use the Worker dev server with a local D1 database:
 
 ```sh
-python3 -m http.server 8000
+npm install
+npm run db:migrate:local
+npx wrangler dev            # http://localhost:8787 ; DEV_LOGIN=1 in .dev.vars enables a localhost-only dev sign-in
+```
+
+A plain static server (`python3 -m http.server 8000`) still previews the archive itself; account features hide themselves when the API isn't available.
+
+Tests:
+
+```sh
+npm test                                        # Worker, ranking, pages (node --test)
+python3 -m unittest discover -s scripts/tests   # importer
 ```
 
 ## To Do
 
-All 193 albums in `albums.json` have a track file in `data/tracks/`. 17 are hand-checked (`"source": "canonical"`); the other 176 were imported from Wikipedia (`"source": "wikipedia"`) and still need review.
+All 195 albums in `albums.json` have a track file in `data/tracks/`. 17 are hand-checked (`"source": "canonical"`); the other 178 were imported from Wikipedia (`"source": "wikipedia"`) and still need review.
+
+### Catalogue in the database (in progress)
+
+- [ ] Move album details, tracks and covers into D1 and R2, with an **Import** button on the Admin page replacing the local importer (no commit or deploy per album).
+- [ ] Admin Albums tab: edit details, replace covers, fix tracks; hide or delete albums.
+- [ ] Nightly catalogue backup to R2; then retire the static catalogue files and the Python importer.
+
+### Performance
+
+- [ ] Build the Tailwind CSS once instead of using the CDN script.
+- [ ] Serve small cover thumbnails in the grid and on list pages.
 
 ### Review imported track files
 
-- [ ] Review the 176 `wikipedia` files (original edition tracklist, writers, personnel) and promote each to `canonical` once checked.
+- [ ] Review the 178 `wikipedia` files (original edition tracklist, writers, personnel) and promote each to `canonical` once checked.
 
 ### Fix known data errors
 
