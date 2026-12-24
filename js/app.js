@@ -15,8 +15,8 @@ import {
   syncModalListButton,
 } from "./account.js";
 import { initComments, loadModalComments } from "./comments.js";
-import { loadCatalog, recomputeConsensus } from "./data.js";
-import { applyArtToDOM, setArtResolvedCallback } from "./art.js";
+import { getActiveListAlbums, loadCatalog, recomputeConsensus } from "./data.js";
+import { applyArtToDOM, getCoverUrl, setArtResolvedCallback } from "./art.js";
 import {
   closeAllModals,
   closeDetailModal,
@@ -323,6 +323,47 @@ function bindEvents() {
 }
 
 /**
+ * Publishes the default Consensus Top 100 as schema.org structured data (an
+ * ItemList of MusicAlbum) so search engines can read the ranking, which is
+ * otherwise only drawn by JavaScript. Call once, while the default weights apply.
+ * @returns {void}
+ */
+function publishRankingStructuredData() {
+  const origin = "https://bordawax.com";
+  const albums = getActiveListAlbums("consensus");
+  if (!albums.length) return;
+  const data = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "The Community Consensus Top 100 Albums of All Time",
+    description: "Albums ranked by combining the Apple Music, Rolling Stone, Consequence and NME all-time lists with a Borda count.",
+    itemListOrder: "https://schema.org/ItemListOrderAscending",
+    numberOfItems: albums.length,
+    itemListElement: albums.map((album, i) => {
+      const cover = getCoverUrl(album);
+      return {
+        "@type": "ListItem",
+        position: i + 1,
+        item: {
+          "@type": "MusicAlbum",
+          name: album.title,
+          byArtist: { "@type": "MusicGroup", name: album.artist },
+          ...(album.year ? { datePublished: String(album.year) } : {}),
+          ...(album.genre ? { genre: album.genre } : {}),
+          ...(cover && cover.startsWith("./") ? { image: origin + cover.slice(1) } : {}),
+        },
+      };
+    }),
+  };
+  const script = document.createElement("script");
+  script.type = "application/ld+json";
+  script.id = "rankingStructuredData";
+  script.textContent = JSON.stringify(data);
+  document.getElementById("rankingStructuredData")?.remove();
+  document.head.appendChild(script);
+}
+
+/**
  * Opens the album modal and, for signed-in users, shows which lists contain it.
  * @param {string} key album slug
  * @returns {void}
@@ -361,6 +402,7 @@ async function init() {
     applyListYears();
     initGenres();
     rerender();
+    publishRankingStructuredData();
   } catch (err) {
     console.error(err);
     showToast("Failed to load archive data JSON files.");

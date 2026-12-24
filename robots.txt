@@ -1,0 +1,6 @@
+# Bordawax: search engines are welcome everywhere except the API.
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://bordawax.com/sitemap.xml
