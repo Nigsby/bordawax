@@ -5,13 +5,31 @@
  */
 
 import { GENRE_STYLES } from "../js/config.js";
-import { currentUser, devLogin, finishLogin, logout, startLogin } from "./auth.js";
+import {
+  accountDetails,
+  changePassword,
+  confirmRegistration,
+  currentUser,
+  deleteAccount,
+  devLogin,
+  disconnectIdentity,
+  finishLogin,
+  forgotPassword,
+  logout,
+  normalizeEmail,
+  passwordLogin,
+  register,
+  resetPassword,
+  startLogin,
+} from "./auth.js";
 import { buildCommunityRanking, COMMUNITY_DEFAULTS } from "./community.js";
-import { HttpError, cleanText, error, isSameOrigin, json, randomId, readJson, safeEqual, slugify } from "./http.js";
+import { HttpError, cleanText, error, isSameOrigin, json, randomId, readJson, safeEqual, sha256, slugify } from "./http.js";
+import { authKeys, rateLimit } from "./ratelimit.js";
 
 const MAX_LISTS_PER_USER = 50;
 const MAX_PENDING_SUBMISSIONS_PER_USER = 20;
 const VISIBILITIES = new Set(["private", "unlisted", "public"]);
+const AUTH_BODY_BYTES = 4 * 1024;
 
 let catalogCache = null;
 
@@ -122,10 +140,77 @@ async function getMe(request, env) {
   const user = await currentUser(request, env);
   const turnstileSiteKey = env.TURNSTILE_SITE_KEY || null;
   if (!user) return json({ user: null, turnstileSiteKey });
+  const details = await accountDetails(env, user.id);
   return json({
-    user: { handle: user.handle, name: user.name, avatarUrl: user.avatar_url, isAdmin: Boolean(user.is_admin) },
+    user: {
+      handle: user.handle,
+      name: user.name,
+      avatarUrl: user.avatar_url,
+      isAdmin: Boolean(user.is_admin),
+      hasPassword: details.hasPassword,
+      providers: [...new Set(details.identities.map((i) => i.provider))],
+    },
     turnstileSiteKey,
   });
+}
+
+// ---------------------------------------------------------------------------
+// Email/password sign-in and account management
+// ---------------------------------------------------------------------------
+
+async function registerHandler(request, env) {
+  const body = await readJson(request, AUTH_BODY_BYTES);
+  await rateLimit(env, authKeys("register", request, normalizeEmail(body.email)));
+  await verifyTurnstile(env, body.turnstileToken, request.headers.get("CF-Connecting-IP"));
+  return register(request, env, body);
+}
+
+async function verifyHandler(request, env) {
+  const body = await readJson(request, AUTH_BODY_BYTES);
+  const tokenKey = typeof body.token === "string" ? await sha256(body.token) : null;
+  await rateLimit(env, authKeys("verify", request, tokenKey));
+  return confirmRegistration(request, env, body);
+}
+
+async function loginHandler(request, env) {
+  const body = await readJson(request, AUTH_BODY_BYTES);
+  await rateLimit(env, authKeys("login", request, normalizeEmail(body.email)));
+  return passwordLogin(request, env, body);
+}
+
+async function forgotHandler(request, env) {
+  const body = await readJson(request, AUTH_BODY_BYTES);
+  await rateLimit(env, authKeys("forgot", request, normalizeEmail(body.email)));
+  return forgotPassword(request, env, body);
+}
+
+async function resetHandler(request, env) {
+  const body = await readJson(request, AUTH_BODY_BYTES);
+  const tokenKey = typeof body.token === "string" ? await sha256(body.token) : null;
+  await rateLimit(env, authKeys("reset", request, tokenKey));
+  return resetPassword(request, env, body);
+}
+
+async function getAccount(request, env) {
+  const user = await requireUser(request, env);
+  return json({ account: { handle: user.handle, name: user.name, ...(await accountDetails(env, user.id)) } });
+}
+
+async function changePasswordHandler(request, env) {
+  const user = await requireUser(request, env);
+  const body = await readJson(request, AUTH_BODY_BYTES);
+  await rateLimit(env, authKeys("password", request, user.id));
+  return changePassword(request, env, user, body);
+}
+
+async function disconnectHandler(request, env, { provider }) {
+  const user = await requireUser(request, env);
+  return disconnectIdentity(env, user, provider);
+}
+
+async function deleteAccountHandler(request, env) {
+  const user = await requireUser(request, env);
+  return deleteAccount(request, env, user, await readJson(request, AUTH_BODY_BYTES));
 }
 
 async function getMyLists(request, env) {
@@ -537,6 +622,15 @@ const ROUTES = [
   ["GET", "/api/me", getMe],
   ["POST", "/api/auth/logout", (req, env) => logout(req, env)],
   ["GET", "/api/auth/dev/login", (req, env) => devLogin(req, env)],
+  ["POST", "/api/auth/register", registerHandler],
+  ["POST", "/api/auth/verify", verifyHandler],
+  ["POST", "/api/auth/login", loginHandler],
+  ["POST", "/api/auth/password/forgot", forgotHandler],
+  ["POST", "/api/auth/password/reset", resetHandler],
+  ["GET", "/api/account", getAccount],
+  ["DELETE", "/api/account", deleteAccountHandler],
+  ["POST", "/api/account/password", changePasswordHandler],
+  ["DELETE", "/api/account/identities/:provider", disconnectHandler],
   ["GET", "/api/auth/:provider/login", (req, env, p) => startLogin(p.provider, req, env)],
   ["GET", "/api/auth/:provider/callback", (req, env, p) => finishLogin(p.provider, req, env)],
   ["GET", "/api/lists", getMyLists],

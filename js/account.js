@@ -1,7 +1,9 @@
 /**
- * @fileoverview Accounts and user lists: API client, header sign-in menu, hash
- * routes (#/my-lists, #/my-lists/:id, #/u/:handle/:slug, #/admin), the list
- * editor, album suggestions, admin review, and the album-modal list picker.
+ * @fileoverview Accounts and user lists: API client, header sign-in panel
+ * (Google / GitHub / Facebook, email + password), hash routes (#/my-lists,
+ * #/my-lists/:id, #/u/:handle/:slug, #/admin, #/account, #/verify/:token,
+ * #/reset/:token, #/auth-error/:code), the list editor, album suggestions,
+ * admin review, and the album-modal list picker.
  *
  * Everything here degrades gracefully: if /api is unavailable (e.g. a plain
  * static server), the account menu stays empty and the archive works as before.
@@ -103,14 +105,134 @@ function panel(inner, extra = "") {
   return `<section class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4 sm:p-5 ${extra}">${inner}</section>`;
 }
 
+const PROVIDER_LABELS = { google: "Google", github: "GitHub", facebook: "Facebook", dev: "Dev login" };
+
+/** Messages for refused OAuth sign-ins (#/auth-error/:code); codes come from src/auth.js. */
+const AUTH_ERRORS = {
+  "identity-taken": "That account is already connected to a different Bordawax account.",
+  "email-exists": "An account with this email already exists. Sign in that way, then connect Facebook under Account.",
+};
+
+const inputClass =
+  "w-full rounded-xl border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white placeholder-zinc-600 outline-none focus:border-zinc-500";
+const primaryBtn = "rounded-xl bg-zinc-100 px-3.5 py-2 text-xs font-semibold text-zinc-950 transition hover:bg-white disabled:opacity-50";
+
 function signInButtons(redirect) {
   const q = `?redirect=${encodeURIComponent(redirect)}`;
   const local = ["localhost", "127.0.0.1"].includes(location.hostname);
-  return `<div class="flex flex-wrap gap-2">
-    <a href="/api/auth/google/login${q}" class="rounded-xl bg-white px-3.5 py-2 text-xs font-semibold text-zinc-900 transition hover:bg-zinc-200">Continue with Google</a>
-    <a href="/api/auth/github/login${q}" class="rounded-xl border border-zinc-700 bg-zinc-900 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-zinc-800">Continue with GitHub</a>
-    ${local ? `<a href="/api/auth/dev/login${q}&name=Dev%20User" class="rounded-xl border border-dashed border-zinc-700 px-3.5 py-2 text-xs font-semibold text-zinc-400 transition hover:text-white">Dev sign-in (localhost)</a>` : ""}
+  return `<div class="flex flex-col gap-2">
+    <a href="/api/auth/google/login${q}" class="rounded-xl bg-white px-3.5 py-2 text-center text-xs font-semibold text-zinc-900 transition hover:bg-zinc-200">Continue with Google</a>
+    <a href="/api/auth/github/login${q}" class="rounded-xl border border-zinc-700 bg-zinc-900 px-3.5 py-2 text-center text-xs font-semibold text-white transition hover:bg-zinc-800">Continue with GitHub</a>
+    <a href="/api/auth/facebook/login${q}" class="rounded-xl bg-[#1877F2] px-3.5 py-2 text-center text-xs font-semibold text-white transition hover:bg-[#166fe5]">Continue with Facebook</a>
+    ${local ? `<a href="/api/auth/dev/login${q}&name=Dev%20User" class="rounded-xl border border-dashed border-zinc-700 px-3.5 py-2 text-center text-xs font-semibold text-zinc-400 transition hover:text-white">Dev sign-in (localhost)</a>` : ""}
   </div>`;
+}
+
+/**
+ * Provider buttons plus Sign in | Create account | Forgot password tabs.
+ * Rendered in the header menu and on sign-in-required pages; bind with
+ * bindSignInPanel (all lookups are scoped, so two panels can coexist).
+ */
+function signInPanel(redirect) {
+  const tab = "flex-1 rounded-lg px-2 py-1.5 text-[11px] font-semibold text-zinc-400 transition hover:text-white";
+  return `<div data-signin>
+    ${signInButtons(redirect)}
+    <div class="my-3 flex items-center gap-2 text-[10px] uppercase tracking-wider text-zinc-600"><span class="h-px flex-1 bg-zinc-800"></span>or use email<span class="h-px flex-1 bg-zinc-800"></span></div>
+    <div class="flex gap-1 rounded-xl bg-zinc-950 p-1" role="tablist">
+      <button type="button" class="${tab}" data-tab="login" role="tab">Sign in</button>
+      <button type="button" class="${tab}" data-tab="register" role="tab">Create account</button>
+      <button type="button" class="${tab}" data-tab="forgot" role="tab">Forgot password</button>
+    </div>
+    <form data-form="login" class="mt-3 space-y-2">
+      <input name="email" type="email" required autocomplete="email" placeholder="Email" class="${inputClass}" />
+      <input name="password" type="password" required autocomplete="current-password" placeholder="Password" class="${inputClass}" />
+      <button type="submit" class="${primaryBtn} w-full">Sign in</button>
+    </form>
+    <form data-form="register" class="mt-3 hidden space-y-2">
+      <input name="name" type="text" maxlength="60" autocomplete="name" placeholder="Display name" class="${inputClass}" />
+      <input name="email" type="email" required autocomplete="email" placeholder="Email" class="${inputClass}" />
+      <input name="password" type="password" required minlength="10" maxlength="200" autocomplete="new-password" placeholder="Password (10+ characters)" class="${inputClass}" />
+      <div data-turnstile></div>
+      <button type="submit" class="${primaryBtn} w-full">Create account</button>
+    </form>
+    <form data-form="forgot" class="mt-3 hidden space-y-2">
+      <p class="text-[11px] text-zinc-400">We'll email you a link to set a new password. This also works if you usually sign in with Google or GitHub.</p>
+      <input name="email" type="email" required autocomplete="email" placeholder="Email" class="${inputClass}" />
+      <button type="submit" class="${primaryBtn} w-full">Email me a link</button>
+    </form>
+    <p data-message class="mt-2 hidden text-xs" role="status" aria-live="polite"></p>
+  </div>`;
+}
+
+function setMessage(el, text, tone = "text-rose-300") {
+  el.className = `mt-2 text-xs ${tone}`;
+  el.textContent = text;
+}
+
+/** Re-reads /api/me after signing in, then re-renders the menu and the current route. */
+async function refreshSession(nextHash) {
+  const me = await api("/api/me");
+  account.user = me.user;
+  account.lists = null;
+  renderAccountArea();
+  if (nextHash && location.hash !== nextHash) location.hash = nextHash;
+  else route();
+}
+
+function bindSignInPanel(root) {
+  const el = root.querySelector("[data-signin]");
+  if (!el) return;
+  const message = el.querySelector("[data-message]");
+  let turnstileToken = null;
+  let turnstileMounted = false;
+  const select = (name) => {
+    for (const b of el.querySelectorAll("[data-tab]")) {
+      const on = b.dataset.tab === name;
+      b.classList.toggle("bg-zinc-800", on);
+      b.classList.toggle("text-white", on);
+      b.setAttribute("aria-selected", String(on));
+    }
+    for (const f of el.querySelectorAll("[data-form]")) f.classList.toggle("hidden", f.dataset.form !== name);
+    message.classList.add("hidden");
+    if (name === "register" && !turnstileMounted) {
+      turnstileMounted = true;
+      mountTurnstile(el.querySelector("[data-turnstile]"), (token) => (turnstileToken = token));
+    }
+  };
+  el.querySelectorAll("[data-tab]").forEach((b) => b.addEventListener("click", () => select(b.dataset.tab)));
+  select("login");
+
+  const submit = (name, handler) =>
+    el.querySelector(`[data-form="${name}"]`).addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const form = e.currentTarget;
+      const button = form.querySelector("button[type=submit]");
+      const values = Object.fromEntries(new FormData(form));
+      button.disabled = true;
+      try {
+        await handler(values, form);
+      } catch (err) {
+        setMessage(message, err.message);
+      } finally {
+        button.disabled = false;
+      }
+    });
+
+  submit("login", async ({ email, password }) => {
+    await api("/api/auth/login", { method: "POST", body: { email, password } });
+    document.getElementById("accountMenu")?.classList.add("hidden");
+    await refreshSession();
+  });
+  submit("register", async ({ name, email, password }, form) => {
+    const data = await api("/api/auth/register", { method: "POST", body: { name, email, password, turnstileToken } });
+    form.reset();
+    setMessage(message, `${data.message} Open the link on this device and enter your password to finish.`, "text-emerald-300");
+  });
+  submit("forgot", async ({ email }, form) => {
+    const data = await api("/api/auth/password/forgot", { method: "POST", body: { email } });
+    form.reset();
+    setMessage(message, data.message, "text-emerald-300");
+  });
 }
 
 function currentPath() {
@@ -133,8 +255,9 @@ function requireSignInView(title) {
   showAccountView(
     panel(`<h2 class="text-lg font-extrabold text-white">${escapeHtml(title)}</h2>
       <p class="mt-1 text-sm text-zinc-400">Sign in to create lists, choose the one that counts towards the Bordawax Community ranking, and suggest missing albums.</p>
-      <div class="mt-4">${signInButtons(currentPath())}</div>`)
+      <div class="mt-4 max-w-sm">${signInPanel(currentPath())}</div>`)
   );
+  bindSignInPanel(view.account);
 }
 
 async function loadLists(force = false) {
@@ -160,12 +283,15 @@ function renderAccountArea() {
     "inline-flex items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs font-semibold text-zinc-200 transition hover:border-zinc-600 hover:text-white";
   const menu =
     "absolute right-0 top-full z-50 mt-2 hidden w-60 rounded-xl border border-zinc-800 bg-[#121216] p-2 shadow-2xl";
+  const signInMenu =
+    "absolute right-0 top-full z-50 mt-2 hidden w-80 max-w-[calc(100vw-2rem)] rounded-xl border border-zinc-800 bg-[#121216] p-3 shadow-2xl";
   if (!account.user) {
     view.area.innerHTML = `<button id="accountMenuBtn" type="button" class="${btn}" aria-haspopup="true" aria-expanded="false">Sign in</button>
-      <div id="accountMenu" class="${menu}">
-        <p class="px-2 pb-2 text-[11px] text-zinc-400">Create your own lists and help shape the Community ranking.</p>
-        <div class="px-2 pb-1">${signInButtons(currentPath())}</div>
+      <div id="accountMenu" class="${signInMenu}">
+        <p class="pb-3 text-[11px] text-zinc-400">Create your own lists and help shape the Community ranking.</p>
+        ${signInPanel(currentPath())}
       </div>`;
+    bindSignInPanel(view.area);
   } else {
     const u = account.user;
     const avatar = u.avatarUrl
@@ -175,6 +301,7 @@ function renderAccountArea() {
     view.area.innerHTML = `<button id="accountMenuBtn" type="button" class="${btn}" aria-haspopup="true" aria-expanded="false">${avatar}<span class="hidden max-w-[10rem] truncate sm:inline">${escapeHtml(u.name)}</span></button>
       <div id="accountMenu" class="${menu}">
         <a href="#/my-lists" class="${item}">My Lists</a>
+        <a href="#/account" class="${item}">Account</a>
         ${u.isAdmin ? `<a href="#/admin" class="${item}">Review submissions</a>` : ""}
         <button id="signOutBtn" type="button" class="${item} w-full text-left">Sign out</button>
       </div>`;
@@ -517,14 +644,14 @@ function renderSearchResults(query) {
 }
 
 let turnstileScript = null;
-function mountTurnstile(container) {
+function mountTurnstile(container, onToken = (token) => (editor.turnstileToken = token)) {
   if (!account.turnstileSiteKey || !container) return;
   const render = () =>
     window.turnstile.render(container, {
       sitekey: account.turnstileSiteKey,
       theme: "dark",
-      callback: (token) => (editor.turnstileToken = token),
-      "expired-callback": () => (editor.turnstileToken = null),
+      callback: (token) => onToken(token),
+      "expired-callback": () => onToken(null),
     });
   if (window.turnstile) return render();
   if (!turnstileScript) {
@@ -958,6 +1085,174 @@ export function closeListPicker() {
 }
 
 // ---------------------------------------------------------------------------
+// Email confirmation, password reset, Account page
+// ---------------------------------------------------------------------------
+
+function backLink(href = "#/", label = "Back to the archive") {
+  return `<a href="${href}" class="mt-4 inline-block text-xs font-semibold text-zinc-300 hover:text-white">&larr; ${escapeHtml(label)}</a>`;
+}
+
+/** Binds a single-form page: runs `handler(values)` on submit and shows errors under the form. */
+function bindForm(form, handler) {
+  const message = form.querySelector("[data-message]");
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const button = form.querySelector("button[type=submit]");
+    button.disabled = true;
+    try {
+      await handler(Object.fromEntries(new FormData(form)), message);
+    } catch (err) {
+      setMessage(message, err.message);
+    } finally {
+      button.disabled = false;
+    }
+  });
+}
+
+function renderVerify(token) {
+  showAccountView(
+    panel(`<h2 class="text-lg font-extrabold text-white">Confirm your account</h2>
+      <p class="mt-1 text-sm text-zinc-400">Enter the password you chose when signing up to finish creating your account.</p>
+      <form id="verifyForm" class="mt-4 max-w-sm space-y-2">
+        <input name="password" type="password" required autocomplete="current-password" placeholder="Password" class="${inputClass}" />
+        <button type="submit" class="${primaryBtn}">Confirm and sign in</button>
+        <p data-message class="hidden text-xs" role="status" aria-live="polite"></p>
+      </form>${backLink()}`)
+  );
+  bindForm(document.getElementById("verifyForm"), async ({ password }) => {
+    await api("/api/auth/verify", { method: "POST", body: { token, password } });
+    showToast("Welcome to Bordawax! Your account is ready.");
+    await refreshSession("#/my-lists");
+  });
+}
+
+function renderReset(token) {
+  showAccountView(
+    panel(`<h2 class="text-lg font-extrabold text-white">Choose a new password</h2>
+      <p class="mt-1 text-sm text-zinc-400">At least 10 characters. You'll be signed out everywhere else.</p>
+      <form id="resetForm" class="mt-4 max-w-sm space-y-2">
+        <input name="password" type="password" required minlength="10" maxlength="200" autocomplete="new-password" placeholder="New password" class="${inputClass}" />
+        <input name="confirm" type="password" required autocomplete="new-password" placeholder="New password again" class="${inputClass}" />
+        <button type="submit" class="${primaryBtn}">Set password and sign in</button>
+        <p data-message class="hidden text-xs" role="status" aria-live="polite"></p>
+      </form>${backLink()}`)
+  );
+  bindForm(document.getElementById("resetForm"), async ({ password, confirm }, message) => {
+    if (password !== confirm) return setMessage(message, "The two passwords don't match");
+    await api("/api/auth/password/reset", { method: "POST", body: { token, password } });
+    showToast("Password updated. You're signed in.");
+    await refreshSession("#/my-lists");
+  });
+}
+
+function renderAuthError(code) {
+  const text = AUTH_ERRORS[code] || "Sign-in didn't work. Please try again.";
+  const signedIn = Boolean(account.user);
+  showAccountView(
+    panel(`<h2 class="text-lg font-extrabold text-white">Couldn't sign you in</h2>
+      <p class="mt-1 text-sm text-rose-300">${escapeHtml(text)}</p>
+      ${signedIn ? backLink("#/account", "Account") : `<div class="mt-4 max-w-sm">${signInPanel("/#/my-lists")}</div>${backLink()}`}`)
+  );
+  if (!signedIn) bindSignInPanel(view.account);
+}
+
+async function renderAccount() {
+  if (!account.user) return requireSignInView("Account");
+  showAccountView(panel(`<p class="text-sm text-zinc-400">Loading your account&hellip;</p>`));
+  let acct;
+  try {
+    acct = (await api("/api/account")).account;
+  } catch (err) {
+    return showAccountView(panel(`<p class="text-sm text-rose-300">${escapeHtml(err.message)}</p>`));
+  }
+  const connected = new Set(acct.identities.map((i) => i.provider));
+  const methodCount = acct.identities.length + (acct.hasPassword ? 1 : 0);
+  const providers = ["google", "github", "facebook", ...(connected.has("dev") ? ["dev"] : [])];
+  const row = "flex flex-wrap items-center justify-between gap-2 rounded-xl border border-zinc-800 bg-zinc-950/60 px-3 py-2.5";
+  const smallBtn = "rounded-lg border border-zinc-700 px-2.5 py-1 text-[11px] font-semibold text-zinc-300 transition hover:text-white disabled:opacity-40";
+
+  const methods = providers
+    .map((p) => {
+      const ident = acct.identities.find((i) => i.provider === p);
+      const action = ident
+        ? `<button type="button" class="${smallBtn}" data-disconnect="${escapeHtml(p)}" ${methodCount <= 1 ? 'disabled title="Your only way to sign in"' : ""}>Disconnect</button>`
+        : p === "dev"
+          ? ""
+          : `<a href="/api/auth/${escapeHtml(p)}/login?link=1" class="${smallBtn}">Connect</a>`;
+      return `<li class="${row}">
+        <div><p class="text-sm font-semibold text-white">${escapeHtml(PROVIDER_LABELS[p] || p)}</p>
+        <p class="text-[11px] text-zinc-500">${ident ? `Connected${ident.email ? ` &middot; ${escapeHtml(ident.email)}` : ""}` : "Not connected"}</p></div>
+        ${action}
+      </li>`;
+    })
+    .join("");
+
+  const canSetPassword = Boolean(acct.email && acct.emailVerified);
+  showAccountView(
+    `<div class="space-y-4">
+      ${panel(`<h2 class="text-lg font-extrabold text-white">Account</h2>
+        <p class="mt-1 text-sm text-zinc-400">Signed in as <strong class="text-white">${escapeHtml(acct.name)}</strong> (@${escapeHtml(acct.handle)}).</p>
+        <p class="mt-2 text-sm text-zinc-300">Email: ${acct.email ? escapeHtml(acct.email) : '<span class="text-zinc-500">none</span>'}
+          ${acct.email ? (acct.emailVerified ? '<span class="ml-1 rounded-md bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-emerald-300">verified</span>' : '<span class="ml-1 rounded-md bg-amber-500/10 px-1.5 py-0.5 text-[10px] font-semibold text-amber-300">not verified</span>') : ""}</p>`)}
+      ${panel(`<h3 class="text-sm font-bold text-white">Sign-in methods</h3>
+        <ul class="mt-3 space-y-2">${methods}
+          <li class="${row}"><div><p class="text-sm font-semibold text-white">Email &amp; password</p>
+          <p class="text-[11px] text-zinc-500">${acct.hasPassword ? "Password set" : "No password"}</p></div></li>
+        </ul>
+        <p data-methods-message class="mt-2 hidden text-xs" role="status" aria-live="polite"></p>`)}
+      ${panel(`<h3 class="text-sm font-bold text-white">${acct.hasPassword ? "Change password" : "Set a password"}</h3>
+        ${canSetPassword
+          ? `<form id="passwordForm" class="mt-3 max-w-sm space-y-2">
+              ${acct.hasPassword ? `<input name="currentPassword" type="password" required autocomplete="current-password" placeholder="Current password" class="${inputClass}" />` : ""}
+              <input name="newPassword" type="password" required minlength="10" maxlength="200" autocomplete="new-password" placeholder="New password (10+ characters)" class="${inputClass}" />
+              <button type="submit" class="${primaryBtn}">${acct.hasPassword ? "Change password" : "Set password"}</button>
+              <p data-message class="hidden text-xs" role="status" aria-live="polite"></p>
+            </form>`
+          : `<p class="mt-2 text-xs text-zinc-400">A password needs a verified email address. Connect Google or GitHub first.</p>`}`)}
+      ${panel(`<h3 class="text-sm font-bold text-rose-300">Danger zone</h3>
+        <p class="mt-1 text-xs text-zinc-400">Permanently delete your account, all your lists and album suggestions. This can't be undone.</p>
+        <form id="deleteForm" class="mt-3 flex max-w-sm flex-wrap gap-2">
+          <input name="confirm" type="text" autocomplete="off" placeholder="Type DELETE" class="${inputClass} flex-1" />
+          <button type="submit" class="rounded-xl bg-rose-600 px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-rose-500 disabled:opacity-50">Delete account</button>
+          <p data-message class="hidden w-full text-xs" role="status" aria-live="polite"></p>
+        </form>`, "border-rose-900/60")}
+    </div>`
+  );
+
+  const methodsMessage = view.account.querySelector("[data-methods-message]");
+  view.account.querySelectorAll("[data-disconnect]").forEach((b) =>
+    b.addEventListener("click", async () => {
+      b.disabled = true;
+      try {
+        await api(`/api/account/identities/${encodeURIComponent(b.dataset.disconnect)}`, { method: "DELETE" });
+        showToast(`${PROVIDER_LABELS[b.dataset.disconnect] || "Provider"} disconnected`);
+        await refreshSession();
+      } catch (err) {
+        setMessage(methodsMessage, err.message);
+        b.disabled = false;
+      }
+    })
+  );
+  const pwForm = document.getElementById("passwordForm");
+  if (pwForm) {
+    bindForm(pwForm, async (values, message) => {
+      await api("/api/account/password", { method: "POST", body: values });
+      showToast(acct.hasPassword ? "Password changed. Other devices were signed out." : "Password set");
+      await refreshSession();
+    });
+  }
+  bindForm(document.getElementById("deleteForm"), async ({ confirm }, message) => {
+    if (confirm !== "DELETE") return setMessage(message, "Type DELETE (in capitals) to confirm");
+    await api("/api/account", { method: "DELETE", body: { confirm } });
+    account.user = null;
+    account.lists = null;
+    renderAccountArea();
+    showToast("Your account has been deleted");
+    location.hash = "#/";
+  });
+}
+
+// ---------------------------------------------------------------------------
 // Router & init
 // ---------------------------------------------------------------------------
 
@@ -971,6 +1266,10 @@ function route() {
   if (parts[0] === "my-lists" && parts.length === 2) return renderEditor(parts[1]);
   if (parts[0] === "u" && parts.length === 3) return renderPublicList(parts[1], parts[2]);
   if (parts[0] === "admin") return renderAdmin();
+  if (parts[0] === "account" && parts.length === 1) return renderAccount();
+  if (parts[0] === "verify" && parts.length === 2) return renderVerify(parts[1]);
+  if (parts[0] === "reset" && parts.length === 2) return renderReset(parts[1]);
+  if (parts[0] === "auth-error" && parts.length === 2) return renderAuthError(parts[1]);
   return showArchive();
 }
 

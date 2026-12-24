@@ -49,6 +49,50 @@ bordawax/
 
 Pushing to `main` on `origin` deploys automatically via Cloudflare Workers Static Assets. Because `wrangler.jsonc` serves the repository root (`"directory": "."`), anything not listed in `.assetsignore` is publicly served. Add new non-site files (notes, scripts, OS files) there.
 
+## Accounts and Sign-in
+
+The Worker in `src/` (API under `/api/*`, D1 database `bordawax`) supports several sign-in methods per account:
+
+- **Google**, **GitHub** and **Facebook** OAuth (`src/auth.js`, one row per connected provider in `identities`).
+- **Email + password** (`src/password.js`): PBKDF2-SHA256 (100,000 iterations, the Workers maximum) over an HMAC of the password with the `PASSWORD_PEPPER` secret. Sign-up creates no account until the emailed link is opened and the password re-entered.
+- One account per verified email. Google/GitHub verified emails link automatically to an existing account; Facebook emails are never trusted for linking (connect Facebook from **Account** instead).
+- Users connect/disconnect providers, set or change a password, and delete their account (`#/account`).
+- Sign-in endpoints are rate limited by the `AUTH_LIMITER` binding (10 per minute per IP and per email/token, per Cloudflare location).
+
+### Secrets
+
+Set each with `npx wrangler secret put <NAME>` (local values go in `.dev.vars`; see `.dev.vars.example`):
+
+| Secret | Purpose |
+| --- | --- |
+| `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Google OAuth app |
+| `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET` | GitHub OAuth app |
+| `FACEBOOK_CLIENT_ID`, `FACEBOOK_CLIENT_SECRET` | Meta app ID and app secret |
+| `PASSWORD_PEPPER` | Mixed into every password hash (`openssl rand -base64 32`). **Never change or lose it**: every stored password would stop working. Password sign-in returns 503 while unset. |
+| `ADMIN_IMPORT_TOKEN`, `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET` | Import script and Turnstile (Turnstile also protects sign-up when set) |
+
+### Email (Cloudflare Email Service)
+
+Confirmation and reset emails are sent from `noreply@bordawax.com` through the `EMAIL` `send_email` binding. Onboard `bordawax.com` for sending in the Cloudflare dashboard (Email Service → Email Sending) and add the DNS records it asks for before deploying. With `DEV_LOGIN=1` on localhost, emails are printed to the `wrangler dev` log (`[email] to=... link=...`) instead of sent.
+
+### Meta (Facebook) app
+
+In the Meta developer dashboard, add the *Facebook Login* product and set:
+
+- Valid OAuth Redirect URI: `https://bordawax.com/api/auth/facebook/callback`
+- Data deletion instructions URL: `https://bordawax.com/privacy#delete`
+- Privacy policy URL: `https://bordawax.com/privacy`
+- Permissions: `public_profile`, `email`
+
+### Database migrations
+
+```sh
+npm run db:migrate:local    # wrangler d1 migrations apply bordawax --local
+npm run db:migrate:remote   # production: note a Time Travel bookmark first (wrangler d1 time-travel info bordawax)
+```
+
+`0002_identities_passwords.sql` rebuilds `users` and its child tables without triggering `ON DELETE CASCADE` (see the comments in the file). The new Worker code needs it applied, and the old code does not work against the new schema, so apply it immediately before the deploy that ships it.
+
 ## Local Workflow
 
 This repository uses a personal SSH alias (`github-personal`) to keep personal commits and credentials separate from work accounts. The `origin` remote is `git@github-personal:Nigsby/bordawax.git`.

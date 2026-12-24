@@ -9,6 +9,14 @@ GOOGLE_CLIENT_ID=
 GOOGLE_CLIENT_SECRET=
 GITHUB_CLIENT_ID=
 GITHUB_CLIENT_SECRET=
+# Meta app (callback: https://bordawax.com/api/auth/facebook/callback)
+FACEBOOK_CLIENT_ID=
+FACEBOOK_CLIENT_SECRET=
+
+# Secret mixed into every password hash (generate with: openssl rand -base64 32).
+# WARNING: never change or lose it once accounts have passwords; every existing
+# password would stop working. Password sign-in returns 503 while it is unset.
+PASSWORD_PEPPER=
 
 # Bearer token used by scripts/import_albums.py (generate with: openssl rand -base64 32)
 ADMIN_IMPORT_TOKEN=

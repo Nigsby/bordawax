@@ -2,9 +2,10 @@
  * @fileoverview Bordawax Worker entry point. Static assets are served by
  * Workers Static Assets; only /api/* runs this code first (see
  * `assets.run_worker_first` in wrangler.jsonc). The hourly cron rebuilds the
- * Community ranking snapshot.
+ * Community ranking snapshot and removes expired sessions and sign-in tokens.
  */
 
+import { cleanupExpired } from "./auth.js";
 import { handleApi, rebuildCommunity } from "./routes.js";
 
 export default {
@@ -32,5 +33,6 @@ export default {
         console.log(`Community rebuilt: ${r.ballotCount} ballots, published=${r.published}`)
       )
     );
+    ctx.waitUntil(cleanupExpired(env).catch((err) => console.error("Cleanup failed:", err)));
   },
 };

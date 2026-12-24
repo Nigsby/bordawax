@@ -16,7 +16,7 @@
     <a href="/" class="text-xs font-semibold text-zinc-400 hover:text-white">&larr; Back to Bordawax</a>
 
     <h1 class="mt-4 text-2xl font-black text-white sm:text-3xl">Privacy Policy</h1>
-    <p class="mt-1 text-sm text-zinc-500">Last updated 23 December 2026</p>
+    <p class="mt-1 text-sm text-zinc-500">Last updated 24 December 2026</p>
 
     <div class="mt-6 space-y-6 text-sm leading-relaxed text-zinc-300">
       <p>
@@ -27,13 +27,30 @@
 
       <section>
         <h2 class="text-base font-bold text-white">If you sign in</h2>
-        <p class="mt-2">Signing in uses your Google or GitHub account. From that provider Bordawax receives and stores:</p>
+        <p class="mt-2">
+          You can sign in with a Google, GitHub or Facebook account, or create an account with your email address and a password.
+          You can connect more than one of these to the same Bordawax account under <strong class="text-white">Account</strong>.
+          From Google, GitHub or Facebook, Bordawax receives and stores:
+        </p>
         <ul class="mt-2 list-disc space-y-1 pl-5">
           <li>your account ID with that provider (to recognise you next time);</li>
           <li>your display name and profile picture link (shown in the site header and on lists you share);</li>
-          <li>your email address, if the provider reports it as verified (used only to contact you about your account; never shown publicly).</li>
+          <li>
+            your email address (used only to sign you in and contact you about your account; never shown publicly). An email
+            address that Google or GitHub reports as verified is used to link sign-ins to the same account. Facebook does not say
+            whether an email is verified, so it is never used to link accounts automatically.
+          </li>
         </ul>
-        <p class="mt-2">Bordawax never sees or stores your Google or GitHub password, and does not ask for access to anything else in those accounts.</p>
+        <p class="mt-2">
+          Bordawax never sees or stores your Google, GitHub or Facebook password, and does not ask for access to anything else in
+          those accounts.
+        </p>
+        <p class="mt-2">
+          If you use <strong class="text-white">email and password</strong>, Bordawax stores your email address, display name and
+          a salted, peppered one-way hash of your password, never the password itself. Your account is only created once you
+          confirm your email address from the link we send you. Confirmation and password-reset links are single-use, expire
+          (after 24 hours and 1 hour respectively), and only a one-way hash of each link is stored.
+        </p>
         <p class="mt-2">Bordawax also stores what you create on the site:</p>
         <ul class="mt-2 list-disc space-y-1 pl-5">
           <li>your lists: titles, the albums on them, their order, and whether each is private, unlisted or public;</li>
@@ -76,7 +93,8 @@
         <h2 class="text-base font-bold text-white">Services involved</h2>
         <ul class="mt-2 list-disc space-y-1 pl-5">
           <li><strong class="text-white">Cloudflare</strong> hosts the site and its database. Like any web host, it processes your IP address and request details to deliver pages and protect the site from abuse.</li>
-          <li><strong class="text-white">Google</strong> or <strong class="text-white">GitHub</strong>, only when you choose to sign in with them.</li>
+          <li><strong class="text-white">Google</strong>, <strong class="text-white">GitHub</strong> or <strong class="text-white">Facebook</strong> (Meta), only when you choose to sign in with them.</li>
+          <li>Account emails (sign-up confirmation and password resets) are sent through <strong class="text-white">Cloudflare Email Service</strong>. Bordawax sends no marketing email.</li>
           <li>Fonts are loaded from <strong class="text-white">Google Fonts</strong> and page styling from the Tailwind CSS CDN.</li>
           <li>Occasionally your browser may look up album artwork from <strong class="text-white">Apple's iTunes Search API</strong>.</li>
         </ul>
@@ -89,9 +107,28 @@
       <section>
         <h2 class="text-base font-bold text-white">Keeping and deleting your data</h2>
         <p class="mt-2">
-          Your account and lists are kept until you ask for them to be removed. You can delete any of your lists yourself from
-          My Lists at any time. To delete your account and everything linked to it, or to get a copy of your data, email
-          <a class="text-white underline" href="mailto:nigs.brown@gmail.com">nigs.brown@gmail.com</a>. Requests are handled within 30 days.
+          Your account and lists are kept until you delete them. You can delete any of your lists yourself from My Lists at any
+          time. To get a copy of your data, email
+          <a class="text-white underline" href="mailto:nigs.brown@gmail.com">nigs.brown@gmail.com</a>.
+        </p>
+      </section>
+
+      <section id="delete">
+        <h2 class="text-base font-bold text-white">Deleting your account</h2>
+        <p class="mt-2">You can delete your account yourself at any time, including if you signed in with Facebook:</p>
+        <ol class="mt-2 list-decimal space-y-1 pl-5">
+          <li>Sign in to <a class="text-white underline" href="https://bordawax.com">bordawax.com</a> and open <strong class="text-white">Account</strong> from the menu at the top right.</li>
+          <li>Under <strong class="text-white">Danger zone</strong>, type <code class="text-zinc-200">DELETE</code> and press <strong class="text-white">Delete account</strong>.</li>
+        </ol>
+        <p class="mt-2">
+          This immediately and permanently deletes your account, every connected sign-in method (Google, GitHub, Facebook,
+          password), your lists, your album suggestions and your sign-in sessions. The Community ranking is rebuilt hourly, so
+          your counted list stops contributing to it within the hour.
+        </p>
+        <p class="mt-2">
+          If you can no longer sign in, email <a class="text-white underline" href="mailto:nigs.brown@gmail.com">nigs.brown@gmail.com</a>
+          from the address on your account (or tell us which sign-in method you used) and your data will be deleted within 30 days.
+          You can also remove Bordawax from your Facebook account under Settings &rarr; Apps and Websites.
         </p>
       </section>
 
