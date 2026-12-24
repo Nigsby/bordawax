@@ -1,0 +1,40 @@
+/**
+ * @fileoverview /sitemap.xml generated from the catalogue: the homepage, the
+ * privacy page and every album page, so new albums are listed automatically.
+ */
+
+import { sitemapEntries } from "./catalog.js";
+import { SITE_ORIGIN, escapeHtml } from "./html.js";
+
+/**
+ * Builds the sitemap XML.
+ * @param {string[]} slugs album slugs
+ * @param {string | null} updated catalogue date (YYYY-MM-DD) used as lastmod
+ * @returns {string}
+ */
+export function sitemapXml(slugs, updated) {
+  const lastmod = /^\d{4}-\d{2}-\d{2}$/.test(updated || "") ? updated : null;
+  const url = (loc, changefreq, priority) =>
+    `  <url>\n    <loc>${escapeHtml(loc)}</loc>\n${lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : ""}    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    url(`${SITE_ORIGIN}/`, "daily", "1.0"),
+    url(`${SITE_ORIGIN}/privacy`, "yearly", "0.2"),
+    ...slugs.map((slug) => url(`${SITE_ORIGIN}/album/${encodeURIComponent(slug)}`, "weekly", "0.7")),
+    "</urlset>",
+    "",
+  ].join("\n");
+}
+
+/**
+ * Handles GET /sitemap.xml.
+ * @param {object} env
+ * @returns {Promise<Response>}
+ */
+export async function handleSitemap(env) {
+  const { slugs, updated } = await sitemapEntries(env);
+  return new Response(sitemapXml(slugs, updated), {
+    headers: { "Content-Type": "application/xml; charset=utf-8", "Cache-Control": "public, max-age=3600" },
+  });
+}

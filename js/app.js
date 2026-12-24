@@ -194,6 +194,10 @@ function bindEvents() {
   const handleCardClick = (e) => {
     const target = e.target.closest("[data-album-key]");
     if (!target) return;
+    // Titles are real /album/<slug> links (for crawlers and new tabs); a plain click still opens the pop-up.
+    const link = e.target.closest("a[data-album-link]");
+    if (link && (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0)) return;
+    if (link) e.preventDefault();
     openAlbum(target.getAttribute("data-album-key"));
   };
   el.gridView.addEventListener("click", handleCardClick);
@@ -346,6 +350,8 @@ function publishRankingStructuredData() {
         position: i + 1,
         item: {
           "@type": "MusicAlbum",
+          "@id": `${origin}/album/${encodeURIComponent(album.slug)}`,
+          url: `${origin}/album/${encodeURIComponent(album.slug)}`,
           name: album.title,
           byArtist: { "@type": "MusicGroup", name: album.artist },
           ...(album.year ? { datePublished: String(album.year) } : {}),
@@ -371,6 +377,7 @@ function publishRankingStructuredData() {
 function openAlbum(key) {
   closeListPicker();
   openDetailModal(key, state);
+  document.getElementById("modalAlbumPageLink").href = `/album/${encodeURIComponent(key)}`;
   if (state.selectedAlbum) {
     syncModalListButton(state.selectedAlbum);
     loadModalComments(state.selectedAlbum);

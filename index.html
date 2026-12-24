@@ -341,10 +341,13 @@
           </div>
           <h2 id="modalTitle" class="text-xl font-black leading-tight text-white sm:text-2xl"></h2>
           <p id="modalArtist" class="mt-1 text-sm font-medium text-zinc-200"></p>
-          <button id="myListBtn" type="button" aria-pressed="false" class="mt-2.5 inline-flex items-center gap-1.5 rounded-full border border-white/25 bg-black/30 px-2.5 py-1 text-[11px] font-semibold text-white/90 transition hover:border-white/60 hover:bg-black/50 hover:text-white">
+          <div class="mt-2.5 flex flex-wrap items-center gap-2">
+          <button id="myListBtn" type="button" aria-pressed="false" class="inline-flex items-center gap-1.5 rounded-full border border-white/25 bg-black/30 px-2.5 py-1 text-[11px] font-semibold text-white/90 transition hover:border-white/60 hover:bg-black/50 hover:text-white">
             <span id="myListIcon" aria-hidden="true">+</span>
             <span id="myListLabel">Add to My List</span>
           </button>
+            <a id="modalAlbumPageLink" href="/" class="inline-flex items-center gap-1 rounded-full border border-white/25 bg-black/30 px-2.5 py-1 text-[11px] font-semibold text-white/90 transition hover:border-white/60 hover:bg-black/50">Album page <span aria-hidden="true">&#8599;</span></a>
+          </div>
         </div>
       </div>
 

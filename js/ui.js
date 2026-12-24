@@ -452,6 +452,10 @@ export function renderAll(state, callbacks = {}) {
   if (el.prevPageBtn) el.prevPageBtn.disabled = currentPage <= 1;
   if (el.nextPageBtn) el.nextPageBtn.disabled = currentPage >= totalPages;
 
+  // Each album's true position in the Consensus Top 100, so the number on a tile stays
+  // correct whatever the sort order, filters or search (not its position on the page).
+  const consensusRank = new Map(isConsensus ? getActiveListAlbums("consensus").map((a, i) => [a.key, i + 1]) : []);
+
   if (state.view === "grid") {
     el.gridView.classList.remove("hidden");
     el.listView.classList.add("hidden");
@@ -460,7 +464,7 @@ export function renderAll(state, callbacks = {}) {
         const absIdx = startIdx + idx;
         const style = getGenreStyle(a.genre);
         const badgeVal = getDisplayRank(a, state.list);
-        const displayPos = isConsensus ? `#${absIdx + 1}` : `#${badgeVal}`;
+        const displayPos = isConsensus ? `#${consensusRank.get(a.key) ?? absIdx + 1}` : `#${badgeVal}`;
         const cachedUrl = getCoverUrl(a);
         const initials = getInitials(a.title, a.artist);
         return `
@@ -483,7 +487,7 @@ export function renderAll(state, callbacks = {}) {
               </div>
             </div>
 
-            <h3 class="line-clamp-2 text-sm font-bold leading-snug text-white group-hover:text-[#fa2d48] transition">${escapeHtml(a.title)}</h3>
+            <h3 class="line-clamp-2 text-sm font-bold leading-snug text-white group-hover:text-[#fa2d48] transition"><a href="/album/${encodeURIComponent(a.key)}" data-album-link>${escapeHtml(a.title)}</a></h3>
             <p class="mt-0.5 line-clamp-1 text-xs text-zinc-400">${escapeHtml(a.artist)}</p>
 
             <div class="mt-2 flex flex-wrap gap-1">
@@ -510,7 +514,7 @@ export function renderAll(state, callbacks = {}) {
         const initials = getInitials(a.title, a.artist);
         return `
           <tr data-album-key="${a.key}" class="cursor-pointer transition hover:bg-zinc-800/40">
-            <td class="px-4 py-3 font-black text-zinc-300">${isConsensus ? `#${absIdx + 1}` : badgeVal}</td>
+            <td class="px-4 py-3 font-black text-zinc-300">${isConsensus ? `#${consensusRank.get(a.key) ?? absIdx + 1}` : badgeVal}</td>
             <td class="px-4 py-3 font-semibold text-white">
               <div class="flex items-center gap-3">
                 <div class="sleeve-placeholder relative h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-gradient-to-br ${style.gradient} flex items-center justify-center shadow">
@@ -518,7 +522,7 @@ export function renderAll(state, callbacks = {}) {
                   <img data-art-key="${a.key}" src="${cachedUrl}" alt="${escapeHtml(a.title)}" onerror="this.classList.remove('loaded')" class="album-art-img ${cachedUrl ? "loaded" : ""} absolute inset-0 h-full w-full object-cover" loading="lazy" />
                 </div>
                 <div class="min-w-0">
-                  <div class="truncate font-semibold text-white">${escapeHtml(a.title)}</div>
+                  <div class="truncate font-semibold text-white"><a href="/album/${encodeURIComponent(a.key)}" data-album-link class="hover:underline">${escapeHtml(a.title)}</a></div>
                   ${isConsensus ? `<div class="text-[10px] font-mono text-zinc-500">${badgeVal} Borda pts</div>` : ""}
                 </div>
               </div>
@@ -734,6 +738,8 @@ export function openDetailModal(key, state) {
  * @returns {void}
  */
 export function closeDetailModal(state) {
+  // A pop-up opened from a #/album/<slug> link shouldn't reopen on reload.
+  if (location.hash.startsWith("#/album/")) history.replaceState(null, "", `${location.pathname}${location.search}`);
   if (state) state.selectedAlbum = null;
   el.detailModal.classList.add("hidden");
   el.detailModal.classList.remove("flex");

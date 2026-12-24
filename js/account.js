@@ -1754,6 +1754,12 @@ async function renderAccount() {
 function route() {
   const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
   if (!parts.length) return showArchive();
+  // #/album/<slug>: the archive with that album's pop-up open (links from album pages land here).
+  if (parts[0] === "album" && parts.length === 2) {
+    showArchive();
+    if (account.onOpenAlbum && CATALOG.has(parts[1])) account.onOpenAlbum(parts[1]);
+    return;
+  }
   if (!account.available) {
     return showAccountView(panel(`<p class="text-sm text-zinc-400">Accounts aren't available on this server.</p><a href="#/" class="mt-3 inline-block text-xs font-semibold text-zinc-300 hover:text-white">&larr; Back to the archive</a>`));
   }
