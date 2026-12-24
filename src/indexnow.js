@@ -6,7 +6,9 @@
  */
 
 export const INDEXNOW_KEY = "1d6de466fc5876b0e6cc6c8efad89df8";
-const ENDPOINT = "https://api.indexnow.org/indexnow";
+// Bing's endpoint: IndexNow engines share every submission with each other, and it
+// verified this key straight away where the generic api.indexnow.org endpoint returned 403.
+const ENDPOINT = "https://www.bing.com/indexnow";
 const HOST = "bordawax.com";
 const MAX_URLS = 10_000;
 
