@@ -8,7 +8,7 @@
  * server) the section stays hidden.
  */
 
-import { api, currentAccount, mountSignIn } from "./account.js";
+import { api, currentAccount, openSignInModal } from "./account.js";
 import { escapeHtml, showToast } from "./ui.js";
 
 /** Pre-accounts comments, kept only in this browser: { [albumSlug]: text }. */
@@ -106,10 +106,8 @@ function renderComposer() {
   const { user } = currentAccount();
   if (!user) {
     view.composer.innerHTML = `<button type="button" data-action="sign-in" class="rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs font-semibold text-zinc-200 transition hover:border-zinc-600 hover:text-white">Sign in to comment</button>`;
-    view.composer.querySelector("[data-action=sign-in]").addEventListener("click", () => {
-      view.composer.innerHTML = `<div class="max-w-sm rounded-xl border border-zinc-800 bg-[#121216] p-3"></div>`;
-      mountSignIn(view.composer.firstElementChild);
-    });
+    const signIn = view.composer.querySelector("[data-action=sign-in]");
+    signIn.addEventListener("click", () => openSignInModal({ trigger: signIn }));
     return;
   }
   view.composer.innerHTML = `<form data-composer>

@@ -136,50 +136,72 @@ const inputClass =
   "w-full rounded-xl border border-zinc-800 bg-zinc-950 px-3 py-2 text-sm text-white placeholder-zinc-600 outline-none focus:border-zinc-500";
 const primaryBtn = "rounded-xl bg-zinc-100 px-3.5 py-2 text-xs font-semibold text-zinc-950 transition hover:bg-white disabled:opacity-50";
 
+// Sign-in panel styles: a lifted surface, readable inputs, and one solid accent button (the email submit).
+const authInput =
+  "mt-1 w-full rounded-xl border border-white/20 bg-[#0f1013] px-3 py-2 text-sm text-white placeholder-zinc-500 outline-none transition focus:border-[#fa2d48]/70 focus:ring-2 focus:ring-[#fa2d48]/25";
+const authLabel = "block text-[11px] font-semibold text-zinc-300";
+const authSubmit =
+  "w-full rounded-xl bg-[#fa2d48] px-3.5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-rose-950/40 transition hover:bg-[#e0223d] disabled:opacity-50";
+const oauthPill =
+  "flex items-center justify-center gap-2.5 rounded-full border border-white/15 bg-white/[0.03] px-4 py-2 text-xs font-semibold text-zinc-100 transition hover:border-white/30 hover:bg-white/[0.07]";
+
+const BRAND_ICONS = {
+  google: `<svg class="h-4 w-4" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>`,
+  github: `<svg class="h-4 w-4 text-zinc-100" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>`,
+  facebook: `<svg class="h-4 w-4" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1877F2"/><path fill="#fff" d="M13.4 21v-6.8h2.3l.35-2.65H13.4V9.86c0-.77.21-1.29 1.32-1.29h1.41V6.2a19 19 0 0 0-2.06-.1c-2.04 0-3.43 1.24-3.43 3.53v1.95H8.33v2.65h2.31V21z"/></svg>`,
+};
+
 function signInButtons(redirect) {
   const q = `?redirect=${encodeURIComponent(redirect)}`;
   const local = ["localhost", "127.0.0.1"].includes(location.hostname);
+  const pill = (provider, label) =>
+    `<a href="/api/auth/${provider}/login${q}" class="${oauthPill}">${BRAND_ICONS[provider]}<span>Continue with ${label}</span></a>`;
   return `<div class="flex flex-col gap-2">
-    <a href="/api/auth/google/login${q}" class="rounded-xl bg-white px-3.5 py-2 text-center text-xs font-semibold text-zinc-900 transition hover:bg-zinc-200">Continue with Google</a>
-    <a href="/api/auth/github/login${q}" class="rounded-xl border border-zinc-700 bg-zinc-900 px-3.5 py-2 text-center text-xs font-semibold text-white transition hover:bg-zinc-800">Continue with GitHub</a>
-    <a href="/api/auth/facebook/login${q}" class="rounded-xl bg-[#1877F2] px-3.5 py-2 text-center text-xs font-semibold text-white transition hover:bg-[#166fe5]">Continue with Facebook</a>
-    ${local ? `<a href="/api/auth/dev/login${q}&name=Dev%20User" class="rounded-xl border border-dashed border-zinc-700 px-3.5 py-2 text-center text-xs font-semibold text-zinc-400 transition hover:text-white">Dev sign-in (localhost)</a>` : ""}
+    ${pill("google", "Google")}
+    ${pill("github", "GitHub")}
+    ${pill("facebook", "Facebook")}
+    ${local ? `<a href="/api/auth/dev/login${q}&name=Dev%20User" class="${oauthPill} border-dashed text-zinc-400">Dev sign-in (localhost)</a>` : ""}
   </div>`;
 }
 
 /**
- * Provider buttons plus Sign in | Create account | Forgot password tabs.
- * Rendered in the header menu and on sign-in-required pages; bind with
- * bindSignInPanel (all lookups are scoped, so two panels can coexist).
+ * Provider buttons plus Sign in | Create account tabs, with "Forgot password?"
+ * as a link under the password field. Rendered in the sign-in modal and on
+ * sign-in-required pages; bind with bindSignInPanel (lookups are scoped, so
+ * two panels can coexist).
  */
 const RESEND_COOLDOWN_SECONDS = 60;
 
 function signInPanel(redirect) {
-  const tab = "flex-1 rounded-lg px-2 py-1.5 text-[11px] font-semibold text-zinc-400 transition hover:text-white";
+  const tab =
+    "flex-1 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-400 transition hover:text-white";
   return `<div data-signin>
     ${signInButtons(redirect)}
-    <div class="my-3 flex items-center gap-2 text-[10px] uppercase tracking-wider text-zinc-600"><span class="h-px flex-1 bg-zinc-800"></span>or use email<span class="h-px flex-1 bg-zinc-800"></span></div>
-    <div class="flex gap-1 rounded-xl bg-zinc-950 p-1" role="tablist">
+    <div class="my-4 flex items-center gap-3 text-[11px] font-semibold uppercase tracking-wider text-[#9ca3af]"><span class="h-px flex-1 bg-white/10"></span>or use email<span class="h-px flex-1 bg-white/10"></span></div>
+    <div data-tabs class="flex gap-1 rounded-xl border border-white/10 bg-[#0f1013] p-1" role="tablist">
       <button type="button" class="${tab}" data-tab="login" role="tab">Sign in</button>
       <button type="button" class="${tab}" data-tab="register" role="tab">Create account</button>
-      <button type="button" class="${tab}" data-tab="forgot" role="tab">Forgot password</button>
     </div>
-    <form data-form="login" class="mt-3 space-y-2">
-      <input name="email" type="email" required autocomplete="email" placeholder="Email" class="${inputClass}" />
-      <input name="password" type="password" required autocomplete="current-password" placeholder="Password" class="${inputClass}" />
-      <button type="submit" class="${primaryBtn} w-full">Sign in</button>
+    <form data-form="login" class="mt-3 space-y-3">
+      <label class="${authLabel}">Email<input name="email" type="email" required autocomplete="email" placeholder="you@example.com" class="${authInput}" /></label>
+      <div>
+        <label class="${authLabel}">Password<input name="password" type="password" required autocomplete="current-password" class="${authInput}" /></label>
+        <button type="button" data-tab="forgot" class="mt-1.5 text-[11px] font-semibold text-[#9ca3af] underline-offset-2 transition hover:text-white hover:underline">Forgot password?</button>
+      </div>
+      <button type="submit" class="${authSubmit}">Sign in</button>
     </form>
-    <form data-form="register" class="mt-3 hidden space-y-2">
-      <input name="name" type="text" maxlength="60" autocomplete="name" placeholder="Display name" class="${inputClass}" />
-      <input name="email" type="email" required autocomplete="email" placeholder="Email" class="${inputClass}" />
-      <input name="password" type="password" required minlength="10" maxlength="200" autocomplete="new-password" placeholder="Password (10+ characters)" class="${inputClass}" />
+    <form data-form="register" class="mt-3 hidden space-y-3">
+      <label class="${authLabel}">Display name<input name="name" type="text" maxlength="60" autocomplete="name" placeholder="How you'll appear on lists and comments" class="${authInput}" /></label>
+      <label class="${authLabel}">Email<input name="email" type="email" required autocomplete="email" placeholder="you@example.com" class="${authInput}" /></label>
+      <label class="${authLabel}">Password<input name="password" type="password" required minlength="10" maxlength="200" autocomplete="new-password" placeholder="At least 10 characters" class="${authInput}" /></label>
       <div data-turnstile></div>
-      <button type="submit" class="${primaryBtn} w-full">Create account</button>
+      <button type="submit" class="${authSubmit}">Create account</button>
     </form>
-    <form data-form="forgot" class="mt-3 hidden space-y-2">
-      <p class="text-[11px] text-zinc-400">We'll email you a link to set a new password. This also works if you usually sign in with Google or GitHub.</p>
-      <input name="email" type="email" required autocomplete="email" placeholder="Email" class="${inputClass}" />
-      <button type="submit" class="${primaryBtn} w-full">Email me a link</button>
+    <form data-form="forgot" class="mt-3 hidden space-y-3">
+      <p class="text-xs text-[#9ca3af]">We'll email you a link to set a new password. This also works if you usually sign in with Google, GitHub or Facebook.</p>
+      <label class="${authLabel}">Email<input name="email" type="email" required autocomplete="email" placeholder="you@example.com" class="${authInput}" /></label>
+      <button type="submit" class="${authSubmit}">Email me a link</button>
+      <button type="button" data-tab="login" class="text-[11px] font-semibold text-[#9ca3af] transition hover:text-white">&larr; Back to sign in</button>
     </form>
     <p data-message class="mt-2 hidden text-xs" role="status" aria-live="polite"></p>
     <div data-sent class="mt-2 hidden rounded-xl border border-zinc-800 bg-zinc-950/60 p-2.5 text-[11px] text-zinc-400">
@@ -256,9 +278,9 @@ function bindSignInPanel(root) {
     }
   });
   const select = (name) => {
-    for (const b of el.querySelectorAll("[data-tab]")) {
+    for (const b of el.querySelectorAll("[data-tabs] [data-tab]")) {
       const on = b.dataset.tab === name;
-      b.classList.toggle("bg-zinc-800", on);
+      b.classList.toggle("bg-white/10", on);
       b.classList.toggle("text-white", on);
       b.setAttribute("aria-selected", String(on));
     }
@@ -293,7 +315,7 @@ function bindSignInPanel(root) {
 
   submit("login", async ({ email, password }) => {
     await api("/api/auth/login", { method: "POST", body: { email, password } });
-    document.getElementById("accountMenu")?.classList.add("hidden");
+    closeSignInModal();
     await refreshSession();
   });
   submit("register", async ({ name, email, password }, form) => {
@@ -308,16 +330,6 @@ function bindSignInPanel(root) {
     setMessage(message, data.message, "text-emerald-300");
     showSent({ path: "/api/auth/password/forgot", body: { email } });
   });
-}
-
-/**
- * Renders a bound sign-in panel into a container (used by the album modal).
- * @param {HTMLElement} container
- * @returns {void}
- */
-export function mountSignIn(container) {
-  container.innerHTML = signInPanel(currentPath());
-  bindSignInPanel(container);
 }
 
 function currentPath() {
@@ -368,15 +380,11 @@ function renderAccountArea() {
     "inline-flex items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs font-semibold text-zinc-200 transition hover:border-zinc-600 hover:text-white";
   const menu =
     "absolute right-0 top-full z-50 mt-2 hidden w-60 rounded-xl border border-zinc-800 bg-[#121216] p-2 shadow-2xl";
-  const signInMenu =
-    "absolute right-0 top-full z-50 mt-2 hidden w-80 max-w-[calc(100vw-2rem)] rounded-xl border border-zinc-800 bg-[#121216] p-3 shadow-2xl";
   if (!account.user) {
-    view.area.innerHTML = `<button id="accountMenuBtn" type="button" class="${btn}" aria-haspopup="true" aria-expanded="false">Sign in</button>
-      <div id="accountMenu" class="${signInMenu}">
-        <p class="pb-3 text-[11px] text-zinc-400">Create your own lists and help shape the Community ranking.</p>
-        ${signInPanel(currentPath())}
-      </div>`;
-    bindSignInPanel(view.area);
+    view.area.innerHTML = `<button id="signInOpenBtn" type="button" class="${btn}" aria-haspopup="dialog">Sign in</button>`;
+    const open = document.getElementById("signInOpenBtn");
+    open.addEventListener("click", () => openSignInModal({ trigger: open }));
+    return;
   } else {
     const u = account.user;
     const avatar = u.avatarUrl
@@ -409,6 +417,84 @@ function renderAccountArea() {
     if (e.target.closest("a")) menuEl.classList.add("hidden");
   });
 }
+
+// ---------------------------------------------------------------------------
+// Sign-in modal (centred over a dimmed, blurred backdrop)
+// ---------------------------------------------------------------------------
+
+let signInReturnFocus = null;
+
+/** Closes the sign-in modal and returns focus to whatever opened it. */
+export function closeSignInModal() {
+  const modal = document.getElementById("signInModal");
+  if (!modal) return;
+  modal.remove();
+  document.body.classList.remove("overflow-hidden");
+  signInReturnFocus?.focus?.();
+  signInReturnFocus = null;
+}
+
+/**
+ * Opens the sign-in modal ("Sign in to Bordawax"). Used by the header button
+ * and by "Sign in to comment" in the album modal.
+ * @param {{ redirect?: string, trigger?: HTMLElement }} [options] trigger gets focus back on close
+ * @returns {void}
+ */
+export function openSignInModal({ redirect, trigger } = {}) {
+  closeSignInModal();
+  // Buttons don't always take focus when clicked (Safari), so prefer the explicit trigger.
+  signInReturnFocus = trigger || document.activeElement;
+  const modal = document.createElement("div");
+  modal.id = "signInModal";
+  modal.className = "fixed inset-0 z-[60] flex items-start justify-center overflow-y-auto p-4 sm:items-center";
+  modal.style.background = "rgba(0, 0, 0, 0.72)";
+  modal.style.backdropFilter = "blur(4px)";
+  modal.style.webkitBackdropFilter = "blur(4px)";
+  modal.innerHTML = `<div role="dialog" aria-modal="true" aria-labelledby="signInTitle" class="relative my-8 w-full max-w-sm rounded-2xl border p-6 shadow-[0_24px_60px_-12px_rgba(0,0,0,0.85)]" style="background:#181a1f;border-color:rgba(255,255,255,0.14)">
+      <button type="button" data-close aria-label="Close" class="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-full text-xl leading-none text-zinc-400 transition hover:bg-white/10 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-white/60">&times;</button>
+      <h2 id="signInTitle" class="pr-8 text-lg font-extrabold tracking-tight text-white">Sign in to Bordawax</h2>
+      <p class="mt-1 text-sm text-[#9ca3af]">Create your own lists and help shape the Community ranking.</p>
+      <div class="mt-5">${signInPanel(redirect || currentPath())}</div>
+    </div>`;
+  document.body.appendChild(modal);
+  document.body.classList.add("overflow-hidden");
+  bindSignInPanel(modal);
+  modal.querySelector("[data-close]").addEventListener("click", closeSignInModal);
+  modal.addEventListener("mousedown", (e) => {
+    if (e.target === modal) closeSignInModal();
+  });
+  modal.querySelector("[data-close]").focus();
+}
+
+// Escape closes the sign-in modal first (capture phase, so an album modal underneath stays open).
+window.addEventListener(
+  "keydown",
+  (e) => {
+    if (e.key !== "Escape" || !document.getElementById("signInModal")) return;
+    e.stopImmediatePropagation();
+    closeSignInModal();
+  },
+  true
+);
+
+// Keep keyboard focus inside the sign-in modal while it's open.
+document.addEventListener("keydown", (e) => {
+  const dialog = document.querySelector("#signInModal [role=dialog]");
+  if (e.key !== "Tab" || !dialog) return;
+  const focusable = [...dialog.querySelectorAll("a[href], button:not([disabled]), input:not([type=hidden]), [tabindex]:not([tabindex='-1'])")].filter(
+    (n) => n.offsetParent !== null
+  );
+  if (!focusable.length) return;
+  const first = focusable[0];
+  const last = focusable[focusable.length - 1];
+  if (e.shiftKey && document.activeElement === first) {
+    e.preventDefault();
+    last.focus();
+  } else if (!e.shiftKey && document.activeElement === last) {
+    e.preventDefault();
+    first.focus();
+  }
+});
 
 document.addEventListener("click", (e) => {
   const menuEl = document.getElementById("accountMenu");
