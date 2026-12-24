@@ -24,7 +24,7 @@ import {
 } from "./auth.js";
 import { commentRoutes } from "./comments.js";
 import { buildCommunityRanking, COMMUNITY_DEFAULTS } from "./community.js";
-import { HttpError, cleanText, error, isSameOrigin, json, randomId, readJson, safeEqual, sha256, slugify } from "./http.js";
+import { HttpError, autoCapitalize, cleanText, error, isSameOrigin, json, randomId, readJson, safeEqual, sha256, slugify } from "./http.js";
 import { authKeys, rateLimit } from "./ratelimit.js";
 
 const MAX_LISTS_PER_USER = 50;
@@ -429,8 +429,8 @@ async function createSubmission(request, env) {
   const body = await readJson(request);
   await verifyTurnstile(env, body.turnstileToken, request.headers.get("CF-Connecting-IP"));
 
-  const title = cleanText(body.title, 150);
-  const artist = cleanText(body.artist, 150);
+  const title = autoCapitalize(cleanText(body.title, 150));
+  const artist = autoCapitalize(cleanText(body.artist, 150));
   const year = Number.parseInt(body.year, 10);
   const notes = cleanText(body.notes, 500) || null;
   if (!title || !artist) throw new HttpError(400, "Title and artist are required");

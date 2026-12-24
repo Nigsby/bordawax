@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { safeRedirect } from "../src/auth.js";
-import { isSameOrigin, safeEqual, slugify } from "../src/http.js";
+import { autoCapitalize, isSameOrigin, safeEqual, slugify } from "../src/http.js";
 
 test("safeRedirect only allows same-site paths", () => {
   assert.equal(safeRedirect("/my-lists"), "/my-lists");
@@ -32,4 +32,23 @@ test("slugify matches the albums.json convention", () => {
   assert.equal(slugify("What's Going On Marvin Gaye"), "whats-going-on-marvin-gaye");
   assert.equal(slugify("Homogenic Björk"), "homogenic-bjork");
   assert.equal(slugify("Beyoncé Beyoncé"), "beyonce-beyonce");
+});
+
+test("autoCapitalize title-cases all-lowercase input and leaves styled text alone", () => {
+  assert.equal(autoCapitalize("the boatman's call"), "The Boatman's Call");
+  assert.equal(autoCapitalize("nick cave & the bad seeds"), "Nick Cave & the Bad Seeds");
+  assert.equal(autoCapitalize("songs in the key of life"), "Songs in the Key of Life");
+  assert.equal(autoCapitalize("prince and the revolution"), "Prince and the Revolution");
+  assert.equal(autoCapitalize("what's going on"), "What's Going On");
+  assert.equal(autoCapitalize("led zeppelin iv"), "Led Zeppelin IV");
+  assert.equal(autoCapitalize("(there'll be) peace in the valley"), "(There'll Be) Peace in the Valley");
+  assert.equal(autoCapitalize("all things must pass: deluxe"), "All Things Must Pass: Deluxe");
+  assert.equal(autoCapitalize("self-titled"), "Self-Titled");
+  assert.equal(autoCapitalize("1989"), "1989");
+  assert.equal(autoCapitalize("björk"), "Björk");
+  assert.equal(autoCapitalize("the stone roses"), "The Stone Roses");
+  // Anything with a capital letter is deliberate and kept as typed.
+  assert.equal(autoCapitalize("MF DOOM"), "MF DOOM");
+  assert.equal(autoCapitalize("dEUS"), "dEUS");
+  assert.equal(autoCapitalize("good kid, m.A.A.d city"), "good kid, m.A.A.d city");
 });

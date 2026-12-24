@@ -134,3 +134,29 @@ export function cleanText(value, maxLength) {
   if (typeof value !== "string") return "";
   return value.trim().replace(/\s+/g, " ").slice(0, maxLength);
 }
+
+// Words kept lower case inside a title ("Songs in the Key of Life", "Prince and the Revolution").
+const SMALL_WORDS = new Set(["a", "an", "and", "as", "at", "but", "by", "for", "from", "in", "into", "nor", "of", "on", "or", "the", "to", "vs", "via", "with", "&"]);
+const ROMAN_NUMERALS = /^(ii|iii|iv|vi|vii|viii|ix|xi|xii)$/;
+
+/**
+ * Title-cases text typed entirely in lower case ("the boatman's call" -> "The Boatman's Call").
+ * Anything containing a capital letter is returned unchanged, so deliberate styling such as
+ * "MF DOOM", "dEUS" or "good kid, m.A.A.d city" is never overwritten.
+ * @param {string} text
+ * @returns {string}
+ */
+export function autoCapitalize(text) {
+  if (!text || /\p{Lu}/u.test(text)) return text;
+  const words = text.split(" ");
+  return words
+    .map((word, i) => {
+      const bare = word.replace(/^[^\p{L}\p{N}&]+|[^\p{L}\p{N}&]+$/gu, "");
+      const edge = i === 0 || i === words.length - 1 || /[:\-–—(]$/.test(words[i - 1] || "");
+      if (!edge && SMALL_WORDS.has(bare)) return word;
+      if (ROMAN_NUMERALS.test(bare)) return word.replace(bare, bare.toUpperCase());
+      // Capitalise the first letter of each hyphenated part, never the letter after an apostrophe.
+      return word.replace(/(^|[-–(\["“/])(\p{L})/gu, (m, pre, ch) => pre + ch.toUpperCase());
+    })
+    .join(" ");
+}
