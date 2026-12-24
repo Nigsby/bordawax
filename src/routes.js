@@ -33,18 +33,22 @@ const VISIBILITIES = new Set(["private", "unlisted", "public"]);
 const AUTH_BODY_BYTES = 4 * 1024;
 
 let catalogCache = null;
+let catalogCachedAt = 0;
+// Isolates can outlive a deploy, so re-read albums.json periodically to pick up new albums.
+const CATALOG_CACHE_MS = 60_000;
 
 /**
- * Album slugs from the deployed data/albums.json (cached per isolate).
+ * Album slugs from the deployed data/albums.json (cached per isolate for a minute).
  * @param {object} env
  * @returns {Promise<Set<string>>}
  */
 export async function getCatalog(env) {
-  if (catalogCache) return catalogCache;
+  if (catalogCache && Date.now() - catalogCachedAt < CATALOG_CACHE_MS) return catalogCache;
   const res = await env.ASSETS.fetch("https://assets.local/data/albums.json");
   if (!res.ok) throw new HttpError(500, "Album catalogue unavailable");
   const payload = await res.json();
   catalogCache = new Set(Object.keys(payload?.albums || {}));
+  catalogCachedAt = Date.now();
   return catalogCache;
 }
 

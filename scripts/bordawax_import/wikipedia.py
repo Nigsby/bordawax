@@ -32,7 +32,16 @@ def get(url, timeout=30):
 
 
 def api(**k):
-    return json.loads(get("https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode({**k, "format": "json"})))
+    """Wikipedia API call; retries transient API errors (rate limits, lag, internal errors)."""
+    url = "https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode({**k, "format": "json"})
+    for attempt in range(4):
+        data = json.loads(get(url))
+        code = (data.get("error") or {}).get("code", "")
+        if code in ("ratelimited", "maxlag", "internal_api_error_DBQueryError", "readonly") or code.startswith("internal_api_error"):
+            time.sleep(5 * (attempt + 1))
+            continue
+        return data
+    raise RuntimeError(f"Wikipedia API kept failing ({code})")
 
 
 def wikitext(title):
@@ -355,7 +364,7 @@ def resolve(album):
         time.sleep(0.4)
         if text and infobox_ok(text, album): return title, text
     q = api(action="query", list="search", srsearch=f'"{t}" {a} album', srlimit=5)
-    for r in q["query"]["search"]:
+    for r in q.get("query", {}).get("search", []):
         title, text = wikitext(r["title"]); time.sleep(0.4)
         if text and infobox_ok(text, album): return title, text
     return None, None
@@ -400,7 +409,8 @@ def album_details(title, artist):
     """
     page, text = resolve({"title": title, "artist": artist})
     if not text:
-        return {"page": None, "tracks": [], "personnel": {"musicians": [], "production": []}, "year": None, "cover_url": None}
+        return {"page": None, "tracks": [], "personnel": {"musicians": [], "production": []}, "year": None, "cover_url": None,
+                "title": None, "artist": None}
     dw = all_writing_line(text) or ", ".join(dict.fromkeys(x for x in (lyrics_line(text), music_line(text)) if x))
     tracks = parse_tracklists(text, dw) or parse_numbered(text, dw)
     pers = parse_personnel(text) or {"musicians": [], "production": []}
@@ -410,4 +420,5 @@ def album_details(title, artist):
         cover = cover_url(text)
     except Exception:
         cover = None
-    return {"page": page, "tracks": tracks, "personnel": pers, "year": release_year(text), "cover_url": cover}
+    return {"page": page, "tracks": tracks, "personnel": pers, "year": release_year(text), "cover_url": cover,
+            "title": clean(infobox(text).get("name", "")) or None, "artist": clean(infobox(text).get("artist", "")) or None}

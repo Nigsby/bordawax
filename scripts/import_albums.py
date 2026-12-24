@@ -27,6 +27,7 @@ import argparse
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.request
 
@@ -36,6 +37,10 @@ from bordawax_import import covers, wikipedia  # noqa: E402
 from bordawax_import.catalog import Catalog  # noqa: E402
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+class DeployNotLive(Exception):
+    """The site doesn't serve the new album yet (its deploy hasn't finished)."""
 
 
 def api_request(base, token, path, method="GET"):
@@ -52,6 +57,8 @@ def api_request(base, token, path, method="GET"):
             message = json.loads(exc.read()).get("error")
         except Exception:
             message = None
+        if exc.code == 409 and "not in the deployed albums.json" in (message or ""):
+            raise DeployNotLive(message) from exc
         raise SystemExit(f"API {method} {path} failed: {exc.code} {message or exc.reason}") from exc
 
 
@@ -71,12 +78,18 @@ def plan_album(sub):
     slug = sub["album_slug"]
     details = wikipedia.album_details(sub["title"], sub["artist"])
     year = sub.get("year") or details["year"]
+    # Prefer Wikipedia's capitalisation when it names the same album (submissions are often typed in lower case).
+    title, artist = sub["title"].strip(), sub["artist"].strip()
+    if details.get("title") and wikipedia.norm(details["title"]) == wikipedia.norm(title):
+        title = details["title"]
+    if details.get("artist") and wikipedia.norm(details["artist"]) == wikipedia.norm(artist):
+        artist = details["artist"]
     entry = {
-        "artist": sub["artist"].strip(),
+        "artist": artist,
         "genre": sub.get("genre"),
         "label": (sub.get("label") or "").strip(),
         "note": (sub.get("note") or "").strip(),
-        "title": sub["title"].strip(),
+        "title": title,
         "year": int(year) if year else None,
     }
     tracks = [
@@ -130,9 +143,16 @@ def mark_imported(args):
     if not ready:
         print("No approved submissions are in the local albums.json yet.")
         return
+    waiting = 0
     for sub in ready:
-        api_request(args.api, token, f"/api/admin/import-queue/{sub['id']}/imported", method="POST")
-        print(f"Marked imported: {sub['album_slug']}")
+        try:
+            api_request(args.api, token, f"/api/admin/import-queue/{sub['id']}/imported", method="POST")
+            print(f"Marked imported: {sub['album_slug']}")
+        except DeployNotLive:
+            waiting += 1
+            print(f"Not live yet: {sub['album_slug']} (the deploy is still rolling out)")
+    if waiting:
+        print("Wait a minute or two for the deploy to finish, then run --mark-imported again.")
 
 
 def main():
@@ -162,10 +182,17 @@ def main():
             print(f"\nSKIP {sub.get('title')}: no album slug (approve it on the admin page first)")
             continue
         print(f"Fetching {sub['title']} - {sub['artist']}...", flush=True)
-        try:
-            plan = plan_album(sub)
-        except Exception as exc:
-            print(f"\nSKIP {sub['album_slug']}: lookup failed ({exc})")
+        plan = None
+        for attempt in range(2):  # one retry for transient network / API failures
+            try:
+                plan = plan_album(sub)
+                break
+            except Exception as exc:
+                if attempt:
+                    print(f"\nSKIP {sub['album_slug']}: lookup failed ({exc!r}); run the import again")
+                else:
+                    time.sleep(5)
+        if plan is None:
             continue
         catalog.validate(plan)
         if plan["slug"] in seen:
@@ -187,6 +214,8 @@ def main():
     print("\nWrote:")
     for path in written:
         print(f"  {path}")
+    print("\nCommit every file above, including the new ones (`git commit -a` alone skips them):")
+    print(f"  git add {' '.join(written)}")
     print(
         "\nNext: review with `git diff`, commit and push. Once the deploy is live, run\n"
         "  python3 scripts/import_albums.py --mark-imported\n"

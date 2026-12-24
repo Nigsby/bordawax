@@ -1,0 +1,152 @@
+{
+  "slug": "the-boatmans-call-nick-cave-and-the-bad-seeds",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Into My Arms",
+      "duration": "4:15",
+      "writer": "Nick Cave",
+      "credit": "Cave"
+    },
+    {
+      "number": 2,
+      "title": "Lime Tree Arbour",
+      "duration": "2:56",
+      "writer": "Nick Cave",
+      "credit": "Cave"
+    },
+    {
+      "number": 3,
+      "title": "People Ain't No Good",
+      "duration": "5:42",
+      "writer": "Nick Cave",
+      "credit": "Cave"
+    },
+    {
+      "number": 4,
+      "title": "Brompton Oratory",
+      "duration": "4:06",
+      "writer": "Nick Cave",
+      "credit": "Cave"
+    },
+    {
+      "number": 5,
+      "title": "There Is a Kingdom",
+      "duration": "4:52",
+      "writer": "Nick Cave",
+      "credit": "Cave"
+    },
+    {
+      "number": 6,
+      "title": "(Are You) The One That I've Been Waiting For?",
+      "duration": "4:05",
+      "writer": "Nick Cave",
+      "credit": "Cave"
+    },
+    {
+      "number": 7,
+      "title": "Where Do We Go Now But Nowhere?",
+      "duration": "5:46",
+      "writer": "Nick Cave",
+      "credit": "Cave"
+    },
+    {
+      "number": 8,
+      "title": "West Country Girl",
+      "duration": "2:45",
+      "writer": "Nick Cave",
+      "credit": "Cave"
+    },
+    {
+      "number": 9,
+      "title": "Black Hair",
+      "duration": "4:14",
+      "writer": "Nick Cave",
+      "credit": "Cave"
+    },
+    {
+      "number": 10,
+      "title": "Idiot Prayer",
+      "duration": "4:21",
+      "writer": "Nick Cave",
+      "credit": "Cave"
+    },
+    {
+      "number": 11,
+      "title": "Far from Me",
+      "duration": "5:33",
+      "writer": "Nick Cave",
+      "credit": "Cave"
+    },
+    {
+      "number": 12,
+      "title": "Green Eyes",
+      "duration": "3:32",
+      "writer": "Nick Cave",
+      "credit": "Cave"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Nick Cave",
+        "roles": "Vocals (1–17), piano (1–3, 8, 11–13, 15), organ (2, 5, 10, 11), keyboards (casio) (4), vibes (3), keyboard (14)"
+      },
+      {
+        "name": "Mick Harvey",
+        "roles": "Electric guitar (6, 10, 13, 14, 17), acoustic guitar (5, 7, 8, 12), bass (2), organ (6, 13, 14, 16, 17), vibes (3), bass organ (9), backing vocals (14), xylophone (16)"
+      },
+      {
+        "name": "Blixa Bargeld",
+        "roles": "Electric guitar (4, 5, 7, 10, 11, 13, 14, 16, 17), piano treatment (8), backing vocals (13–14)"
+      },
+      {
+        "name": "Martyn P. Casey",
+        "roles": "Bass (1, 3–8, 10, 11, 13–17), backing vocals (13)"
+      },
+      {
+        "name": "Conway Savage",
+        "roles": "Piano (5–7, 10, 14, 16, 17), backing vocals (5)"
+      },
+      {
+        "name": "Warren Ellis",
+        "roles": "Violin (3, 7–8, 10, 11), accordion (9), piano (9), looped violin (13)"
+      },
+      {
+        "name": "Jim Sclavunos",
+        "roles": "Drums (6), melodica (12), bells (5, 14), percussion (13), organ (15), bongos (16), tambourine (17)"
+      },
+      {
+        "name": "Thomas Wydler",
+        "roles": "Drums (2, 3, 5, 7, 8, 10, 11, 13–17), maracas (4), backing vocals (13)"
+      }
+    ],
+    "production": [
+      {
+        "name": "Flood",
+        "roles": "Producer, engineer, mixing"
+      },
+      {
+        "name": "Chris Scard",
+        "roles": "Co-producer, mixing"
+      },
+      {
+        "name": "Paul Corkett",
+        "roles": "Engineer"
+      },
+      {
+        "name": "Paul Hicks",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Paul Wright",
+        "roles": "Assistant engineer"
+      },
+      {
+        "name": "Nick Cave and the Bad Seeds",
+        "roles": "Additional production"
+      }
+    ]
+  }
+}

@@ -221,7 +221,7 @@ export const VERIFIED_ORIGINAL_COVERS = {
   [normKey("When We All Fall Asleep, Where Do We Go? Billie Eilish")]: "./assets/covers/when-we-all-fall-asleep-where-do-we-go-billie-eilish.jpg",
   [normKey("Who's Next The Who")]: "./assets/covers/whos-next-the-who.jpg",
   [normKey("At San Quentin Johnny Cash")]: "./assets/covers/at-san-quentin-johnny-cash.jpg",
-  [normKey("the boatman's call nick cave & the bad seeds")]: "./assets/covers/the-boatmans-call-nick-cave-and-the-bad-seeds.jpg",
+  [normKey("The Boatman's Call Nick Cave and the Bad Seeds")]: "./assets/covers/the-boatmans-call-nick-cave-and-the-bad-seeds.jpg",
 };
 
 // Purge legacy art cache key on module load
