@@ -97,7 +97,8 @@ class Catalog:
                 errors.append("a track has no title")
             dupes = sorted({t for t in titles if titles.count(t) > 1})
             if dupes:
-                errors.append(f"duplicate track titles (bonus tracks included?): {', '.join(dupes)}")
+                # A warning, not an error: some originals repeat a song (e.g. "San Quentin" on At San Quentin).
+                warnings.append(f"repeated track titles, check no bonus tracks were included: {', '.join(dupes)}")
             markup = sorted(
                 {
                     f"track {tr['number']} {field}"

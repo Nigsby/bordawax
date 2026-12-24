@@ -1,0 +1,113 @@
+{
+  "slug": "at-san-quentin-johnny-cash",
+  "source": "wikipedia",
+  "tracks": [
+    {
+      "number": 1,
+      "title": "Wanted Man",
+      "duration": "3:24",
+      "writer": "Bob Dylan",
+      "credit": "Dylan"
+    },
+    {
+      "number": 2,
+      "title": "Wreck of the Old 97",
+      "duration": "2:17",
+      "writer": "arranged by Cash, Bob Johnston, Norman Blake",
+      "credit": "Cash, Johnston, Blake"
+    },
+    {
+      "number": 3,
+      "title": "I Walk the Line",
+      "duration": "3:13",
+      "writer": "Johnny Cash",
+      "credit": "Cash"
+    },
+    {
+      "number": 4,
+      "title": "Darling Companion",
+      "duration": "6:10",
+      "writer": "John Sebastian",
+      "credit": "Sebastian"
+    },
+    {
+      "number": 5,
+      "title": "Starkville City Jail",
+      "duration": "2:01",
+      "writer": "Johnny Cash",
+      "credit": "Cash"
+    },
+    {
+      "number": 6,
+      "title": "San Quentin",
+      "duration": "4:07",
+      "writer": "Johnny Cash",
+      "credit": "Cash"
+    },
+    {
+      "number": 7,
+      "title": "San Quentin",
+      "duration": "3:13",
+      "writer": "Johnny Cash",
+      "credit": "Cash"
+    },
+    {
+      "number": 8,
+      "title": "A Boy Named Sue",
+      "duration": "3:53",
+      "writer": "Shel Silverstein",
+      "credit": "Silverstein"
+    },
+    {
+      "number": 9,
+      "title": "(There'll Be) Peace in the Valley",
+      "duration": "2:37",
+      "writer": "Thomas A. Dorsey",
+      "credit": "Dorsey"
+    },
+    {
+      "number": 10,
+      "title": "Folsom Prison Blues",
+      "duration": "1:29",
+      "writer": "Johnny Cash",
+      "credit": "Cash"
+    }
+  ],
+  "personnel": {
+    "musicians": [
+      {
+        "name": "Johnny Cash",
+        "roles": "Vocals, rhythm guitar, harmonica"
+      },
+      {
+        "name": "June Carter Cash",
+        "roles": "Vocals"
+      },
+      {
+        "name": "Carter Family",
+        "roles": "Vocals, autoharp, acoustic guitar"
+      },
+      {
+        "name": "Marshall Grant",
+        "roles": "Bass guitar"
+      },
+      {
+        "name": "W.S. Holland",
+        "roles": "Drums"
+      },
+      {
+        "name": "Carl Perkins",
+        "roles": "Rhythm guitar, lead guitar, vocals"
+      },
+      {
+        "name": "Bob Wootton",
+        "roles": "Lead guitar"
+      },
+      {
+        "name": "The Statler Brothers",
+        "roles": "Vocals"
+      }
+    ],
+    "production": []
+  }
+}

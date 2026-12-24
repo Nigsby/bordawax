@@ -220,6 +220,7 @@ export const VERIFIED_ORIGINAL_COVERS = {
   [normKey("Whatever People Say I Am, That's What I'm Not Arctic Monkeys")]: "./assets/covers/whatever-people-say-i-am-that-s-what-i-m-not-arctic-monkeys.jpg",
   [normKey("When We All Fall Asleep, Where Do We Go? Billie Eilish")]: "./assets/covers/when-we-all-fall-asleep-where-do-we-go-billie-eilish.jpg",
   [normKey("Who's Next The Who")]: "./assets/covers/whos-next-the-who.jpg",
+  [normKey("At San Quentin Johnny Cash")]: "./assets/covers/at-san-quentin-johnny-cash.jpg",
 };
 
 // Purge legacy art cache key on module load
@@ -680,6 +681,7 @@ const TRACK_SLUGS = new Set([
   "supa-dupa-fly-missy-elliott",
   "the-blueprint-2-jay-z",
   "the-chronic-dr-dre",
+  "at-san-quentin-johnny-cash",
 ]);
 
 const TRACK_SLUG_ALIASES = {
@@ -876,6 +878,7 @@ const TRACK_SLUG_ALIASES = {
   "supa-dupa-fly": "supa-dupa-fly-missy-elliott",
   "the-blueprint-2": "the-blueprint-2-jay-z",
   "the-chronic": "the-chronic-dr-dre",
+  "at-san-quentin": "at-san-quentin-johnny-cash",
 };
 
 /**
