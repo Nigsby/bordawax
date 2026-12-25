@@ -43,7 +43,7 @@ bordawax/
 │   ├── backup.js         # Nightly catalogue backup to R2
 │   ├── indexnow.js       # IndexNow submissions to Bing and other search engines
 │   └── pages/            # Server-rendered pages: album.js, list.js, sitemap.js, catalog.js, html.js
-├── migrations/           # D1 schema migrations (0001–0004)
+├── migrations/           # D1 schema migrations (0001–0006)
 ├── scripts/              # Album importer (Python), IndexNow sitemap submitter (not publicly served)
 ├── tests/                # node --test suites (consensus, community, auth, comments, pages)
 ├── robots.txt, site.webmanifest, favicon.ico, apple-touch-icon.png
@@ -116,6 +116,7 @@ Admins (`users.is_admin = 1`) get **Admin** in the account menu, `#/admin/<tab>`
 
 - **Submissions**: approve or reject suggested albums; rebuild the Community ranking.
 - **Imports**: approved albums with their import status, errors and warnings; **Import** / **Retry**.
+- **Albums**: every catalogue album, hidden ones included (`#/admin/albums`, search `#/admin/albums/q/<query>`, 50 per page). The editor (`#/admin/albums/<slug>`) changes title, artist, year, genre, label, note and the "Hand-checked (canonical)" flag; replaces the cover by upload or https URL (JPEG/PNG, at least 300 px, max 8 MB; iTunes and Wikimedia URLs bring their own 250 px thumbnail, otherwise the browser makes one and uploads it); edits, reorders, adds and removes tracks (renumbered automatically) and personnel. Albums ranked on a source list in `data/lists.json` can't be hidden or deleted; albums on user lists or with comments can't be deleted (hide them instead). The slug never changes. Every change is logged in `album_edits` with the full previous row (so a deleted album can be recreated) and shows on the site straight away in that isolate, within a minute elsewhere; saved edits are sent to IndexNow. API: `src/album-admin.js` (`/api/admin/albums[/<slug>[/cover|/thumb|/hide|/unhide]]`).
 - **Comments**: recent or reported (`#/admin/comments/reported`); remove with a reason, restore, or keep (mark reviewed).
 - **Users**: search by handle or name (`#/admin/users/<query>`), see comment counts and recent comments, block or unblock commenting.
 
@@ -167,6 +168,8 @@ node scripts/restore_catalog.mjs 2026-12-25 --remote --apply      # runs it
 
 D1 Time Travel (any minute in the last 30 days, whole database) remains the first choice for undoing a recent mistake; the backups cover the catalogue on its own and outlive Time Travel's window only if you copy them elsewhere.
 
+`0006_album_edits.sql` adds the `album_edits` audit table (Admin → Albums). It's additive (nothing existing changes), so it's safe to apply any time before the deploy; that deploy needs it, because every album edit writes to it: `npm run db:migrate:remote` first, then deploy.
+
 `0005_cover_thumbs.sql` adds `albums.thumb_key`. Apply it **before** the deploy that ships it (the new code reads the column), then run `node scripts/backfill_thumbs.mjs --remote`.
 
 `0003_comments.sql` only adds the `comments` and `comment_reports` tables and the `users.comments_blocked` column, so it is safe to apply before the deploy that ships comments (the current code ignores them).
@@ -205,7 +208,7 @@ All 195 albums in `albums.json` have a track file in `data/tracks/`. 17 are hand
 ### Catalogue in the database
 
 - [x] Move album details, tracks and covers into D1 and R2, with an **Import** button on the Admin page replacing the local importer (no commit or deploy per album).
-- [ ] Admin Albums tab: edit details, replace covers, fix tracks; hide or delete albums.
+- [x] Admin Albums tab: edit details, replace covers, fix tracks; hide or delete albums.
 - [x] Nightly catalogue backup to R2.
 - [ ] Retire the static catalogue files and the Python importer.
 
