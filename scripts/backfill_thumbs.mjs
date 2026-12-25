@@ -9,7 +9,8 @@
  *   node scripts/backfill_thumbs.mjs            # local D1 + R2 (wrangler dev state)
  *   node scripts/backfill_thumbs.mjs --remote   # production
  *
- * Safe to re-run: only rows with thumb_key IS NULL are touched.
+ * Safe to re-run: only rows with thumb_key IS NULL are touched, and progress is saved
+ * every 20 albums.
  */
 import { spawn } from "node:child_process";
 import fs from "node:fs";
@@ -44,26 +45,42 @@ const sql = (v) => `'${String(v).replace(/'/g, "''")}'`;
 const rows = await d1("SELECT slug, cover_key, cover_width FROM albums WHERE cover_key IS NOT NULL AND thumb_key IS NULL ORDER BY slug");
 console.log(`${rows.length} albums need a thumbnail (${target.slice(2)})`);
 
-const updates = [];
-let made = 0;
-for (const { slug, cover_key: key, cover_width: width } of rows) {
-  const original = path.join(work, path.basename(key));
-  const resized = path.join(work, `${slug}-thumb.jpg`);
-  await run("npx", ["wrangler", "r2", "object", "get", `${BUCKET}/${key}`, "--file", original, target]);
-  const resize = width && width <= THUMB_SIZE ? [] : ["-Z", String(THUMB_SIZE)]; // never upscale
-  await run("sips", ["-s", "format", "jpeg", "-s", "formatOptions", "82", ...resize, original, "--out", resized]);
-  const data = new Uint8Array(fs.readFileSync(resized));
-  if (!imageInfo(data).ext) throw new Error(`${slug}: sips produced an unreadable thumbnail`);
-  const thumbKey = await coverKey(data, ".jpg");
-  await run("npx", ["wrangler", "r2", "object", "put", `${BUCKET}/${thumbKey}`, "--file", resized, "--content-type", "image/jpeg", target]);
-  updates.push(`UPDATE albums SET thumb_key = ${sql(thumbKey)} WHERE slug = ${sql(slug)} AND thumb_key IS NULL;`);
-  made++;
-  if (made % 25 === 0) console.log(`  ${made} thumbnails made`);
-}
-
-if (updates.length) {
+// Rows are updated in batches as thumbnails are made, so an interrupted run keeps its progress.
+const BATCH = 20;
+let pending = [];
+const flush = async () => {
+  if (!pending.length) return;
   const file = path.join(work, "thumbs.sql");
-  fs.writeFileSync(file, `${updates.join("\n")}\n`);
+  fs.writeFileSync(file, `${pending.join("\n")}\n`);
   await run("npx", ["wrangler", "d1", "execute", DATABASE, target, "--file", file, "--yes"]);
+  pending = [];
+};
+
+let made = 0;
+const failed = [];
+for (const { slug, cover_key: key, cover_width: width } of rows) {
+  try {
+    const original = path.join(work, path.basename(key));
+    const resized = path.join(work, `${slug}-thumb.jpg`);
+    await run("npx", ["wrangler", "r2", "object", "get", `${BUCKET}/${key}`, "--file", original, target]);
+    const resize = width && width <= THUMB_SIZE ? [] : ["-Z", String(THUMB_SIZE)]; // never upscale
+    await run("sips", ["-s", "format", "jpeg", "-s", "formatOptions", "82", ...resize, original, "--out", resized]);
+    const data = new Uint8Array(fs.readFileSync(resized));
+    if (!imageInfo(data).ext) throw new Error("sips produced an unreadable thumbnail");
+    const thumbKey = await coverKey(data, ".jpg");
+    await run("npx", ["wrangler", "r2", "object", "put", `${BUCKET}/${thumbKey}`, "--file", resized, "--content-type", "image/jpeg", target]);
+    pending.push(`UPDATE albums SET thumb_key = ${sql(thumbKey)} WHERE slug = ${sql(slug)} AND thumb_key IS NULL;`);
+    made++;
+  } catch (err) {
+    // One bad cover or a network blip shouldn't stop the rest; re-run to retry these.
+    failed.push(slug);
+    console.error(`${slug}: ${String(err?.message || err).split("\n")[0]}`);
+  }
+  if (pending.length >= BATCH) {
+    await flush();
+    console.log(`  ${made} thumbnails made`);
+  }
 }
-console.log(`Done: ${made} thumbnails made.`);
+await flush();
+console.log(`Done: ${made} thumbnails made.${failed.length ? ` Failed (re-run to retry): ${failed.join(", ")}` : ""}`);
+if (failed.length) process.exitCode = 1;
