@@ -7,9 +7,11 @@
     "deploy": "wrangler deploy",
     "db:migrate:local": "wrangler d1 migrations apply bordawax --local",
     "db:migrate:remote": "wrangler d1 migrations apply bordawax --remote",
-    "test": "node --test tests/"
+    "test": "node --test tests/",
+    "build:css": "tailwindcss -c tailwind.config.cjs -i styles/tailwind.src.css -o styles/tailwind.css --minify"
   },
   "devDependencies": {
+    "tailwindcss": "^3.4.19",
     "wrangler": "4.177.0"
   }
 }

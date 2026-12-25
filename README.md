@@ -61,6 +61,7 @@ bordawax/
 - **`assets/covers/<slug>.(jpg|png)`** provides local cover art; albums without a local cover fall back to an iTunes lookup cached in `localStorage`.
 - **The catalogue of record is now D1**: the `albums` table (details, `tracks_json`, `personnel_json`, `track_source`, `cover_key`, `hidden`) and covers in the R2 bucket `bordawax-covers`, served at `/media/covers/<hash>.<ext>`. The archive reads `/api/catalog` and `/api/albums/<slug>/details`, falling back to the static files above (kept as a backup and for static previews) when the API isn't available. The Worker also falls back to the static files while the `albums` table is empty.
 - `node scripts/migrate_catalog.mjs [--remote]` copies the static catalogue into D1 and R2 (idempotent; albums imported from the admin page are untouched).
+- **Thumbnails**: each album also has a 250 px JPEG thumbnail (`thumb_key`, same R2 bucket), used by the archive grid and tables, My Lists, list pages and album links; the pop-up and album page use the full cover. Imports fetch the thumbnail from the cover's source (iTunes artwork size, Wikimedia `250px-` thumbnail). `node scripts/backfill_thumbs.mjs [--remote]` makes any missing ones from the full covers with macOS `sips`.
 
 ### Adding albums
 
@@ -153,6 +154,8 @@ npm run db:migrate:remote   # production: note a Time Travel bookmark first (wra
 
 `0004_catalog.sql` only adds the `albums` and `import_jobs` tables, so it is safe to apply before the deploy; then run `node scripts/migrate_catalog.mjs --remote` to fill them.
 
+`0005_cover_thumbs.sql` adds `albums.thumb_key`. Apply it **before** the deploy that ships it (the new code reads the column), then run `node scripts/backfill_thumbs.mjs --remote`.
+
 `0003_comments.sql` only adds the `comments` and `comment_reports` tables and the `users.comments_blocked` column, so it is safe to apply before the deploy that ships comments (the current code ignores them).
 
 ## Local Workflow
@@ -168,6 +171,12 @@ npx wrangler dev            # http://localhost:8787 ; DEV_LOGIN=1 in .dev.vars e
 ```
 
 A plain static server (`python3 -m http.server 8000`) still previews the archive itself; account features hide themselves when the API isn't available.
+
+Styles come from `styles/main.css` and a prebuilt Tailwind file, `styles/tailwind.css` (Tailwind 3, default theme; configured in `tailwind.config.cjs`, which also safelists the class names `js/ui.js` builds at runtime). After adding or changing Tailwind classes anywhere in `index.html`, `privacy.html`, `js/` or `src/`, rebuild it and commit the result; `npm test` fails while it is stale:
+
+```sh
+npm run build:css
+```
 
 Tests:
 
@@ -188,8 +197,8 @@ All 195 albums in `albums.json` have a track file in `data/tracks/`. 17 are hand
 
 ### Performance
 
-- [ ] Build the Tailwind CSS once instead of using the CDN script.
-- [ ] Serve small cover thumbnails in the grid and on list pages.
+- [x] Build the Tailwind CSS once instead of using the CDN script.
+- [x] Serve small cover thumbnails in the grid and on list pages.
 
 ### Review imported track files
 

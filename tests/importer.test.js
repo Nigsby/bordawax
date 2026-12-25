@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { GENRE_STYLES, normKey } from "../js/config.js";
-import { titleOk } from "../src/importer/covers.js";
+import { thumbUrl, titleOk } from "../src/importer/covers.js";
 import { imageInfo } from "../src/importer/image.js";
 import { validatePlan } from "../src/importer/validate.js";
 import * as w from "../src/importer/wikipedia.js";
@@ -216,4 +216,18 @@ test("image info: PNG dimensions, a real JPEG cover, and non-images", () => {
   assert.equal(jpeg.ext, ".jpg");
   assert.ok(jpeg.width > 0 && jpeg.height > 0);
   assert.deepEqual(imageInfo(new TextEncoder().encode("<html>nope</html>")), { ext: null, width: 0, height: 0 });
+});
+
+test("thumbUrl: iTunes artwork size, Wikimedia thumbnails, nothing for other hosts", () => {
+  assert.equal(thumbUrl("https://is1.mzstatic.com/image/thumb/x/1000x1000bb.jpg"), "https://is1.mzstatic.com/image/thumb/x/250x250bb.jpg");
+  assert.equal(
+    thumbUrl("https://upload.wikimedia.org/wikipedia/en/4/42/Beatles_-_Abbey_Road.jpg"),
+    "https://upload.wikimedia.org/wikipedia/en/thumb/4/42/Beatles_-_Abbey_Road.jpg/250px-Beatles_-_Abbey_Road.jpg"
+  );
+  assert.equal(
+    thumbUrl("https://upload.wikimedia.org/wikipedia/commons/a/a4/Cover.jpg?utm_source=en.wikipedia.org&utm_content=original"),
+    "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Cover.jpg/250px-Cover.jpg"
+  );
+  assert.equal(thumbUrl("https://upload.wikimedia.org/wikipedia/en/thumb/4/42/A.jpg/300px-A.jpg"), null);
+  assert.equal(thumbUrl("https://example.com/cover.jpg"), null);
 });

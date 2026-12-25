@@ -302,6 +302,16 @@ export function getCoverUrl(album) {
 }
 
 /**
+ * Returns the small (250 px) cover for grids, tables and lists: the album's catalogue
+ * thumbnail when it has one, else the full cover from getCoverUrl().
+ * @param {object} album
+ * @returns {string}
+ */
+export function getThumbUrl(album) {
+  return album?.thumb || getCoverUrl(album);
+}
+
+/**
  * Applies a resolved cover URL to matching grid/list sleeves and optional modal image.
  * @param {string} key
  * @param {string} url
@@ -311,7 +321,8 @@ export function getCoverUrl(album) {
  */
 export function applyArtToDOM(key, url, modalArtImg = null, selectedKey = null) {
   if (!url) return;
-  document.querySelectorAll(`img[data-art-key="${key}"]`).forEach((img) => {
+  // Sleeves already showing their catalogue thumbnail keep it (opening the modal passes the full cover).
+  document.querySelectorAll(`img[data-art-key="${key}"]:not([data-thumb])`).forEach((img) => {
     const bindHandlers = () => {
       img.onerror = () => img.classList.remove("loaded");
       img.onload = () => img.classList.add("loaded");

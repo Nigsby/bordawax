@@ -6,7 +6,7 @@
 import { getGenreStyle } from "../../js/config.js";
 import { loadAlbumDetails } from "../catalog-db.js";
 import { VISIBLE_SQL } from "../comments.js";
-import { coverPath, getAlbumView, listSlug } from "./catalog.js";
+import { coverPath, getAlbumView, listSlug, thumbPath } from "./catalog.js";
 import { SITE_ORIGIN, escapeHtml, isoDuration, pageShell, truncate } from "./html.js";
 
 const COMMENTS_SHOWN = 5;
@@ -129,7 +129,7 @@ export function albumBody(view, tracksDoc, comments) {
   const tracks = Array.isArray(tracksDoc?.tracks) ? tracksDoc.tracks : [];
   const musicians = tracksDoc?.personnel?.musicians || [];
   const production = tracksDoc?.personnel?.production || [];
-  const withCover = (a) => ({ ...a, cover: coverPath(a) });
+  const withCover = (a) => ({ ...a, cover: thumbPath(a) });
   const deepLink = `/#/album/${encodeURIComponent(album.slug)}`;
   const section = "rounded-2xl border border-zinc-800/80 bg-[#121216] p-4 sm:p-5";
   const h2 = "text-[11px] font-bold uppercase tracking-wider text-[#fa2d48]";

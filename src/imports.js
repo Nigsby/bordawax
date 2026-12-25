@@ -11,6 +11,7 @@ import { GENRE_STYLES, normKey } from "../js/config.js";
 import { VERIFIED_ORIGINAL_COVERS } from "../js/art.js";
 import { invalidateCatalog, upsertAlbumStatement } from "./catalog-db.js";
 import { HttpError, json } from "./http.js";
+import { THUMB_SIZE } from "./importer/covers.js";
 import { coverContentType, coverKey } from "./importer/image.js";
 import { planAlbum, validatePlan } from "./importer/index.js";
 import { submitToIndexNow } from "./indexnow.js";
@@ -146,13 +147,21 @@ export async function processImportJob(env, jobId) {
   }
 
   const { entry, cover } = plan;
-  const key = await coverKey(cover.data, cover.ext);
-  await env.COVERS.put(key, cover.data, { httpMetadata: { contentType: coverContentType(cover.ext), cacheControl: "public, max-age=31536000, immutable" } });
+  const put = async (image) => {
+    const imageKey = await coverKey(image.data, image.ext);
+    await env.COVERS.put(imageKey, image.data, {
+      httpMetadata: { contentType: coverContentType(image.ext), cacheControl: "public, max-age=31536000, immutable" },
+    });
+    return imageKey;
+  };
+  const key = await put(cover);
+  // Small covers are their own thumbnail; a missing thumbnail falls back to the full cover.
+  const thumbKey = cover.thumb ? await put(cover.thumb) : cover.width && cover.width <= THUMB_SIZE ? key : null;
   // The album row and the submission/list updates commit together.
   const albumRow = upsertAlbumStatement(env, {
     slug: plan.slug,
     ...entry,
-    cover: { key, width: cover.width, height: cover.height, source: cover.source },
+    cover: { key, width: cover.width, height: cover.height, source: cover.source, thumbKey },
     details: plan.tracks,
   });
   await completeImport(env, sub, [albumRow]);

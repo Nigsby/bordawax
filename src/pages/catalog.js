@@ -67,6 +67,11 @@ export function coverPath(album) {
   return getVerifiedCoverUrl(album).replace(/^\.\//, "/") || "";
 }
 
+/** Small (250 px) cover for list rows and album links, falling back to the full cover. */
+export function thumbPath(album) {
+  return album?.thumb || coverPath(album);
+}
+
 /**
  * Everything an album page needs, or null for an unknown slug.
  * @param {object} env

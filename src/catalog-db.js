@@ -26,7 +26,7 @@ async function readAsset(env, path) {
 async function albumRows(env) {
   try {
     const { results } = await env.DB.prepare(
-      "SELECT slug, title, artist, year, genre, label, note, cover_key, hidden, updated_at FROM albums ORDER BY slug"
+      "SELECT slug, title, artist, year, genre, label, note, cover_key, thumb_key, hidden, updated_at FROM albums ORDER BY slug"
     ).all();
     return results || [];
   } catch (err) {
@@ -38,8 +38,8 @@ async function albumRows(env) {
 const isoDate = (ms) => new Date(ms).toISOString().slice(0, 10);
 
 /**
- * The visible catalogue in the albums.json shape, plus a `cover` URL per album:
- * { source: "d1" | "static", updated, albums: { <slug>: { title, artist, year, genre, label, note, cover } } }.
+ * The visible catalogue in the albums.json shape, plus `cover` and `thumb` (250 px) URLs per album:
+ * { source: "d1" | "static", updated, albums: { <slug>: { title, artist, year, genre, label, note, cover, thumb } } }.
  * @param {object} env
  * @returns {Promise<{ source: string, updated: string | null, albums: Record<string, object> }>}
  */
@@ -61,13 +61,14 @@ export async function loadCatalogPayload(env) {
         label: r.label,
         note: r.note,
         cover: coverUrl(r.cover_key),
+        thumb: coverUrl(r.thumb_key),
       };
     }
     payload = { source: "d1", updated: latest ? isoDate(latest) : null, albums };
   } else {
     const doc = await readAsset(env, "data/albums.json");
     const albums = {};
-    for (const [slug, meta] of Object.entries(doc?.albums || {})) albums[slug] = { ...meta, cover: null };
+    for (const [slug, meta] of Object.entries(doc?.albums || {})) albums[slug] = { ...meta, cover: null, thumb: null };
     payload = { source: "static", updated: doc?.updated || null, albums };
   }
   cached = payload;
@@ -114,19 +115,19 @@ export async function loadAlbumDetails(env, slug) {
  * Prepared statement inserting (or updating) one album row. `hidden` and
  * `created_at` are kept on existing rows.
  * @param {object} env
- * @param {object} album { slug, title, artist, year, genre, label, note, cover: { key, width, height, source } | null, details: { source, tracks, personnel } }
+ * @param {object} album { slug, title, artist, year, genre, label, note, cover: { key, width, height, source, thumbKey } | null, details: { source, tracks, personnel } }
  * @returns {D1PreparedStatement}
  */
 export function upsertAlbumStatement(env, album) {
   const now = Date.now();
   return env.DB.prepare(
     `INSERT INTO albums (slug, title, artist, year, genre, label, note, cover_key, cover_width, cover_height, cover_source,
-                         tracks_json, personnel_json, track_source, created_at, updated_at)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                         thumb_key, tracks_json, personnel_json, track_source, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
      ON CONFLICT(slug) DO UPDATE SET title = excluded.title, artist = excluded.artist, year = excluded.year,
        genre = excluded.genre, label = excluded.label, note = excluded.note, cover_key = excluded.cover_key,
        cover_width = excluded.cover_width, cover_height = excluded.cover_height, cover_source = excluded.cover_source,
-       tracks_json = excluded.tracks_json, personnel_json = excluded.personnel_json, track_source = excluded.track_source,
+       thumb_key = excluded.thumb_key, tracks_json = excluded.tracks_json, personnel_json = excluded.personnel_json, track_source = excluded.track_source,
        updated_at = excluded.updated_at`
   ).bind(
     album.slug,
@@ -140,6 +141,7 @@ export function upsertAlbumStatement(env, album) {
     album.cover?.width ?? null,
     album.cover?.height ?? null,
     album.cover?.source ?? null,
+    album.cover?.thumbKey ?? null,
     JSON.stringify(album.details?.tracks || []),
     album.details?.personnel ? JSON.stringify(album.details.personnel) : null,
     album.details?.source ?? null,

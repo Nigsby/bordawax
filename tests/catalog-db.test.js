@@ -47,6 +47,7 @@ test("/api/catalog lists visible D1 albums in the albums.json shape with cover U
     label: "Label",
     note: "A note.",
     cover: "/media/covers/0123456789abcdef.png",
+    thumb: null,
   });
 });
 

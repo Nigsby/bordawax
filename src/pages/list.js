@@ -4,7 +4,7 @@
  * links to every album page.
  */
 
-import { coverPath, getListView, LIST_PAGES } from "./catalog.js";
+import { coverPath, getListView, LIST_PAGES, thumbPath } from "./catalog.js";
 import { SITE_ORIGIN, escapeHtml, pageShell, truncate } from "./html.js";
 
 const PAGE_CACHE = "public, max-age=300";
@@ -88,7 +88,7 @@ export function listBody(view) {
 
   const rows = view.albums
     .map(({ album, rank }) => {
-      const cover = coverPath(album);
+      const cover = thumbPath(album);
       const cr = view.consensusRank(album);
       return `<li class="flex items-center gap-3 border-b border-zinc-800/60 py-2.5 last:border-0">
           <span class="w-9 shrink-0 text-right font-mono text-sm font-black text-zinc-300">${rank}</span>

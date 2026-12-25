@@ -62,7 +62,7 @@ function mockFetch(overrides = {}) {
           { wrapperType: "collection", collectionName: "Test Album", artistName: "Test Artist", artworkUrl100: "https://is1.mzstatic.com/a/100x100bb.jpg", releaseDate: "1999-05-01T00:00:00Z" },
         ],
       }),
-    image: () => new Response(png(1000, 1000)),
+    image: (u) => new Response(String(u).includes("250x250bb") ? png(250, 250) : png(1000, 1000)),
     ...overrides,
   };
   io.fetch = async (url) => {
@@ -198,6 +198,11 @@ test("a queued job imports the album: D1 row, R2 cover, list items converted, In
   assert.ok(calls.includes("https://is1.mzstatic.com/a/1000x1000bb.jpg"));
   assert.ok(env.COVERS.objects.has(album.cover_key));
   assert.equal(env.COVERS.objects.get(album.cover_key).httpMetadata.contentType, "image/png");
+  // A 250 px thumbnail from the same iTunes artwork, stored alongside.
+  assert.ok(calls.includes("https://is1.mzstatic.com/a/250x250bb.jpg"));
+  assert.match(album.thumb_key, /^covers\/[0-9a-f]{16}\.png$/);
+  assert.notEqual(album.thumb_key, album.cover_key);
+  assert.ok(env.COVERS.objects.has(album.thumb_key));
 
   const sub = await DB.prepare("SELECT status, imported_at FROM album_submissions WHERE id = 'sub1'").first();
   assert.equal(sub.status, "imported");
@@ -209,6 +214,7 @@ test("a queued job imports the album: D1 row, R2 cover, list items converted, In
   // The new album is in the public catalogue straight away (this isolate's cache was dropped).
   const catalog = await (await worker.fetch(new Request("https://bordawax.com/api/catalog"), env)).json();
   assert.equal(catalog.albums["test-album-test-artist"].cover, `/media/${album.cover_key}`);
+  assert.equal(catalog.albums["test-album-test-artist"].thumb, `/media/${album.thumb_key}`);
   const page = await (await worker.fetch(new Request("https://bordawax.com/album/test-album-test-artist"), env)).text();
   assert.match(page, /Second Song/);
   // A redelivered message for a finished job does nothing.

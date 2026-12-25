@@ -12,7 +12,7 @@ import {
   getFilteredAlbums,
   LIST_YEARS,
 } from "./data.js";
-import { applyArtToDOM, getAlbumDetails, getCoverUrl, queueArtFetch } from "./art.js";
+import { applyArtToDOM, getAlbumDetails, getCoverUrl, getThumbUrl, queueArtFetch } from "./art.js";
 
 /** Cached DOM element handles used across UI rendering and event binding. */
 export const el = {
@@ -465,7 +465,7 @@ export function renderAll(state, callbacks = {}) {
         const style = getGenreStyle(a.genre);
         const badgeVal = getDisplayRank(a, state.list);
         const displayPos = isConsensus ? `#${consensusRank.get(a.key) ?? absIdx + 1}` : `#${badgeVal}`;
-        const cachedUrl = getCoverUrl(a);
+        const cachedUrl = getThumbUrl(a);
         const initials = getInitials(a.title, a.artist);
         return `
           <article data-album-key="${a.key}" class="album-card group relative flex cursor-pointer flex-col rounded-2xl border border-zinc-800/80 bg-[#121216] p-3 transition duration-200 hover:border-zinc-600/80 hover:bg-[#17171c]">
@@ -476,7 +476,7 @@ export function renderAll(state, callbacks = {}) {
                   <div class="absolute inset-0 m-auto h-1.5 w-1.5 rounded-full bg-[#09090b]"></div>
                 </div>
                 <div class="cover-art sleeve-placeholder relative z-10 flex h-20 w-20 flex-col justify-between overflow-hidden rounded-xl bg-gradient-to-br ${style.gradient} p-2 shadow-lg">
-                  <img data-art-key="${a.key}" src="${cachedUrl}" alt="${escapeHtml(a.title)} cover" onerror="this.classList.remove('loaded')" class="album-art-img ${cachedUrl ? "loaded" : ""} absolute inset-0 h-full w-full object-cover" loading="lazy" />
+                  <img data-art-key="${a.key}"${a.thumb ? " data-thumb" : ""} src="${cachedUrl}" alt="${escapeHtml(a.title)} cover" onerror="this.classList.remove('loaded')" class="album-art-img ${cachedUrl ? "loaded" : ""} absolute inset-0 h-full w-full object-cover" loading="lazy" />
                   <span class="relative z-10 self-start rounded bg-black/60 px-1.5 py-0.5 text-[10px] font-black leading-none text-white backdrop-blur-sm">${displayPos}</span>
                   <span class="relative z-10 self-end text-[11px] font-black tracking-wider text-white/75 drop-shadow">${cachedUrl ? "" : initials}</span>
                 </div>
@@ -510,7 +510,7 @@ export function renderAll(state, callbacks = {}) {
         const absIdx = startIdx + idx;
         const style = getGenreStyle(a.genre);
         const badgeVal = getDisplayRank(a, state.list);
-        const cachedUrl = getCoverUrl(a);
+        const cachedUrl = getThumbUrl(a);
         const initials = getInitials(a.title, a.artist);
         return `
           <tr data-album-key="${a.key}" class="cursor-pointer transition hover:bg-zinc-800/40">
@@ -519,7 +519,7 @@ export function renderAll(state, callbacks = {}) {
               <div class="flex items-center gap-3">
                 <div class="sleeve-placeholder relative h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-gradient-to-br ${style.gradient} flex items-center justify-center shadow">
                   <span class="text-[10px] font-black text-white/80">${initials}</span>
-                  <img data-art-key="${a.key}" src="${cachedUrl}" alt="${escapeHtml(a.title)}" onerror="this.classList.remove('loaded')" class="album-art-img ${cachedUrl ? "loaded" : ""} absolute inset-0 h-full w-full object-cover" loading="lazy" />
+                  <img data-art-key="${a.key}"${a.thumb ? " data-thumb" : ""} src="${cachedUrl}" alt="${escapeHtml(a.title)}" onerror="this.classList.remove('loaded')" class="album-art-img ${cachedUrl ? "loaded" : ""} absolute inset-0 h-full w-full object-cover" loading="lazy" />
                 </div>
                 <div class="min-w-0">
                   <div class="truncate font-semibold text-white"><a href="/album/${encodeURIComponent(a.key)}" data-album-link class="hover:underline">${escapeHtml(a.title)}</a></div>

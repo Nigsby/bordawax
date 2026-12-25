@@ -74,9 +74,40 @@ export async function itunesCover(title, artist, year = null) {
   return [null, null];
 }
 
+/** Width of the cover thumbnails used in the archive grid, tables and list pages. */
+export const THUMB_SIZE = 250;
+
 /**
- * Downloads the best available cover.
- * @returns {Promise<{ data: Uint8Array, ext: string, width: number, height: number, source: string } | null>}
+ * URL of a THUMB_SIZE version of a cover from the same source, or null:
+ * iTunes artwork comes in any size, and Wikimedia serves "<n>px-" thumbnails.
+ * @param {string} url
+ * @returns {string | null}
+ */
+export function thumbUrl(url) {
+  if (url.includes("1000x1000bb")) return url.replaceAll("1000x1000bb", `${THUMB_SIZE}x${THUMB_SIZE}bb`);
+  // Wikimedia URLs from the imageinfo API carry a tracking query string.
+  const m = url.split("?")[0].match(/^(https:\/\/upload\.wikimedia\.org\/wikipedia\/[^/]+)\/(?!thumb\/)([0-9a-f]\/[0-9a-f]{2})\/([^/]+)$/);
+  return m ? `${m[1]}/thumb/${m[2]}/${m[3]}/${THUMB_SIZE}px-${m[3]}` : null;
+}
+
+async function fetchThumb(url, width) {
+  // Covers this small are used as their own thumbnail.
+  if (!width || width <= THUMB_SIZE) return null;
+  const src = thumbUrl(url);
+  if (!src) return null;
+  try {
+    const data = await get(src);
+    const { ext, width: w, height: h } = imageInfo(data);
+    return ext ? { data, ext, width: w, height: h } : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+/**
+ * Downloads the best available cover, plus a THUMB_SIZE thumbnail when the source has one
+ * (`thumb` is null when the cover is small enough to use as it is, or no thumbnail came back).
+ * @returns {Promise<{ data: Uint8Array, ext: string, width: number, height: number, source: string, thumb: object | null } | null>}
  */
 export async function fetchCover(title, artist, year = null, wikipediaUrl = null) {
   const attempts = [];
@@ -98,7 +129,7 @@ export async function fetchCover(title, artist, year = null, wikipediaUrl = null
       continue;
     }
     const { ext, width, height } = imageInfo(data);
-    if (ext) return { data, ext, width, height, source: desc };
+    if (ext) return { data, ext, width, height, source: desc, thumb: await fetchThumb(url, width) };
   }
   return null;
 }

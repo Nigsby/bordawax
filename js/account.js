@@ -11,7 +11,7 @@
 
 import { GENRE_STYLES, getGenreStyle, getInitials } from "./config.js";
 import { ALL_CATALOG, CATALOG } from "./data.js";
-import { getCoverUrl } from "./art.js";
+import { getThumbUrl } from "./art.js";
 import { escapeHtml, showToast } from "./ui.js";
 
 const LOCAL_LIST_KEY = "bordawax_my_list";
@@ -103,7 +103,7 @@ export function onSessionChange(callback) {
 
 function albumThumb(album, size = "h-10 w-10") {
   const style = getGenreStyle(album?.genre);
-  const url = album ? getCoverUrl(album) : "";
+  const url = album ? getThumbUrl(album) : "";
   const initials = album ? getInitials(album.title, album.artist) : "?";
   return `<div class="relative ${size} shrink-0 overflow-hidden rounded-lg bg-gradient-to-br ${style.gradient} flex items-center justify-center">
     <span class="text-[10px] font-black text-white/80">${escapeHtml(initials)}</span>

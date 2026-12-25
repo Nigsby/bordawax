@@ -17,3 +17,5 @@ package-lock.json
 .wrangler/
 .dev.vars
 .dev.vars.*
+tailwind.config.cjs
+styles/tailwind.src.css
