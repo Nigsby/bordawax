@@ -40,6 +40,7 @@ bordawax/
 │   ├── imports.js        # Import jobs: admin API and the queue consumer
 │   ├── importer/         # Wikipedia, cover and validation code for imports
 │   ├── catalog-db.js     # Catalogue reads from D1 (static-file fallback)
+│   ├── backup.js         # Nightly catalogue backup to R2
 │   ├── indexnow.js       # IndexNow submissions to Bing and other search engines
 │   └── pages/            # Server-rendered pages: album.js, list.js, sitemap.js, catalog.js, html.js
 ├── migrations/           # D1 schema migrations (0001–0004)
@@ -154,6 +155,18 @@ npm run db:migrate:remote   # production: note a Time Travel bookmark first (wra
 
 `0004_catalog.sql` only adds the `albums` and `import_jobs` tables, so it is safe to apply before the deploy; then run `node scripts/migrate_catalog.mjs --remote` to fill them.
 
+### Catalogue backups
+
+Every night at 03:30 UTC (second cron in `wrangler.jsonc`, `src/backup.js`) the Worker writes every `albums` row, hidden ones included, as gzipped JSON to the R2 bucket at `backups/catalog/<YYYY-MM-DD>.json.gz`, keeping 30 days. Covers need no copy: their keys are content-hashed and never overwritten. Backups are not publicly served. To restore (upserts the backed-up rows; albums added since are left alone):
+
+```sh
+npx wrangler d1 time-travel info bordawax                         # note a bookmark first
+node scripts/restore_catalog.mjs 2026-12-25 --remote              # writes the SQL to review
+node scripts/restore_catalog.mjs 2026-12-25 --remote --apply      # runs it
+```
+
+D1 Time Travel (any minute in the last 30 days, whole database) remains the first choice for undoing a recent mistake; the backups cover the catalogue on its own and outlive Time Travel's window only if you copy them elsewhere.
+
 `0005_cover_thumbs.sql` adds `albums.thumb_key`. Apply it **before** the deploy that ships it (the new code reads the column), then run `node scripts/backfill_thumbs.mjs --remote`.
 
 `0003_comments.sql` only adds the `comments` and `comment_reports` tables and the `users.comments_blocked` column, so it is safe to apply before the deploy that ships comments (the current code ignores them).
@@ -193,7 +206,8 @@ All 195 albums in `albums.json` have a track file in `data/tracks/`. 17 are hand
 
 - [x] Move album details, tracks and covers into D1 and R2, with an **Import** button on the Admin page replacing the local importer (no commit or deploy per album).
 - [ ] Admin Albums tab: edit details, replace covers, fix tracks; hide or delete albums.
-- [ ] Nightly catalogue backup to R2; then retire the static catalogue files and the Python importer.
+- [x] Nightly catalogue backup to R2.
+- [ ] Retire the static catalogue files and the Python importer.
 
 ### Performance
 

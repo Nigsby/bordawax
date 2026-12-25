@@ -4,10 +4,12 @@
  * (/album/<slug>, /list/<slug>), /sitemap.xml and album covers in R2 (/media/*)
  * run this code first (see `assets.run_worker_first` in wrangler.jsonc). The
  * hourly cron rebuilds the Community ranking snapshot and removes expired
- * sessions and sign-in tokens; the queue consumer runs album imports.
+ * sessions and sign-in tokens, the nightly one backs up the catalogue to R2;
+ * the queue consumer runs album imports.
  */
 
 import { cleanupExpired } from "./auth.js";
+import { BACKUP_CRON, backupCatalog } from "./backup.js";
 import { handleMedia } from "./catalog-db.js";
 import { handleImportBatch } from "./imports.js";
 import { handleAlbumPage } from "./pages/album.js";
@@ -37,10 +39,18 @@ export default {
 
   /**
    * @param {ScheduledController} controller
-   * @param {{ DB: D1Database, ASSETS: Fetcher }} env
+   * @param {{ DB: D1Database, ASSETS: Fetcher, COVERS: R2Bucket }} env
    * @param {ExecutionContext} ctx
    */
   async scheduled(controller, env, ctx) {
+    if (controller.cron === BACKUP_CRON) {
+      ctx.waitUntil(
+        backupCatalog(env)
+          .then((r) => console.log(`Catalogue backed up: ${r.key} (${r.albums} albums, ${r.bytes} bytes, ${r.deleted} old removed)`))
+          .catch((err) => console.error("Catalogue backup failed:", err))
+      );
+      return;
+    }
     ctx.waitUntil(
       rebuildCommunity(env).then((r) =>
         console.log(`Community rebuilt: ${r.ballotCount} ballots, published=${r.published}`)

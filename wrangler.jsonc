@@ -53,8 +53,9 @@
     }
   ],
   "triggers": {
-    // Rebuild the Community ranking snapshot at the top of every hour (UTC).
-    "crons": ["0 * * * *"]
+    // Rebuild the Community ranking snapshot at the top of every hour (UTC), and back up
+    // the catalogue to R2 nightly at 03:30 UTC (BACKUP_CRON in src/backup.js).
+    "crons": ["0 * * * *", "30 3 * * *"]
   },
   "observability": {
     "enabled": true

@@ -86,6 +86,13 @@ export function createR2() {
     async head(key) {
       return objects.has(key) ? object(key, objects.get(key), false) : null;
     },
+    async list({ prefix = "" } = {}) {
+      const keys = [...objects.keys()].filter((k) => k.startsWith(prefix)).sort();
+      return { objects: keys.map((k) => object(k, objects.get(k), false)), truncated: false };
+    },
+    async delete(keys) {
+      for (const k of [].concat(keys)) objects.delete(k);
+    },
   };
 }
 
