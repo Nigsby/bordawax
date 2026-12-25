@@ -1068,12 +1068,13 @@ async function renderPublicList(handle, slug) {
 }
 
 // ---------------------------------------------------------------------------
-// Admin area: #/admin/submissions | imports | comments[/reported] | users[/:query]
+// Admin area: #/admin/submissions | imports | albums[/q/:query | /:slug] | comments[/reported] | users[/:query]
 // ---------------------------------------------------------------------------
 
 const ADMIN_TABS = [
   ["submissions", "Submissions"],
   ["imports", "Imports"],
+  ["albums", "Albums"],
   ["comments", "Comments"],
   ["users", "Users"],
 ];
@@ -1095,13 +1096,15 @@ function showAdminView(active, html) {
 /**
  * Routes #/admin/:tab/:arg to the right admin page.
  * @param {string} [tab]
- * @param {string} [arg] comments filter or users search query
+ * @param {string} [arg] comments filter, users search query, or album slug ("q" for an album search)
+ * @param {string} [arg2] album search query
  * @returns {Promise<void> | void}
  */
-function renderAdmin(tab = "submissions", arg = "") {
+function renderAdmin(tab = "submissions", arg = "", arg2 = "") {
   if (!account.user) return requireSignInView("Admin");
   if (!account.user.isAdmin) return showAccountView(panel(`<p class="text-sm text-zinc-400">Only the site admin can see this page.</p>`));
   if (tab === "imports") return renderAdminImports();
+  if (tab === "albums") return arg === "q" ? renderAdminAlbums(arg2 || "") : arg ? renderAdminAlbumEditor(arg) : renderAdminAlbums();
   if (tab === "comments") return renderAdminComments(arg === "reported" ? "reported" : "recent");
   if (tab === "users") return renderAdminUsers(arg);
   return renderAdminSubmissions();
@@ -1424,6 +1427,379 @@ async function renderAdminComments(filter = "recent") {
     return showAdminView("comments", `${header}${panel(`<p class="text-sm text-rose-300">${escapeHtml(err.message)}</p>`)}`);
   }
   draw();
+}
+
+// --- Albums: browse and edit the D1 catalogue (src/album-admin.js) ---
+
+const ALBUM_THUMB_PX = 250;
+const fieldInput =
+  "w-full rounded-lg border border-zinc-800 bg-[#09090b] px-2.5 py-1.5 text-xs text-zinc-100 placeholder-zinc-500 outline-none focus:border-zinc-600";
+const fieldLabel = "block text-[11px] font-semibold uppercase tracking-wider text-zinc-500";
+const albumBadge = (label, cls) => `<span class="inline-flex shrink-0 items-center rounded-full border px-2 py-0.5 text-[10px] font-bold ${cls}">${label}</span>`;
+let albumSearchTimer = null;
+
+/** fetch() for the album admin API that keeps field errors ({ errors }) on the thrown error. */
+async function albumApi(path, { method = "GET", body, raw } = {}) {
+  const res = await fetch(path, {
+    method,
+    credentials: "same-origin",
+    headers: raw ? { "Content-Type": raw.type } : body !== undefined ? { "Content-Type": "application/json" } : {},
+    body: raw || (body !== undefined ? JSON.stringify(body) : undefined),
+  });
+  const data = await res.json().catch(() => null);
+  if (!res.ok) {
+    const err = new ApiError(res.status, data?.error || `Request failed (${res.status})`);
+    err.errors = data?.errors || null;
+    throw err;
+  }
+  return data;
+}
+
+function albumBadges(a) {
+  return [
+    a.hidden ? albumBadge("Hidden", "border-rose-500/40 bg-rose-500/10 text-rose-200") : "",
+    a.track_source === "canonical" ? albumBadge("Hand-checked", "border-emerald-500/40 bg-emerald-500/10 text-emerald-200") : "",
+    a.inSourceLists ? albumBadge("On source lists", "border-sky-500/40 bg-sky-500/10 text-sky-200") : "",
+  ].join(" ");
+}
+
+function adminAlbumRow(a) {
+  const thumb = a.thumb
+    ? `<img src="${escapeHtml(a.thumb)}" alt="" loading="lazy" class="h-10 w-10 shrink-0 rounded object-cover" />`
+    : `<div class="h-10 w-10 shrink-0 rounded bg-zinc-800"></div>`;
+  return `<li class="flex items-center gap-3 border-b border-zinc-800/70 py-2 last:border-0">
+      ${thumb}
+      <div class="min-w-0 flex-1">
+        <div class="truncate text-sm font-semibold text-white">${escapeHtml(a.title)} <span class="font-normal text-zinc-400">&middot; ${escapeHtml(a.artist)}</span></div>
+        <div class="mt-0.5 flex flex-wrap items-center gap-1.5 text-[11px] text-zinc-500">${escapeHtml(a.year ?? "")} ${albumBadges(a)}</div>
+      </div>
+      <a href="#/admin/albums/${encodeURIComponent(a.slug)}" class="${smallBtn}">Edit</a>
+    </li>`;
+}
+
+/** #/admin/albums and #/admin/albums/q/<query>: search and page through every album. */
+async function renderAdminAlbums(query = "") {
+  showAdminView(
+    "albums",
+    panel(`<div class="flex flex-wrap items-center justify-between gap-2">
+        <h3 class="text-base font-bold text-white">Albums</h3>
+        <input id="adminAlbumSearch" value="${escapeHtml(query)}" maxlength="100" placeholder="Search title, artist or slug" aria-label="Search albums" class="${fieldInput} max-w-xs" />
+      </div>
+      <p id="adminAlbumCount" class="mt-1 text-xs text-zinc-500"></p>
+      <ul id="adminAlbumList" class="mt-2"><li class="py-2 text-sm text-zinc-400">Loading albums&hellip;</li></ul>
+      <button type="button" id="adminAlbumMore" class="${smallBtn} mt-3 hidden">Load more</button>`)
+  );
+  const search = document.getElementById("adminAlbumSearch");
+  const list = document.getElementById("adminAlbumList");
+  const more = document.getElementById("adminAlbumMore");
+  const count = document.getElementById("adminAlbumCount");
+  let offset = 0;
+  const load = async () => {
+    more.disabled = true;
+    let data;
+    try {
+      data = await albumApi(`/api/admin/albums?q=${encodeURIComponent(query)}&offset=${offset}`);
+    } catch (err) {
+      list.innerHTML = `<li class="py-2 text-sm text-rose-300">${escapeHtml(err.message)}</li>`;
+      return;
+    }
+    if (!offset) list.innerHTML = "";
+    list.insertAdjacentHTML("beforeend", data.albums.map(adminAlbumRow).join(""));
+    if (!data.total) list.innerHTML = `<li class="py-2 text-sm text-zinc-400">No albums found.</li>`;
+    offset += data.albums.length;
+    count.textContent = `${data.total} album${data.total === 1 ? "" : "s"}${query ? ` matching \u201c${query}\u201d` : ""}`;
+    more.classList.toggle("hidden", offset >= data.total);
+    more.disabled = false;
+  };
+  more.addEventListener("click", load);
+  search.addEventListener("input", () => {
+    clearTimeout(albumSearchTimer);
+    albumSearchTimer = setTimeout(() => {
+      const q = search.value.trim();
+      // replaceState keeps the search in the URL without re-rendering (and losing focus).
+      history.replaceState(null, "", q ? `#/admin/albums/q/${encodeURIComponent(q)}` : "#/admin/albums");
+      query = q;
+      offset = 0;
+      load();
+    }, 300);
+  });
+  if (query) search.focus();
+  await load();
+}
+
+function trackRowHtml(t, i) {
+  return `<tr data-track class="border-b border-zinc-800/70 align-top last:border-0">
+      <td class="py-1.5 pr-2 text-xs text-zinc-500" data-number>${i + 1}</td>
+      <td class="py-1.5 pr-2"><input data-k="title" value="${escapeHtml(t.title)}" maxlength="200" aria-label="Title" class="${fieldInput}" /></td>
+      <td class="w-20 py-1.5 pr-2"><input data-k="duration" value="${escapeHtml(t.duration)}" maxlength="5" placeholder="m:ss" aria-label="Duration" class="${fieldInput}" /></td>
+      <td class="py-1.5 pr-2"><input data-k="writer" value="${escapeHtml(t.writer)}" maxlength="300" aria-label="Writer" class="${fieldInput}" /></td>
+      <td class="py-1.5 pr-2"><input data-k="credit" value="${escapeHtml(t.credit)}" maxlength="300" aria-label="Credit" class="${fieldInput}" /></td>
+      <td class="whitespace-nowrap py-1.5 text-right">
+        <button type="button" data-move="-1" class="${smallBtn}" aria-label="Move up">&uarr;</button>
+        <button type="button" data-move="1" class="${smallBtn}" aria-label="Move down">&darr;</button>
+        <button type="button" data-remove class="${smallBtn} hover:border-rose-500/50 hover:text-rose-300" aria-label="Remove track">&times;</button>
+      </td>
+    </tr>`;
+}
+
+function personRowHtml(p) {
+  return `<li data-person class="flex gap-2 py-1">
+      <input data-k="name" value="${escapeHtml(p.name)}" maxlength="200" placeholder="Name" aria-label="Name" class="${fieldInput}" />
+      <input data-k="roles" value="${escapeHtml(p.roles)}" maxlength="300" placeholder="Roles" aria-label="Roles" class="${fieldInput}" />
+      <button type="button" data-remove class="${smallBtn} hover:border-rose-500/50 hover:text-rose-300" aria-label="Remove">&times;</button>
+    </li>`;
+}
+
+/** Scales an image so its longest side is ALBUM_THUMB_PX (keeping its shape) and returns a JPEG blob. */
+async function makeThumb(src) {
+  const img = new Image();
+  img.decoding = "async";
+  img.src = src;
+  await img.decode();
+  const scale = Math.min(1, ALBUM_THUMB_PX / Math.max(img.naturalWidth, img.naturalHeight));
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.max(1, Math.round(img.naturalWidth * scale));
+  canvas.height = Math.max(1, Math.round(img.naturalHeight * scale));
+  const ctx = canvas.getContext("2d");
+  ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+  return new Promise((resolve, reject) => canvas.toBlob((b) => (b ? resolve(b) : reject(new Error("Could not make a thumbnail"))), "image/jpeg", 0.82));
+}
+
+function formatEdit(e) {
+  return `<li class="flex justify-between gap-2 border-b border-zinc-800/70 py-1 text-xs last:border-0">
+      <span class="text-zinc-300">${escapeHtml(e.action)}${e.admin ? ` <span class="text-zinc-500">by @${escapeHtml(e.admin)}</span>` : ""}</span>
+      <span class="text-zinc-500">${formatDateTime(e.created_at)}</span>
+    </li>`;
+}
+
+/** #/admin/albums/<slug>: details, cover, tracks, personnel, hide/delete. */
+async function renderAdminAlbumEditor(slug) {
+  showAdminView("albums", panel(`<p class="text-sm text-zinc-400">Loading the album&hellip;</p>`));
+  let data;
+  try {
+    data = await albumApi(`/api/admin/albums/${encodeURIComponent(slug)}`);
+  } catch (err) {
+    return showAdminView("albums", panel(`<p class="text-sm text-rose-300">${escapeHtml(err.message)}</p><a href="#/admin/albums" class="${smallBtn} mt-3 inline-block">&larr; All albums</a>`));
+  }
+  if (location.hash !== `#/admin/albums/${encodeURIComponent(slug)}`) return;
+  const { album: a, usage, edits } = data;
+  const genres = Object.keys(GENRE_STYLES);
+  const genreOptions = [...(genres.includes(a.genre) ? [] : [`<option value="" selected>Choose a genre</option>`]), ...genres.map((g) => `<option value="${escapeHtml(g)}" ${g === a.genre ? "selected" : ""}>${escapeHtml(g)}</option>`)].join("");
+  const onSource = usage.sourceLists.length > 0;
+  const deleteBlockers = [
+    onSource ? `ranked on ${usage.sourceLists.join(", ")}` : "",
+    usage.userLists ? `on ${usage.userLists} user list${usage.userLists === 1 ? "" : "s"}` : "",
+    usage.comments ? `${usage.comments} comment${usage.comments === 1 ? "" : "s"}` : "",
+  ].filter(Boolean);
+  const people = a.personnel || { musicians: [], production: [] };
+  const field = (name, label, value, extra = "") =>
+    `<label class="block"><span class="${fieldLabel}">${label}</span><input name="${name}" value="${escapeHtml(value ?? "")}" ${extra} class="${fieldInput} mt-1" /></label>`;
+
+  showAdminView(
+    "albums",
+    `<div class="space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <a href="#/admin/albums" class="${smallBtn}">&larr; All albums</a>
+        <a href="/album/${encodeURIComponent(a.slug)}" target="_blank" rel="noopener" class="${smallBtn}">View album page</a>
+      </div>
+      <form id="albumEditForm" class="space-y-4" novalidate>
+        ${panel(`<div class="flex flex-wrap items-center gap-2"><h3 class="text-base font-bold text-white">${escapeHtml(a.title)} <span class="font-normal text-zinc-400">&middot; ${escapeHtml(a.artist)}</span></h3> ${albumBadges({ ...a, inSourceLists: onSource })}</div>
+          <p class="mt-1 text-[11px] text-zinc-500"><code class="text-zinc-300">${escapeHtml(a.slug)}</code> (the slug can't be changed)</p>
+          <div class="mt-3 grid gap-3 sm:grid-cols-2">
+            ${field("title", "Title", a.title, 'maxlength="200" required')}
+            ${field("artist", "Artist", a.artist, 'maxlength="200" required')}
+            ${field("year", "Year", a.year, 'inputmode="numeric" maxlength="4"')}
+            <label class="block"><span class="${fieldLabel}">Genre</span><select name="genre" class="${fieldInput} mt-1">${genreOptions}</select></label>
+            ${field("label", "Label", a.label, 'maxlength="200"')}
+            <label class="flex items-center gap-2 self-end text-xs text-zinc-300"><input type="checkbox" name="canonical" ${a.track_source === "canonical" ? "checked" : ""} /> Hand-checked (canonical) tracks</label>
+          </div>
+          <label class="mt-3 block"><span class="${fieldLabel}">Archive note</span><textarea name="note" maxlength="500" rows="3" class="${fieldInput} mt-1">${escapeHtml(a.note ?? "")}</textarea></label>`)}
+
+        ${panel(`<h3 class="text-base font-bold text-white">Cover</h3>
+          <div class="mt-3 flex flex-wrap gap-4">
+            <img id="albumCoverImg" src="${escapeHtml(a.cover || "")}" alt="" class="h-40 w-40 rounded-lg bg-zinc-800 object-cover ${a.cover ? "" : "hidden"}" />
+            <div class="min-w-0 flex-1 space-y-2 text-xs text-zinc-400">
+              <p id="albumCoverInfo">${a.cover ? `${escapeHtml(a.cover_width)}&times;${escapeHtml(a.cover_height)} &middot; ${escapeHtml(a.cover_source || "unknown source")}${a.thumb ? "" : " &middot; no thumbnail"}` : "No cover yet."}</p>
+              <label class="block"><span class="${fieldLabel}">Upload image (JPEG or PNG, at least 300 px)</span><input type="file" id="albumCoverFile" accept="image/jpeg,image/png" class="mt-1 text-xs text-zinc-300" /></label>
+              <div class="flex gap-2"><input id="albumCoverUrl" type="url" placeholder="https://…" aria-label="Image URL" class="${fieldInput}" /><button type="button" id="albumCoverUrlBtn" class="${smallBtn} whitespace-nowrap">Use image from URL</button></div>
+            </div>
+          </div>`)}
+
+        ${panel(`<div class="flex items-center justify-between gap-2"><h3 class="text-base font-bold text-white">Tracks</h3><button type="button" id="albumAddTrack" class="${smallBtn}">Add track</button></div>
+          <div class="mt-3 overflow-x-auto">
+            <table class="w-full text-left">
+              <thead><tr class="border-b border-zinc-800 text-[10px] uppercase tracking-wider text-zinc-500">
+                <th class="py-1.5 pr-2 font-semibold">#</th><th class="py-1.5 pr-2 font-semibold">Title</th><th class="py-1.5 pr-2 font-semibold">Length</th><th class="py-1.5 pr-2 font-semibold">Writer</th><th class="py-1.5 pr-2 font-semibold">Credit</th><th class="py-1.5"></th>
+              </tr></thead>
+              <tbody id="albumTracks">${a.tracks.map(trackRowHtml).join("")}</tbody>
+            </table>
+          </div>`)}
+
+        ${panel(`<h3 class="text-base font-bold text-white">Personnel</h3>
+          <div class="mt-3 grid gap-4 md:grid-cols-2">
+            ${["musicians", "production"]
+              .map(
+                (g) => `<div><div class="flex items-center justify-between"><span class="${fieldLabel}">${g === "musicians" ? "Musicians" : "Production"}</span><button type="button" data-add-person="${g}" class="${smallBtn}">Add</button></div>
+                  <ul data-people="${g}" class="mt-1">${(people[g] || []).map(personRowHtml).join("")}</ul></div>`
+              )
+              .join("")}
+          </div>`)}
+
+        ${panel(`<div id="albumErrors" class="mb-3 hidden rounded-lg border border-rose-500/40 bg-rose-500/10 p-3 text-xs text-rose-200"></div>
+          <div class="flex flex-wrap items-center gap-3">
+            <button type="submit" id="albumSave" class="rounded-lg bg-emerald-500/90 px-4 py-2 text-xs font-semibold text-black hover:bg-emerald-400">Save changes</button>
+            <span class="text-[11px] text-zinc-500">Changes show on the site straight away; reload the archive tab to see them there.</span>
+          </div>`)}
+      </form>
+
+      ${panel(`<h3 class="text-base font-bold text-rose-200">Danger zone</h3>
+        <div class="mt-3 flex flex-wrap items-start gap-4">
+          <div class="space-y-1">
+            <button type="button" id="albumHide" class="${smallBtn} hover:border-rose-500/50 hover:text-rose-300 disabled:cursor-not-allowed disabled:opacity-50" ${!a.hidden && onSource ? "disabled" : ""}>${a.hidden ? "Unhide album" : "Hide album"}</button>
+            ${!a.hidden && onSource ? `<p class="max-w-xs text-[11px] text-zinc-500">Can't hide: it's ranked on ${escapeHtml(usage.sourceLists.join(", "))}, so hiding it would break the rankings.</p>` : ""}
+          </div>
+          <div class="space-y-1">
+            <button type="button" id="albumDelete" class="${smallBtn} hover:border-rose-500/50 hover:text-rose-300 disabled:cursor-not-allowed disabled:opacity-50" ${deleteBlockers.length ? "disabled" : ""}>Delete album</button>
+            ${deleteBlockers.length ? `<p class="max-w-xs text-[11px] text-zinc-500">Can't delete: ${escapeHtml(deleteBlockers.join("; "))}. Hide it instead.</p>` : ""}
+          </div>
+        </div>
+        <h4 class="mt-4 ${fieldLabel}">Recent edits</h4>
+        <ul class="mt-1">${edits.length ? edits.map(formatEdit).join("") : `<li class="text-xs text-zinc-500">No edits yet.</li>`}</ul>`)}
+    </div>`
+  );
+
+  const form = document.getElementById("albumEditForm");
+  const tracks = document.getElementById("albumTracks");
+  const renumber = () => tracks.querySelectorAll("[data-number]").forEach((td, i) => (td.textContent = String(i + 1)));
+  tracks.addEventListener("click", (e) => {
+    const row = e.target.closest("[data-track]");
+    if (!row) return;
+    if (e.target.closest("[data-remove]")) row.remove();
+    const move = e.target.closest("[data-move]");
+    if (move) {
+      if (move.dataset.move === "-1" && row.previousElementSibling) row.previousElementSibling.before(row);
+      if (move.dataset.move === "1" && row.nextElementSibling) row.nextElementSibling.after(row);
+    }
+    renumber();
+  });
+  document.getElementById("albumAddTrack").addEventListener("click", () => {
+    tracks.insertAdjacentHTML("beforeend", trackRowHtml({ title: "", duration: "", writer: "", credit: "" }, tracks.children.length));
+    tracks.lastElementChild.querySelector("input").focus();
+  });
+  form.querySelectorAll("[data-people]").forEach((ul) => ul.addEventListener("click", (e) => e.target.closest("[data-remove]") && e.target.closest("[data-person]").remove()));
+  form.querySelectorAll("[data-add-person]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      const ul = form.querySelector(`[data-people="${btn.dataset.addPerson}"]`);
+      ul.insertAdjacentHTML("beforeend", personRowHtml({ name: "", roles: "" }));
+      ul.lastElementChild.querySelector("input").focus();
+    })
+  );
+
+  const values = (el) => Object.fromEntries([...el.querySelectorAll("[data-k]")].map((i) => [i.dataset.k, i.value]));
+  const errorBox = document.getElementById("albumErrors");
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const f = form.elements;
+    const body = {
+      title: f.title.value,
+      artist: f.artist.value,
+      year: f.year.value.trim(),
+      genre: f.genre.value,
+      label: f.label.value,
+      note: f.note.value,
+      track_source: f.canonical.checked ? "canonical" : "wikipedia",
+      tracks: [...tracks.querySelectorAll("[data-track]")].map(values),
+      personnel: Object.fromEntries(["musicians", "production"].map((g) => [g, [...form.querySelectorAll(`[data-people="${g}"] [data-person]`)].map(values)])),
+    };
+    form.querySelectorAll(".border-rose-500").forEach((el) => el.classList.remove("border-rose-500"));
+    errorBox.classList.add("hidden");
+    const save = document.getElementById("albumSave");
+    save.disabled = true;
+    try {
+      await albumApi(`/api/admin/albums/${encodeURIComponent(slug)}`, { method: "PUT", body });
+      showToast("Album saved");
+      renderAdminAlbumEditor(slug);
+    } catch (err) {
+      save.disabled = false;
+      const errors = err.errors || {};
+      // Highlight the inputs the field errors point at ("title", "tracks.3.duration", "personnel.musicians.2.name").
+      for (const key of Object.keys(errors)) {
+        const [group, n, k] = key.split(".");
+        let input = null;
+        if (group === "tracks" && n) input = tracks.children[Number(n) - 1]?.querySelector(`[data-k="${k || "title"}"]`);
+        else if (group === "personnel" && k) input = form.querySelector(`[data-people="${n}"]`)?.children[Number(k) - 1]?.querySelector(`[data-k="${key.split(".")[3] || "name"}"]`);
+        else input = f[group] || null;
+        input?.classList?.add("border-rose-500");
+      }
+      const items = Object.entries(errors).map(([k, m]) => `<li><code>${escapeHtml(k)}</code>: ${escapeHtml(m)}</li>`);
+      errorBox.innerHTML = `<p class="font-semibold">${escapeHtml(err.message)}</p>${items.length ? `<ul class="mt-1 list-disc pl-4">${items.join("")}</ul>` : ""}`;
+      errorBox.classList.remove("hidden");
+    }
+  });
+
+  // Covers: the server stores the image; when the source has no thumbnail the browser makes one.
+  const coverImg = document.getElementById("albumCoverImg");
+  const coverInfo = document.getElementById("albumCoverInfo");
+  const uploadThumb = async (src) => {
+    const blob = await makeThumb(src);
+    await albumApi(`/api/admin/albums/${encodeURIComponent(slug)}/thumb`, { method: "POST", raw: blob });
+  };
+  const sendCover = async (options, localSrc) => {
+    coverInfo.textContent = "Uploading…";
+    try {
+      const r = await albumApi(`/api/admin/albums/${encodeURIComponent(slug)}/cover`, { method: "POST", ...options });
+      coverImg.src = localSrc || r.cover;
+      coverImg.classList.remove("hidden");
+      let thumbNote = "";
+      if (r.needsThumb) {
+        coverInfo.textContent = "Making a thumbnail…";
+        try {
+          await uploadThumb(localSrc || r.cover);
+        } catch (err) {
+          thumbNote = ` · thumbnail failed: ${err.message}`;
+        }
+      }
+      coverInfo.textContent = `${r.width}×${r.height} · ${r.source}${thumbNote}`;
+      showToast("Cover replaced");
+    } catch (err) {
+      coverInfo.textContent = err.message;
+    }
+  };
+  document.getElementById("albumCoverFile").addEventListener("change", async (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    if (!["image/jpeg", "image/png"].includes(file.type)) return showToast("Choose a JPEG or PNG image");
+    const local = URL.createObjectURL(file);
+    await sendCover({ raw: file }, local);
+    e.target.value = "";
+  });
+  document.getElementById("albumCoverUrlBtn").addEventListener("click", () => {
+    const url = document.getElementById("albumCoverUrl").value.trim();
+    if (url) sendCover({ body: { url } });
+  });
+
+  document.getElementById("albumHide").addEventListener("click", async () => {
+    try {
+      await albumApi(`/api/admin/albums/${encodeURIComponent(slug)}/${a.hidden ? "unhide" : "hide"}`, { method: "POST" });
+      showToast(a.hidden ? "Album visible again" : "Album hidden");
+      renderAdminAlbumEditor(slug);
+    } catch (err) {
+      showToast(err.message);
+    }
+  });
+  document.getElementById("albumDelete").addEventListener("click", async () => {
+    const typed = window.prompt(`This deletes ${a.title} from the catalogue. Type the slug (${a.slug}) to confirm.`);
+    if (typed === null) return;
+    if (typed.trim() !== a.slug) return showToast("The slug didn't match; nothing was deleted");
+    try {
+      await albumApi(`/api/admin/albums/${encodeURIComponent(slug)}`, { method: "DELETE" });
+      showToast("Album deleted");
+      location.hash = "#/admin/albums";
+    } catch (err) {
+      showToast(err.message);
+    }
+  });
 }
 
 // --- Users: search, comment counts, blocking ---
@@ -1815,7 +2191,7 @@ function route() {
   if (parts[0] === "my-lists" && parts.length === 1) return renderMyLists();
   if (parts[0] === "my-lists" && parts.length === 2) return renderEditor(parts[1]);
   if (parts[0] === "u" && parts.length === 3) return renderPublicList(parts[1], parts[2]);
-  if (parts[0] === "admin") return renderAdmin(parts[1], parts[2]);
+  if (parts[0] === "admin") return renderAdmin(parts[1], parts[2], parts[3]);
   if (parts[0] === "account" && parts.length === 1) return renderAccount();
   if (parts[0] === "verify" && parts.length === 2) return renderVerify(parts[1]);
   if (parts[0] === "reset" && parts.length === 2) return renderReset(parts[1]);
