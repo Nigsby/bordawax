@@ -1164,7 +1164,7 @@ async function renderAdminSubmissions(status = "pending") {
     <div class="mb-4 flex flex-wrap items-end justify-between gap-3">
       <div>
         <h3 class="text-base font-bold text-white">Review submissions</h3>
-        <p class="mt-1 text-sm text-zinc-400">Approved albums are imported with <code class="text-zinc-300">scripts/import_albums.py</code>, which fetches the cover, tracks and credits, validates them and updates the catalogue.</p>
+        <p class="mt-1 text-sm text-zinc-400">Approving an album starts its import (cover, tracks and credits, checked and published); follow it under <a href="#/admin/imports" class="text-zinc-200 underline hover:text-white">Imports</a>.</p>
       </div>
       <button id="rebuildCommunityBtn" type="button" class="rounded-xl border border-fuchsia-500/40 bg-fuchsia-500/10 px-3 py-2 text-xs font-semibold text-fuchsia-200 hover:bg-fuchsia-500/20">Rebuild Community now</button>
     </div>
@@ -1193,7 +1193,7 @@ async function renderAdminSubmissions(status = "pending") {
           method: "POST",
           body: { albumSlug: form.albumSlug.value, genre: form.genre.value, label: form.label.value, note: form.note.value },
         });
-        showToast(`Approved as ${r.albumSlug}`);
+        showToast(r.job ? `Approved as ${r.albumSlug}, import queued` : `Approved as ${r.albumSlug}`);
         renderAdminSubmissions(status);
       } catch (err) {
         showToast(err.message);
@@ -1213,60 +1213,109 @@ async function renderAdminSubmissions(status = "pending") {
   });
 }
 
-// --- Imports: approved submissions waiting for scripts/import_albums.py ---
+// --- Imports: approved submissions, imported by the queue consumer (src/imports.js) ---
 
-const IMPORT_COMMANDS = [
-  ["Preview (no changes)", "cortex secret run --map bordawax_import_token=BORDAWAX_IMPORT_TOKEN -- python3 scripts/import_albums.py --dry-run"],
-  ["Import into data/ (then commit, push and deploy)", "cortex secret run --map bordawax_import_token=BORDAWAX_IMPORT_TOKEN -- python3 scripts/import_albums.py"],
-  ["After the deploy is live, mark them imported", "cortex secret run --map bordawax_import_token=BORDAWAX_IMPORT_TOKEN -- python3 scripts/import_albums.py --mark-imported"],
-];
+const IMPORT_POLL_MS = 3000;
+let importPollTimer = null;
 
-async function renderAdminImports() {
-  showAdminView("imports", panel(`<p class="text-sm text-zinc-400">Loading the import queue&hellip;</p>`));
+const IMPORT_STATES = {
+  waiting: ["Waiting", "border-zinc-600/60 bg-zinc-500/10 text-zinc-300"],
+  queued: ["Queued", "border-sky-500/40 bg-sky-500/10 text-sky-200"],
+  running: ["Importing", "border-amber-500/40 bg-amber-500/10 text-amber-200"],
+  done: ["Imported", "border-emerald-500/40 bg-emerald-500/10 text-emerald-200"],
+  failed: ["Failed", "border-rose-500/40 bg-rose-500/10 text-rose-200"],
+};
+
+function importState(s) {
+  if (s.status === "imported") return "done";
+  return s.job?.status || "waiting";
+}
+
+function importChip(state) {
+  const [label, cls] = IMPORT_STATES[state] || IMPORT_STATES.waiting;
+  return `<span class="inline-flex shrink-0 items-center gap-1 rounded-full border px-2 py-0.5 text-[10px] font-bold ${cls}">${
+    state === "queued" || state === "running" ? `<span class="h-1.5 w-1.5 animate-pulse rounded-full bg-current"></span>` : ""
+  }${label}</span>`;
+}
+
+function importRow(s) {
+  const state = importState(s);
+  const warnings = s.job?.warnings || [];
+  const action =
+    state === "done"
+      ? `<a href="/album/${encodeURIComponent(s.albumSlug)}" class="${smallBtn} inline-block">View album</a>`
+      : state === "waiting" || state === "failed"
+        ? `<button type="button" data-import="${escapeHtml(s.id)}" class="rounded-lg bg-emerald-500/90 px-3 py-1.5 text-xs font-semibold text-black hover:bg-emerald-400">${state === "failed" ? "Retry" : "Import"}</button>`
+        : "";
+  return `<tr class="border-b border-zinc-800/70 align-top last:border-0">
+      <td class="py-2.5 pr-3">
+        <div class="text-sm font-semibold text-white">${escapeHtml(s.title)} <span class="font-normal text-zinc-400">&middot; ${escapeHtml(s.artist)}</span></div>
+        <div class="mt-0.5 text-[11px] text-zinc-500"><code class="text-zinc-300">${escapeHtml(s.albumSlug || "")}</code> &middot; ${escapeHtml(s.genre || "")}${
+          s.job?.attempts > 1 ? ` &middot; attempt ${s.job.attempts}` : ""
+        }</div>
+      </td>
+      <td class="py-2.5 pr-3">${importChip(state)}</td>
+      <td class="py-2.5 pr-3 text-xs">
+        ${s.job?.error ? `<p class="${state === "failed" ? "text-rose-300" : "text-zinc-400"}">${escapeHtml(s.job.error)}</p>` : ""}
+        ${warnings.length ? `<ul class="mt-1 list-disc space-y-0.5 pl-4 text-amber-200/90">${warnings.map((x) => `<li>${escapeHtml(x)}</li>`).join("")}</ul>` : ""}
+      </td>
+      <td class="py-2.5 text-right">${action}</td>
+    </tr>`;
+}
+
+async function renderAdminImports({ quiet = false } = {}) {
+  clearTimeout(importPollTimer);
+  if (!quiet) showAdminView("imports", panel(`<p class="text-sm text-zinc-400">Loading the import queue&hellip;</p>`));
   let data;
   try {
-    data = await api("/api/admin/submissions?status=approved");
+    data = await api("/api/admin/imports");
   } catch (err) {
     return showAdminView("imports", panel(`<p class="text-sm text-rose-300">${escapeHtml(err.message)}</p>`));
   }
+  // The admin may have moved on while the request was in flight.
+  if (!location.hash.startsWith("#/admin/imports")) return;
   const rows = data.submissions.length
-    ? data.submissions
-        .map(
-          (s) => `<li class="flex flex-wrap items-baseline justify-between gap-2 border-b border-zinc-800/70 py-2 last:border-0">
-            <span class="text-sm text-white">${escapeHtml(s.title)} <span class="text-zinc-400">&middot; ${escapeHtml(s.artist)}</span></span>
-            <span class="text-[11px] text-zinc-500"><code class="text-zinc-300">${escapeHtml(s.album_slug || "")}</code> &middot; ${escapeHtml(s.genre || "")}</span>
-          </li>`
-        )
-        .join("")
-    : `<li class="py-2 text-sm text-zinc-400">Nothing approved is waiting to be imported.</li>`;
-  const commands = IMPORT_COMMANDS.map(
-    ([label, cmd]) => `<div>
-      <div class="mb-1 text-[11px] font-semibold text-zinc-400">${escapeHtml(label)}</div>
-      <div class="flex items-start gap-2">
-        <code class="block flex-1 overflow-x-auto whitespace-pre rounded-lg border border-zinc-800 bg-[#09090b] px-3 py-2 font-mono text-[11px] text-zinc-200">${escapeHtml(cmd)}</code>
-        <button type="button" data-copy="${escapeHtml(cmd)}" class="shrink-0 rounded-lg border border-zinc-700 px-2.5 py-1.5 text-[11px] font-semibold text-zinc-300 hover:text-white">Copy</button>
-      </div>
-    </div>`
-  ).join("");
+    ? data.submissions.map(importRow).join("")
+    : `<tr><td colspan="4" class="py-2 text-sm text-zinc-400">Nothing approved is waiting to be imported.</td></tr>`;
+  const recent = (data.recentJobs || [])
+    .map(
+      (j) => `<li class="flex flex-wrap items-baseline justify-between gap-2 border-b border-zinc-800/70 py-1.5 last:border-0">
+        <span class="text-xs text-zinc-300">${escapeHtml(j.title || j.slug)} <span class="text-zinc-500">&middot; ${escapeHtml(j.artist || "")}</span></span>
+        <span class="flex items-center gap-2 text-[11px] text-zinc-500">${formatDateTime(j.createdAt)} ${importChip(j.status)}</span>
+      </li>`
+    )
+    .join("");
   showAdminView(
     "imports",
     `<div class="space-y-4">
-      ${panel(`<h3 class="text-base font-bold text-white">Approved, waiting to import (${data.submissions.length})</h3><ul class="mt-2">${rows}</ul>`)}
-      ${panel(`<h3 class="text-base font-bold text-white">Run the importer locally</h3>
-        <p class="mt-1 text-xs text-zinc-400">From the repository root. The script fetches covers, tracks and credits, validates them and updates the catalogue.</p>
-        <div class="mt-3 space-y-3">${commands}</div>`)}
+      ${panel(`<h3 class="text-base font-bold text-white">Imports</h3>
+        <p class="mt-1 text-sm text-zinc-400">Approving an album imports it automatically: the tracks, credits and cover are fetched from Wikipedia and iTunes, checked, and published to the catalogue. Failed imports can be retried.</p>
+        ${data.queueConfigured ? "" : `<p class="mt-2 text-xs text-rose-300">The import queue isn't configured on this deployment, so imports can't run.</p>`}
+        <div class="mt-3 overflow-x-auto">
+          <table class="w-full text-left">
+            <thead><tr class="border-b border-zinc-800 text-[10px] uppercase tracking-wider text-zinc-500">
+              <th class="py-1.5 pr-3 font-semibold">Album</th><th class="py-1.5 pr-3 font-semibold">Status</th><th class="py-1.5 pr-3 font-semibold">Details</th><th class="py-1.5"></th>
+            </tr></thead>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>`)}
+      ${recent ? panel(`<h3 class="text-base font-bold text-white">Recent import jobs</h3><ul class="mt-2">${recent}</ul>`) : ""}
     </div>`
   );
-  view.account.querySelectorAll("[data-copy]").forEach((btn) =>
+  view.account.querySelectorAll("[data-import]").forEach((btn) =>
     btn.addEventListener("click", async () => {
+      btn.disabled = true;
       try {
-        await navigator.clipboard.writeText(btn.dataset.copy);
-        showToast("Copied");
-      } catch (_) {
-        showToast("Copy failed; select the command instead");
+        await api(`/api/admin/imports/${encodeURIComponent(btn.dataset.import)}`, { method: "POST" });
+        showToast("Import queued");
+      } catch (err) {
+        showToast(err.message);
       }
+      renderAdminImports({ quiet: true });
     })
   );
+  const busy = data.submissions.some((s) => ["queued", "running"].includes(importState(s)));
+  if (busy) importPollTimer = setTimeout(() => location.hash.startsWith("#/admin/imports") && renderAdminImports({ quiet: true }), IMPORT_POLL_MS);
 }
 
 // --- Comments moderation ---

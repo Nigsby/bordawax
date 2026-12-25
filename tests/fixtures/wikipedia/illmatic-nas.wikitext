@@ -1,0 +1,647 @@
+{{Use mdy dates|date=April 2013}}
+{{good article}}
+{{Infobox album
+| name         = Illmatic
+| type         = studio
+| artist       = [[Nas]]
+| cover        = IllmaticNas.jpg
+| alt          = A photo of Nas as a child, superimposed upon a photo of a city block.
+| released     = April 19, 1994
+| recorded     = 1992–1993<ref>{{cite web|url=https://www.legacyrecordings.com/2021/06/24/legacy-recordings-celebrates-25th-anniversary-of-nas-it-was-written-with-newly-expanded-digital-edition/|title=Legacy Recordings Celebrates 25th Anniversary of Nas 'It Was Written' with Newly Expanded Digital Edition|publisher=[[Legacy Recordings]]|date=June 24, 2021|access-date=June 25, 2021|archive-date=June 25, 2021|archive-url=https://web.archive.org/web/20210625145427/https://www.legacyrecordings.com/2021/06/24/legacy-recordings-celebrates-25th-anniversary-of-nas-it-was-written-with-newly-expanded-digital-edition/|url-status=live}}</ref>
+| studio       = {{hlist|Battery|[[Unique Recording Studios|Unique]]|[[Chung King Studios|Chung King]]|[[D&D Studios|D&D Recording]] (New York)<ref name="huey" />}}
+| genre        = {{hlist|[[East Coast hip-hop]]|[[boom bap]]|[[jazz rap]]<ref>{{cite web|last1=Auarez|first1=Gary|last2=Kaye|first2=Ben|title=the meadows music festival gave queens one hell of a hip-hop homecoming|url=https://consequence.net/2017/09/meadows-music-festival-gave-queens-one-hell-of-a-hip-hop-homecoming/|website=[[consequence (publication)|consequence]]|date=September 18, 2017|access-date=February 9, 2025}}</ref>|[[hardcore hip-hop]]|[[conscious rap]]|[[gangsta rap]]}}
+| length       = 39:48
+| label        = [[Columbia Records|Columbia]]
+| producer     = {{hlist|[[DJ Premier]]|Faith N.|[[Large Professor]]|[[L.E.S. (music producer)|L.E.S.]]|Nas|[[Pete Rock]]|[[Q-Tip (musician)|Q-Tip]]}}
+| prev_title   = 
+| prev_year    = 
+| next_title   = [[It Was Written]]
+| next_year    = 1996
+| misc         = {{Singles
+ | name        = Illmatic
+ | type        = studio
+ | single1     = [[Halftime (song)|Halftime]]
+ | single1date = October 13, 1992
+ | single2     = [[It Ain't Hard to Tell]]
+ | single2date = January 18, 1994
+ | single3     = [[Life's a Bitch (song)|Life's a Bitch]]
+ | single3date = April 19, 1994
+ | single4     = [[The World Is Yours (Nas song)|The World Is Yours]]
+ | single4date = May 31, 1994
+ | single5     = [[One Love (Nas song)|One Love]]
+ | single5date = October 25, 1994
+}}
+}}
+'''''Illmatic''''' is the debut [[studio album]] by the American rapper [[Nas]], released on April 19, 1994, through [[Columbia Records]]. After signing with the label with the help of [[MC Serch]], Nas recorded the album in 1992 and 1993 at [[Chung King Studios]], [[D&D Studios|D&D Recording]], Battery Studios, and [[Unique Recording Studios]] in New York City. The album's production was handled by [[DJ Premier]], [[Large Professor]], [[Pete Rock]], [[Q-Tip (musician)|Q-Tip]], [[L.E.S. (music producer)|L.E.S.]], and Nas himself. Styled as a [[hardcore hip-hop]] album, ''Illmatic'' features [[multisyllabic rhymes|multi-syllabic]] [[internal rhyme]]s and inner-city narratives based on Nas's experiences growing up in the [[Queensbridge Houses]] in [[Queens]], New York. He started writing lyrics for the album when he was 16 years old.<ref>{{Cite web |last=Bandini |date=2017-09-28 |title=Nas Was Only 16 When He Wrote Illmatic. He Reminisces On The Music That Made Him (Video) |url=https://ambrosiaforheads.com/2017/09/nas-takes-a-walk-down-memory-lane-with-tims-for-a-new-generation-video/ |access-date=2025-03-23 |website=Ambrosia For Heads |language=en-US}}</ref><ref>{{Cite web |date=2018-02-01 |title=Nas Reveals 'Illmatic' Took Him At Least Four Years to Create |url=https://djbooth.net/features/2018-02-01-nas-illmatic-four-year-creation/ |access-date=2025-03-23 |website=DJBooth |language=en-US}}</ref>
+
+The album debuted at number&nbsp;12 on the US [[Billboard 200|''Billboard'' 200]] chart, selling 59,000&nbsp;copies in its first week. Initial sales fell below expectations and its five singles failed to achieve significant chart success. Despite the album's low initial sales, ''Illmatic'' received rave reviews from most music critics, who praised its production and Nas's lyricism. On January 17, 1996, the album was certified [[RIAA certification|gold]] by the [[Recording Industry Association of America]], and on December 11, 2001, it earned a platinum certification after shipping 1,000,000&nbsp;copies in the United States. As of February 6, 2019, the album had sold 2&nbsp;million copies in the United States.
+
+Since its initial reception, ''Illmatic'' has been acclaimed by writers and music critics as a landmark album in [[East Coast hip-hop]]. Its influence on subsequent hip-hop artists has been attributed to the album's production and Nas's lyricism, and contributed to the revival of the [[East Coast Renaissance|New York City rap scene]], introducing a number of stylistic trends to the region. The album is widely regarded as one of the greatest and most influential hip-hop albums of all time, appearing on numerous best album lists by critics and publications.<ref>{{cite news|last1=Petrusich|first1=Amanda|author-link=Amanda Petrusich|title=Pop and Rock Listings: Nas|url=http://www.nytimes.com/2008/12/26/arts/music/26pop.html|work=[[The New York Times]]|date=December 26, 2008|archive-url=https://web.archive.org/web/20170503152915/http://www.nytimes.com/2008/12/26/arts/music/26pop.html|archive-date=May 3, 2017|access-date=January 8, 2025|url-status=live}}</ref> ''[[Billboard (magazine)|Billboard]]'' wrote in 2015 that "''Illmatic'' is widely seen as the best hip-hop album ever".<ref>{{cite magazine|url=https://www.billboard.com/photos/6723017/the-10-best-rappers-of-all-time|title=The 10 Best Rappers of All Time|author=<!--Not stated-->|magazine=[[Billboard (magazine)|Billboard]]|quote=20 years later, ''Illmatic'' is widely seen as the best hip-hop album ever, a flawless blend of vivid street poetry and dream-team producers{{nbsp}}....|date=November 12, 2015|access-date=June 11, 2021|archive-date=May 14, 2019|archive-url=https://web.archive.org/web/20190514010342/https://www.billboard.com/photos/6723017/the-10-best-rappers-of-all-time|url-status=live}}</ref> In 2020, the album was ranked by ''[[Rolling Stone]]'' at number 44 on its list of [[the 500 Greatest Albums of All Time]], and in the following year,<ref name="The New York Times">{{cite news |url=https://www.nytimes.com/2021/03/24/arts/music/national-recording-registry-janet-jackson.html |title=Janet Jackson and Kermit the Frog Added to National Recording Registry |author-first1=Jennifer|author-last1=Schuessler|work=[[The New York Times]] |date=2021-03-24 |access-date=August 12, 2024 |archive-date=December 28, 2021 |archive-url=https://ghostarchive.org/archive/20211228/https://www.nytimes.com/2021/03/24/arts/music/national-recording-registry-janet-jackson.html |url-status=live }}</ref> it was selected by the [[Library of Congress]] for preservation in the [[National Recording Registry]] for being "culturally, historically, or aesthetically significant".
+
+== Background ==
+[[File:Nas in 1993 (cropped).png|thumb|left|Nas interviewing ''[[Yo! MTV Raps]]'' in 1993|200px]]
+As a teenager, Nas wanted to pursue a career as a [[rapping|rapper]] and enlisted his best friend and neighbor, Willy "[[Ill Will Records|Ill Will]]" Graham, as his [[Disc jockey|DJ]].<ref name="Foster" /> Nas initially went by the nickname "Kid Wave" before adopting the alias "Nasty Nas".<ref name="Foster">Foster, S. (2004). "Bridging the Gap (Part 2)". ''Ave Magazine'', pp. 48–54.</ref> At the age of fifteen, he met producer [[Large Professor]] from [[Flushing, Queens]], who introduced him to his group [[Main Source]]. Nas made his recorded debut with them on the opening verse on "Live at the Barbeque" from their 1991 album ''[[Breaking Atoms]]''.<ref name="xxl_stillill">{{cite magazine|last1=Aku|first1=Timmhotep|last2=Chery|first2=Carl|last3=Hope|first3=Clover|last4=Markman|first4=Rob|last5=Rhett|first5=Starrene|last6=Samuel|first6=Anslem|date=April 2009|title=Still Ill|url=https://www.xxlmag.com/making-of-nas-illmatic/|magazine=[[XXL (magazine)|XXL]]|pages=71–80|location=New York|publisher=[[Harris Publications]]|access-date=January 8, 2025}}</ref> Nas made his solo debut on his 1992 single "[[Halftime (song)|Halftime]]" for the soundtrack to the film ''[[Zebrahead (film)|Zebrahead]]''. The single added to the buzz surrounding Nas, earning him comparisons to the highly influential [[Golden age hip-hop|golden age]] rapper [[Rakim]].<ref>{{cite web|last1=Allah|first1=Sha Be|title=Today In Hip Hop History: Nas Releases His Debut Single "Halftime" 23 Years Ago|url=https://thesource.com/2015/10/13/today-in-hip-hop-history-nas-releases-his-debut-single-halftime-23-years-ago/|website=[[The Source (magazine)|The Source]]|date=October 13, 2015|access-date=January 7, 2025}}</ref> Despite his buzz in the underground scene, Nas did not receive an offer for a recording contract and was rejected by major rap labels such as [[Cold Chillin' Records|Cold Chillin']] and [[Def Jam Recordings]].<ref name="xxl_stillill" /> Nas and Ill Will continued to work together, but their partnership was cut short when Graham was murdered by a gunman in [[Queensbridge Houses|Queensbridge]] on May 23, 1992;{{sfn|Gasteier|2009|p=45}} Nas's brother was also shot that night, but survived. Nas has cited that moment as a "wake-up call" for him.<ref name="Farley" />
+
+In mid-1992, [[MC Serch]], whose group [[3rd Bass]] had dissolved, began working on a solo project and approached Nas.<ref>{{cite web|last1=Yuscavage|first1=Chris|title=The 40 Defining Moments of Nas' Career|url=https://www.complex.com/music/a/chris-yuscavage/nas-defining-moments-of-career|website=[[Complex (magazine)|Complex]]|date=September 9, 2013|access-date=January 7, 2025}}</ref> At the suggestion of producer T-Ray, Serch collaborated with Nas for "Back to the Grill", the lead single for Serch's 1992 solo debut album ''[[Return of the Product]]''. At the recording session for the song, Serch discovered that Nas did not have a recording contract and subsequently contacted [[Faith Newman (music executive)|Faith Newman]], an [[A&R]] executive at [[Sony Music Entertainment]].<ref>{{cite magazine|last=Wheeler|first=Austin|date=2004|issue=62|title=T-Ray|magazine=Elemental|pages=60–65}}</ref> As Serch recounted, "Nas was in a position where his demo had been sittin' around, 'Live at the Barbeque' was already a classic, and he was just tryin' to find a decent deal{{nbsp}}[...] So when he gave me his demo, I shopped it around. I took it to [[Russell Simmons|Russell]] first, Russell said it sounded like [[Kool G Rap|G Rap]], he wasn't wit' it. So I took it to Faith. Faith loved it, she said she'd been looking for Nas for a year and a half. They wouldn't let me leave the office without a deal on the table."<ref name="shecter">{{cite magazine|last=Shecter|first=Jon|author-link=Jonathan Shecter|date=April 1994|issue=55|title=The Second Coming|magazine=[[The Source (magazine)|The Source]]|pages=45–46, 84|location=New York}}</ref>
+
+Once MC Serch assumed the role of executive producer for Nas's debut project, he attempted to connect Nas with various producers. Numerous New York-based producers were eager to work with the up-and-coming rapper and went to Power House Studios with Nas. Among those producers was [[DJ Premier]],<ref name="shecter" /> recognized at the time for his raw and aggressive jazz sample-based [[Hip-hop production|production]] and heavy [[scratching]], and for his work with rapper [[Guru (rapper)|Guru]] as a part of hip-hop duo [[Gang Starr]].<ref name="primo" /><ref>{{cite web|last1=Mao|first1=Jeff "Chairman"|title=The 50 Greatest Gang Starr Songs|url=https://www.complex.com/music/a/chairman-mao/the-50-greatest-gang-starr-songs|website=[[Complex (magazine)|Complex]]|date=April 19, 2011|access-date=January 7, 2025}}</ref> After his production on [[Lord Finesse]] & DJ Mike Smooth's ''[[Funky Technician]]'' (1990) and [[Jeru the Damaja]]'s ''[[The Sun Rises in the East]]'' (1994), Premier began recording exclusively at [[D&D Studios]] in New York City, before working with Nas on ''Illmatic''.<ref name="primo">{{cite web|last1=Bush|first1=John|title=DJ Premier Biography|url=https://www.allmusic.com/artist/dj-premier-mn0000949298#biography|website=[[AllMusic]]|access-date=January 7, 2025}}</ref><ref>{{cite web|last1=Gonzales|first1=Michael A.|title=DJ Premier Remembers Jeru The Damaja's 'The Sun Rises In The East' 20 Years Later|url=https://www.xxlmag.com/dj-premier-jeru-damaja-sun-rises-east-interview/|website=[[XXL (magazine)|XXL]]|date=May 23, 2014|access-date=January 8, 2025}}</ref>
+
+== Recording ==
+{{Quote box|width=30%|align=right|quote=[Nas] didn't know how he was gonna come in, but he just started going because we were recording. I'm actually yelling, "We're recording!" and banging on the [vocal booth] window. "Come on, get ready!" You hear him start the shit: Rappers{{nbsp}}.... And then everyone in the studio was like, "Oh, my God", 'cause it was so unexpected. He was not ready. So we used that first verse. And that was when he was up and coming, his first album. So we was like, "Yo, this guy is gonna be big."|source=—[[DJ Premier]] on the recording of the song "[[N.Y. State of Mind]]"<ref name="pound">{{cite magazine|last=Fox|first=Luke|date=December 2003|issue=21|title=Premo Therapy|url=https://www.poundmag.com/21/premo.html|archive-url=https://web.archive.org/web/20040409111853/https://www.poundmag.com/21/premo.html|archive-date=April 9, 2004|magazine=[[Pound (magazine)|Pound]]|pages=62–66|location=Toronto|access-date=January 4, 2025}}</ref>}}
+
+Prior to recording, DJ Premier listened to Nas's debut single, and later stated: "When I heard 'Half Time', that was some next shit to me. That's just as classic to me as '[[Eric B. Is President|Eric B For President]]' and '[[The Bridge Wars|The Bridge]]'. It just had that type of effect. As simple as it is, all of the elements are there. So from that point, after Serch approached me about doing some cuts, it was automatic. You'd be stupid to pass that up even if it wasn't payin' no money."<ref name="shecter" /> Serch later noted the chemistry between Nas and DJ Premier, recounting that "Primo and Nas, they could have been separated at birth. It wasn't a situation where his beats fit their rhymes, they fit each other."<ref name="shecter" /> While Serch reached out to DJ Premier, Large Professor contacted [[Pete Rock]] to collaborate with Nas on what became "The World Is Yours".<ref name="xxl_stillill" /> Shortly afterwards, [[L.E.S. (record producer)|L.E.S.]] (a DJ in Nas's Queensbridge neighborhood) and [[A Tribe Called Quest]]'s [[Q-Tip (musician)|Q-Tip]] chose to work on the album.<ref name="shecter" /> "Life's a Bitch" contains a cornet solo performed by Nas's father, [[Olu Dara]], with features by [[Brooklyn]]-based rapper [[AZ (rapper)|AZ]].<ref name="shecter" />
+
+In an early promotional interview, Nas claimed that the name "Illmatic" (meaning "beyond ill" or "the ultimate") was a reference to his incarcerated friend, Illmatic Ice.<ref name="Illmatic">{{cite web|title=Nas: Genesis|url=http://www.mtv.com/bands/123/1994/news_feature_nas/|publisher=[[MTV]]|archive-url=https://web.archive.org/web/20040115034604/http://www.mtv.com/bands/123/1994/news_feature_nas/|archive-date=January 15, 2004|access-date=January 8, 2025}}</ref> Nas later described the title name as "supreme ill. It's as ill as ill gets. That shit is a science of everything ill."<ref name="markman">{{cite web|last=Markman|first=Rob|title=Feature: Nas, The Genesis|url=https://www.xxlmag.com/feature-nas-the-genesis/|website=[[XXL (magazine)|XXL]]|date=March 6, 2009|archive-url=https://web.archive.org/web/20090312230724/http://www.xxlmag.com/online/?p=39196|archive-date=March 12, 2009|access-date=January 8, 2025}}</ref> At the time of its recording, expectations in the hip-hop scene were high for ''Illmatic''.<ref name="shecter" /> In a 1994 interview for ''[[The Source (magazine)|The Source]]'', which dubbed him "the second coming" (referring to Rakim), Nas spoke highly of the album, saying that "this feels like a big project that's gonna affect the world [...] We in here on the down low [...] doing something for the world. That's how it feels, that's what it is. For all the ones that think it's all about some ruff shit, talkin' about guns all the time, but no science behind it, we gonna bring it to them like this."<ref name="shecter" /> AZ recounted recording on the album, "I got on Nas's album and did the 'Life's a Bitch' song, but even then I thought I was terrible on it, to be honest. But once people started hearing that and liking it, that's what built my confidence. I thought, 'OK, I can probably do this.' That record was everything. To be the only person featured on ''Illmatic'' when Nas is considered one of the top men in New York at that time, one of the freshest new artists, that was big."<ref name="shecter" /> During the sessions, Nas composed the song "[[Nas Is Like]]", which he later recorded as a single for his 1999 album ''[[I Am... (Nas album)|I Am...]]''.{{sfn|Wang|2003|p=120}}
+
+Regarding the album's opening song "[[N.Y. State of Mind]]", producer DJ Premier later said, "When we did 'N.Y. State of Mind,' at the beginning when he says, 'Straight out the dungeons of rap / Where fake niggas don't make it back,' then you hear him say, 'I don't know how to start this shit,' 'cause he had just written it. He's got the beat running in the studio, but he doesn't know how he's going to format how he's going to convey it. So he's going, 'I don't know how to start this shit,' and I'm counting him in [to begin his verse]. One, two, three. And then you can hear him go, 'Yo,' and then he goes right into it."<ref name="pound" />
+
+== Themes ==
+[[File:Qbridgenycha.JPG|thumb|right|Nas's life experiences in Queensbridge, New York, served as the basis for ''Illmatic''.]]
+
+''Illmatic'' contains highly discerning treatment of its subject matter: [[gang warfare|gang rivalries]], desolation, and the ravages of urban [[poverty]].{{sfn|Boyd|2004|p=91}}<ref name="Chennault" /> Nas, who was twenty years old when the album was released, focuses on depicting his own experiences, creating highly detailed [[first-person narrative]]s that deconstruct the troubled life of an [[inner city]] teenager. Jeff Weiss of ''[[Pitchfork (magazine)|Pitchfork]]'' describes the theme of the album as a "[S]tory of a gifted writer born into squalor, trying to claw his way out of the trap. It's somewhere between ''[[The Basketball Diaries (book)|The Basketball Diaries]]'' and ''[[Native Son]]'' ..."<ref name="Weiss" /> The narratives featured in ''Illmatic'' originate from Nas's own experiences as an adolescent growing up in the [[Queensbridge Houses|Queensbridge]] [[housing project]]s located in the [[Long Island City]]-section of [[Queens]].{{sfn|Gasteier|2009|p=92}} Nas said in an interview in 2001: "When I made ''Illmatic'' I was a little kid in Queensbridge trapped in the ghetto. My soul was trapped in Queensbridge projects."{{sfn|Dyson|Daulatzai|2010|p=41}} In a 2012 interview, he explained his inspiration for exploring this subject matter:
+
+{{blockquote|[W]hen my rap generation started, it was about bringing you inside my apartment. It wasn't about being a rap star; it was about anything other than. I want you to know who I am: what the streets taste like, feel like, smell like. What the cops talk like, walk like, think like. What crackheads do — I wanted you to smell it, feel it. It was important to me that I told the story that way because I thought that it wouldn't be told if I didn't tell it. I thought this was a great point in time in the 1990s in [New York City] that needed to be documented and my life needed to be told.<ref>{{cite web|last1=Raz|first1=Guy|title=Nas On Marvin Gaye's Marriage, Parenting And Rap Genius|url=https://www.npr.org/2012/07/22/157043285/nas-on-marvin-gayes-marriage-parenting-and-rap-genius|publisher=[[NPR]]|date=July 20, 2012|access-date=January 8, 2025}}</ref>}}
+
+Nas's depictions of project life alternate from moments of pain and pleasure to frustration and braggadocio.{{sfn|Hess|2007|p=345–346}} Jeff Weiss describes the "enduring image" often associated with Nas's narrated [[Stream of consciousness (narrative mode)|stream of consciousness]]: "[A] baby-faced [[Cannabis (drug)|Buddha]] monk in public housing, scribbling [[lottery|lotto]] dreams and [[grim reaper]] [[nightmares]] in dollar notebooks, words [[enjambment|enjambed]] in the margins. The only light is the orange glow of a [[Blunt (cannabis)|blunt]], [[Convenience store|bodega]] liquor, and the adolescent rush of first creation. Sometimes his pen taps the paper and his brain blanks. In the next sentence, he remembers dark streets and the [[noose]]."<ref name="Weiss" />
+
+Along with its narratives, ''Illmatic'' is distinct for its many portrayals and descriptions of places, people, and interactions.<ref name="Coval" /> In his songs, Nas often depicts the corners and boulevards of Queensbridge, while mentioning the names of streets, friends, local crews and drug dealers, and utilizing [[vernacular]] [[slang]] indigenous to his hometown.<ref name="Coval" /> Poet and author Kevin Coval describes this approach to songwriting as that of a "hip-hop poet-reporter...rooted in the intimate specificity of locale."<ref name="Coval" /> Commenting on Nas's use of narrative, Sohail Daulatzai, Professor of Film and Media Studies at [[University of Southern California]], compares the album to [[filmmaking|cinema]], citing its "detailed descriptions, dense reportage, and visually stunning rhymes..." In ''[[Born to Use Mics]]: Reading Nas's Illmatic'', he writes: "Like the 1965 landmark masterpiece film ''[[The Battle of Algiers]]'', which captured the Algerian resistance against French colonialism, ''Illmatic'' brilliantly blurred the lines between fiction and [[documentary]], creating a heightened sense of [[Realism (arts)|realism]] and visceral eloquence for Nas's renegade first-person narratives and character-driven odes."{{sfn|Dyson|Daulatzai|2010|p=1–2}} 
+
+=== Drug violence ===
+Many of the themes found in ''Illmatic'' revolve around Nas's experience living in an environment where poverty, violence, and drug use abound. Throughout the 1980s and early 1990s, residents of Queensbridge experienced intense violence, as the housing development was overrun by the [[crack epidemic]]. ''Illmatic'' contains imagery inspired by the prevalence of street crime. In "N.Y. State of Mind", Nas details the trap doors, rooftop snipers, street corner lookouts, and drug dealers that pervade his urban [[Wiktionary:Dreamscape|dreamscape]].{{sfn|Dyson|Daulatzai|2010|p=56}} Sohail Daulatzai describes this language as "chilling" and suggests that it "harrowingly describes and imagines with such [[surrealism|surreal]] imagery, with so much [[Film noir|noir]] discontent and even more fuck-you ambition, the fragile and tenuous lives of ghetto dwellers..."{{sfn|Dyson|Daulatzai|2010|p=41}} Author [[Adam Mansbach]] interprets Nas's violent aesthetics as a [[metaphor]]ic device meant to authenticate the rough edges of his persona: "Nas's world and worldview are criminal and criminalized. Hence, he uses metaphoric violence as a central [[Trope (literature)|trope]] of his poetic."{{sfn|Dyson|Daulatzai|2010|p=248}} Writer and musician Gregory Tate regards this violent imagery as part of a trend towards dark subject matter that came to prevail among [[East Coast hip-hop|East Coast]] rappers in the [[hardcore hip-hop]] scene. He writes, "[S]ome of the most memorably dark, depressive but flowing lyrics in hip-hop history were written by Nas, [[The Notorious B.I.G.|Biggie]], and members of the [[Wu-Tang Clan]] on the death knell of the crack trade."{{sfn|Dyson|Daulatzai|2010|p=238}}
+
+Other writers, such as Mark Anthony Neal, have described these lyrical themes as a form of "brooding introspection", disclosing the tortured dimensions of drug crime and its impressions on an adolescent Nas.{{sfn|Dyson|Daulatzai|2010|p=127}} Sam Chennault wrote, "Nas captures post-crack N.Y.C. in all its ruinous glory ... [r]ealizing that drugs were both empowering and destructive, his lyrics alternately embrace and reject the idea of ghetto glamour".<ref name="Chennault" /> According to Steve Juon of RapReviews.com, Nas "illustrates the Queensbridge trife life of his existence, while at the same time providing hope that there is something greater than money, guns and drugs."<ref name="rr" /> Richard Harrington of ''[[The Washington Post]]'' described Nas's [[coming-of-age]] experience as "balancing limitations and possibilities, distinguishing hurdles and springboards, and acknowledging his own growth from roughneck adolescent to a maturing adult who can respect and criticize the culture of violence that surrounds him.<ref name="Harrington" />
+
+=== Artistic credibility ===
+The content of ''Illmatic'' informed notions of [[Authenticity in art|artistic authenticity]].{{sfn|Dyson|Daulatzai|2010|p=64}} The promotional press sheet that accompanied the album's release implied Nas's refusal to conform to commercial trends, stating: "While it's sad that there's so much frontin' in the rap world today, this should only make us sit up and pay attention when a rapper comes along who's not about milking the latest trend and running off with the loot."<ref name="Weiss" /> At the time of the album's release, the hip-hop community was embroiled in a debate about artistic authenticity and commercialism in popular music.{{sfn|Dyson|Daulatzai|2010|p=64}} [[Chicago]] rapper [[Common (rapper)|Common]] describes in the [[preface]] to ''Born to Use Mics: Reading Nas's Illmatic'' the concerns that were felt by him and his contemporaries: "It was that serious for so many of us. We didn't just grow up with hip hop; we grew up with hip hop as hip hop was also growing, and so that made for a very close and intimate relationship that was becoming more and more urgent – and we felt it. Our art was being challenged in many ways as the moneymen began to sink their teeth into us."{{sfn|Dyson|Daulatzai|2010|loc=foreword}}
+
+In the context of this debate, music writers have interpreted ''Illmatic'' as an admonishment for hip-hop purists and practitioners.{{sfn|Dyson|Daulatzai|2010|p=13–32}} Citing songs such as "Life's a Bitch", Guthrie Ramsay Jr. argues that Nas "set a benchmark for rappers in an artistic field consumed by constantly shifting notions of 'realness', authenticity, and artistic credibility."<ref name="Ramsey">{{cite web|url=http://www.emplive.org/visit/education/popConfBio.asp?xPopConfBioID=570&year=2005 |title=2005 Pop Conference Bios/Abstracts |access-date=April 27, 2006 |url-status=unfit |archive-url=https://web.archive.org/web/20051227101752/http://www.emplive.org/visit/education/popConfBio.asp?xPopConfBioID=570&year=2005 |archive-date=December 27, 2005 }}. emplive.org. Retrieved on January 20, 2007.</ref> Sohail Daulatzai writes: "Though ''Illmatic'' was highly anticipated release, far from under the radar, Nas's taking it back to 'the dungeons of rap' was...a kind of exorcism or purging ('where fake niggas don't make it back') that was at the very least trying to claim a different aesthetic of resistance and rebellion that was all too aware of hip-hop's newfound mainstream potential."{{sfn|Dyson|Daulatzai|2010|p=56}}
+
+=== Musical endowment ===
+In addition to its lyrical content, many writers have commented on the thematic significance of ''Illmatic''{{'}}s musical endowments. [[Musicologist]] and [[pianist]] Guthrie Ramsay Jr. describes ''Illmatic'' as "an artistic [[emblem]]" that "anchors itself in the moment while reminding us that powerful musical statements often select past material and knowledge for use in the present and hope for the future."{{sfn|Dyson|Daulatzai|2010|p=62}} Kevin Coval considers the sampling of artists [[Craig G]] and [[Biz Markie]] in 'Memory Lane' as an attempt to build upon the hip-hop tradition of Queens, most notably the [[Juice Crew]] All Stars.<ref name="Coval" /> These samples are intended to serve as tributes to "Nas's lyrical {{sic|forebearers}} and around-the-way influences. He is repping his [[borough]]'s hip hop [[Canon (basic principle)|canon]]."<ref name="Coval" /> The involvement of older artists, including Nas's father, has also been cited as a formative influence in the making of ''Illmatic''. Author Adam Mansbach argues, "It's the presence of all these benevolent elders –his father and the cadre of big brother producers steering the album – that empowers Nas to rest comfortably in his identity as an artist and an inheritor of tradition, and thus find the space to innovate."{{sfn|Dyson|Daulatzai|2010|p=250}}
+
+Music writers have characterized the album's contents as a commentary on hip-hop's evolution. As Princeton University professor [[Imani Perry]] writes, ''Illmatic'' "embodies the entire story of hip-hop, bearing all of its features and gifts. Nas has the raw lyrics of old schoolers, the expert [[deejay]]ing and artful lyricism of the 1980s, the slice of hood life, and the [[myth]]ic&nbsp;... The history of hip-hop up to 1994 is embodied in ''Illmatic.''"{{sfn|Dyson|Daulatzai|2010|p=198}} In the song, "Represent", Nas alludes to the Juice Crew's conflict with [[Boogie Down Productions]], which arose as a [[The Bridge Wars|dispute over the purported origins of hip-hop]]. [[Princeton University]] professor Eddie S. Glaude Jr. claims that this "situates Queensbridge and himself within the formative [[History of hip-hop|history of hip-hop culture]]."{{sfn|Dyson|Daulatzai|2010|p=182–183}} The opening [[Hip-hop skit|skit]], 'The Genesis,' contains an audio sample of the 1983 film, ''[[Wild Style]]'', which showcased the work of early hip- hop pioneers such as [[Grandmaster Flash]], [[Fab Five Freddy]], and the [[Rock Steady Crew]]. After the music of ''Wild Style'' is unwittingly rejected by one of his peers, Nas admonishes his friend about the importance of their musical roots. Professor Adilifu Nama of [[California State University Northridge]] writes, "'[T]he use of ''Wild Style''{{nbsp}}... goes beyond a simple tactic to imbue ''Illmatic'' with an aura of old-school authenticity. The sonic [[Vignette (literature)|vignette]] comments on the collective memory of the hip hop community and its real, remembered, and even imagined beginning, as well as the pitfalls of [[Cultural assimilation|assimilation]], the importance of history, and the passing of hip-hop's 'age of innocence'."{{sfn|Dyson|Daulatzai|2010|p=15}}
+
+== Lyricism ==
+''Illmatic'' has been noted by music writers for Nas's unique style of [[Flow (music)|delivery]] and [[poetic]] substance.{{sfn|Hess|2007|p=345–346}} His lyrics contain layered [[rhythm]]s, [[multisyllabic rhymes]], [[internal rhyme|internal]] [[half rhyme]]s, [[assonance]], and [[enjambment]].<ref name="Coval">{{cite web |url=http://adammansbach.com/other/margins.html |title=All The Words Past The Margins |first=Adam |last=Mansbach |author-link=Adam Mansbach |access-date=2014-04-16 |archive-date=March 14, 2013 |archive-url=https://web.archive.org/web/20130314232430/http://adammansbach.com/other/margins.html |url-status=live }}</ref> Music critic [[Marc Lamont Hill]] of ''[[PopMatters]]'' elaborates on Nas's lyricism and delivery throughout the album, stating "Nas's complex [[Rhyme scheme|rhyme patterns]], clever [[wordplay]], and impressive vocab took the art [of [[rapping]]] to previously unprecedented heights. Building on the pioneering work of [[Kool G Rap]], [[Big Daddy Kane]], and [[Rakim]], tracks like 'Halftime' and the laid back 'One Time 4 Your Mind' demonstrated a [high] level of technical precision and rhetorical dexterity."<ref name="Hill">{{cite web|last=Hill|first=Marc Lamont|author-link=Marc Lamont Hill|url=https://www.popmatters.com/nas-illmatic2004-2496017047.html|title=Nas: Illmatic [Anniversary Edition]|website=[[PopMatters]]|date=May 24, 2004|access-date=June 18, 2020|archive-date=July 29, 2020|archive-url=https://web.archive.org/web/20200729044901/https://www.popmatters.com/nas-illmatic2004-2496017047.html|url-status=live}}</ref> Hill cites "Memory Lane (Sittin' in da Park)" as "an exemplar of flawless lyricism",<ref name="Hill" /> while critic Steve Juon wrote that the lyrics of the album's last song, "It Ain't Hard to Tell", are "just as quotable if not more-so than anything else on the LP – what album could end on a higher note than this?":<ref name="rr" />
+
+{{col-begin}}
+{{col-3}}
+
+{{blockquote|
+I rap for listeners, [[Cannabis Culture|blunt heads]], fly ladies and prisoners<br />
+[[Hennessy]] holders and old school niggas, then I be dissin a<br />
+Unofficial that smoke woolie thai<br />
+I dropped out of [[Cooley High]], gassed up by a cokehead cutie pie<br />
+Jungle survivor, fuck who's the live-r<br />
+My man put the battery in my back, a difference from [[Energizer]]<br />
+Sentence begins indented, with formality<br />
+My duration's infinite, money-wise or physiology<br />
+Poetry, that's a part of me, retardedly [[Bebop|bop]]<br />
+I drop the ancient manifested hip-hop, straight off the block<br />
+I reminisce on park jams, my man was shot for his [[Shearling coat|sheep coat]]<br />
+Chocolate blunts made me see him drop in my weed smoke
+|Nas, "Memory Lane (Sittin' in da Park)"|title=|source=}}
+
+{{col-3}}
+
+{{blockquote|
+The buddha monk's in your trunk, turn the bass up<br />
+Not stories by [[Aesop's Fables|Aesop]], place your loot up, parties I shoot up<br />
+Nas, I analyze, drop a jew-el, inhale from the [[Joint (cannabis)|L]]<br />
+School a fool well, you feel it like [[braille]]<br />
+It ain't hard to tell, I kick a skill like [[Shaquille O'Neal|Shaquille]] holds a [[Basketball (ball)|pill]]<br />
+Vocabulary spills I'm Ill<br />
+plus Matic, I freak beats slam it like [[The Iron Sheik|Iron Sheik]]<br />
+Jam like a [[TEC-9|TEC]] with correct techniques<br />
+So analyze me, surprise me, but can't magmatize me<br />
+Scannin' while you're plannin' ways to sabotage me<br />
+I leave em froze like [[Heroin|her-on]] in your nose<br />
+Nas'll rock well, it ain't hard to tell
+|Nas, "It Ain't Hard to Tell"|title=|source=}}
+
+{{col-3}}
+{{blockquote|
+Before a blunt, I take out my [[Grill (jewelry)|fronts]]<br />
+Then I start to front, matter of fact, I be on a manhunt<br />
+You couldn't catch me in the streets without a ton of reefer<br />
+That's like [[Malcolm X]] catching a [[Jungle Fever]]<br />
+King poetic, too much flavor, I'm major<br />
+[[Atlanta Braves|Atlanta ain't Brave-r]], I pull a number like a pager<br />
+'Cause I'm a ace when I face the bass<br />
+40 side is the place that is giving me grace<br />
+Now wait, another dose and you might be dead<br />
+And I'm a [[Nike, Inc.|Nike]] head, I wear chains that excite the feds<br />
+And ain't a damn thing gonna change<br />
+I'm a performer, strange, so the mic wonder warmer was born to gain<br />
+Nas, why did you do it?<br />
+You know you got the mad fat fluid when you rhyme, it's halftime
+|Nas, "Halftime"|title=|source=}}
+
+{{col-end}}
+
+Focusing on poetic forms found in his lyrics, [[Princeton University]] professor Imani Perry describes Nas's performance as that of a "poet-musician" indebted to the conventions of [[jazz poetry]]. She suggests that Nas's lyricism might have been shaped by the "black art poetry album genre," pioneered by [[Gil Scott-Heron]], [[The Last Poets]], and [[Nikki Giovanni]].{{sfn|Dyson|Daulatzai|2010|p=199}} [[Chicago]]-based poet and music critic Kevin Coval attributes Nas's lyricism to his unique approach to rapping, which he describes as a  "fresh-out-the-rhyme-book presentation": "It's as if Nas, the poet, reporter, brings his notebook into the studio, hears the beat, and weaves his portraits on top with ill precision, and comments on the rapper's [[Vignette (literature)|vignettes]] of inner-city life, which are depicted using elaborate rhyme structures: "All the words, faces and bodies of an abandoned post-industrial, urban [[dystopia]] are framed in Nas's tightly packed [[stanza]]s. These portraits of his brain and community in handcuffs are beautiful, brutal and extremely complex, and they lend themselves to the complex and brilliantly compounded rhyme schemes he employs."<ref name="Coval" />
+
+== Production ==
+{{Multiple image
+| total_width       = 300
+| image1            = Large prof.jpg
+| image2            = DJ Premier-06-mika.jpg
+| footer            = [[Large Professor]] (shown here in 2007) and [[DJ Premier]] (1999) contributed to the majority of the album's production.
+}}
+''Illmatic'' garnered praise for its production. According to critics, the album's five major producers ([[Large Professor]], [[DJ Premier]], [[Pete Rock]], [[Q-Tip (musician)|Q-Tip]] and [[L.E.S. (producer)|L.E.S.]]) extensively contributed to the cohesive atmospheric aesthetic that permeated the album, while still retaining each producers individual, trademark sound.<ref name="Kot" /><ref name="Q" /> For instance, DJ Premier's production on the album is noted by critics for his minimalist style, which featured simple loops over heavy beats.<ref>{{cite web|last1=F.|first1=Matt|title=Nas Vs. Big L: Who Had The Better Debut Album?|url=https://www.hotnewhiphop.com/100704-nas-vs-big-l-who-had-the-better-debut-album-news|website=[[HotNewHipHop]]|date=November 27, 2017|access-date=January 4, 2025}}</ref> Charles Aaron of ''[[Spin (magazine)|Spin]]'' wrote of the producers' contributions, "nudging him toward Rakim-like-rumination, they offer subdued, slightly downcast beats, which in hip hop today means jazz, primarily of the '70s keyboard-vibe variety".<ref name="Aaron" /> ''[[Q (magazine)|Q]]'' magazine noted that "the musical backdrops are razor sharp; hard beats but with melodic hooks and loops, atmospheric background piano, strings or muted trumpet, and samples ... A potent treat."<ref name="Q">Columnist. "Review: ''Illmatic''". ''[[Q (magazine)|Q]]'': 142. March 1997.</ref>
+
+The majority of the album consists of vintage funk, soul, and jazz samples.<ref name="Weiss" /> Commenting on the album and its use of samples, ''[[Pitchfork (website)|Pitchfork]]''{{'}}s Jeff Weiss claims that both Nas and his producers found inspiration for the album's production through the music of their childhood: "The loops rummage through their parent's collection: [[Donald Byrd]], [[Joe Chambers]], [[Ahmad Jamal]], [[Parliament (band)|Parliament]], [[Michael Jackson]]. Nas invites his father, [[Olu Dara]] to blow the [[trumpet]] [[Coda (music)|coda]] on "Life's a Bitch". [[Jazz rap]] fusion had been done well prior, but rarely with such subtlety. Nas didn't need to make the connection explicit—he allowed you to understand what jazz was like the first time your parents and grandparents heard it."<ref name="Weiss" /> Similarly, journalist Ben Yew comments on the album's nostalgic sounds, "The production, accentuated by infectious organ loop[s], vocal sample[s], and [[synthesizer]]-like pads in the background, places your mind in a cheerful, reminiscent, mood."<ref name="yew">Yew, Ben.{{cite web|url=http://www.proudfleshjournal.com/issue3/yew.htm |title=Retrospect for Hip-Hop: A Golden Age on Record? |access-date=March 15, 2007 |url-status=unfit |archive-url=https://web.archive.org/web/20070315201934/http://www.proudfleshjournal.com/issue3/yew.htm |archive-date=March 15, 2007 }}. Proudflesh: A New Afrikan Journal of Culture, Politics & Consciousness. Retrieved on October 20, 2006.</ref>
+
+== Songs ==
+{{Listen|pos = left
+ |filename     = The Genesis.ogg
+ |title="The Genesis"
+ |description  = The intro is an [[sound collage|aural montage]] depicting Nas's background and contains samples of the 1982 film ''Wild Style'' and Main Source's 1991 song "Live at the Barbeque".
+}}
+The intro, "The Genesis", is composed as an [[sound collage|aural montage]] that begins with the sound of an [[elevated train]] and an almost-inaudible voice rhyming beneath it. Over these sounds are two men arguing.{{sfn|Hess|2007|p=345–346}} It [[Sampling (music)|samples]] [[Grand Wizard Theodore]]'s "Subway Theme" from the 1983 film ''[[Wild Style (film)|Wild Style]]'', the first major hip-hop [[motion picture]].{{sfn|Gasteier|2009|p=98}} Nas made another ode to ''Wild Style'', while shooting the music video for his single, "[[It Ain't Hard to Tell]]", on the same stage as the final scene for the film.<ref>{{cite web|title=Nas Video Retrospective: 'It Ain't Hard to Tell'|url=http://www.theboombox.com/2007/11/28/nas-video-retrospective-it-aint-hard-to-tell/|website=[[The Boombox]]|date=November 28, 2007|access-date=January 8, 2025}}</ref> His verse on "Live at the Barbeque" is played in the background of "The Genesis".<ref name="rr">{{cite web|last1=Juon|first1=Steve 'Flash'|title=Nas :: Illmatic :: Columbia Records|url=http://www.rapreviews.com/archive/BTTL_illmatic.html|website=RapReviews|date=December 18, 2001|access-date=January 8, 2025}}</ref> According to music writer Mickey Hess, in the intro, "Nas tells us everything he wants us to know about him. The train is shorthand for New York; the barely discernible rap is, in fact, his "Live at the Barbeque" verse; and the dialogue comes from ''Wild Style'', one of the earliest movies to focus on hip hop culture. Each of these is a point of genesis. New York for Nas as a person, 'Live at the Barbeque' for Nas the rapper, and ''Wild Style'', symbolically at least, for hip hop itself. These are my roots, Nas was saying, and he proceeded to demonstrate exactly what those roots had yielded."{{sfn|Hess|2007|p=345–346}}
+
+Described by ''[[Billboard (magazine)|Billboard]]'' as a "gritty, cinematic portrayal of life in New York City",<ref>{{cite magazine|last1=Elsiddig|first1=Walaa|title=Method Man, Joey Bada$$ and More Talk New York City Get Up Anthems|url=https://www.billboard.com/music/features/method-man-joey-badass-and-more-talk-new-york-city-get-up-anthems-1235771450/|magazine=[[Billboard (magazine)|Billboard]]|date=September 10, 2024|access-date=January 4, 2025}}</ref> "[[N.Y. State of Mind]]" features a dark, jazzy piano sample.<ref name="mvr">[http://www.mvremix.com/urban/reviews/2000/illmatic.shtml MVRemix: Illmatic] {{Webarchive|url=https://web.archive.org/web/20060901032828/http://www.mvremix.com/urban/reviews/2000/illmatic.shtml |date=September 1, 2006 }}. MVRemix Media. Retrieved on February 14, 2009.</ref> It opens with high-pitched guitar notes looped from jazz and funk musician [[Donald Byrd]]'s "Flight Time" (1972), while the prominent groove of piano notes was sampled from the Joe Chambers's composition "Mind Rain" (1978).{{sfn|Gasteier|2009|p=101}}<ref>{{cite magazine|title=The 10 Greatest Hip-Hop Beats of All Time|url=https://www.billboard.com/music/music-news/greatest-hip-hop-beats-of-all-time-6760627/|magazine=[[Billboard (magazine)|Billboard]]|date=November 12, 2015|access-date=January 4, 2025}}</ref> The lyrics of "N.Y. State of Mind" have Nas recounting his participation in gang violence and philosophizing that "Life is parallel to [[Hell]], but I must maintain", while his rapping spans over forty [[Bar (music)|bars]].<ref name="prefix">[http://www.prefixmag.com/features/nas/a-look-at-a-hip-hop-masterpiece-ten-years-removed/12483/ Nas: A look at a hip-hop masterpiece, ten years removed] {{Webarchive|url=https://web.archive.org/web/20151124141429/http://www.prefixmag.com/features/nas/a-look-at-a-hip-hop-masterpiece-ten-years-removed/12483/ |date=November 24, 2015 }}. Prefix Mag. Retrieved on February 12, 2009.</ref> "N.Y. State of Mind" focuses on a mindstate that a person obtains from living in Nas's impoverished environment.<ref name="rr" /> Critic Marc Hill of ''[[PopMatters]]'' wrote that the song "provides as clear a depiction of ghetto life as a [[Gordon Parks]] photograph or a [[Langston Hughes]] poem."<ref name="Hill" />
+
+In other songs on ''Illmatic'', Nas celebrates life's pleasures and achievements, acknowledging violence as a feature of his socio-economic conditions rather than the focus of his life.{{sfn|Hess|2007|p=345–346}} "Life's a Bitch" contains a sample of [[The Gap Band]]'s hit "[[Yearning for Your Love]]" (1980),{{sfn|Gasteier|2009|p=104}} and has guest vocals from [[East New York]]-based rapper [[AZ (rapper)|AZ]].<ref name="mvr" /> It features Nas's father, [[Olu Dara]], playing a trumpet solo as the music fades out.<ref name="mvr" /> "[[The World Is Yours (Nas song)|The World Is Yours]]" provides a more optimistic narrative from Nas's viewpoint,<ref name="mvr" /> as he cites political and spiritual leader [[Gandhi]] as an influence in its verse, in contrast to the previous [[Scarface (1983 film)|Scarface]] references of "N.Y. State of Mind".<ref name="ign">{{cite web|last1=D.|first1=Spence|title=Illmatic - 10 Year Anniversary Platinum Series|url=https://www.ign.com/articles/2004/05/10/illmatic-10-year-anniversary-platinum-series|website=[[IGN]]|date=May 11, 2004|archive-url=https://web.archive.org/web/20080117223328/http://music.ign.com/articles/512/512953p2.html|archive-date=January 17, 2008|access-date=January 8, 2025}}</ref> While citing "Life's a Bitch" as "possibly the saddest hip-hop song ever recorded", [[Rhapsody (online music service)|Rhapsody]]'s Sam Chennault wrote that "The World Is Yours" "finds optimism in the darkest urban crevices".<ref name="Chennault">{{cite web|last1=Chennault|first1=Sam|title=Illmatic by Nas|url=http://www.rhapsody.com/nas/illmatic--explicit|website=[[Rhapsody (online music service)|Rhapsody]]|archive-url=https://web.archive.org/web/20090309092204/http://www.rhapsody.com/nas/illmatic--explicit|archive-date=March 9, 2009|access-date=January 8, 2025}}</ref>
+
+{{Listen|pos = right
+ |filename    = One Love.ogg
+ |title="One Love"
+ |description = The song was produced by rapper Q-Tip, who provided backing vocals. It is composed as a series of letters to Nas's jailed comrades detailing life events that occurred after the receivers' imprisonment.
+ |filename2    = It Ain't Hard to Tell.ogg
+ |title2       = "It Ain't Hard to Tell"
+ |description2 = The track contains braggadocio rhymes by Nas and samples Michael Jackson's 1983 song "Human Nature", producing a mix of horns and tweaked-out voices.
+}}
+The nostalgic "Memory Lane (Sittin' in da Park)" contains a sample of [[Reuben Wilson]]'s "We're in Love", which comprises the sound of a [[Hammond organ]], guitar, vocals and percussion,{{sfn|Gasteier|2009|p=115}} and adds to the track's ghostly harmonies.<ref name="treble">Ling, Tony. [http://treblezine.com/reviews/2718-Nas_Illmatic.html Treble: Illmatic] {{Webarchive|url=https://web.archive.org/web/20081201094031/http://treblezine.com/reviews/2718-Nas_Illmatic.html |date=December 1, 2008 }}. Treble Media. Retrieved on February 22, 2009.</ref> Spence D. of [[IGN]] wrote that the lyrics evoke "the crossroads of [[Old-school hip-hop|old school hip hop]] and [[New-school hip-hop|new school]]."<ref name="ign" /> "[[One Love (Nas song)|One Love]]" is composed of a series of letters to [[Incarceration|incarcerated]] friends,{{sfn|Hess|2007|p=360}} recounting mutual acquaintances and events that have occurred since the receiver's imprisonment,<ref name="Hill" /> while reflecting on relationships and loyalty.<ref>{{cite magazine|last=Poston|first=Kem|date=2004|title=Nas – Illmatic: Ten-Year Anniversary Series|department=The Guide|url=http://www.blender.com/guide/reviews.aspx?id=2180|archive-url=https://web.archive.org/web/20050503222705/http://www.blender.com/guide/reviews.aspx?id=2180|archive-date=May 3, 2005|magazine=[[Blender (magazine)|Blender]]|page=|publisher=Maxim Digital|access-date=January 5, 2025}}</ref> The phrase "one love" signifies street loyalty in the song.<ref name="ign" /> After delivering "shout-outs to locked down comrades", Nas chastises a youth who seems destined for prison in the final verse.<ref name="rr" /> Produced by [[Q-Tip (rapper)|Q-Tip]], "One Love" samples the double bass and piano from the [[Heath Brothers]]' "Smilin' Billy Suite Part II" (1975) and the [[drum break]] from [[Parliament (band)|Parliament]]'s "Come In Out the Rain" (1970).<ref name="gigwise" />
+
+"[[One Time 4 Your Mind]]" features [[battle rap]] [[Boasting|braggadocio]] by Nas.<ref name="ign" /> With a similar vibe as "N.Y. State of Mind", the rhythmic "Represent" has a serious tone, exemplified by Nas's opening lines, "Straight up shit is real and any day could be your last in the jungle/get murdered on the humble, guns will blast and niggas tumble".<ref name="mvr" /> While the majority of the album consists of funk, soul and jazz samples, "Represent" contains a sample of "Thief of Bagdad" by organist Lee Erwin from the 1924 [[The Thief of Bagdad (1924 film)|film of the same name]].{{sfn|Gasteier|2009|p=122}} Nas discusses his lifestyle in an environment where he "loves committin' sins" and "life ain't shit but stress",{{sfn|Wang|2003|p=120}} while describing himself as "The brutalizer, crew de-sizer, accelerator/The type of nigga who be pissin' in your elevator".<ref name="Hill" /> "[[It Ain't Hard to Tell]]" is a braggadocious rap.<ref name="Harrington" /> It opens with guitars and synths of [[Michael Jackson]]'s "[[Human Nature (Michael Jackson song)|Human Nature]]" (1983); the song's vocals are sampled for the intro and chorus sections, creating a swirling mix of horns and tweaked-out voices.<ref name="ign" /> [[Large Professor]] looped in drum samples from [[Stanley Clarke]]'s "Slow Dance" (1978) and saxophone from [[Kool & the Gang]]'s "N.T." (1971).<ref name="okayplayer2023" /><ref name="billboard2014_2" />
+
+== Artwork ==
+{{Multiple image
+| align = right
+| header = Both side labels of ''Illmatic''
+| width = 150
+| direction = horizontal
+| image_style = border:none; 
+| image1 = Illmatic album by Nas 40 Side North 1st US vinyl edition.png
+| image2 = Illmatic album by Nas 41 Side South 1st US vinyl edition.png
+| caption1 = 40th Side North
+| caption2 = 41st Side South
+}}
+On the [[Gramophone record|vinyl]] and [[compact Cassette|cassette]] pressings of ''Illmatic'', the traditional side A and side B division are replaced with "40th Side North" and "41st Side South," respectively – the main streets that form the geographic boundaries that divide the Queensbridge housing projects. Professor Sohail Daulatzai views this labeling as significant, since it transforms ''Illmatic'' into "a sonic map." "The album serves as the [[Legend (map)|legend]] for Nas's ghetto [[cartography]], as he narrates his experiences and those who live in the Queensbridge."{{sfn|Dyson|Daulatzai|2010|p=6}} In a 2009 interview with ''[[XXL (magazine)|XXL]]'' magazine, Nas discussed the purpose behind the album artwork among other promotional efforts, stating "Really the record had to represent everything Nasir Jones is about from beginning to end, from my album cover to my videos. My record company had to beg me to stop filmin' music videos in the projects. No matter what the song was about I had 'em out there. That's what it was all about for me, being that kid from the projects, being a poster child for that, that didn't exist back then."<ref name="markman" />
+
+=== Album cover ===
+The album cover of ''Illmatic'' features a picture of Nas as a child, which was taken after his father, [[Olu Dara]], returned home from an overseas tour.<ref name="cowie" /> The original cover was intended to have a picture of Nas holding [[Jesus Christ]] in a headlock,<ref name="cowie" /> reflecting the religious imagery of Nas's rap on "Live at the Barbeque"; "When I was 12, I went to hell for snuffing Jesus".<ref name="shecter" />
+[[File:Illmatic Album Cover Comparison.jpg|thumbnail|right|425px|The cover of the 1974 jazz album ''A Child Is Born'' (seen left) has been cited as a possible influence on ''Illmatic''<nowiki>'</nowiki>s artwork.]]
+The accepted cover, designed by Aimee Macauley, features a photo of Nas as a child [[Superimposition|superimposed]] over a backdrop of a city block,<ref name="rr" /> taken by [[Danny Clinch]].<ref>{{cite magazine|title=Nas Photographer Danny Clinch Reflects On 1994 'Illmatic' Photo Session: Photo Gallery|url=https://www.billboard.com/photos/nas-photographer-danny-clinch-reflects-on-1994-illmatic-photo-session-photo-gallery/|magazine=[[Billboard (magazine)|Billboard]]|date=April 19, 2014|access-date=January 4, 2025}}</ref> In a 1994 interview, Nas discussed the concept behind the photo of him at age 7, stating "That was the year I started to acknowledge everything [around me]. That's the year everything set off. That's the year I started seeing the future for myself and doing what was right. The ghetto makes you think. The world is ours. I used to think I couldn't leave my projects. I used to think if I left, if anything happened to me, I thought it would be no justice or I would be just a dead slave or something. The projects used to be my world until I educated myself to see there's more out there."<ref name="Illmatic" /> According to ''[[Ego Trip (magazine)|Ego Trip]]'', the cover of ''Illmatic'' is "reputedly" believed to have been inspired by a [[jazz]] album, Howard Hanger Trio's ''A Child Is Born'' (1974) — whose cover also features a photograph of a child, superimposed on an urban landscape.<ref name="Cover" /> Nas has revealed that the inspiration for the album cover was derived from [[Michael Jackson]]. "I'm a big Michael Jackson fan," Nas has stated. "I'll tell you something I never said. On my album cover, you see me with the afro, that was kind of inspired by Michael Jackson – the little kid picture."<ref>{{cite AV media|author=Nas With National Symphony Orchestra|date=2018|title="It Ain't Hard To Tell (Live)"|work=Illmatic (Live From The Kennedy Center)|id=MSAP0055LP|type=CD|publisher=[[Mass Appeal Records]]}}</ref>
+
+Since its release, the cover art of ''Illmatic'' has gained an iconic reputation — having been subject to numerous parodies and tributes.<ref name="Cover">{{cite web|title=19 Tributes & Parodies of Nas' Illmatic Album Cover.|url=http://www.egotripland.com/tribute-parodies-nas-illmatic-album-cover/|website=[[Ego Trip (magazine)|Ego Trip]]|date=April 19, 2013|archive-url=https://web.archive.org/web/20130523072155/http://www.egotripland.com/tribute-parodies-nas-illmatic-album-cover/|archive-date=May 23, 2013|access-date=January 7, 2025}}</ref> Commenting on the cover's artistic value, Rob Marriott of ''[[Complex (magazine)|Complex]]'' writes, "Illmatic's poignant cover matched the mood, tone, and qualities of this introspective album to such a high degree that it became an instant classic, hailed as a visual full of meaning and nuance."<ref name="Marriott" /> ''[[NME]]''{{'s}} Emily Barker agrees, saying that the cover delivers a message of "how easily innocence is lost in NY's neglected concrete jungles".<ref>{{cite web|last1=Barker|first1=Emily|title=The Inside Stories Behind 18 Timeless Hip-Hop Album Covers|url=https://www.nme.com/photos/the-inside-stories-behind-18-timeless-hip-hop-album-covers-1429469|website=[[NME]]|date=April 20, 2018|access-date=January 7, 2025}}</ref> ''Illmatic'' was the first hip-hop album to feature a child on its cover and it became a template for covers of numerous other albums.<ref name="Marriott" /><ref>{{cite web|last1=Clarke|first1=Khari|title=A Brief Look At Baby Photos Used As Hip Hop Cover Art Since Illmatic|url=https://thesource.com/2014/04/19/a-brief-look-at-baby-photos-used-as-hip-hop-cover-art-since-illmatic/|website=[[The Source (magazine)|The Source]]|date=April 19, 2014|archive-url=https://web.archive.org/web/20140420210852/http://thesource.com/2014/04/19/a-brief-look-at-baby-photos-used-as-hip-hop-cover-art-since-illmatic/|archive-date=April 20, 2014|access-date=January 7, 2025}}</ref>
+
+On the song "Shark Niggas (Biters)" from his debut album ''[[Only Built 4 Cuban Linx...]]'' (1995), rapper [[Raekwon]] with [[Ghostface Killah]] criticized the cover of [[The Notorious B.I.G.]]'s ''[[Ready to Die]]'' (1994), which was released a few months after ''Illmatic'', for featuring a picture of a baby with an [[afro]], implying that his cover had copied the idea from Nas.<ref name="Weiss" /><ref name="xxl2019">{{cite web|last1=Fox|first1=Luke|title=10 Classic Projects Influenced By Nas' 'Illmatic' Album|url=https://www.xxlmag.com/classic-projects-influenced-nas-illmatic-album/|website=[[XXL (magazine)|XXL]]|date=April 18, 2019|access-date=January 4, 2025}}</ref> This generated long-standing controversy between the rappers, resulting in an unpublicized feud which Nas later referenced in the song "Last Real Nigga Alive" from his sixth studio album ''[[God's Son (album)|God's Son]]'' (2002).<ref>{{cite web|last1=Burgess|first1=Omar|title=Baby From Notorious B.I.G.'s "Ready To Die" Album Cover Identified|url=https://hiphopdx.com/news/id.14471/title.baby-from-notorious-b-i-g-s-ready-to-die-album-cover-identified|website=[[HipHopDX]]|date=March 20, 2011|access-date=January 4, 2025}}</ref>
+
+== Commercial performance ==
+''Illmatic'' was released on April 19, 1994, through [[Columbia Records]] in the United States.<ref>{{cite web|title=Nas Drops 'Illmatic' Album—Today in Hip-Hop|url=https://www.xxlmag.com/today-in-hip-hop-nas-releases-illmatic/|website=[[XXL (magazine)|XXL]]|date=April 19, 2013|access-date=January 4, 2025}}</ref> In its first week of release, ''Illmatic'' made its debut on the [[Billboard 200|''Billboard'' 200]] at number 12, selling 59,000 copies.<ref name="copies">{{cite web|last1=Basham|first1=David|title=Got Charts? Nas Lookin' To Grow Legs; Jay-Z Unplugs|url=http://www.mtv.com/news/articles/1451618/12272001/nas.jhtml|publisher=[[MTV]]|date=December 28, 2001|archive-url=https://web.archive.org/web/20040912122213/http://www.mtv.com/news/articles/1451618/12272001/nas.jhtml|archive-date=September 12, 2004|access-date=January 8, 2025}}</ref> In spite of this, initial record sales fell below expectations.<ref name="cowie">{{cite web|last1=Cowie|first1=Del F.|title=Nas: Battle Ready|url=https://exclaim.ca/music/article/nas-battle_ready|website=[[Exclaim!]]|date=November 26, 2004|archive-url=https://web.archive.org/web/20060619193334/http://www.exclaim.ca/index.asp?layid=22&csid=1&csid1=3163|archive-date=June 19, 2006|access-date=January 8, 2025|url-status=live}}</ref> The album's five radio singles failed to obtain considerable chart success.<ref>{{cite magazine|last1=Gale|first1=Alex|title=Nas' 'Time Is Illmatic': An Inside Look At the Tribeca Film Fest Premiere, Concert|url=https://www.billboard.com/music/rb-hip-hop/nas-time-is-illmatic-an-inside-look-at-the-tribeca-film-fest-6062348/|magazine=[[Billboard (magazine)|Billboard]]|date=April 17, 2014|access-date=January 8, 2025}}</ref> The lead single, "Halftime", only charted on the [[Hot Rap Tracks|Hot Rap Singles]] chart at number 8,<ref>{{cite magazine|title=Hot Rap Songs – Week of February 27, 1993|url=https://www.billboard.com/charts/rap-song/1993-02-27/|magazine=[[Billboard (magazine)|Billboard]]|date=January 2, 2013|access-date=January 8, 2025}}</ref> while "Life's a Bitch" never charted.<ref>{{cite magazine|title=Nas – Hot Rap Songs Chart History|url=https://www.billboard.com/artist/nas/chart-history/rap/|magazine=[[Billboard (magazine)|Billboard]]|access-date=January 8, 2025}}</ref> The album suffered from extensive bootlegging prior to its release. "Regional demand was so high," writes music critic Jeff Weiss, "that [[MC Serch|Serch]] claimed he discovered a garage with 60,000 bootlegged copies."<ref name="Weiss" /> While initial sales were low, the album was eventually certified [[RIAA certification|gold]] in sales by the [[Recording Industry Association of America]] (RIAA) on January 17, 1996, after shipping 500,000 copies; the RIAA later certified ''Illmatic'' platinum on December 11, 2001, following shipments in excess of a million copies.<ref name="copies" /> Charting together with the original ''Illmatic'' (according to the rules by Billboard), the twentieth anniversary release, ''Illmatic XX'', sold 15,000 copies in its first week returning to ''Billboard'' 200 at number 18, with an 844% sales gain.<ref name="2014sales">{{cite news |title=Hip Hop Album Sales: Week Ending 04/20/2014 |url=http://hiphopdx.com/news/id.28421/title.hip-hop-album-sales-week-ending-04-20-2014 |work=[[HipHopDX]] |date=April 23, 2014 |access-date=July 26, 2016 |archive-date=September 26, 2015 |archive-url=https://web.archive.org/web/20150926204349/http://hiphopdx.com/news/id.28421/title.hip-hop-album-sales-week-ending-04-20-2014 |url-status=live }}</ref> {{as of|2014|April|20|df=US}}, the album sold 1,686,000 copies in the US.<ref name="2014sales" /> It was certified gold by the [[Canadian Recording Industry Association]] in April 2002, for shipments in excess of 50,000 copies in Canada.<ref name="CRIA">{{cite web|url=http://www.cria.ca/gold/0402_g.php |title=Gold & Platinum Certification – April 2002 |publisher=[[Canadian Recording Industry Association]] |access-date=August 19, 2010 |archive-date=October 19, 2010 |archive-url=https://web.archive.org/web/20101019184440/http://cria.ca/gold/0402_g.php |url-status=dead |df=mdy-all }}</ref>
+
+== Critical reception ==
+{{Music ratings
+| title = 1994 professional reviews
+| rev1      = ''[[Chicago Tribune]]''
+| rev1score = {{Rating|3.5|4}}<ref name="Kot" />
+| rev2      = ''[[Entertainment Weekly]]''
+| rev2score = A−<ref name="Ehrlich" />
+| rev3      = ''[[Los Angeles Times]]''
+| rev3score = {{Rating|2|4}}<ref name="Siegmund" />
+| rev4      = ''[[NME]]''
+| rev4score = 9/10<ref name="NME" />
+| rev5      = ''[[Rolling Stone]]''
+| rev5score = {{Rating|4|5}}<ref name="Touré" />
+| rev6      = ''[[Select (magazine)|Select]]''
+| rev6score = {{rating|4|5|full=U+25A0.svg|empty=U+25A1.svg|rating=medal}}<ref>{{cite magazine|first=Gareth|last=Grundy|title=New Albums|magazine=[[Select (magazine)|Select]]|date=July 1994|page=86}}</ref>
+| rev7      = ''[[The Source (magazine)|The Source]]''
+| rev7score = {{Rating|5|5}}<ref name="Shortie" />
+| rev8      = ''[[Spin (magazine)|Spin]]''
+| rev8score = {{rating|1|1|full=Solid lime.svg}}<ref name="Aaron" />
+| rev9      = ''[[USA Today]]''
+| rev9score = {{Rating|3.5|4}}<ref name="Jones" />
+}}
+
+''Illmatic'' was met with widespread acclaim from critics,{{sfn|Curtis|2010|p=417}} many of whom hailed it as a masterpiece.<ref>{{cite news|last=Abramovich|first=Alex|date=December 5, 2004|url=https://www.nytimes.com/2004/12/05/arts/music/05abra.html?_r=1&adxnnl=1&adxnnlx=1362802894-eG7SbHXBFsCJKiEcbM0MMg&|title=Hip-Hop Family Values|newspaper=[[The New York Times]]|access-date=March 8, 2013|archive-url=https://web.archive.org/web/20140226193135/http://www.nytimes.com/2004/12/05/arts/music/05abra.html?_r=1&adxnnl=1&adxnnlx=1362802894-eG7SbHXBFsCJKiEcbM0MMg&|archive-date=February 26, 2014|url-status=live}}</ref> ''[[NME]]'' called its music "rhythmic perfection",<ref name="NME">{{cite magazine|last=McCann|first=Ian|date=July 9, 1994|url=https://www.nme.com/reviews/reviews/19980101000314reviews.html|title=Nas – Illmatic|magazine=[[NME]]|location=London|access-date=January 8, 2017|page=44|archive-url=https://web.archive.org/web/20000817191102/http://www.nme.com/reviews/reviews/19980101000314reviews.html|archive-date=August 17, 2000|url-status=dead}}</ref> and [[Greg Kot]] of the ''[[Chicago Tribune]]'' cited it as the best [[hardcore hip-hop]] album "out of the East Coast in years".<ref name="Kot">{{cite news|last=Kot|first=Greg|author-link=Greg Kot|date=May 5, 1994|url=https://www.chicagotribune.com/news/ct-xpm-1994-05-05-9405060001-story.html|title=Nas Has It|newspaper=[[Chicago Tribune]]|access-date=June 18, 2020|at=Tempo section, p.7|archive-date=June 21, 2020|archive-url=https://web.archive.org/web/20200621080745/https://www.chicagotribune.com/news/ct-xpm-1994-05-05-9405060001-story.html|url-status=live}}</ref> Dimitri Ehrlich of ''[[Entertainment Weekly]]'' credited Nas for giving his neighborhood "proper respect" while establishing himself, and said that the clever lyrics and harsh beats "draw listeners into the borough's lifestyle with poetic efficiency."<ref name="Ehrlich">{{cite magazine|last=Ehrlich|first=Dimitri|date=April 22, 1994|url=https://ew.com/article/1994/04/22/illmatic/|title=Illmatic|magazine=[[Entertainment Weekly]]|location=New York|issue=219|access-date=March 8, 2013|archive-url=https://web.archive.org/web/20180617215929/http://ew.com/article/1994/04/22/illmatic/|archive-date=June 17, 2018|url-status=dead}}</ref> [[Touré (journalist)|Touré]], writing for ''[[Rolling Stone]]'', hailed Nas as an elite rapper because of his articulation, detailed lyrics, and [[Rakim]]-like tone, all of which he said "pair [''Illmatic''{{'}}s] every beautiful moment with its harsh antithesis."<ref name="Touré">{{cite magazine|author=Touré|author-link=Touré (journalist)|date=August 25, 1994|url=https://www.rollingstone.com/music/albumreviews/illmatic-19940825|title=Illmatic|magazine=[[Rolling Stone]]|location=New York|access-date=March 8, 2013|archive-url=https://web.archive.org/web/20130331024342/http://www.rollingstone.com/music/albumreviews/illmatic-19940825|archive-date=March 31, 2013|url-status=live}}</ref> [[Christopher John Farley]] of ''[[Time (magazine)|Time]]'' praised the album as a "wake-up call to [Nas'] listeners" and commended him for rendering rather than glorifying "the rough world he comes from".<ref name="Farley">{{cite magazine|last=Farley|first=Christopher John|author-link=Christopher John Farley|date=June 20, 1994|url=http://www.time.com/time/magazine/article/0,9171,980934,00.html|archive-url=https://web.archive.org/web/20110122183724/http://www.time.com/time/magazine/article/0,9171,980934,00.html|url-status=dead|archive-date=January 22, 2011|title=Music: Street Stories|magazine=[[Time (magazine)|Time]]|location=New York|access-date=March 8, 2013|url-access=subscription}}</ref> ''[[USA Today]]''{{'}}s James T. Jones IV cited his lyrics as "the most urgent poetry since [[Public Enemy]]" and commended Nas for honestly depicting dismal ghetto life without resorting to the [[sensationalism]] and [[misogyny]] of contemporary [[gangsta rap]]pers.<ref name="Jones">{{cite news|last=Jones|first=James T. IV|date=May 10, 1994|url=https://pqasb.pqarchiver.com/USAToday/access/55238173.html?dids=55238173:55238173&FMT=ABS&FMTS=ABS:FT&type=current&date=May+10%2C+1994&author=James+T.+Jones+IV&pub=USA+TODAY+(pre-1997+Fulltext)&desc=Rapper+NAS+mines+his+gritty+life+for+eloquent+%60Illmatic'&pqatl=google|title=Rapper NAS mines his gritty life for eloquent 'Illmatic'|newspaper=[[USA Today]]|location=McLean|access-date=March 8, 2013|url-access=subscription|at=Life section, p. 10.D|archive-url=https://archive.today/20130201003406/http://pqasb.pqarchiver.com/USAToday/access/55238173.html?dids=55238173:55238173&FMT=ABS&FMTS=ABS:FT&type=current&date=May+10,+1994&author=James+T.+Jones+IV&pub=USA+TODAY+(pre-1997+Fulltext)&desc=Rapper+NAS+mines+his+gritty+life+for+eloquent+%60Illmatic'&pqatl=google|archive-date=February 1, 2013|url-status=dead}}</ref> Richard Harrington of ''[[The Washington Post]]'' praised Nas for "balancing limitations and possibilities, distinguishing hurdles and springboards, and acknowledging his own growth from roughneck adolescent to a maturing adult who can respect and criticize the culture of violence that surrounds him".<ref name="Harrington">{{cite news|last=Harrington|first=Richard|date=May 4, 1994|url=https://www.washingtonpost.com/archive/1994/05/04/recordings/96066a83-04d2-4981-88a9-3a15ba327cd3/|title=Recordings|newspaper=[[The Washington Post]]|access-date=June 18, 2020|at=Style section, p. c.07|archive-date=June 21, 2020|archive-url=https://web.archive.org/web/20200621040205/https://www.washingtonpost.com/archive/1994/05/04/recordings/96066a83-04d2-4981-88a9-3a15ba327cd3/|url-status=live}}</ref>
+
+Some reviewers were less impressed. Heidi Siegmund of the ''[[Los Angeles Times]]'' found most of ''Illmatic'' hampered by "tired attitudes and posturing", and interpreted its acclaim from East Coast critics as "an obvious attempt to wrestle hip-hop away from the West".<ref name="Siegmund">{{cite news|last=Siegmund|first=Heidi|date=May 22, 1994|url=https://www.latimes.com/archives/la-xpm-1994-05-22-ca-60616-story.html|title=Nas, 'illmatic,' Columbia|newspaper=[[Los Angeles Times]]|access-date=March 8, 2013|archive-url=https://web.archive.org/web/20130725051153/http://articles.latimes.com/1994-05-22/entertainment/ca-60616_1_east-coast|archive-date=July 25, 2013|url-status=live}}</ref> [[Charles Aaron]] of ''[[Spin (magazine)|Spin]]'' felt that the comparisons to Rakim "will be more deserved" if Nas can expand on his ruminative lyrics with "something more personally revealing".<ref name="Aaron">{{cite magazine|last=Aaron|first=Charles|author-link=Charles Aaron|date=August 1994|url=https://books.google.com/books?id=3AHtQNYRR9YC&pg=PA84|title=Nas: Illmatic|magazine=[[Spin (magazine)|Spin]]|location=New York|volume=10|issue=5|access-date=March 8, 2013|page=84}}</ref> In his initial review for ''[[Playboy (magazine)|Playboy]]'', [[Robert Christgau]] called it "New York's typically spare and loquacious entry in the post-gangsta sweepstakes" and recommended it to listeners who "crave full-bore [[authenticity (philosophy)|authenticity]] without brutal posturing".<ref>{{cite magazine|last=Christgau|first=Robert|author-link=Robert Christgau|date=June 1994|url=http://www.robertchristgau.com/xg/play/1994-06.php|title=Reviews|magazine=[[Playboy (magazine)|Playboy]]|location=Chicago|access-date=March 3, 2013|archive-date=November 18, 2012|archive-url=https://web.archive.org/web/20121118034700/http://www.robertchristgau.com/xg/play/1994-06.php|url-status=live}}</ref>
+
+=== ''The Source'' ===
+Upon its release, ''[[The Source (magazine)|The Source]]'' gave ''Illmatic'' a [[The Source (magazine)|five mic]] rating,<ref name="Shortie">{{cite magazine|author=Shortie|author-link=Miss Info|date=April 1994|title=Nas: Illmatic|url=http://www.thesource.com/articles/2816/Nas-1994/126/Archive---5-Mics|archive-url=https://web.archive.org/web/20100524114511/http://www.thesource.com/articles/2816/Nas-1994/126/Archive---5-Mics|archive-date=May 24, 2010|magazine=[[The Source (magazine)|The Source]]|location=New York|issue=55|page=73|access-date=September 20, 2024}}</ref> their highest rating and a prestigious achievement at the time,<ref name="The Source">{{cite magazine|last=Osorio|first=Kim|date=May 14, 2012|url=http://thesource.com/2012/05/14/5micswhogotnext/|title=5 Mics: Who Got Next?|magazine=[[The Source (magazine)|The Source]]|access-date=May 14, 2012|archive-date=April 3, 2016|archive-url=https://web.archive.org/web/20160403220855/http://thesource.com/2012/05/14/5micswhogotnext/|url-status=live}}</ref> given the magazine's influence in the [[hip-hop]] community.<ref name="cowie" /> [[Jonathan Shecter|Jon Shecter]], co-founder of ''The Source'', had received a copy of the album eight months before its scheduled release, and soon lobbied for it to receive a five mic rating.<ref name="dennis" /> At the time, it was unheard of for a debuting artist to receive the coveted rating.<ref name="dennis">{{cite interview|interviewer=((J-23))|last=Dennis|first=Reginald C.|url=https://hiphopdx.com/interviews/id.406/title.part-1-the-greatest-story-never-told |title=The Greatest Story Never Told |date=April 18, 2005 |website=[[HipHopDX]]|url-status=live |archive-url=https://web.archive.org/web/20070131041937/http://www.hiphopdx.com/index/features/id.406/title.part-1-the-greatest-story-never-told/p.all |archive-date=January 31, 2007 |df=mdy-all |access-date=2025-01-07}}</ref> The rating was controversial, as two years prior, [[Dr. Dre]]'s ''[[The Chronic]]'' failed to earn the coveted rating, despite its universal acclaim and influence on the culture.<ref name="Marriott" />{{sfn|Gasteier|2009|p=65}}
+
+=== Retrospect ===
+{{Music ratings
+| MC = 89/100<ref name="MC">{{cite web|url=https://www.metacritic.com/music/illmatic-xx-20th-anniversary-edition/nas|title=Reviews for Illmatic XX [20th Anniversary Edition] by Nas|publisher=[[Metacritic]]|access-date=December 29, 2009|archive-date=May 11, 2014|archive-url=https://web.archive.org/web/20140511030806/http://www.metacritic.com/music/illmatic-xx-20th-anniversary-edition/nas|url-status=live}}</ref>
+| title = Retrospective professional reviews
+| rev1 = [[AllMusic]]
+| rev1score = {{Rating|5|5}}<ref name="huey">{{cite web|last=Huey|first=Steve|url=https://www.allmusic.com/album/illmatic-mw0000623739|title=Illmatic – Nas|publisher=[[AllMusic]]|access-date=February 22, 2009|archive-date=June 3, 2012|archive-url=https://web.archive.org/web/20120603125749/http://www.allmusic.com/album/illmatic-mw0000623739|url-status=live}}</ref>
+| rev2 = ''[[And It Don't Stop]]''
+| rev2score = A<ref>{{cite web|last=Christgau|first=Robert|date=June 15, 2022|url=https://robertchristgau.substack.com/p/xgau-sez-june-2022|title=Xgau Sez: June, 2022|work=And It Don't Stop|publisher=[[Substack]]|accessdate=June 25, 2022|archive-date=June 15, 2022|archive-url=https://web.archive.org/web/20220615143252/https://robertchristgau.substack.com/p/xgau-sez-june-2022|url-status=live}}</ref>
+| rev3 = ''[[The Austin Chronicle]]''
+| rev3score = {{Rating|5|5}}<ref>{{cite news|last=Gabriel|first=Robert|date=May 7, 2004|url=https://www.austinchronicle.com/music/2004-05-07/209732/|title=Nas: Illmatic 10th Anniversary Platinum Edition (Columbia)|newspaper=[[The Austin Chronicle]]|access-date=January 11, 2019|archive-date=January 11, 2019|archive-url=https://web.archive.org/web/20190111175814/https://www.austinchronicle.com/music/2004-05-07/209732/|url-status=live}}</ref>
+| rev4 = ''[[Consequence of Sound]]''
+| rev4score = A<ref>{{cite web|last=Josephs|first=Brian|date=April 21, 2014|url=https://consequence.net/2014/04/album-review-nas-illmatic-xx/|title=Nas – Illmatic XX|website=[[Consequence of Sound]]|access-date=June 18, 2020|archive-date=June 18, 2020|archive-url=https://web.archive.org/web/20200618190556/https://consequenceofsound.net/2014/04/album-review-nas-illmatic-xx/|url-status=live}}</ref>
+| rev5 = ''[[Encyclopedia of Popular Music]]''
+| rev5score = {{Rating|4|5}}<ref>{{cite book|chapter=Nas|title=The Encyclopedia of Popular Music|title-link=Encyclopedia of Popular Music|last=Larkin|first=Colin|author-link=Colin Larkin|publisher=[[Omnibus Press]]|edition=5th concise|year=2011|isbn=978-0-85712-595-8}}</ref>
+| rev6 = ''[[Mojo (magazine)|Mojo]]''
+| rev6score = {{Rating|5|5}}<ref>{{cite magazine|date=2004|url=http://www.cduniverse.com/search/xx/music/pid/1087920/a/Illmatic.htm|title=Nas: Illmatic|magazine=[[Mojo (magazine)|Mojo]]|location=London|access-date=March 8, 2013|page=103|archive-url=https://web.archive.org/web/20100520011834/http://www.cduniverse.com/search/xx/music/pid/1087920/a/Illmatic.htm|archive-date=May 20, 2010|url-status=dead}}</ref>
+| rev7 = ''[[Pitchfork (website)|Pitchfork]]''
+| rev7score = 10/10<ref name="Weiss">{{cite web|last=Weiss|first=Jeff|date=January 23, 2013|url=https://pitchfork.com/reviews/albums/17497-illmatic/|title=Nas: Illmatic|website=[[Pitchfork (website)|Pitchfork]]|access-date=January 24, 2013|archive-date=January 24, 2013|archive-url=https://web.archive.org/web/20130124105015/http://pitchfork.com/reviews/albums/17497-illmatic/|url-status=live}}</ref>
+| rev8 = ''[[Q (magazine)|Q]]''
+| rev8score = {{Rating|5|5}}<ref>{{cite magazine|date=May 2014|title=Nas: Illmatic|magazine=[[Q (magazine)|Q]]|location=London|issue=334|page=125}}</ref>
+| rev9 = ''[[The Rolling Stone Album Guide]]''
+| rev9score = {{Rating|5|5}}{{sfn|Ryan|2004|pp=568–569}}
+| rev10 = ''[[XXL (magazine)|XXL]]''
+| rev10score = 5/5<ref name="XXL">{{cite magazine|date=December 2007|title=Retrospective: XXL Albums|magazine=[[XXL (magazine)|XXL]]|location=New York|issue=98}}</ref>
+}}
+Since its initial reception, ''Illmatic'' has been viewed by music writers as one of the quintessential hip-hop recordings of the 1990s, while its rankings near the top of many publications' "best album" lists in disparate genres have given it a reputation as one of the greatest hip-hop albums of all time.<ref name="wired2024" /> [[Jon Pareles]] of ''[[The New York Times]]'' cited ''Illmatic'' as a "milestone in trying to capture the 'street ghetto essence'".<ref>{{cite news|last1=Pareles|first1=Jon|title=The Week Ahead: May 14 - May 20; Pop/Jazz|url=https://www.nytimes.com/2006/05/14/arts/the-week-ahead-may-14-may-20-popjazz.html|work=[[The New York Times]]|date=May 14, 2006|access-date=January 8, 2025}}</ref> The album has been described by a number of writers and critics as "classic".<ref name="huey" /><ref>{{cite news|last1=Leeds|first1=Jeff|title=Rapper Nas Is to Join Label Led by Former Rival Jay-Z|url=https://www.nytimes.com/2006/01/23/arts/music/23rap.html|work=[[The New York Times]]|date=January 23, 2006|access-date=January 8, 2025}}</ref><ref name="Sanneh">{{cite news|last1=Sanneh|first1=Kelefa|author-link=Kelefa Sanneh|title=Nas Writes Hip-Hop's Obituary|url=http://www.nytimes.com/2006/12/14/arts/music/14sann.html|work=[[The New York Times]]|date=December 14, 2006|archive-url=https://web.archive.org/web/20170630104520/http://www.nytimes.com/2006/12/14/arts/music/14sann.html|archive-date=June 30, 2017|access-date=January 8, 2025}}</ref> Chris Ryan, writing in ''[[The Rolling Stone Album Guide|The New Rolling Stone Album Guide]]'' (2004), called ''Illmatic'' "a portrait of an artist as a hood, loner, tortured soul, juvenile delinquent, and fledgling social critic," and wrote that it "still stands as one of rap's crowning achievements".{{sfn|Ryan|2004|pp=568–69}} In a retrospective review for ''[[MSN Music]]'', Christgau said the record was "better than I thought at the time for sure—as happens with aesthetes sometimes, the purists heard subtleties principled vulgarians like me were disinclined to enjoy", although he still found it inferior to [[The Notorious B.I.G.]]'s debut album ''[[Ready to Die]]'' (1994).<ref name="Christgau2013">{{cite web|last=Christgau|first=Robert|author-link=Robert Christgau|date=June 18, 2013|url=http://social.entertainment.msn.com/music/blogs/blog--nas-the-roots|title=Nas/The Roots|website=[[MSN Music]]|access-date=August 17, 2014|archive-url=https://web.archive.org/web/20131019113236/http://social.entertainment.msn.com/music/blogs/blog--nas-the-roots|archive-date=October 19, 2013|url-status=dead}}</ref>  In 2002, ''Prefix Mag''{{'}}s Matthew Gasteier re-examined ''Illmatic'' and its musical significance, stating:
+
+{{blockquote|''Illmatic'' is the best hip-hop record ever made. Not because it has ten great tracks with perfect beats and flawless rhymes, but because it encompasses everything great about hip-hop that makes the genre worthy of its place in music history. Stylistically, if every other hip-hop record were destroyed, the entire genre could be reconstructed from this one album. But in spirit, ''Illmatic'' can just as easily be compared to ''Ready to Die'', ''[[It Takes a Nation of Millions to Hold Us Back]]'', and ''[[Enter the Wu-Tang (36 Chambers)|Enter the Wu-Tang]]'' as it can to ''[[Rites of Spring (album)|Rites of Spring]]'', ''[[A Hard Day's Night (album)|A Hard Day's Night]]'', ''[[Innervisions]]'', and ''[[Never Mind the Bollocks, Here's the Sex Pistols|Never Mind the Bollocks]]''. In ''Illmatic'', you find the meaning not just of hip-hop, but of music itself: the struggle of youth to retain its freedom, which is ultimately the struggle of man to retain his own essence.<ref name="prefix" />}}
+
+The album was included in the books ''[[1001 Albums You Must Hear Before You Die]]'' and ''[[1,000 Recordings to Hear Before You Die]]''.<ref>{{cite book|first1=Robert|last1=Dimery|first2=Michael|last2=Lydon|title=1001 Albums You Must Hear Before You Die: Revised and Updated Edition|date=23 March 2010|publisher=Universe|isbn=978-0-7893-2074-2}}</ref><ref>{{cite book|last1=Moon|first1=Tom|author-link=Tom Moon|title=1,000 Recordings to Hear Before You Die|url=http://www.1000recordings.com/music/illmatic|archive-url=https://web.archive.org/web/20111027001717/http://www.1000recordings.com/music/illmatic|archive-date=October 27, 2011|publisher=[[Workman Publishing Company]]|date=2008|isbn=978-0-7611-3963-8|page=540}}</ref> In 2021, the album was selected by the [[Library of Congress]] for preservation in the [[National Recording Registry]] for being "culturally, historically, or aesthetically significant".<ref>{{cite news |url=https://www.nytimes.com/2021/03/24/arts/music/national-recording-registry-janet-jackson.html |title=Janet Jackson and Kermit the Frog Added to National Recording Registry |work=[[The New York Times]] |date=2021-03-24 |access-date=2021-03-24 |archive-date=December 28, 2021 |archive-url=https://ghostarchive.org/archive/20211228/https://www.nytimes.com/2021/03/24/arts/music/national-recording-registry-janet-jackson.html |url-status=live }}</ref>
+
+==Accolades==
+Numerous publications put ''Illmatic'' on their best albums lists.<ref name="wired2024">{{cite magazine|last1=Ogbunu|first1=C. Brandon|last2=Jaco|first2=Wasalu Muhammad|author-link2=Lupe Fiasco|title=Nas' 'Illmatic' Was the Beginning of the End of the Album|url=https://www.wired.com/story/nas-illmatic-30th-anniversary-beginning-of-the-end-of-the-album/|magazine=[[Wired (magazine)|Wired]]|date=April 19, 2024|access-date=January 5, 2025}}</ref> Music magazines such as ''[[The Source (magazine)|The Source]]'',<ref>{{cite magazine|author=<!--Staff writer(s); no by-line --> |title=The 1994 Source System: The Best Records of the Year|date=January 1995|issue=64|magazine=[[The Source (magazine)|The Source]]|location=New York|page=47}}</ref> ''[[NME]]'',<ref>{{cite magazine|author=<!--Staff writer(s); no by-line --> |title=Digsy's Winner!|url=https://www.nme.com/features/1994-2-1045370|date=December 24–31, 1994|magazine=[[NME]]|location=London|pages=22–23|publisher=|access-date=January 5, 2025}}</ref> and ''[[Select (magazine)|Select]]'' named it one of the best albums of 1994.<ref>{{cite magazine|author=<!--Staff writer(s); no by-line --> |title=Albums of the year|magazine=[[Select (magazine)|Select]]|date=January 1995|issue=55|location=London|pages=74–75}}</ref> ''[[The Village Voice]]'' placed it at number 33 on their annual critics poll [[Pazz & Jop]];<ref>{{cite magazine|date=February 28, 1995|title=Pazz & Jop 1994|url=https://www.robertchristgau.com/xg/pnj/pjres94.php|via=[[Robert Christgau]]|magazine=[[The Village Voice]]|page=|access-date=January 5, 2025}}</ref> in 2014 it named ''Illmatic'' the most New York City album ever.<ref name="Village Voice">{{cite news|title=The 50 Most New York City Albums Ever|url=http://blogs.villagevoice.com/music/2014/02/50-most-nyc-albums.php?page=10|access-date=24 February 2014|newspaper=Village Voice|date=19 February 2014|location=New York City|archive-url=https://web.archive.org/web/20140227233927/http://blogs.villagevoice.com/music/2014/02/50-most-nyc-albums.php?page=10|archive-date=February 27, 2014|url-status=dead|df=mdy-all}}</ref> ''[[Rolling Stone]]'' included it in their "Essential Recordings of the '90s" list.<ref>{{cite magazine|author=<!--Staff writer(s); no by-line --> |title=The Essential Recordings of the '90s|magazine=[[Rolling Stone]]|location=New York|page=73|date=May 13, 1999|issue=812|issn=0035-791X}}</ref> The magazine later added ''Illmatic'' to several editions of its "[[Rolling Stone's 500 Greatest Albums of All Time|The 500 Greatest Albums of All Time]]" list.<ref>{{cite magazine|author=<!--Staff writer(s); no by-line --> |title=The 500 Greatest Albums of All Time|url=http://www.rollingstone.com/news/story/_/id/5939358|archive-url=https://web.archive.org/web/20041120025243/http://www.rollingstone.com/news/story/_/id/5939358|archive-date=November 20, 2004|magazine=[[Rolling Stone]]|location=New York|pages=83–178|date=December 11, 2003|issue=937|issn=0035-791X|access-date=July 25, 2024}}</ref><ref>{{cite book|title=The 500 Greatest Albums of All Time|url=https://archive.org/details/rollingstones5000000unse/page/200/|via=[[Internet Archive]]|url-access=registration|date=2005|publisher=Wenner Books|isbn=1-932958-61-4|page=201|access-date=December 11, 2023}}</ref><ref>{{cite magazine|author=<!--Staff writer(s); no by-line --> |title=The 500 Greatest Albums of All Time|url=https://www.rollingstone.com/music/music-lists/500-greatest-albums-of-all-time-156826/nas-illmatic-67896/|magazine=[[Rolling Stone]]|location=New York|date=July 25, 2012|issn=0035-791X|page=|access-date=December 11, 2023}}</ref><ref>{{cite magazine|title=The 500 Greatest Albums of All Time|url=https://www.rollingstone.com/music/music-lists/best-albums-of-all-time-1062063/nas-illmatic-3-1063189/|magazine=[[Rolling Stone]]|date=September 22, 2020|access-date=December 9, 2023}}</ref> ''NME'' ranked it number 74 on their "[[NME's The 500 Greatest Albums of All Time|The 500 Greatest Albums of All Time]]" list.<ref>{{cite magazine|author=<!--Staff writer(s); no by-line --> |title=The 500 Greatest Albums of All Time|url=http://www.nme.com/photos/the-500-greatest-albums-of-all-time-100-1/324644/|archive-url=https://web.archive.org/web/20160506214028/http://www.nme.com/photos/the-500-greatest-albums-of-all-time-100-1/324644|archive-date=May 6, 2016|magazine=[[NME]]|location=London|page=64|publisher=[[IPC Media]]|date=October 26, 2013|access-date=February 12, 2024}}</ref> ''[[Pitchfork (website)|Pitchfork]]'' listed the album at number 33 on its list of the Top 100 Albums of the 1990s, with publication's columnist Hartley Goldstein calling the album "the meticulously crafted essence of everything that makes hip-hop music great; it's practically a sonic strand of the genre's DNA."<ref>{{cite web|last1=Goldstein|first1=Hartley|title=Top 100 Albums of the 1990s|url=https://pitchfork.com/features/lists-and-guides/5923-top-100-albums-of-the-1990s/|website=[[Pitchfork (website)|Pitchfork]]|date=November 17, 2003|access-date=January 5, 2025}}</ref> It was ranked number three in ''[[Hip Hop Connection]]''{{'}}s "Top 100 Readers Poll".<ref>{{cite magazine|date=March 2000|issue=135|title=100 Best Albums Ever|magazine=[[Hip Hop Connection]]|pages=21–42}}</ref> In 1998, it was selected as one of ''The Source''{{'}}s 100 Best Rap Albums.<ref>{{cite magazine|author=<!--Staff writer(s); no by-line --> |title=100 Best Albums: The Top Hip-Hop LP's of All Time|magazine=[[The Source (magazine)|The Source]]|location=New York|page=27|date=January 1998|issue=100|issn=1063-2085}}</ref> The album was ranked number two on [[MTV]]'s list of the greatest hip hop albums of all time.<ref>{{cite web|title=The Greatest Hip Hop Albums of All Time|url=http://www.mtv.com/bands/h/hip_hop_week/2005/greatest_albums_0505/index10.jhtml|publisher=[[MTV]]|archive-url=https://web.archive.org/web/20111206225228/http://www.mtv.com/bands/h/hip_hop_week/2005/greatest_albums_0505/index10.jhtml|archive-date=December 6, 2011|access-date=January 5, 2025}}</ref> ''[[Vibe (magazine)|Vibe]]'' named ''Illmatic'' one of 150 albums that defined the 1992–2007 era,<ref>{{cite magazine|author=<!--Staff writer(s); no by-line --> |title=The 150 Albums That Define the Vibe Era|magazine=[[Vibe (magazine)|Vibe]]|location=New York|pages=|date=March 2007}}</ref> as well as placed it in the list of 50 greatest albums since 1993 at number three and in the "51 Essential Albums" list.<ref>{{cite web|title=The Greatest 50 Albums Since '93|url=https://www.vibe.com/gallery/greatest-50-albums-since-93/575744979/|website=[[Vibe (magazine)|Vibe]]|date=April 18, 2013|access-date=January 5, 2025}}</ref><ref>{{cite magazine|author=<!--Staff writer(s); no by-line --> |title=51 Essential Albums|magazine=[[Vibe (magazine)|Vibe]]|url=https://archive.org/details/bub_gb_yyYEAAAAMBAJ/page/n219|via=[[Internet Archive]]|location=New York|pages=208|date=September 2004|volume=12|number=9|issn=1070-4701}}</ref>
+
+On March 30, 2004, ''Illmatic'' was remastered and re-released with a bonus disc of remixes and new material produced by Marley Marl and Large Professor, in commemoration of its tenth anniversary.<ref name="tenth">{{cite web|last=Huey|first=Steve|url=https://www.allmusic.com/album/release/illmatic-10th-anniversary-platinum-edition-mr0000128449|title=Illmatic [10th Anniversary Platinum Edition] – Nas|publisher=[[AllMusic]]|access-date=December 18, 2018|archive-date=December 18, 2018|archive-url=https://web.archive.org/web/20181218193732/https://www.allmusic.com/album/release/illmatic-10th-anniversary-platinum-edition-mr0000128449|url-status=live}}</ref> Upon its 2004 re-release, Marc Hill of ''[[PopMatters]]'' dubbed it "the greatest album of all time" and stated, "Ten years after its release, ''Illmatic'' stands not only as the best hip-hop album ever made, but also one of the greatest artistic productions of the twentieth century."<ref name="Hill" /> ''[[Billboard (magazine)|Billboard]]'' named it the best rap album of all time.<ref>{{cite magazine|last1=Scott|first1=Damien|title=The 100 Greatest Rap Albums of All Time: Staff List|url=https://www.billboard.com/lists/best-rap-albums-all-time/nas-illmatic/|magazine=[[Billboard (magazine)|Billboard]]|date=July 11, 2024|access-date=January 5, 2025}}</ref> ''[[The Guardian]]'' placed it in the "1000 Albums to Hear Before You Die" list.<ref>{{cite web|title=1000 Albums to Hear Before You Die|url=https://www.theguardian.com/music/2007/nov/21/1000tohearbeforeyoudie1|website=[[The Guardian]]|date=November 21, 2007|access-date=December 16, 2023}}</ref> ''[[Blender (magazine)|Blender]]'' presented it as part of its special "500 CDs You Must Own Before You Die" issue,<ref>{{cite magazine|author=<!--Staff writer(s); no by-line --> |title=500 CDs You Must Own Before You Die|magazine=[[Blender (magazine)|Blender]]|location=New York|page=90|publisher=[[Dennis Publishing Ltd]]|date=April 2003|volume=2|number=3|issn=1534-0554}}</ref> while ''[[Exclaim!]]'' added it to its "100 Records That Rocked 100 Issues" list, where it called it an "immortal debut" that "still sounds revolutionary".<ref>{{cite web|title=100 Records That Rocked 100 Issues of Exclaim!|url=http://www.exclaim.ca/common/display.php3?articleid=386|website=[[Exclaim!]]|date=October 30, 2000|archive-url=https://web.archive.org/web/20010813115821/http://www.exclaim.ca/common/display.php3?articleid=386|archive-date=August 13, 2001|access-date=January 5, 2025}}</ref> In 2024, the album appeared on [[Apple Music]]'s [[Apple Music 100 Best Albums|100 Best Albums]] list.<ref>{{cite web|last1=Willman|first1=Chris|title=Yes, Apple's 100 Best Albums List Is Ridiculous and Exists Almost Expressly to Make You Mad|url=https://variety.com/2024/music/columns/apple-100-greatest-albums-ridiculous-1236014068/|website=[[Variety (magazine)|Variety]]|date=May 23, 2024|access-date=January 5, 2025}}</ref>
+
+== Impact and legacy ==
+{{Main|Impact and legacy of Illmatic}}
+[[File:Open your eyes in New York.jpg|thumb|right|300px|''Illmatic'' was critical in "restoring interest" in East Coast hip-hop, particularly New York's hip-hop scene.]]
+''Illmatic'' has been noted as one of the most influential hip-hop albums of all time, with pundits describing it as an [[archetype|archetypal]] East Coast hip-hop album.<ref name="Foster" /><ref name="XXL" /> Jeff Weiss of ''Pitchfork'' writes: "No album better reflected the sound and style of New York, 94",<ref name="Weiss" /> and John Bush of [[AllMusic]] has characterized it as "one of the quintessential East Coast records".<ref>{{cite web|last1=Bush|first1=John|title=The Sun Rises in the East – Jeru the Damaja|url=https://www.allmusic.com/album/the-sun-rises-in-the-east-mw0000116999|website=[[AllMusic]]|access-date=January 8, 2025}}</ref> Along with the critical acclaim of the [[Wu-Tang Clan]]'s debut album ''[[Enter the Wu-Tang (36 Chambers)]]'' (1993) and the success of [[The Notorious B.I.G.]]'s debut ''[[Ready to Die]]'' (1994), ''Illmatic'' was instrumental in restoring interest in the East Coast hip-hop scene. "Rarely has the birthplace of hip-hop," wrote Rob Marriott of ''[[Complex (magazine)|Complex]]'', "been so unanimous in praise of a rap record and the MC who made it."<ref name="Marriott">{{cite web|last1=Marriott|first1=Rob|title=10 Ways Nas' "Illmatic" Changed Hip-Hop|url=https://www.complex.com/music/a/rob-marriott/10-ways-nas-illmatic-changed-hip-hop|website=[[Complex (magazine)|Complex]]|date=April 19, 2013|access-date=January 8, 2025}}</ref> In addition to bringing attention to East Coast hip-hop more broadly, ''Illmatic'' is also credited with returning Queensbridge's local hip-hop scene to prominence after years of obscurity.<ref name="cowie" />
+
+''Illmatic'' featured production from a broad stable of producers, including [[Large Professor]], [[Pete Rock]], and [[DJ Premier]].<ref name="Stylus">{{cite web|last1=Gloden|first1=Gabe|title=I Love 1994|url=http://www.stylusmagazine.com/feature.php?ID=1122|website=[[Stylus Magazine]]|date=July 21, 2004|archive-url=https://web.archive.org/web/20060221070132/http://www.stylusmagazine.com/feature.php?ID=1122|archive-date=February 21, 2006|access-date=January 8, 2025}}</ref> These producers' contributions to ''Illmatic'' became influential in shaping the soundscape of New York's regional scene,<ref name="Marriott" /> and popularized the previously uncommon practice of assembling many big-name producers on a single hip-hop album.<ref name="cowie" />{{sfn|Dyson|Daulatzai|2010|p=258}}
+
+''Illmatic'' has been regarded as a landmark recording in the development of [[hardcore hip-hop]]. Professor Sohail Dalautzai of the [[University of Southern California]] characterizes the album as having "unified the disparate threads of urban rebellion" in hip-hop,{{sfn|Dyson|Daulatzai|2010|p=40}} and [[Duke University]]'s Mark Anthony Neal situates Nas "at the forefront of a [[East Coast Renaissance|renaissance of East Coast hip hop]]" in which "a distinct East Coast style of so-called [[gangsta rap]] appeared".{{sfn|Dyson|Daulatzai|2010|p=127}} The album has been described as an iconic release in the [[boom bap]] subgenre.<ref name="Weiss" /><ref>{{cite web |last1=Kangas |first1=Chaz |title=Nas' 'Illmatic' at 30: A classic album still in a class of its own |url=https://www.thecurrent.org/feature/2024/04/18/nas-illmatic-at-30-a-classic-album-still-in-a-class-of-its-own |website=The Current |access-date=24 November 2024}}</ref> ''Illmatic''{{'s}} significant success has been viewed as shifting attention away from other styles of hip-hop, including West Coast [[G-funk]] and "[[Native Tongues]]-inspired alternative rap".<ref name="huey" /><ref>{{cite web|last1=Hopkins|first1=Earl|title=N.Y. State of Mind: Nas' 'Illmatic' at 30|url=https://www.spin.com/2024/04/n-y-state-of-mind-nas-illmatic-at-30/|website=[[Spin (magazine)|Spin]]|date=April 19, 2024|access-date=January 8, 2025}}</ref> Despite its divergences from the prevailing styles of [[West Coast hip-hop]], ''Illmatic'' has still been identified as influential on some West Coast artists such as [[Tupac Shakur]].{{sfn|Dyson|Daulatzai|2010|p=243}}
+
+Upon its release, ''Illmatic'' brought a renewed focus on lyricism to hip-hop. Nas's content, verbal pace, and intricate [[internal rhyme]] [[rhyme scheme|patterns]] inspired several rappers to improve their lyrical abilities.<ref name="Marriott" /><ref>{{cite web|last1=Brydon|first1=Grant|title=Memory Lane: Nas - 'Illmatic' At 30|url=https://www.clashmusic.com/features/memory-lane-nas-illmatic-at-30/|website=[[Clash (magazine)|Clash]]|date=April 19, 2024|access-date=January 8, 2025}}</ref> Rappers who have been identified as influenced by Nas's lyrical style include [[Jay-Z]],<ref name="Marriott" /> [[Ghostface Killah]],<ref>{{cite web|last1=Tardio|first1=Andres|title=Ghostface Killah Says "Illmatic" Made Him "Step His Pen Game Up"|url=https://hiphopdx.com/interviews/id.2116/title.ghostface-killah-says-illmatic-made-him-step-his-pen-game-up|website=[[HipHopDX]]|date=May 30, 2013|access-date=January 8, 2025}}</ref> and Detroit rapper [[Elzhi]].<ref>{{cite web|last1=Ortiz|first1=E.|title=Elzhi Discusses Illmatic, ELmatic And "Verbal Intercourse Pt. 2"|url=https://hiphopdx.com/news/id.15041/title.elzhi-discusses-illmatic-elmatic-and-verbal-intercourse-pt-2|website=[[HipHopDX]]|date=May 9, 2011|access-date=January 8, 2025}}</ref> Author and poet Kevin Coval describes the lyricism on ''Illmatic'' as a shift "from punch lines and hot lines to whole thought pictures manifest in rhyme form."<ref name="Coval" /> Just as hip-hop poetics were being written and published for the first time on paper, Nas provided a sonic production that definitively captured "the poetic response" to hip-hop music.<ref name="Coval" />
+
+Musicians who have acknowledged ''Illmatic''{{'s}} influence upon them include [[Conscious hip-hop|conscious rappers]] [[Talib Kweli]]<ref>{{cite book|last=Kweli|first=Talib|author-link=Talib Kweli|title=Vibrate Higher: A Rap Story|date=2021|publisher=[[Farrar, Straus and Giroux]]|page=105|isbn=978-0-374-28340-7|quote=...Nas had just released Illmatic. By all accounts that album changed the perspective of what a classic album could be, not just hip-hop but of any genre. [...] Illmatic made every rapper step their entire musical game up. It was no longer okay for me just to be rapping over whatever beat I could find—I had to develop a sound. I had to find my sound.}}</ref> and [[Lupe Fiasco]],<ref>{{cite web|last1=Findlay|first1=Mitch|title=Lupe Fiasco Has Made His "Illmatic"|url=https://www.hotnewhiphop.com/369844-lupe-fiasco-has-made-his-illmatic-news|website=[[HotNewHipHop]]|date=August 12, 2021|access-date=January 7, 2025}}</ref> the producers [[Just Blaze]]<ref>{{cite web|author1=Spencer|title=Just Blaze Discusses Similarities In Hip Hop & EDM, Illmatic & More|url=https://thesource.com/2014/04/30/source-tv-exclusive-just-blaze-discusses-similarities-in-hip-hop-edm-illmatic-more-2/|website=[[The Source (magazine)|The Source]]|date=April 30, 2014|access-date=January 7, 2025}}</ref> and [[9th Wonder]],<ref>{{cite web|last1=Eustice|first1=Kyle|title=9th Wonder Reminds Everyone JAY-Z Wrote 7 Songs From 'The Blueprint' In A Weekend|url=https://hiphopdx.com/news/id.55290/title.9th-wonder-reminds-everyone-jay-z-wrote-7-songs-from-the-blueprint-in-a-weekend|website=[[HipHopDX]]|date=April 4, 2020|access-date=January 7, 2025}}</ref> and platinum-selling artists [[Wiz Khalifa]],<ref>{{cite web |url=http://www.complex.com/music/2011/03/wiz-khalifa-25-favorite-albums/illmatic |title=#10. Nas, Illmatic (1994) — Wiz Khalifa's 25 Favorite Rap Albums |website=[[Complex (magazine)|Complex]] |date=2011-03-29 |access-date=2014-04-16 |archive-date=March 4, 2016 |archive-url=https://web.archive.org/web/20160304070255/http://www.complex.com/music/2011/03/wiz-khalifa-25-favorite-albums/illmatic |url-status=live }}</ref> [[Alicia Keys]]<ref>{{cite web|last1=Kenner|first1=Rob|title=Alicia Keys' 25 Favorite Albums|url=https://www.complex.com/music/a/rob-kenner/alicia-keys-25-favorite-albums|website=[[Complex (magazine)|Complex]]|date=November 14, 2012|access-date=January 7, 2025}}</ref> and [[The Game (rapper)|The Game]].<ref name="xxl2019" /> Listening to an early version of ''Illmatic'' motivated [[Common (rapper)|Common]] to further improve his nearly finished album ''[[Resurrection (Common album)|Resurrection]]'' (1994).<ref>{{cite web|last1=Singh|first1=Karan|title=Common Explains How Pre-Release Copy Of Nas' 'Illmatic' Inspired His 'Resurrection' Album|url=https://hiphopdx.com/news/common-pre-release-copy-nas-illmatic-inspired-resurrection|website=[[HipHopDX]]|date=July 15, 2024|access-date=January 4, 2025}}</ref> [[Kendrick Lamar]]'s album ''[[Good Kid, M.A.A.D City]]'' (2012) has been compared to Nas's album.<ref>{{cite web|last1=Josephs|first1=Brian|title=The 50 Best Hip-Hop Debut Albums Since 'Reasonable Doubt'|url=https://www.spin.com/2016/07/50-best-hip-hop-debut-albums-since-reasonable-doubt-jay-z/|website=[[Spin (magazine)|Spin]]|date=July 1, 2016|access-date=January 4, 2025}}</ref><ref>{{cite web|last1=Murphy|first1=Keith|title=Is Kendrick Lamar's 'Good Kid, M.A.A.d City' The Most Important Debut Since 'Illmatic'?|url=http://www.vibe.com/photo-gallery/kendrick-lamars-good-kid-maad-city-most-important-debut-illmatic|website=[[Vibe (magazine)|Vibe]]|date=October 23, 2012|archive-url=https://web.archive.org/web/20130318182443/http://www.vibe.com/photo-gallery/kendrick-lamars-good-kid-maad-city-most-important-debut-illmatic|archive-date=March 18, 2013|access-date=January 8, 2025}}</ref> ''Illmatic'' has also received attention from scholars: one prominent example is the 2009 book ''[[Born to Use Mics]]'', edited by [[Michael Eric Dyson]] and Sohail Daulatzai, a compilation of reflections on the album by various academic and artistic professionals.<ref name="Porco">Porco, Alessandro [http://pmc.iath.virginia.edu/text-only/issue.509/19.3porco.txt "Time is Illmatic": A Critical Retrospective on Nas's Groundbreaking Debut] {{Webarchive|url=https://web.archive.org/web/20140427024336/http://pmc.iath.virginia.edu/text-only/issue.509/19.3porco.txt |date=April 27, 2014 }} [[SUNY Buffalo]] Retrieved April 12, 2013</ref> 
+
+[[File:Nas SXSW 2012.jpg|right|thumb|Nas at [[South by Southwest]] in 2012, where he performed the album in its entirety]]
+Because ''Illmatic'' received such immense critical acclaim, Nas's subsequent studio albums were frequently compared to it, and were often regarded as failing to live up to ''Illmatic''{{'s}} standard.{{sfn|Hess|2007|p=345–346}}<ref name="Hill" /> Nas's albums from the later 1990s, including ''[[It Was Written]]'', ''[[I Am... (Nas album)|I Am...]]'', and ''[[Nastradamus]]'', were criticized for their incorporation of crossover sensibilities and radio-friendly hits.<ref name="cowie" /> Nas was viewed as having made a comeback in the twenty-first century, beginning with 2001's ''[[Stillmatic]]'' and the 2002 projects ''[[God's Son (album)|God's Son]]'' and ''[[The Lost Tapes (Nas album)|The Lost Tapes]]'',<ref name="cowie" /> but fans continue to elevate ''Illmatic'' as his definitive work.<ref name="Hill" /> In 2014, Nas announced ''Illmatic XX'', the 20th Anniversary Edition of the original album ''Illmatic'', released April 15, 4 days prior to the 20th Anniversary of the original's release date (April 19). ''Illmatic XX'' includes a remastered version of ''Illmatic'', an extra disc of demos, remixes, and unreleased records from that era of Nas's career. The release was followed by a tour, where he performed the entire album.<ref>{{cite magazine|last=Ortiz|first=Edwin|url=http://www.complex.com/music/2014/02/nas-announces-illmatic-xx-20th-anniversary-edition-tour|title=Nas Preps "Illmatic XX" 20th Anniversary Edition, Plans to Perform Whole Album on Tour|magazine=[[Complex (magazine)|Complex]]|date=February 4, 2014|access-date=February 11, 2014|archive-date=March 2, 2014|archive-url=https://web.archive.org/web/20140302134730/http://www.complex.com/music/2014/02/nas-announces-illmatic-xx-20th-anniversary-edition-tour|url-status=live}}</ref><ref>{{cite news|last=Kennedy|first=Gerrick D.|url=https://www.washingtonpost.com/entertainment/music/nas-to-mark-20th-anniversary-of-illmatic-with-reissue-film-tour/2014/02/06/24482cda-8eb9-11e3-b227-12a45d109e03_story.html|title=Nas to mark 20th anniversary of 'Illmatic' with reissue, film, tour|newspaper=[[The Washington Post]]|date=February 8, 2014|access-date=August 22, 2017|archive-date=November 7, 2017|archive-url=https://web.archive.org/web/20171107202808/https://www.washingtonpost.com/entertainment/music/nas-to-mark-20th-anniversary-of-illmatic-with-reissue-film-tour/2014/02/06/24482cda-8eb9-11e3-b227-12a45d109e03_story.html|url-status=live}}</ref>
+
+== Track listing ==
+{{Track listing
+| headline      = ''Illmatic'' track listing
+| extra_column  = Producer(s)
+| title1        = The Genesis
+| writer1       = {{hlist|[[Nasir Jones]]|[[Fab Five Freddy|Fred Brathwaite]]}}
+| extra1        = {{hlist|[[Nas]]|Faith Newman}}
+| length1       = 1:45
+| title2        = [[N.Y. State of Mind]]
+| writer2       = {{hlist|Jones|[[DJ Premier|Christopher Martin]]}}
+| extra2        = [[DJ Premier]]
+| length2       = 4:53
+| title3        = [[Life's a Bitch (song)|Life's a Bitch]]
+| note3         = featuring [[AZ (rapper)|AZ]]
+| writer3       = {{hlist|Jones|[[AZ (rapper)|Anthony Cruz]]|[[Olu Dara|Olu Jones]]|[[The Gap Band|Robert Wilson]]|[[The Gap Band|Oliver Scott]]}}
+| extra3        = {{hlist|[[L.E.S. (producer)|L.E.S.]]|Nas <small>(co.)</small>}}
+| length3       = 3:30
+| title4        = [[The World Is Yours (Nas song)|The World Is Yours]]
+| writer4       = {{hlist|Jones|[[Pete Rock|Peter Phillips]] }}
+| extra4        = [[Pete Rock]]
+| length4       = 4:50
+| title5        = [[Halftime (song)|Halftime]]
+| writer5       = {{hlist|Jones|[[Large Professor|William Paul Mitchell]]|[[Gary Byrd]]|[[Galt MacDermot|Arthur MacDermot]]|[[James Rado]]|[[Gerome Ragni]]}}
+| extra5        = [[Large Professor]]
+| length5       = 4:20
+| title6        = Memory Lane (Sittin' in da Park)
+| writer6       = {{hlist|Jones|Martin|[[Reuben Wilson]]|Peg Barsella}}
+| extra6        = DJ Premier
+| length6       = 4:08
+| title7        = [[One Love (Nas song)|One Love]]
+| writer7       = {{hlist|Jones|[[Q-Tip (musician)|Jonathan Davis]]|[[Jimmy Heath]]}}
+| extra7        = [[Q-Tip (musician)|Q-Tip]]
+| length7       = 5:25
+| title8        = One Time 4 Your Mind
+| writer8       = {{hlist|Jones|Mitchell}}
+| extra8        = Large Professor
+| length8       = 3:18
+| title9        = Represent
+| writer9       = {{hlist|Jones|Martin}}
+| extra9        = DJ Premier
+| length9       = 4:12
+| title10       = [[It Ain't Hard to Tell]]
+| writer10      = {{hlist|Jones|Mitchell|[[Robert “Kool” Bell|Robert Bell]]|[[George Brown (musician)|George Brown]]|[[Dennis "Dee Tee" Thomas|Dennis Thomas]]|[[Khalis Bayyan|Ronald Bell]]|[[Claydes Smith]]|[[Kool & The Gang|Richard Westfield]]|[[Steve Porcaro]]|[[John Bettis]]|[[Kool & The Gang|Robert Mickens]]|Gene Redd|[[The Fantastic Four (band)|Cleveland Horne]]|Roy Handy}}
+| extra10       = Large Professor
+| length10      = 3:22
+| total_length  = 39:48
+}}
+
+{{Track listing
+| extra_column  = Producer(s)
+| headline      = 2004 remaster edition bonus disc
+| title1        = Life's a Bitch
+| note1         = remix) (featuring AZ
+| writer1       = {{hlist|Jones|[[Rockwilder|Dana Stintson]]}}
+| extra1        = [[Rockwilder]]
+| length1       = 3:00
+| title2        = The World Is Yours
+| note2         = remix
+| writer2       = {{hlist|Jones|[[Kenny Rankin]]|O. Glover|T. Aviles|M. Fortunato}}
+| extra2        = Vibesmen
+| length2       = 3:56
+| title3        = One Love
+| note3         = remix
+| writer3       = {{hlist|Jones|[[Nicholas Loftin]]|[[Thom Bell]]|[[Deniece Williams]]}}
+| extra3        = [[Nicholas Loftin|Nick Fury]]
+| length3       = 5:09
+| title4        = It Ain't Hard to Tell
+| note4         = remix
+| writer4       = {{hlist|Jones|Loftin}}
+| extra4        = Nick Fury
+| length4       = 3:26
+| title5        = On the Real
+| writer5       = {{hlist|Jones|[[Marley Marl|Marlon Williams]]|[[Isaac Hayes]]|[[David Porter (musician)|David Porter]]}}
+| extra5        = [[Marley Marl]]
+| length5       = 3:26
+| title6        = Star Wars
+| writer6       = {{hlist|Jones|Mitchell}}
+| extra6        = Large Professor
+| length6       = 4:08
+}}
+
+{{Track listing
+| extra_column  = Producer(s)
+| headline      = ''Illmatic XX'' (2014) edition bonus disc
+| title1        = I'm a Villain
+| writer1       = {{hlist|Jones|James Loving}}
+| extra1        = Jae Supreme
+| length1       = 4:30
+| title2        = The Stretch Armstrong and Bobbito Show on WKCR October 28, 1993
+| note2         = featuring 6'9", Jungle, and Grand Wizard
+| writer2       = 
+| extra2        = Stretch Armstrong
+| length2       = 7:46
+| title3        = Halftime
+| note3         = Butcher remix
+| writer3       = 
+| extra3        = Joe "The Butcher" Nicolo
+| length3       = 4:36
+| title4        = It Ain't Hard to Tell
+| note4         = remix
+| writer4       = 
+| extra4        = Large Professor
+| length4       = 2:49
+| title5        = One Love
+| note5         = LG main mix
+| writer5       = 
+| extra5        = The LG Experience
+| length5       = 5:32
+| title6        = Life's a Bitch
+| note6         = Arsenal mix) (featuring AZ
+| writer6       = 
+| extra6        = {{hlist|[[Def Jef]]|[[Meech Wells]]}}
+| length6       = 3:30
+| title7        = One Love
+| note7         = One L main mix) (featuring [[Sadat X]]
+| writer7       = 
+| extra7        = {{hlist|[[Godfather Don]]|The Groove Merchantz|Victor Padilla}}
+| length7       = 5:43
+| title8        = The World Is Yours
+| note8         = Tip mix
+| writer8       = 
+| extra8        = Q-Tip
+| length8       = 4:28
+| title9        = It Ain't Hard to Tell
+| note9         = The Stink mix
+| writer9       = 
+| extra9        = Dave Scratch
+| length9       = 3:20
+| title10       = It Ain't Hard to Tell
+| note10        = The Laidback remix
+| writer10      = 
+| extra10       = The Creators
+| length10      = 3:36
+}}
+
+=== Notes ===
+
+* Olu Dara is credited as a featured artist on "Life's a Bitch" on some editions of the album
+* Q-Tip is credited as a featured artist on "One Love" on some editions of the album
+
+=== Sample credits ===
+{{col-begin}}
+{{col-break}}
+'''The Genesis'''
+*Dialogue from the 1983 film ''[[Wild Style]]''<ref name="billboard2014">{{cite magazine|last1=Cantor|first1=Paul|title=Nas, 'Illmatic' At 20: Classic Track-by-Track Review|url=https://www.billboard.com/music/rb-hip-hop/nas-illmatic-at-20-classic-track-by-track-review-6062505/|magazine=[[Billboard (magazine)|Billboard]]|date=April 18, 2014|access-date=January 4, 2025}}</ref>
+
+'''N.Y. State of Mind'''
+*"Mind Rain" by [[Joe Chambers]]<ref name="billboard2014" />
+*"N.T." by [[Kool & the Gang]]<ref>{{cite web|last1=Setaro|first1=Shawn|title='The Breaks' Co-Creator Dan Charnas Reveals the Meanings of Episode Titles|url=https://www.complex.com/pop-culture/a/shawn-setaro/the-breaks-dan-charnas-reveals-the-meaning-of-episode-titles|website=[[Complex (magazine)|Complex]]|date=February 20, 2017|access-date=January 4, 2025}}</ref>
+*"Flight Time" by [[Donald Byrd]]<ref>{{cite web|last1=Sweet|first1=Sam|title=First Impressions: The 50 Best Album-Openers in Rap History|url=https://www.complex.com/music/a/sam-sweet/the-50-best-rap-album-openers|website=[[Complex (magazine)|Complex]]|date=July 13, 2015|access-date=January 4, 2025}}</ref>
+*"Mahogany" by [[Eric B. & Rakim]]<ref name="complex2014">{{cite web|last1=Oh|first1=Minya "Miss Info"|author-link=Minya Oh|title=20 Years Later: The Best of Nas' "Illmatic"|url=https://www.complex.com/music/a/miss-info/the-best-of-nas-illmatic|website=[[Complex (magazine)|Complex]]|date=April 18, 2014|access-date=January 4, 2025}}</ref>
+*"Live at the Barbeque" by Main Source{{sfn|Gasteier|2009|p=99}}
+
+'''Life's a Bitch'''
+*"[[Yearning for Your Love]]" by [[The Gap Band]]<ref name="billboard2014" />
+
+'''The World Is Yours'''
+*"I Love Music" by [[Ahmad Jamal]]<ref>{{cite magazine|last1=Newman|first1=Jason|title=Pete Rock's Lawyer: Why the Producer May Sue Nas Over 'Illmatic' Royalties|url=https://www.rollingstone.com/music/music-news/pete-rock-nas-the-world-is-yours-1284161/|magazine=[[Rolling Stone]]|date=January 13, 2022|access-date=January 4, 2025}}</ref>
+*"Dance Girl" by The Rimshots<ref>{{cite web|last1=Brown|first1=Preezy|title=The Produce Section {{!}} 11 of Pete Rock's most legendary beats|url=https://www.revolt.tv/article/2019-01-16/43861/the-produce-section-11-of-pete-rocks-most-legendary-beats|website=[[Revolt (TV network)|Revolt]]|date=January 16, 2019|access-date=January 4, 2025}}</ref>
+*"It's Yours" by [[T La Rock]]<ref>{{cite magazine|last1=Saponara|first1=Michael|last2=Lamarre|first2=Carl|last3=Elibert|first3=Mark|last4=Rys|first4=Dan|last5=Mitchell|first5=Gail|last6=Unterberger|first6=Andrew|last7=Scott|first7=Damien|title=25 Greatest Rap Producers of All Time: Staff List|url=https://www.billboard.com/lists/best-rap-producers-all-time-hip-hop/|magazine=[[Billboard (magazine)|Billboard]]|date=December 27, 2023|access-date=January 4, 2025}}</ref>
+
+'''Halftime'''
+*"Dead End" by Japanese ''[[Hair (musical)|Hair]]'' cast{{sfn|Gasteier|2009|p=114}}
+*"School Boy Crush" by [[Average White Band]]<ref>{{cite web|last1=Soderberg|first1=Brandon|title=King of the Beats: Sweet Valley's Mindful Take on Hip-Hop|url=https://www.spin.com/2012/08/king-of-the-beats-sweet-valleys-mindful-take-on-hip-hop/|website=[[Spin (magazine)|Spin]]|date=August 28, 2012|access-date=January 4, 2025}}</ref>
+*"Soul Travelin' Pt. 1" by [[Imhotep Gary Byrd|Gary Byrd]]{{sfn|Gasteier|2009|p=114}}
+{{col-break}}
+'''Memory Lane (Sittin' in da Park)'''
+*"We're in Love" by [[Reuben Wilson]]{{sfn|Gasteier|2009|p=115}}
+*"[[Get Out of My Life, Woman]]" by [[Lee Dorsey]]<ref>{{cite magazine|last1=Rys|first1=Dan|title=10 Key Allen Toussaint Songs Sampled in Hip-Hop|url=https://www.billboard.com/music/rb-hip-hop/allen-toussaint-hip-hop-samples-6760699/|magazine=[[Billboard (magazine)|Billboard]]|date=November 11, 2015|access-date=January 4, 2025}}</ref>
+*"Pickin' Boogers" by [[Biz Markie]]<ref name="waxpoetics">{{cite web|title=Nas's Illmatic 25th anniversary mixtape by Chris Read|url=https://www.waxpoetics.com/blog/music/mixtape/nas-illmatic-25th-anniversary-mixtape-chris-read/|website=[[Wax Poetics]]|date=April 18, 2019|archive-url=https://web.archive.org/web/20190708203658/https://www.waxpoetics.com/blog/music/mixtape/nas-illmatic-25th-anniversary-mixtape-chris-read/|archive-date=July 8, 2019|access-date=January 4, 2025}}</ref>
+*"Droppin' Science" by [[Marley Marl]] and [[Craig G]]<ref name="waxpoetics" />
+
+'''One Love'''
+*"Smilin' Billy Suite, Pt. II" by [[Heath Brothers|The Heath Brothers]]<ref name="billboard2014" />
+*"Come in Out of the Rain" by [[Parliament (band)|Parliament]]<ref name="gigwise">{{cite web|last1=Lavin|first1=Will|title=Album Review: Alicia Keys - Here|url=https://www.gigwise.com/reviews/108524/album-review-alicia-keys---here/|website=[[Gigwise]]|date=November 6, 2016|access-date=January 4, 2025}}</ref>
+*"One Love" by [[Whodini]]<ref>{{cite web|last1=Eustice|first1=Kyle|title=Pioneering Rap Group Whodini Loses Member Ecstasy — Here's How Their Music Will Live Forever|url=https://hiphopdx.com/news/id.59684/title.pioneering-rap-group-whodini-loses-member-ecstasy-heres-how-their-music-will-live-forever|website=[[HipHopDX]]|date=December 23, 2020|access-date=January 4, 2025}}</ref>
+
+'''One Time 4 Your Mind'''
+*"Walter L" by Jimmy Gordon & His Jazznpops Band{{sfn|Gasteier|2009|p=121}}
+
+'''Represent'''
+*"The Thief of Bagdad" by Lee Erwin<ref>{{cite web|last1=Nostro|first1=Lauren|title=Premiere: Here's a Behind The Scenes Look at Nas' Upcoming Video for "Represent"|url=https://www.complex.com/music/a/lauren-nostro/nas-represent-video-behind-the-scenes|website=[[Complex (magazine)|Complex]]|date=July 14, 2014|access-date=January 4, 2025}}</ref>
+
+'''It Ain't Hard to Tell'''
+*"[[Human Nature (Michael Jackson song)|Human Nature]]" by [[Michael Jackson]]<ref name="complex2014" />
+*"Slow Dance" by [[Stanley Clarke]]<ref name="okayplayer2023">{{cite web|last1=Wallace|first1=Riley|title=The 16 Best Lupe Fiasco Songs|url=https://www.okayplayer.com/originals/best-lupe-fiasco-songs.html|website=[[Okayplayer]]|date=February 16, 2023|access-date=January 4, 2025|url-access=registration}}</ref>
+*"[[Long Red]] (Live)" by [[Mountain (band)|Mountain]]<ref>{{cite magazine|last1=Graff|first1=Gary|title=Leslie West, 'Still Climbing': Exclusive Album Premiere|url=https://www.billboard.com/music/music-news/leslie-west-still-climbing-exclusive-album-premiere-5763138/|magazine=[[Billboard (magazine)|Billboard]]|date=October 21, 2013|access-date=January 4, 2025}}</ref>
+*"N.T." by [[Kool & the Gang]]<ref name="billboard2014_2">{{cite magazine|last1=Duffy|first1=Thom|title=Backstage Pass / Kool & The Gang 50th Anniversary: 'The Most Sampled Band in Hip-Hop'|url=https://www.billboard.com/music/music-news/backstage-pass-kool-the-gang-50th-anniversary-the-most-sampled-band-in-hip-6319584/|magazine=[[Billboard (magazine)|Billboard]]|date=November 14, 2014|access-date=January 4, 2025}}</ref>
+{{col-end}}
+
+== Personnel ==
+{{col-begin}}
+{{col-2}}
+* [[Nas]] – [[Rapping|lead vocals]], [[Record producer|co-producer]]
+* [[AZ (rapper)|AZ]] – co-vocals (3)
+* [[Olu Dara]] – [[trumpet]]
+* [[Q-Tip (musician)|Q-Tip]] – vocals, producer
+* [[Pete Rock]] – vocals, producer
+* [[DJ Premier]] – producer
+* Diego Garrido – [[Audio engineer|engineer]], [[Audio mixing (recorded music)|mixing]]
+* Jack Hersca – assistant engineer
+* [[Large Professor]] – producer
+* [[Tim Latham|Tim "The Funky Red" Latham]] – engineer
+* [[L.E.S. (producer)|L.E.S.]] – producer
+* Faith Newman – executive producer, producer
+{{col-2}}
+* [[MC Serch]] – [[executive producer]]
+* Anton "Sample This" Pushansky – engineer
+* Kevin Reynolds – engineer
+* Eddie Sancho – engineer
+* Jamey Staub – engineer
+* Louis Tineo – assistant engineer
+* Jason Vogel – engineer
+* Stan Wallace – engineer
+* Aimee Macauley – art director
+* [[Danny Clinch]] – photography
+* Tony Dawsey – mastering engineer
+{{col-end}}
+
+== Charts ==
+{{col-begin}}
+{{col-2}}
+
+=== Weekly charts ===
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|-
+! scope="col"| Chart (1994)
+! scope="col"| Peak<br /> position
+|-
+{{album chart|Billboard200|12|artist=Nas|rowheader=true|access-date=April 20, 2014}}
+|-
+{{album chart|BillboardRandBHipHop|2|artist=Nas|rowheader=true|access-date=November 12, 2013}}
+|}
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|-
+! scope="col"| Chart (2014)<br />{{small|(''Illmatic XX'')}}
+! scope="col"| Peak<br /> position
+|-
+{{album chart|Flanders|181|album=Illmatic XX|artist=Nas|rowheader=true|access-date=May 3, 2014}}
+|-
+{{album chart|Wallonia|163|album=Illmatic XX|artist=Nas|rowheader=true|access-date=May 3, 2014}}
+|-
+{{album chart|France|151|album=Illmatic XX|artist=Nas|rowheader=true|access-date=May 3, 2014}}
+|-
+{{album chart|UK2|57|date=2014-04-26|rowheader=true|access-date=April 20, 2014}}
+|-
+{{album chart|UKR&B|5|date=2014-04-26|rowheader=true|access-date=April 20, 2014}}
+|-
+{{album chart|Billboard200|12|artist=Nas|rowheader=true|access-date=April 20, 2014}}
+|-
+{{album chart|BillboardCatalog|1|artist=Nas|rowheader=true|access-date=April 20, 2014}}
+|-
+! scope="row"| US [[Billboard charts|R&B/Hip-Hop Catalog Albums]] ([[Billboard (magazine)|''Billboard'']])<ref>{{cite magazine | url={{BillboardURLbyName|artist=Nas|chart=R&B/Hip-Hop Catalog Albums}} | title=Nas – Chart History: R&B/Hip-Hop Catalog Albums  | magazine=[[Billboard (magazine)|Billboard]] | access-date=October 10, 2015}}</ref>
+| 1
+|}
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|-
+! scope="col"| Chart (2020)
+! scope="col"| Peak<br /> position
+|-
+{{album chart|Flanders|139|album=Illmatic|artist=Nas|rowheader=true|refname="Flan2"|access-date=June 6, 2025}}
+|}
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|-
+! scope="col"| Chart (2021)
+! scope="col"| Peak<br /> position
+|-
+{{album chart|Flanders|197|album=Illmatic|artist=Nas|rowheader=true|refname="Flan3"|access-date=June 6, 2025}}
+|}
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|-
+! scope="col"| Chart (2024)
+! scope="col"| Peak<br /> position
+|-
+{{album chart|Flanders|171|album=Illmatic|artist=Nas|rowheader=true|refname="Flan4"|access-date=June 6, 2025}}
+|-
+{{album chart|Netherlands|35|album=Illmatic|artist=Nas|rowheader=true|access-date=November 9, 2024}}
+|-
+! scope="row"|Greek Albums ([[IFPI Greece|IFPI]])<ref>{{Cite web |url=https://www.ifpi.gr/charts_el.html |access-date=November 20, 2024 |title=Official IFPI Charts – Top-75 Albums Sales Chart (Combined) – Εβδομάδα: 46/2024 |publisher=[[IFPI Greece]] |archive-url=https://web.archive.org/web/20241120071339/https://www.ifpi.gr/charts_el.html |archive-date=November 20, 2024 |url-status=dead}}</ref>
+| 1
+|-
+! scope="row"|Japanese Albums ([[Oricon]])<ref>{{cite web|title=ILLMATIC {{!}} NAS|url=https://www.oricon.co.jp/prof/17729/products/1514945/1/|website=[[Oricon]]|language=ja|archive-url=https://web.archive.org/web/20240925181914/https://www.oricon.co.jp/prof/17729/products/1514945/1/|archive-date=September 25, 2024|access-date=January 5, 2025}}</ref>
+|48
+|-
+{{album chart|Portugal|197|album=Illmatic|artist=Nas|rowheader=true|access-date=June 9, 2025}}
+|}
+
+{| class="wikitable plainrowheaders" style="text-align:center"
+|-
+! scope="col"| Chart (2025)
+! scope="col"| Peak<br /> position
+|-
+{{album chart|Flanders|93|album=Illmatic|artist=Nas|rowheader=true|refname="Flan5"|access-date=December 28, 2025}}
+|}
+{{col-2}}
+
+=== Year-end charts ===
+{| class="wikitable plainrowheaders" style="text-align:center"
+|-
+! scope="col"| Chart (1994)
+! scope="col"| Position
+|-
+! scope="row"| US Top R&B/Hip-Hop Albums (''Billboard'')<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/1994/top-r-and-b-hip-hop-albums|title=Top R&B/Hip-Hop Albums – Year-End 1994|magazine=Billboard|access-date=February 9, 2021|archive-date=February 6, 2019|archive-url=https://web.archive.org/web/20190206145621/https://www.billboard.com/charts/year-end/1994/top-r-and-b-hip-hop-albums|url-status=live}}</ref>
+| 42
+|}
+{{col-end}}
+
+== Certifications ==
+{{Certification Table Top}}
+{{Certification Table Entry|type=album|region=Canada|artist=Nas|title=Illmatic|award=Gold|relyear=1994}}
+{{Certification Table Entry|type=album|region=New Zealand|artist=Nas|title=Illmatic|award=Platinum|relyear=1994|certyear=2026|source=radioscope|access-date=November 17, 2026}}
+{{Certification Table Entry|region=United Kingdom|award=Platinum|relyear=1994|certyear=2024|artist=Nas|type=album|title=Illmatic|id=10296-1231-2}}
+{{Certification Table Entry|type=album|region=United States|artist=Nas|title=Illmatic|award=Platinum|number=2|relyear=1994|certyear=2019|refname="riaa"}}
+{{Certification Table Bottom| streaming=true|nosales=true}}
+
+== See also ==
+* [[Album era]]
+* ''[[Nas: Time Is Illmatic]]''
+
+== References ==
+{{reflist}}
+
+=== Bibliography ===
+* {{cite book | first =  Todd | last =  Boyd | title = The New H.N.I.C.: The Death of Civil Rights and the Reign of Hip Hop | publisher = NYU Press | year = 2004 | isbn = 0-8147-9896-9}}
+* [[William Jelani Cobb|Cobb, William Jelani]] (2006). ''To the Break of Dawn: A Freestyle on the Hip Hop Aesthetic''. New York University Press. {{ISBN|0-8147-1670-9}}.
+* {{cite book|last=Curtis|first=Edward E.|year=2010|title=Encyclopedia of Muslim-American History|publisher=[[Infobase Publishing]]|isbn=978-1-4381-3040-8}}
+* {{cite book|editor-last1=Dyson|editor-first1=Michael Eric|editor-link1 = Michael Eric Dyson|editor-last2=Daulatzai|editor-first2=Sohail|year = 2010|title = [[Born to Use Mics: Reading Nas's Illmatic]]|publisher = Basic Civitas Books|isbn = 978-0-465-00211-5}}
+* {{cite book|last=Gasteier|first=Matthew|title=Nas's Illmatic|date=2009|series=[[33⅓]]|publisher=[[Continuum International Publishing Group]]|isbn=978-1-4411-6336-3}}
+* {{cite book | first = Mickey | last = Hess | title = Icons of Hip Hop: An Encyclopedia of the Movement, Music, and Culture | others = Edition: illustrated | publisher = Greenwood Publishing Group | year = 2007 | isbn = 978-0-313-33904-2 | url-access = registration | url = https://archive.org/details/iconsofhiphopenc0000unse |via=[[Internet Archive]]}} {{ISBN|0-313-33902-3}}
+* {{cite book|first1=Sacha|last1=Jenkins|author-link1=Sacha Jenkins|first2=Elliott|last2=Wilson|author-link2=Elliott Wilson (journalist)|first3=Jeff "Chairman"|last3=Mao|first4=Gabriel|last4=Alvarez|first5=Brent|last5=Rollins|date = December 1999|title = Ego Trip's Book of Rap Lists|publisher = St. Martin's Griffin|isbn = 0-312-24298-0|page = [https://archive.org/details/egotripsbookofra00jenk/page/352 352]|url = https://archive.org/details/egotripsbookofra00jenk/page/352}}
+* {{cite book|author = [[Kool Moe Dee]] |author2=[[Chuck D]] |date=November 2003|title =  [[There's a God on the Mic]]|publisher = Thunder's Mouth Press|isbn = 1-56025-533-1}}
+* {{cite book|first = Alan|last = Light|date = October 1999|title = The Vibe History of Hip Hop|publisher = Three Rivers Press|isbn = 0-609-80503-7|display-authors = etal|url = https://archive.org/details/vibehistoryofhip00ligh|via=[[Internet Archive]]|url-access = registration}}
+* {{cite book|chapter=Nas|last=Ryan|first=Chris|title=The New Rolling Stone Album Guide|title-link=The Rolling Stone Album Guide|editor1-last=Brackett|editor1-first=Nathan|editor1-link=Nathan Brackett|editor2-last=Hoard|editor2-first=Christian|publisher=[[Simon & Schuster]]|edition=4th|year=2004|isbn=0-7432-0169-8}}
+* {{cite book|first = Martin|last = Torgoff|year = 2004|title = Can't Find My Way Home: America in the Great Stoned Age, 1945–2000|url = https://archive.org/details/cantfindmywayhom00torg|url-access = registration|publisher = Simon and Schuster|isbn = 0-7432-5863-0}}
+* {{cite book|editor-last=Wang|editor-first=Oliver|year = 2003|title = Classic Material: The Hip-Hop Album Guide|url=https://archive.org/details/classicmaterialh0000unse/|via=[[Internet Archive]]|url-access=registration|publisher = ECW Press|isbn = 1-55022-561-8}}
+
+== External links ==
+* {{Discogs master|type=album|20148}}
+* {{MusicBrainz release group|id=28298e2c-4d70-3eed-a0f5-a3280c662b3d|name=Illmatic}}
+
+{{Nas}}
+
+{{Authority control}}
+
+[[Category:1994 debut albums]]
+[[Category:Albums produced by DJ Premier]]
+[[Category:Albums produced by Pete Rock]]
+[[Category:Albums produced by L.E.S. (record producer)]]
+[[Category:Albums produced by Large Professor]]
+[[Category:Albums produced by Marley Marl]]
+[[Category:Albums produced by Q-Tip (musician)]]
+[[Category:Albums recorded at Chung King Studios]]
+[[Category:Albums recorded at Unique Recording Studios]]
+[[Category:Albums recorded at WKCR-FM]]
+[[Category:Columbia Records albums]]
+[[Category:Nas albums]]
+[[Category:United States National Recording Registry albums]]

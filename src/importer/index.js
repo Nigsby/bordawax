@@ -1,0 +1,56 @@
+/**
+ * @fileoverview Album importer: builds a full import plan for an approved
+ * submission (Wikipedia tracks and personnel, cover) and validates it. A port of
+ * plan_album in scripts/import_albums.py; run by the import queue consumer
+ * (src/imports.js).
+ */
+
+import { fetchCover } from "./covers.js";
+import { validatePlan } from "./validate.js";
+import { albumDetails, norm } from "./wikipedia.js";
+
+export { TransientError, io } from "./wikipedia.js";
+export { validatePlan };
+
+/**
+ * Fetches and assembles everything for one submission (nothing is stored).
+ * @param {{ id: string, title: string, artist: string, year?: number | null, album_slug: string, genre: string, label: string, note: string }} sub
+ * @returns {Promise<object>} plan: { submission_id, slug, entry, page, wikipedia_year, cover, tracks, errors, warnings }
+ */
+export async function planAlbum(sub) {
+  const slug = sub.album_slug;
+  const details = await albumDetails(sub.title, sub.artist);
+  const year = sub.year || details.year;
+  // Prefer Wikipedia's capitalisation when it names the same album (submissions are often typed in lower case).
+  let title = sub.title.trim();
+  let artist = sub.artist.trim();
+  if (details.title && norm(details.title) === norm(title)) title = details.title;
+  if (details.artist && norm(details.artist) === norm(artist)) artist = details.artist;
+  const entry = {
+    artist,
+    genre: sub.genre,
+    label: (sub.label || "").trim(),
+    note: (sub.note || "").trim(),
+    title,
+    year: year ? Number.parseInt(year, 10) : null,
+  };
+  const tracks = details.tracks.map((t, i) => ({
+    number: i + 1,
+    title: t.title,
+    duration: t.duration,
+    writer: t.writer,
+    credit: t.credit || t.writer,
+  }));
+  const cover = await fetchCover(entry.title, entry.artist, entry.year, details.cover_url);
+  return {
+    submission_id: sub.id,
+    slug,
+    entry,
+    page: details.page,
+    wikipedia_year: details.year,
+    cover,
+    tracks: { slug, source: "wikipedia", tracks, personnel: details.personnel },
+    errors: [],
+    warnings: [],
+  };
+}

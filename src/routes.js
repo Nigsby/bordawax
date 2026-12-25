@@ -1,7 +1,7 @@
 /**
  * @fileoverview Bordawax API routes: account, lists, album submissions, admin
- * review, the import queue used by scripts/import_albums.py, the Community
- * ranking, and album comments (handlers in comments.js).
+ * review (approving starts an import, see imports.js), the public catalogue, the
+ * Community ranking, and album comments (handlers in comments.js).
  */
 
 import { GENRE_STYLES } from "../js/config.js";
@@ -22,10 +22,11 @@ import {
   resetPassword,
   startLogin,
 } from "./auth.js";
+import { invalidateCatalog, loadAlbumDetails, loadCatalogPayload } from "./catalog-db.js";
 import { commentRoutes } from "./comments.js";
 import { buildCommunityRanking, COMMUNITY_DEFAULTS } from "./community.js";
 import { HttpError, autoCapitalize, cleanText, error, isSameOrigin, json, randomId, readJson, safeEqual, sha256, slugify } from "./http.js";
-import { submitToIndexNow } from "./indexnow.js";
+import { completeImport, importRoutes, startImport } from "./imports.js";
 import { authKeys, rateLimit } from "./ratelimit.js";
 
 const MAX_LISTS_PER_USER = 50;
@@ -33,24 +34,27 @@ const MAX_PENDING_SUBMISSIONS_PER_USER = 20;
 const VISIBILITIES = new Set(["private", "unlisted", "public"]);
 const AUTH_BODY_BYTES = 4 * 1024;
 
-let catalogCache = null;
-let catalogCachedAt = 0;
-// Isolates can outlive a deploy, so re-read albums.json periodically to pick up new albums.
-const CATALOG_CACHE_MS = 60_000;
+let catalogSlugs = null;
+let catalogSlugsFrom = null;
 
 /**
- * Album slugs from the deployed data/albums.json (cached per isolate for a minute).
+ * Visible album slugs in the catalogue (D1, or data/albums.json while the albums table
+ * is empty; cached per isolate for a minute by catalog-db.js).
  * @param {object} env
  * @returns {Promise<Set<string>>}
  */
 export async function getCatalog(env) {
-  if (catalogCache && Date.now() - catalogCachedAt < CATALOG_CACHE_MS) return catalogCache;
-  const res = await env.ASSETS.fetch("https://assets.local/data/albums.json");
-  if (!res.ok) throw new HttpError(500, "Album catalogue unavailable");
-  const payload = await res.json();
-  catalogCache = new Set(Object.keys(payload?.albums || {}));
-  catalogCachedAt = Date.now();
-  return catalogCache;
+  let payload;
+  try {
+    payload = await loadCatalogPayload(env);
+  } catch (_) {
+    throw new HttpError(500, "Album catalogue unavailable");
+  }
+  if (catalogSlugsFrom !== payload) {
+    catalogSlugs = new Set(Object.keys(payload.albums));
+    catalogSlugsFrom = payload;
+  }
+  return catalogSlugs;
 }
 
 /** Simple path matcher: "/api/lists/:id" -> params or null. */
@@ -487,9 +491,12 @@ async function adminListSubmissions(request, env) {
   return json({ submissions: results, genres: Object.keys(GENRE_STYLES) });
 }
 
-/** Approve with the catalogue details the import script needs. Body: { albumSlug?, genre, label, note } */
+/**
+ * Approve with the catalogue details the importer needs, then queue the import.
+ * Body: { albumSlug?, genre, label, note }
+ */
 async function adminApprove(request, env, { id }) {
-  await requireAdmin(request, env);
+  const admin = await requireAdmin(request, env);
   const sub = await env.DB.prepare("SELECT * FROM album_submissions WHERE id = ?").bind(id).first();
   if (!sub) throw new HttpError(404, "Submission not found");
   if (sub.status !== "pending" && sub.status !== "approved") throw new HttpError(409, `Submission is already ${sub.status}`);
@@ -515,7 +522,16 @@ async function adminApprove(request, env, { id }) {
     if (String(err).includes("UNIQUE")) throw new HttpError(409, `${albumSlug} is already used by another submission`);
     throw err;
   }
-  return json({ ok: true, albumSlug });
+  // Start the import straight away (re-approving to fix details while one is queued keeps that job).
+  let job = null;
+  if (env.IMPORT_QUEUE) {
+    try {
+      job = await startImport(env, { id, album_slug: albumSlug }, admin.id);
+    } catch (err) {
+      if (!(err instanceof HttpError)) throw err;
+    }
+  }
+  return json({ ok: true, albumSlug, job });
 }
 
 async function adminReject(request, env, { id }) {
@@ -533,7 +549,7 @@ async function adminReject(request, env, { id }) {
   return json({ ok: true });
 }
 
-// --- Import queue (local script, bearer token) ---
+// --- Legacy import queue (bearer token; unused since imports run from Admin → Imports) ---
 
 async function importQueue(request, env) {
   requireImportToken(request, env);
@@ -543,28 +559,38 @@ async function importQueue(request, env) {
   return json({ submissions: results });
 }
 
-/** Marks a submission imported and converts list items that referenced it into catalogue albums. */
+/**
+ * Legacy: marks a submission imported after its album was added by hand (bearer token).
+ * Unused since imports run from Admin → Imports; kept for manual catalogue fixes.
+ */
 async function markImported(request, env, { id }) {
   requireImportToken(request, env);
   const sub = await env.DB.prepare("SELECT * FROM album_submissions WHERE id = ? AND status = 'approved'").bind(id).first();
   if (!sub) throw new HttpError(404, "Approved submission not found");
-  catalogCache = null; // the deploy containing the new album must already be live
+  invalidateCatalog();
   const catalog = await getCatalog(env);
   if (!catalog.has(sub.album_slug)) {
-    throw new HttpError(409, `${sub.album_slug} is not in the deployed albums.json yet; push and deploy first`);
+    throw new HttpError(409, `${sub.album_slug} is not in the catalogue yet`);
   }
-  await env.DB.batch([
-    // If a list already has the catalogue album, drop the duplicate pending entry.
-    env.DB.prepare(
-      `DELETE FROM list_items WHERE submission_id = ? AND list_id IN
-         (SELECT list_id FROM list_items WHERE album_slug = ?)`
-    ).bind(id, sub.album_slug),
-    env.DB.prepare("UPDATE list_items SET album_slug = ?, submission_id = NULL WHERE submission_id = ?").bind(sub.album_slug, id),
-    env.DB.prepare("UPDATE album_submissions SET status = 'imported', imported_at = ? WHERE id = ?").bind(Date.now(), id),
-  ]);
-  // The album page is live now (its deploy is), so ask search engines to crawl it.
-  const indexNow = await submitToIndexNow([`https://bordawax.com/album/${sub.album_slug}`]);
+  const indexNow = await completeImport(env, sub);
   return json({ ok: true, indexNow });
+}
+
+// --- Public catalogue ---
+
+/** The archive's album catalogue: albums.json's shape plus a `cover` URL per album. */
+async function getCatalogJson(request, env) {
+  const payload = await loadCatalogPayload(env);
+  return json({ title: "bordawax Album Archive", updated: payload.updated, albums: payload.albums }, 200, {
+    "Cache-Control": "public, max-age=60",
+  });
+}
+
+/** Tracks and personnel for one album, in the data/tracks/<slug>.json shape. */
+async function getAlbumDetailsJson(request, env, { slug }) {
+  const details = await loadAlbumDetails(env, slug);
+  if (!details) throw new HttpError(404, "Album not found");
+  return json(details, 200, { "Cache-Control": "public, max-age=300" });
 }
 
 // --- Community ---
@@ -658,6 +684,9 @@ const ROUTES = [
   ["GET", "/api/admin/import-queue", importQueue],
   ["POST", "/api/admin/import-queue/:id/imported", markImported],
   ["GET", "/api/community", getCommunity],
+  ["GET", "/api/catalog", getCatalogJson],
+  ["GET", "/api/albums/:slug/details", getAlbumDetailsJson],
+  ...importRoutes({ requireAdmin }),
   ...commentRoutes({ currentUser, requireUser, requireAdmin, getCatalog }),
 ];
 

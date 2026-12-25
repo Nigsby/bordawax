@@ -1,4 +1,6 @@
 export const DATA_PATHS = {
+  // The catalogue lives in D1 (served by the Worker); albums.json is the fallback for static previews.
+  catalog: "/api/catalog",
   albums: "./data/albums.json",
   lists: "./data/lists.json",
 };

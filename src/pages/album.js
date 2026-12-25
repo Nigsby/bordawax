@@ -4,6 +4,7 @@
  */
 
 import { getGenreStyle } from "../../js/config.js";
+import { loadAlbumDetails } from "../catalog-db.js";
 import { VISIBLE_SQL } from "../comments.js";
 import { coverPath, getAlbumView, listSlug } from "./catalog.js";
 import { SITE_ORIGIN, escapeHtml, isoDuration, pageShell, truncate } from "./html.js";
@@ -13,8 +14,7 @@ const PAGE_CACHE = "public, max-age=300";
 
 async function readTracks(env, slug) {
   try {
-    const res = await env.ASSETS.fetch(`https://assets.local/data/tracks/${slug}.json`);
-    return res.ok ? await res.json() : null;
+    return await loadAlbumDetails(env, slug);
   } catch (_) {
     return null;
   }

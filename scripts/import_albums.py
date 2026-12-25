@@ -1,5 +1,13 @@
 #!/usr/bin/env python3
-"""Review and import approved album submissions into the Bordawax catalogue.
+"""Review approved album submissions (retired importer, kept for reference and --dry-run).
+
+RETIRED: albums are now imported from the site (Admin -> Imports), by the queue
+consumer in src/imports.js, which uses the JavaScript port of this importer in
+src/importer/ and writes to D1 and R2. This script no longer writes files; only
+--dry-run (review what the Python importer would produce) still works. The parsing
+code in bordawax_import/ stays as the reference for scripts/importer_parity.mjs.
+
+What it used to do:
 
 For each album you approved on the site's admin page, this script:
   1. finds the album on Wikipedia and extracts the original-edition track listing,
@@ -37,6 +45,12 @@ from bordawax_import import covers, wikipedia  # noqa: E402
 from bordawax_import.catalog import Catalog  # noqa: E402
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+RETIRED = (
+    "Album imports now run on the site: approve the submission (or press Import / Retry) under\n"
+    "Admin -> Imports at https://bordawax.com/#/admin/imports. This script no longer writes\n"
+    "data/ or js/art.js (the catalogue lives in D1 and R2). Use --dry-run to preview only."
+)
 
 
 class DeployNotLive(Exception):
@@ -165,8 +179,8 @@ def main():
     parser.add_argument("--mark-imported", action="store_true", help="after deploying, tell the site the albums are live")
     args = parser.parse_args()
 
-    if args.mark_imported:
-        return mark_imported(args)
+    if args.mark_imported or not args.dry_run:
+        raise SystemExit(RETIRED)
 
     queue = load_queue(args)
     if args.only:

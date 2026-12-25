@@ -37,9 +37,12 @@ bordawax/
 │   ├── auth.js           # OAuth, email + password, sessions, account linking
 │   ├── comments.js       # Public comments and moderation
 │   ├── community.js      # Community ranking (Borda count over counted lists)
+│   ├── imports.js        # Import jobs: admin API and the queue consumer
+│   ├── importer/         # Wikipedia, cover and validation code for imports
+│   ├── catalog-db.js     # Catalogue reads from D1 (static-file fallback)
 │   ├── indexnow.js       # IndexNow submissions to Bing and other search engines
 │   └── pages/            # Server-rendered pages: album.js, list.js, sitemap.js, catalog.js, html.js
-├── migrations/           # D1 schema migrations (0001–0003)
+├── migrations/           # D1 schema migrations (0001–0004)
 ├── scripts/              # Album importer (Python), IndexNow sitemap submitter (not publicly served)
 ├── tests/                # node --test suites (consensus, community, auth, comments, pages)
 ├── robots.txt, site.webmanifest, favicon.ico, apple-touch-icon.png
@@ -56,19 +59,21 @@ bordawax/
 - **`lists.json`** holds source rankings under a `lists` object; the consensus ranking is calculated from these with a weighted Borda count.
 - **`data/tracks/<slug>.json`** holds `slug`, `source`, and a `tracks` array (`number`, `title`, `duration`, `writer`, `credit`).
 - **`assets/covers/<slug>.(jpg|png)`** provides local cover art; albums without a local cover fall back to an iTunes lookup cached in `localStorage`.
+- **The catalogue of record is now D1**: the `albums` table (details, `tracks_json`, `personnel_json`, `track_source`, `cover_key`, `hidden`) and covers in the R2 bucket `bordawax-covers`, served at `/media/covers/<hash>.<ext>`. The archive reads `/api/catalog` and `/api/albums/<slug>/details`, falling back to the static files above (kept as a backup and for static previews) when the API isn't available. The Worker also falls back to the static files while the `albums` table is empty.
+- `node scripts/migrate_catalog.mjs [--remote]` copies the static catalogue into D1 and R2 (idempotent; albums imported from the admin page are untouched).
 
 ### Adding albums
 
-Readers suggest albums from their lists; an admin approves them on **Admin → Submissions** (setting slug, genre, label and note). Approved albums are then imported with the local script, which fetches the cover (iTunes, then Wikipedia), the original-edition tracklist and credits (Wikipedia), validates them and writes the files:
+Readers suggest albums from their lists; an admin approves them on **Admin → Submissions** (setting slug, genre, label and note). Approval queues an import straight away (queue `bordawax-imports`, consumer in `src/imports.js`), which:
 
-```sh
-cortex secret run --map bordawax_import_token=BORDAWAX_IMPORT_TOKEN -- python3 scripts/import_albums.py --dry-run
-cortex secret run --map bordawax_import_token=BORDAWAX_IMPORT_TOKEN -- python3 scripts/import_albums.py
-git add <the files it lists> && git commit -m "Add <Album>" && git push
-cortex secret run --map bordawax_import_token=BORDAWAX_IMPORT_TOKEN -- python3 scripts/import_albums.py --mark-imported   # once deployed; repeat if "not live yet"
-```
+1. finds the cover (iTunes, then the Wikipedia infobox) and stores it in R2 under a content-hashed key;
+2. extracts the original-edition tracklist, writers and personnel from Wikipedia (`src/importer/`, a JavaScript port of the old Python importer);
+3. validates the result (errors fail the job, warnings are shown but don't block);
+4. writes the `albums` row, turns readers' pending list entries into the catalogue album, marks the submission imported and submits the new album page to IndexNow.
 
-`--mark-imported` turns readers' pending list entries into the catalogue album and submits its new album page to IndexNow. The importer title-cases suggestions typed in lower case and prefers Wikipedia's spelling of the title and artist.
+The album is live within a minute (catalogue caches last 60 s); no commit or deploy is needed. **Admin → Imports** shows each approved album's status (Waiting, Queued, Importing, Imported, Failed) with the error and warnings, and an **Import** / **Retry** button.
+
+`scripts/import_albums.py` is retired (it only supports `--dry-run`); its parser in `scripts/bordawax_import/` stays as the reference for `node scripts/importer_parity.mjs`, which checks the JavaScript port against it and against the stored tracklists.
 
 ## Album and list pages (SEO)
 
@@ -77,7 +82,7 @@ The Worker renders plain-HTML pages that search engines and link previews can re
 - `/album/<slug>`: cover, ranks on every list, consensus score, tracklist, personnel, latest comments, neighbours and more by the artist, with `MusicAlbum` structured data. Unknown slugs return a `noindex` 404.
 - `/list/consensus`, `/list/apple-music`, `/list/rolling-stone`, `/list/consequence`, `/list/nme`: the full ranked list plus facts unique to it. `/list/community` is `noindex` until the Community ranking is published.
 - `/sitemap.xml` is generated from the catalogue (homepage, privacy, list pages, every album).
-- **IndexNow**: `node scripts/indexnow_submit.mjs` submits every sitemap URL (via Bing's endpoint) after bulk changes; new albums are submitted automatically by `--mark-imported`. The key file is `1d6de466fc5876b0e6cc6c8efad89df8.txt` in the repo root.
+- **IndexNow**: `node scripts/indexnow_submit.mjs` submits every sitemap URL (via Bing's endpoint) after bulk changes; new albums are submitted automatically when their import finishes. The key file is `1d6de466fc5876b0e6cc6c8efad89df8.txt` in the repo root.
 - The archive links every album title to its page (a plain click still opens the pop-up), and `/#/album/<slug>` opens the archive with that album's pop-up.
 
 ## Deployment
@@ -146,6 +151,8 @@ npm run db:migrate:remote   # production: note a Time Travel bookmark first (wra
 
 `0002_identities_passwords.sql` rebuilds `users` and its child tables without triggering `ON DELETE CASCADE` (see the comments in the file). The new Worker code needs it applied, and the old code does not work against the new schema, so apply it immediately before the deploy that ships it.
 
+`0004_catalog.sql` only adds the `albums` and `import_jobs` tables, so it is safe to apply before the deploy; then run `node scripts/migrate_catalog.mjs --remote` to fill them.
+
 `0003_comments.sql` only adds the `comments` and `comment_reports` tables and the `users.comments_blocked` column, so it is safe to apply before the deploy that ships comments (the current code ignores them).
 
 ## Local Workflow
@@ -173,9 +180,9 @@ python3 -m unittest discover -s scripts/tests   # importer
 
 All 195 albums in `albums.json` have a track file in `data/tracks/`. 17 are hand-checked (`"source": "canonical"`); the other 178 were imported from Wikipedia (`"source": "wikipedia"`) and still need review.
 
-### Catalogue in the database (in progress)
+### Catalogue in the database
 
-- [ ] Move album details, tracks and covers into D1 and R2, with an **Import** button on the Admin page replacing the local importer (no commit or deploy per album).
+- [x] Move album details, tracks and covers into D1 and R2, with an **Import** button on the Admin page replacing the local importer (no commit or deploy per album).
 - [ ] Admin Albums tab: edit details, replace covers, fix tracks; hide or delete albums.
 - [ ] Nightly catalogue backup to R2; then retire the static catalogue files and the Python importer.
 

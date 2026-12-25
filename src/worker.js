@@ -1,12 +1,15 @@
 /**
  * @fileoverview Bordawax Worker entry point. Static assets are served by
  * Workers Static Assets; only /api/*, the server-rendered album and list pages
- * (/album/<slug>, /list/<slug>) and /sitemap.xml run this code first (see
- * `assets.run_worker_first` in wrangler.jsonc). The hourly cron rebuilds the
- * Community ranking snapshot and removes expired sessions and sign-in tokens.
+ * (/album/<slug>, /list/<slug>), /sitemap.xml and album covers in R2 (/media/*)
+ * run this code first (see `assets.run_worker_first` in wrangler.jsonc). The
+ * hourly cron rebuilds the Community ranking snapshot and removes expired
+ * sessions and sign-in tokens; the queue consumer runs album imports.
  */
 
 import { cleanupExpired } from "./auth.js";
+import { handleMedia } from "./catalog-db.js";
+import { handleImportBatch } from "./imports.js";
 import { handleAlbumPage } from "./pages/album.js";
 import { handleListPage } from "./pages/list.js";
 import { handleSitemap } from "./pages/sitemap.js";
@@ -15,7 +18,7 @@ import { handleApi, rebuildCommunity } from "./routes.js";
 export default {
   /**
    * @param {Request} request
-   * @param {{ DB: D1Database, ASSETS: Fetcher }} env
+   * @param {{ DB: D1Database, ASSETS: Fetcher, COVERS: R2Bucket }} env
    * @returns {Promise<Response>}
    */
   async fetch(request, env) {
@@ -23,6 +26,7 @@ export default {
     if (url.pathname.startsWith("/api/")) {
       return handleApi(request, env);
     }
+    if (url.pathname.startsWith("/media/")) return handleMedia(request, env);
     if (request.method === "GET" || request.method === "HEAD") {
       if (url.pathname.startsWith("/album/")) return handleAlbumPage(request, env);
       if (url.pathname.startsWith("/list/")) return handleListPage(request, env);
@@ -43,5 +47,14 @@ export default {
       )
     );
     ctx.waitUntil(cleanupExpired(env).catch((err) => console.error("Cleanup failed:", err)));
+  },
+
+  /**
+   * Album imports (bordawax-imports queue, one message per batch).
+   * @param {MessageBatch<{ jobId: number }>} batch
+   * @param {{ DB: D1Database, COVERS: R2Bucket }} env
+   */
+  async queue(batch, env) {
+    await handleImportBatch(batch, env);
   },
 };

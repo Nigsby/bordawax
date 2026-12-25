@@ -1,13 +1,16 @@
 /**
  * @fileoverview Album catalogue for server-rendered pages. Reuses the archive's
  * own ranking code (js/data.js, js/config.js) so an album page always shows the
- * same consensus rank and score as the archive with default weights. Cached per
- * Worker isolate for a minute, like getCatalog in routes.js.
+ * same consensus rank and score as the archive with default weights. Albums come
+ * from D1 (see ../catalog-db.js, which falls back to data/albums.json while the
+ * table is empty); the source lists stay in data/lists.json. Cached per Worker
+ * isolate for a minute, and rebuilt whenever the album catalogue is reloaded.
  */
 
 import { LIST_KEYS, LIST_META, defaultWeights, enableList } from "../../js/config.js";
 import { ALL_CATALOG, CATALOG, LIST_NAMES, LIST_YEARS, buildCatalog, compareConsensus, getActiveListAlbums, recomputeConsensus } from "../../js/data.js";
 import { getVerifiedCoverUrl } from "../../js/art.js";
+import { loadCatalogPayload } from "../catalog-db.js";
 
 const CACHE_MS = 60_000;
 let cached = null;
@@ -36,9 +39,9 @@ async function communityRanks(env) {
  * @returns {Promise<{ albums: Set<string>, top: object[], rankBySlug: Map<string, number>, updated: string | null, communityPublished: boolean }>}
  */
 export async function loadSiteCatalog(env) {
-  if (cached && Date.now() - cachedAt < CACHE_MS) return cached;
-  const [albumsPayload, listsPayload, community] = await Promise.all([
-    readAsset(env, "data/albums.json"),
+  const albumsPayload = await loadCatalogPayload(env);
+  if (cached && cached.albumsPayload === albumsPayload && Date.now() - cachedAt < CACHE_MS) return cached;
+  const [listsPayload, community] = await Promise.all([
     readAsset(env, "data/lists.json"),
     communityRanks(env),
   ]);
@@ -48,6 +51,7 @@ export async function loadSiteCatalog(env) {
   recomputeConsensus(defaultWeights());
   const top = getActiveListAlbums("consensus");
   cached = {
+    albumsPayload,
     albums: new Set(Object.keys(albumsPayload?.albums || {})),
     top,
     rankBySlug: new Map(top.map((a, i) => [a.slug, i + 1])),
@@ -58,7 +62,7 @@ export async function loadSiteCatalog(env) {
   return cached;
 }
 
-/** Public cover path for an album (covers are named after the album slug). */
+/** Public cover path for an album: its R2 cover when it has one, else the verified static file. */
 export function coverPath(album) {
   return getVerifiedCoverUrl(album).replace(/^\.\//, "/") || "";
 }

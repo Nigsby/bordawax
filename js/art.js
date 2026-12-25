@@ -273,13 +273,15 @@ function getTitleKey(album) {
 }
 
 /**
- * Returns a verified cover URL if present, preferring composite title+artist
+ * Returns a verified cover URL if present: the album's catalogue cover (R2, from
+ * /api/catalog) first, then the static covers, preferring composite title+artist
  * matches before falling back to title-only keys.
  * @param {object} album
  * @returns {string}
  */
 export function getVerifiedCoverUrl(album) {
   if (!album) return "";
+  if (album.cover) return album.cover;
   const compositeKey = normKey(`${album.title || ""} ${album.artist || ""}`);
   if (compositeKey && VERIFIED_ORIGINAL_COVERS[compositeKey]) {
     return VERIFIED_ORIGINAL_COVERS[compositeKey];
@@ -895,9 +897,9 @@ function resolveTrackSlug(slug) {
 }
 
 /**
- * Loads tracklist and personnel credits for albums listed in TRACK_SLUGS.
- * Caches results in memory and localStorage, and remains safe if older array
- * entries exist in cache.
+ * Loads tracklist and personnel credits from /api/albums/<slug>/details, falling
+ * back to the static track file for albums listed in TRACK_SLUGS. Caches results
+ * in memory and localStorage, and remains safe if older array entries exist in cache.
  * @param {object} album
  * @returns {Promise<{ tracks: Array, personnel: { musicians: Array, production: Array } | null }>}
  */
@@ -909,9 +911,7 @@ export async function getAlbumDetails(album) {
   }
 
   const resolvedSlug = resolveTrackSlug(album.slug);
-  if (!TRACK_SLUGS.has(resolvedSlug)) {
-    return { tracks: [], personnel: null };
-  }
+  if (!resolvedSlug) return { tracks: [], personnel: null };
 
   const cacheKey = `${TRACK_CACHE_PREFIX}${resolvedSlug}`;
   try {
@@ -935,7 +935,15 @@ export async function getAlbumDetails(album) {
   }
 
   try {
-    const res = await fetch(`./data/tracks/${resolvedSlug}.json`);
+    // The catalogue API first (covers albums imported since the static files were frozen),
+    // then the static track file for previews without the Worker.
+    let res = await fetch(`/api/albums/${encodeURIComponent(resolvedSlug)}/details`, { headers: { Accept: "application/json" } }).catch(
+      () => null
+    );
+    if (!res?.ok || !(res.headers.get("Content-Type") || "").includes("application/json")) {
+      if (!TRACK_SLUGS.has(resolvedSlug)) return { tracks: [], personnel: null };
+      res = await fetch(`./data/tracks/${resolvedSlug}.json`);
+    }
     if (!res.ok) return { tracks: [], personnel: null };
 
     const payload = await res.json();

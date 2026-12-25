@@ -48,6 +48,7 @@ function createEntry(slug, album = {}) {
     genre: album.genre || "Uncategorized",
     label: album.label || "Independent",
     note: album.note || "",
+    cover: album.cover || null,
     tracks: Array.isArray(album.tracks) ? album.tracks : null,
     personnel: album.personnel || null,
     ranks: Object.fromEntries(LIST_KEYS.map((key) => [key, null])),
@@ -78,30 +79,43 @@ export function compareConsensus(a, b, descending = false) {
 }
 
 /**
+ * Fetches the album catalogue: /api/catalog (the Worker, from D1, with a cover URL per
+ * album), or data/albums.json when that fails or isn't JSON (a static preview).
+ * @returns {Promise<object>} albums.json-shaped payload
+ */
+async function fetchAlbums() {
+  try {
+    const res = await fetch(DATA_PATHS.catalog, { headers: { Accept: "application/json" } });
+    if (res.ok && (res.headers.get("Content-Type") || "").includes("application/json")) {
+      const payload = await res.json();
+      if (payload && typeof payload.albums === "object") return payload;
+    }
+  } catch (_) {
+    // Fall through to the static file
+  }
+  const res = await fetch(DATA_PATHS.albums);
+  if (!res.ok) throw new Error(`Failed to load ${DATA_PATHS.albums} (${res.status})`);
+  return res.json();
+}
+
+/**
  * Fetches album metadata and source list rankings, hydrating CATALOG and ALL_CATALOG.
  * @param {Record<string, string[]>} [extraLists] ranked slugs for lists not in lists.json
  *   (e.g. { community: [...] } from /api/community); keys must already be in LIST_KEYS
  * @returns {Promise<object[]>}
  */
 export async function loadCatalog(extraLists = {}) {
-  const [albumsRes, listsRes] = await Promise.all([
-    fetch(DATA_PATHS.albums),
-    fetch(DATA_PATHS.lists),
-  ]);
-
-  if (!albumsRes.ok) {
-    throw new Error(`Failed to load ${DATA_PATHS.albums} (${albumsRes.status})`);
-  }
+  const [albumsPayload, listsRes] = await Promise.all([fetchAlbums(), fetch(DATA_PATHS.lists)]);
   if (!listsRes.ok) {
     throw new Error(`Failed to load ${DATA_PATHS.lists} (${listsRes.status})`);
   }
 
-  return buildCatalog(await albumsRes.json(), await listsRes.json(), extraLists);
+  return buildCatalog(albumsPayload, await listsRes.json(), extraLists);
 }
 
 /**
- * Hydrates CATALOG and ALL_CATALOG from already-loaded albums.json and lists.json
- * payloads. Shared by the browser (loadCatalog) and the Worker's album pages, so
+ * Hydrates CATALOG and ALL_CATALOG from already-loaded albums.json (or /api/catalog)
+ * and lists.json payloads. Shared by the browser (loadCatalog) and the Worker's album pages, so
  * both rank albums identically.
  * @param {object} albumsPayload parsed data/albums.json
  * @param {object} listsPayload parsed data/lists.json

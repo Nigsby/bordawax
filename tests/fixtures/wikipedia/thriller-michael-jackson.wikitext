@@ -1,0 +1,1011 @@
+{{Short description|1982 studio album by Michael Jackson}}
+{{For|other albums|Thriller (disambiguation)#Music}}
+{{Featured article}}
+{{Protection padlock|small=yes}}
+{{Use American English|date=March 2025}}
+{{Use mdy dates|date=March 2020}}
+{{Infobox album
+| name         = Thriller
+| type         = studio
+| artist       = [[Michael Jackson]]
+| cover        = Michael Jackson - Thriller.png
+| border       = yes
+| alt          = The cover has Jackson reclining in a white suit
+| caption      = 
+| released     = {{Start date|1982|11|29}}
+| recorded     = April 14 – November 8, 1982
+| studio       = *[[Westlake Recording Studios|Westlake Audio]], Los Angeles
+*[[Ocean Way Recording]], Los Angeles <small>(additional sound sources)</small>
+*[[Sunset Sound Recorders]], Hollywood <small>(additional recording on "Beat It")</small>
+| genre        = <!--All genres are sourced within the article. Please do NOT modify.-->
+* [[Pop music|Pop]]
+* [[post-disco]]
+* [[synth-pop]]
+| length       = {{Duration|m=42|s=16}}
+| label        = [[Epic Records|Epic]]
+| producer     = * [[Quincy Jones]]
+* Michael Jackson ({{abbr|co.|Co-producer}})
+| prev_title   = [[E.T. the Extra-Terrestrial (album)|E.T. the Extra-Terrestrial]]
+| prev_year    = 1982
+| next_title   = [[18 Greatest Hits (Michael Jackson and the Jackson 5 album)|18 Greatest Hits]]
+| next_year    = 1983
+| misc         = {{Singles
+ | name        = Thriller
+ | type        = studio
+ | single1     = [[The Girl Is Mine]]
+ | single1date = October 18, 1982
+ | single2     = [[Billie Jean]]
+ | single2date = January 3, 1983
+ | single3     = [[Beat It]]
+ | single3date = February 21, 1983
+ | single4     = [[Wanna Be Startin' Somethin']]
+ | single4date = May 9, 1983
+ | single5     = [[Human Nature (Michael Jackson song)|Human Nature]]
+ | single5date = July 4, 1983{{sfn|Halstead|2007|p=144}}
+ | single6     = [[P.Y.T. (Pretty Young Thing)]]
+ | single6date = September 19, 1983{{sfn|Halstead|2007|p=256}}
+ | single7     = [[Thriller (song)|Thriller]]
+ | single7date = November 11, 1983<ref name=MW>{{cite journal|journal=Music Week|date=November 5, 1983|page=30|title=New Singles (for the week ending November 11, 1983)|url=https://worldradiohistory.com/UK/Music-Week/1983/Music-Week-1983-11-05-I.pdf|access-date=June 6, 2022|archive-date=February 13, 2022|archive-url=https://web.archive.org/web/20220213143702/https://worldradiohistory.com/UK/Music-Week/1983/Music-Week-1983-11-05-I.pdf|url-status=live}}</ref>
+ }}
+}}
+
+'''''Thriller''''' is the sixth studio album by the American singer [[Michael Jackson]]. It was released on November 29, 1982, through [[Epic Records]]. It was produced by [[Quincy Jones]], who produced Jackson's previous album, ''[[Off the Wall]]'' (1979). Recording took place from April to November 1982 at [[Westlake Recording Studios]] in Los Angeles, California, with a budget of $750,000 ({{Inflation|US|750,000|1982|fmt=eq|round=-1}}). With an ongoing backlash against [[disco]], Jackson transitioned his sound, with ''Thriller'' primarily featuring [[post-disco]] and [[synth-pop]] among various influences ranging from [[funk]] to [[Rock music|rock]], while its themes include [[paranoia]], [[romance]], and [[social consciousness]]. [[Paul McCartney]] appears as the first credited featured artist on a Jackson album.
+
+''Thriller'' was Jackson's first number-one album on the [[Billboard 200|''Billboard'' Top LPs & Tape]] chart and topped the chart [[Billboard 200#Most weeks at number one|record 37 non-consecutive weeks]]. The singles "[[Billie Jean]]" and "[[Beat It]]" topped the [[Billboard Hot 100|''Billboard'' Hot 100]] chart, while "[[The Girl Is Mine]]", "[[Wanna Be Startin' Somethin']]{{-"}}, "[[Human Nature (Michael Jackson song)|Human Nature]]", "[[P.Y.T. (Pretty Young Thing)]]", and "[[Thriller (song)|Thriller]]" were Top 10 hits, setting a [[List of Billboard Hot 100 chart achievements and milestones#Most top ten songs from one album|record for the most Top 10 hits]] from one album. Sales of ''Thriller'' surged after Jackson debuted his signature [[Moonwalk (dance)|moonwalk]] dance in ''[[Motown 25: Yesterday, Today, Forever|Motown 25]]'' and the [[Michael Jackson's Thriller (music video)|"Thriller" music video]] premiered on [[MTV]], and by early 1984 it had become the [[List of best-selling albums|best-selling album of all time]], with sales of over 30 million copies.
+
+''Thriller'' was praised by critics and soon attracted greater acclaim. It won a [[Grammy Award milestones#Most Grammys won in one night|record-breaking]] eight [[Grammy Awards]], including [[Grammy Award for Album of the Year#Recipients|Album of the Year]] and [[Grammy Award for Record of the Year|Record of the Year]] for "Beat It". Additionally, it earned Jackson a [[American Music Awards#Most wins in a single ceremony|record-breaking]] eight [[American Music Awards]]. It was the best-selling album of 1983 worldwide, and in 1984 it became the first album to be the [[List of best-selling albums by year in the United States|best-selling in the United States]] for two years. It had an enormous impact on the music industry; in particular, the several music videos from the album are credited with [[Cultural impact of Michael Jackson#Music videos|transforming music videos into a serious art form]].
+
+''Thriller'' remains the best-selling album of all time, having sold an estimated 70 million copies worldwide, and is certified [[List of best-selling albums in the United States#20 million or more copies|34× platinum]] in the US, making it the second [[List of best-selling albums in the United States|best-selling album in the US]]. It is often recognized as a landmark in [[American culture]]; the success gave Jackson an unprecedented level of [[Cultural impact of Michael Jackson|cultural significance]] for a [[African Americans|black American]], breaking [[Racism in the United States#African Americans|racial barriers]] in [[popular music]] and causing an intense fan frenzy dubbed "Michaelmania". It is frequently recognized as one of the greatest and most influential albums. In 2008, it was inducted into the [[Grammy Hall of Fame]] and added to the [[National Recording Registry]] of "culturally, historically, or aesthetically significant recordings" by the [[Library of Congress]].
+
+== Background ==
+[[File:Michael Jackson, Diana Ross, Quincy Jones, "Diana" (1981 CBS press photo) (cropped).jpg|left|thumb|304x304px|Jackson during a television appearance in 1981]]
+Jackson's previous album ''[[Off the Wall]]'' (1979) received critical acclaim and was a commercial success, having sold 7 million copies at the time.<ref>{{cite web |title= Michael Jackson: Off the Wall |publisher= [[Virgin Media]] |access-date= December 12, 2008 |url= http://www.virginmedia.com/music/classicalbums/michaeljackson-offthewall.php |archive-date= October 14, 2013 |archive-url= https://web.archive.org/web/20131014010941/http://www.virginmedia.com/music/classicalbums/michaeljackson-offthewall.php |url-status= live }}</ref><ref name="RSOFW">{{cite magazine|first= Stephen |last= Holden |author-link= Stephen Holden |title= Off the Wall: Michael Jackson |magazine= Rolling Stone |date= November 1, 1979 |url= https://www.rollingstone.com/reviews/album/259585/review/6067502/off_the_wal |archive-date= December 23, 2007 |url-status= dead |archive-url= https://web.archive.org/web/20071223010621/http://www.rollingstone.com/reviews/album/259585/review/6067502/off_the_wal}}</ref><ref name="RSThriller">{{cite magazine |first= Christopher |last= Connelly |author-link= Chris Connelly (journalist) |title= Michael Jackson: Thriller |magazine= Rolling Stone |date= January 28, 1983 |access-date= January 22, 2016 |url= https://www.rollingstone.com/music/albumreviews/thriller-19830128 |archive-date= July 2, 2015 |archive-url= https://web.archive.org/web/20150702093257/http://www.rollingstone.com/music/albumreviews/thriller-19830128 |url-status= dead }}</ref> The years between ''Off the Wall'' and ''Thriller'' were a transitional period for Jackson, a time of increased independence.{{sfn|Taraborrelli|2004|p=196}} The period saw him become deeply unhappy; Jackson said, "Even at home, I'm lonely. I sit in my room sometimes and cry. It's so hard to make friends ... I sometimes walk around the neighborhood at night, just hoping to find someone to talk to. But I just end up coming home."{{sfn|Taraborrelli|2004|p=206}}
+
+When Jackson turned 21 in August 1979, he hired [[John Branca]] as his manager.{{sfn|Taraborrelli|2004|p=190}} Jackson told Branca that he wanted to be the biggest and wealthiest star in showbusiness. He was upset about what he perceived as the underperformance of ''Off the Wall'', feeling it had deserved the [[Grammy Award for Album of the Year]].{{sfn|Taraborrelli|2004|p=191}} He also felt undervalued by the music industry; in 1980, when ''[[Rolling Stone]]'' declined to run a cover story on him, Jackson responded: "I've been told over and over that black people on the cover of magazines doesn't sell copies ... Just wait. Some day those magazines are going to be begging me for an interview. Maybe I'll give them one, and maybe I won't."{{sfn|Taraborrelli|2004|p=191}}
+
+For his next album, Jackson wanted to create an album where "every song was a killer". He was frustrated by albums that would have "one good song, and the rest were like B-sides ... Why can't every one be like a hit song? Why can't every song be so great that people would want to buy it if you could release it as a single? ... That was my purpose for the next album."<ref>{{cite magazine |first= Bryan |last= Monroe |title= Q&A: Michael Jackson in His Own Words |date= December 2007 |magazine= [[Ebony (magazine)|Ebony]] |publisher= Johnson Publishing Company |volume= 63 |issue= 2 |pages= 96–98 |issn= 0012-9011 |url= https://books.google.com/books?id=WdMDAAAAMBAJ&pg=PA96 |access-date= July 23, 2021 |archive-date= February 23, 2023 |archive-url= https://web.archive.org/web/20230223083947/https://books.google.com/books?id=WdMDAAAAMBAJ&pg=PA96 |url-status= live }}</ref>
+
+== Production and composition ==
+=== Recording ===
+[[File:Quincy jones 1980.jpg|thumb|263x263px|''Thriller'' was the second Michael Jackson album produced by [[Quincy Jones]].]]
+Jackson reunited with ''Off the Wall'' producer [[Quincy Jones]] to record his sixth studio album, his second under the [[Epic Records|Epic]] label. They collaborated on 30 songs, nine of which were featured on the album.{{sfn|Taraborrelli|2004|pp=220–21}} ''Thriller'' was recorded at [[Westlake Recording Studios]] in Los Angeles, California, with a production budget of $750,000. The first official recording took place on April 14, 1982, at noon with Jackson and [[Paul McCartney]] recording "[[The Girl Is Mine]]". After Jones completed [[Donna Summer]]'s [[Donna Summer (album)|self-titled album]], the rest of the album was completed between August and November 8, 1982.<ref>{{cite AV media notes|first= Michael |last= Jackson |title= [[Thriller 25]] |type= booklet}}</ref><ref name="M">{{cite book |last1=Smallcombe |first1=Mike |url=https://books.google.com/books?id=lNxmjgEACAAJ |title=Making Michael: Inside the Career of Michael Jackson |date=April 5, 2016 |publisher=Clink Street Publishing |isbn=9781910782514 |pages=49-70 |access-date=March 16, 2025 }}</ref>
+
+Several members of the band [[Toto (band)|Toto]] were involved in the album's recording and production.{{sfn|Taraborrelli|2004|pp=220–21}} Jackson wrote four songs for the record: "[[Wanna Be Startin' Somethin']]", "[[The Girl Is Mine]]", "[[Beat It]]" and "[[Billie Jean]]".<ref name="SpecialEdition" /> Unlike many artists, Jackson did not write these songs on paper. Instead, he dictated into a sound recorder; when recording he would sing from memory.{{sfn|Taraborrelli|2004|pp=209–210}}<ref name="Interview" />
+
+The relationship between Jackson and Jones became strained during the recording. Jackson spent much of his time rehearsing dance steps alone.<ref name="Interview" /> When the album was completed, both Jones and Jackson were unhappy with the result and remixed every song, spending a week on each.<ref name="Interview" />
+[[File:Eddie Van Halen at the New Haven Coliseum 2.jpg|thumb|"Beat It" features a guitar solo from [[Eddie Van Halen]].|252x252px]]
+"Billie Jean" was personal to Jackson, who struggled with obsessed fans. Jones wanted to shorten the long introduction, but Jackson insisted that it remain because it made him want to dance.<ref name="SpecialEdition">{{cite AV media notes|first= Michael |last= Jackson |title= Thriller Special Edition Audio |type= CD}}</ref> The ongoing backlash against [[disco]] made it necessary to move in a different musical direction from the disco-heavy ''Off the Wall''.<ref name="jessejackson">{{cite interview |first= Michael |last= Jackson |interviewer= Jesse Jackson |title= Jesse Jackson Interviews Michael Jackson |date= March 27, 2005 |url= http://www.allmichaeljackson.com/interviews/jessejackson.html |access-date= September 8, 2014 |archive-date= March 29, 2018 |archive-url= https://web.archive.org/web/20180329105215/http://www.allmichaeljackson.com/interviews/jessejackson.html |url-status= usurped }}</ref> Jones and Jackson were determined to make a rock song that would appeal to all tastes and spent weeks looking for a suitable guitarist for the song "Beat It". Eventually, they found [[Steve Lukather]] of Toto to play the rhythm guitar parts and [[Eddie Van Halen]] of the rock band [[Van Halen]] to play the solo.<ref name="SpecialEdition" /><ref name="Interview">{{cite news|first= Peter |last= Lyle |title= Michael Jackson's Monster Smash |newspaper= [[The Daily Telegraph]] |location= London |date= November 25, 2007 |access-date= April 20, 2008 |url= https://www.telegraph.co.uk/culture/3669538/Michael-Jacksons-monster-smash.html |archive-url= https://ghostarchive.org/archive/20220111/https://www.telegraph.co.uk/culture/3669538/Michael-Jacksons-monster-smash.html |archive-date= January 11, 2022 |url-status= live}} {{cbignore}}</ref>
+
+When [[Rod Temperton]] wrote the song "[[Thriller (song)|Thriller]]", he wanted to call it "Starlight" or "Midnight Man", but settled on "Thriller" because he felt the name had merchandising potential.<ref name="Interview" /> Wanting a notable person to recite the closing lyrics, Jones brought in actor [[Vincent Price]], an acquaintance of Jones' wife; Price completed his part in two takes. Temperton wrote the spoken portion in a taxi on the way to the recording studio. Jones and Temperton said that some recordings were left off the album because they did not have the "edginess" of other album tracks.<ref name="SpecialEdition" /> A cover of "[[Behind the Mask (song)|Behind the Mask]]", originally by the Japanese band [[Yellow Magic Orchestra]], was omitted when the parties could not agree on royalties.<ref name="mjftr">{{cite book |last1=Halstead |first1=Craig |url=https://archive.org/details/michaeljacksonfo00cadm |title=Michael Jackson: For the Record |last2=Cadman |first2=Chris |publisher=Authors OnLine Ltd |year=2007 |isbn=978-0-7552-0267-6 |location=Bedfordshire |pages=[https://archive.org/details/michaeljacksonfo00cadm/page/n38 31]–32 |url-access=limited}}</ref>
+
+=== Music and lyrics ===
+''Thriller'' is primarily a [[pop music|pop]] album<ref name="Heyliger" /> in the styles of [[post-disco]]<ref>{{cite magazine |first= Brian |last= Raftery |title= Michael Jackson: The Unlikely King of Rock |magazine= Rolling Stone |date= July 7, 2009 |access-date= January 14, 2013 |url= https://www.rollingstone.com/music/news/michael-jackson-the-unlikely-king-of-rock-20090707 |quote= the lustrous post-disco sound of ''Thriller'' seems an unlikely muse for Stump and his bandmates |archive-date= April 14, 2016 |archive-url= https://web.archive.org/web/20160414183546/http://www.rollingstone.com/music/news/michael-jackson-the-unlikely-king-of-rock-20090707 |url-status= dead }}</ref> and [[synth-pop]].<ref>{{cite web|last=Rowe|first=Felix|title=Making Michael Jackson: Thriller|url=https://www.classicpopmag.com/features/classic-album/michael-jackson-thriller/|website=Classic Pop|date=10 April 2025|access-date=10 September 2026}}</ref><ref>{{cite web |title=Michael Jackson's Thriller turns 35: How it shaped the artist, industry and MTV generation|url=https://www.firstpost.com/entertainment/michael-jacksons-thriller-turns-35-how-it-shaped-the-artist-industry-and-mtv-generation-4234599.html|website=[[firstpost]]|date=November 30, 2017 |quote=With a domestic revenue of approximately $4.1 billion, the album restored the confidence of the industry in the post-disco era by straddling multiple genres, riding high on the fully matured voice of the young star, and optimising the synth pop sound.}}</ref> Its songs explore various genres including  [[funk]],<ref name="Heyliger">{{cite web|first= M. |last= Heyliger |title= A State-of-the-Art Pop Album: Thriller by Michael |website= Consumerhelpweb.com |url= http://music.consumerhelpweb.com/artists/jackson/thriller.htm |url-status= dead |archive-date= December 4, 2008 |archive-url= https://web.archive.org/web/20081204150926/http://music.consumerhelpweb.com/artists/jackson/thriller.htm |quote= Not many artists could pull off such a variety of styles (funk, post-disco, rock, easy listening, ballads)...}}</ref><ref name="AMThriller" /> [[rock music|rock]],<ref name="Heyliger" /><ref name="Billboard November 30">{{cite magazine |first= Daniel |last= Durchholz |title= Michael Jackson's 'Thriller' At 30: Classic Track-By-Track Review |magazine= Billboard |date= November 30, 2012 |access-date= October 28, 2014 |url= http://www.billboard.com/articles/news/473938/michael-jacksons-thriller-at-30-classic-track-by-track-review |archive-date= July 4, 2015 |archive-url= https://web.archive.org/web/20150704195113/http://www.billboard.com/articles/news/473938/michael-jacksons-thriller-at-30-classic-track-by-track-review |url-status= live }}</ref> [[Adult contemporary music|adult contemporary]],<ref name="Billboard November 30" /> [[easy listening]],<ref name="Heyliger" /> [[hard rock]],<ref name="AMThriller" /> [[Contemporary R&B|R&B]],<ref name="Billboard November 30" /> and [[Soul music|soul]].<ref name="AMThriller" /> According to Steve Huey of [[AllMusic]], ''Thriller'' refined the strengths of ''Off the Wall''; the dance and rock tracks are more aggressive, while the pop tunes and ballads are softer and more soulful.<ref name="allmusic" /> The album includes the ballads "[[Human Nature (Michael Jackson song)|Human Nature]]", "The Girl Is Mine" and "[[The Lady in My Life]]", the [[funk]] tracks "Billie Jean" and "Wanna Be Startin' Somethin'", and the [[disco]] songs "[[Baby Be Mine (Michael Jackson song)|Baby Be Mine]]" and "[[P.Y.T. (Pretty Young Thing)]]".<ref name="RSThriller" /><ref name="AMThriller" /><ref name="allmusic" /><ref name="Slant">{{cite web |first= Eric |last= Henderson |title= Michael Jackson – Thriller |work= [[Slant Magazine]] |date= October 18, 2003 |access-date= June 15, 2008 |url= http://www.slantmagazine.com/music/review/michael-jackson-thriller |archive-date= August 18, 2017 |archive-url= https://web.archive.org/web/20170818025804/http://www.slantmagazine.com/music/review/michael-jackson-thriller |url-status= live }}</ref>
+
+"Wanna Be Startin' Somethin'" climaxes in an African-inspired chant (often misidentified as [[Swahili language|Swahili]], but actually syllables based on [[Duala language|Duala]]),<ref>{{cite web |first= Ben |last= Zimmer |title= Ma ma se, ma ma sa, ma ma coo sa |date= June 26, 2009 |work= Language Log |url= https://languagelog.ldc.upenn.edu/nll/?p=1542 |quote= The story behind these seemingly nonsensical syllables is a fascinating one, originating in the Cameroonian language Duala ... Jackson apparently claimed his version was Swahili, but he eventually acknowledged his debt to [Cameroonian singer Manu] Dibango ... |access-date= November 2, 2010 |archive-date= May 31, 2011 |archive-url= https://web.archive.org/web/20110531130052/http://languagelog.ldc.upenn.edu/nll/?p=1542 |url-status= live }}</ref> giving the song an international flavor.{{sfn|Taraborrelli|2004|pp=223–25}} "The Girl Is Mine" tells of two friends' fight over a woman, arguing over who loves her more, and concludes with a rap.<ref name="Interview" />{{sfn|Taraborrelli|2004|pp=223–25}} The album's songs have a tempo ranging from 80 beats per minute on "The Girl is Mine", to 138 on "Beat It".<ref>{{cite book|title= The Complete Michael Jackson |year= 1997 |publisher= [[International Music Publications]] |isbn= 1-85909-447-3}}</ref>
+
+''Thriller'' foreshadows the contradictory themes of Jackson's later works.<ref>{{cite news |first= Jon |last= Pareles |author-link= Jon Pareles |title= Critic's Notebook; How Good Is Jackson's 'Bad'? |newspaper= The New York Times |date= September 3, 1987 |access-date= April 19, 2007 |url= https://www.nytimes.com/1987/09/03/arts/critic-s-notebook-how-good-is-jackson-s-bad.html |archive-date= October 7, 2022 |archive-url= https://web.archive.org/web/20221007152214/https://www.nytimes.com/1987/09/03/arts/critic-s-notebook-how-good-is-jackson-s-bad.html |url-status= live }}</ref> With ''Thriller'', Jackson began using a motif of [[paranoia]] and darker themes including [[supernatural]] imagery in the title track.<ref name="RSThriller" /> This is evident on the songs "Billie Jean", "Wanna Be Startin' Somethin'" and "Thriller".<ref name="AMThriller">{{cite web |first= Stephen Thomas |last= Erlewine |title= Michael Jackson – Thriller – Overview |publisher= AllMusic |access-date= June 15, 2008 |url= http://www.allmusic.com/album/thriller-mw0000056882 |archive-date= December 29, 2015 |archive-url= https://web.archive.org/web/20151229031238/http://www.allmusic.com/album/thriller-mw0000056882 |url-status= live }}</ref> In "Billie Jean", Jackson sings about an obsessive fan who alleges he fathered her child; in "Wanna Be Startin' Somethin'" he argues against media gossip.<ref name="RSThriller"/><ref name="allmusic" /> For "Billie Jean", Jones had Jackson sing [[Overdubbing|overdubs]] through a six-foot (180&nbsp;cm) cardboard tube and brought in jazz saxophonist Tom Scott to play the [[lyricon]], a wind-controlled synthesizer. Bassist Louis Johnson ran through his part on a Yamaha bass guitar. The song opens with a long bass-and-drums introduction.<ref name="Blender" /> "Thriller" includes sound effects such as creaking doors, thunder, footsteps, wind, and howling dogs.<ref name="Interview" />
+
+The anti-gang-violence "Beat It" became an homage to ''[[West Side Story (musical)|West Side Story]]'' and was Jackson's first successful rock cross-over piece.<ref name="allmusic" /><ref name="RSBio">{{cite magazine|title= Michael Jackson – Biography |magazine= Rolling Stone |url= https://www.rollingstone.com/artists/michaeljackson/biography |archive-date= January 9, 2008 |url-status= dead |archive-url= https://web.archive.org/web/20080109140141/http://www.rollingstone.com/artists/michaeljackson/biography}}</ref> Jackson later said of "Beat It", "the point is no one has to be the tough guy, you can walk away from a fight and still be a man. You don't have to die to prove you're a man".{{sfn|Taraborrelli|2004|pp=223–25}} "Human Nature", co-written by [[Steve Porcaro]] of the band [[Toto (band)|Toto]],<ref>{{cite web |first= Ed |last= Hogan |title= Steve Porcaro – Artist Biography |publisher= AllMusic |access-date= April 12, 2013 |url= http://www.allmusic.com/artist/steve-porcaro-mn0000038489 |archive-date= December 15, 2013 |archive-url= https://web.archive.org/web/20131215143649/http://www.allmusic.com/artist/steve-porcaro-mn0000038489 |url-status= live }}</ref> is moody and introspective, as conveyed in lyrics such as, "Looking out, across the morning, the City's heart begins to beat, reaching out, I touch her shoulder, I'm dreaming of the street".{{sfn|Taraborrelli|2004|pp=223–25}}
+
+By the late 1970s, Jackson's abilities as a vocalist were well regarded; AllMusic described him as a "blindingly gifted vocalist".<ref name="AMOFW">{{cite web |first= Stephen Thomas |last= Erlewine |author-link= Stephen Thomas Erlewine |title= Michael Jackson – Off the Wall – Overview |publisher= AllMusic |access-date= June 15, 2008 |url= http://www.allmusic.com/album/off-the-wall-mw0000190332 |archive-date= December 20, 2015 |archive-url= https://web.archive.org/web/20151220235825/http://www.allmusic.com/album/off-the-wall-mw0000190332 |url-status= live }}</ref> ''Rolling Stone'' critic [[Stephen Holden]] likened his vocals to the "breathless, dreamy stutter" of [[Stevie Wonder]], and wrote that "Jackson's feathery-timbred tenor is extraordinarily beautiful. It slides smoothly into a startling [[falsetto]] that's used very daringly."<ref name="RSOFW" /> With the release of ''Thriller'', Jackson could sing low—down to a basso low C—but he preferred to sing higher because pop tenors have more range to create style.<ref name="TIME" /> ''Rolling Stone'' critic [[Chris Connelly (journalist)|Christopher Connelly]] wrote that Jackson was now singing in a "fully adult voice" that was "tinged by sadness".<ref name="RSThriller" />
+
+"P.Y.T. (Pretty Young Thing)", credited to [[James Ingram]] and Quincy Jones, and "The Lady in My Life" by Rod Temperton, gave the album a stronger [[Contemporary R&B|R&B]] direction; the latter song was described as "the closest Jackson has come to crooning a sexy, soulful ballad after his [[Motown]] years" by [[J. Randy Taraborrelli]].{{sfn|Taraborrelli|2004|pp=223–25}} Jackson had already adopted a "[[vocal hiccup]]" (first used in 1973 on "[[It's Too Late to Change the Time]]"{{sfn|Brown|1996|pp=29–30}}), which he continued to implement in ''Thriller''. The purpose of the hiccup—somewhat like a gulping for air or gasping—is to evoke emotion, be it excitement, sadness, or fear.{{sfn|George|2004|p=22}}
+
+=== Cover ===
+The cover for ''Thriller'' features Jackson in a zip up shirt and white suit that belonged to photographer Dick Zimmerman. The [[gatefold]] sleeve reveals a [[tiger cub]] at Jackson's leg, which, according to Zimmerman, Jackson kept away from his face, fearing he would be scratched.<ref>{{cite web |title= The Creation of the "Thriller" Album Cover |publisher= Dick Zimmerman |access-date= September 2, 2016 |url= http://www.dickzimmerman.com/stories.html |archive-date= March 4, 2017 |archive-url= https://web.archive.org/web/20170304174747/http://www.dickzimmerman.com/stories.html |url-status= dead }}</ref> Another picture from the shoot, with Jackson embracing the cub, was used for the 2001 special edition of ''Thriller''.<ref>{{cite web |first= Ann Marie |last= Chandy |title= Ferociously popular |newspaper= [[The Star (Malaysia)|The Star]] |date= February 12, 2010 |access-date= September 2, 2016 |url= http://www.thestar.com.my/lifestyle/entertainment/music/news/2010/02/12/ferociously-popular/ |archive-date= July 25, 2018 |archive-url= https://web.archive.org/web/20180725110803/https://www.thestar.com.my/lifestyle/entertainment/music/news/2010/02/12/ferociously-popular/ |url-status= dead }}</ref>
+
+== Release and commercial reception ==
+''Thriller'' was released on November 29, 1982, through [[Epic Records]]<ref name=Bb6Nov82>{{cite news |last1=Grein |first1=Paul |title=Stars Due Out |url=https://worldradiohistory.com/hd2/IDX-Business/Music/Billboard-Index/IDX/1982/1982-11-06-Billboard-Page-0004.pdf |work=[[Billboard (magazine)|Billboard]] |publisher=The Billboard Publishing Co.|location=New York|date=November 6, 1982|archive-url=https://web.archive.org/web/20230712153534/https://worldradiohistory.com/hd2/IDX-Business/Music/Billboard-Index/IDX/1982/1982-11-06-Billboard-Page-0004.pdf|archive-date=July 12, 2023|url-status=live}}</ref><ref>{{cite magazine |author1=Martinez, Michael |title=The Rhythm Section: Short cuts |magazine=Cash Box |volume=44 |issue=28 |page=27 |url=https://worldradiohistory.com/Archive-All-Music/Cash-Box/80s/1982/CB-1982-12-04.pdf |access-date=November 29, 2022 |location=New York, NY, USA |language=English |issn=0008-7289 |archive-url=https://web.archive.org/web/20200809235144/https://worldradiohistory.com/Archive-All-Music/Cash-Box/80s/1982/CB-1982-12-04.pdf |archive-date=August 9, 2020 |quote=The much-awaited "Thriller" album on Epic by Michael Jackson, due to ship November 29}}</ref> and internationally by [[Columbia Records|CBS Records]].<ref name="Bb29Nov2012">{{cite magazine |first= Steve |last= Greenberg |title= Michael Jackson's 'Thriller' at 30: How One Album Changed the World |magazine= [[Billboard (magazine)|Billboard]] |date= November 29, 2012 |access-date= April 26, 2016 |url= https://www.billboard.com/music/music-news/michael-jacksons-thriller-at-30-how-one-album-changed-the-world-473949/ |archive-date= May 3, 2016 |archive-url= https://web.archive.org/web/20160503105615/http://www.billboard.com/articles/columns/pop-shop/473949/michael-jacksons-thriller-at-30-how-one-album-changed-the-world |url-status= live }}</ref>{{sfn|Dyson|1993|p=60}} Originally, the label planned to issue the album in time for a Christmas release, before pushing it into the following January to allow Jones and Jackson more time to complete the tracks. However, copies of ''Thriller'' were leaked to radio stations early, and the label decided to rush-release the album on November 29.<ref>{{Cite news |last=Runtagh |first=Jordan |date=January 3, 2025 |title=How Quincy Jones Helped Michael Jackson Craft the Smash 'Thriller' — and How the Epic Music Video Almost Didn't Happen |url=https://people.com/michael-jackson-thriller-20-facts-about-the-song-8742596 |work=[[People (magazine)|People]]}}</ref>
+
+''Thriller'' reached number one on the [[Billboard 200|''Billboard'' Top LPs & Tape]] chart on February 26, 1983.<ref name="Billboard83" /> It sold one million copies worldwide per week at its peak.<ref name="TIME" /><ref>{{Cite news |last=Potts |first=Mark |date=March 4, 1984 |title=Record industry recovery proves a 'Thriller' |url=https://newspaperarchive.com/kenosha-news-mar-04-1984-p-37/ |url-access=subscription |work=Kenosha News |pages=37}}</ref> ''Thriller'' was the [[List of best-selling albums by year in the United States|best-selling album in the United States]] in 1983 and 1984, making it the first album to be the best-selling for two years. It also spent a record 37 weeks at number one on the ''Billboard'' 200, from February 26, 1983, to April 14, 1984, and has remained on the chart for 715 nonconsecutive weeks (and counting).<ref>{{cite magazine |title= Michael Jackson Chart History (Billboard 200) |magazine= Billboard |access-date= May 3, 2022 |url= https://www.billboard.com/artist/michael-jackson/chart-history/tlp/ |archive-date= May 10, 2018 |archive-url= https://web.archive.org/web/20180510055821/https://www.billboard.com/music/michael-jackson/chart-history/billboard-200/song/181096 |url-status= live }}</ref><ref>{{cite magazine |first= Keith |last= Caulfield |title= Most Weeks at No. 1 on Billboard 200 By Title |magazine= Billboard |date= November 12, 2015 |access-date= October 21, 2019 |url= https://www.billboard.com/articles/events/greatest-of-all-time/6760795/michael-jackson-thriller-most-weeks-at-no-1-on-billboard-200-by-title |archive-date= August 19, 2020 |archive-url= https://web.archive.org/web/20200819202543/https://www.billboard.com/articles/events/greatest-of-all-time/6760795/michael-jackson-thriller-most-weeks-at-no-1-on-billboard-200-by-title |url-status= live }}</ref> On Canada's [[RPM (magazine)|RPM]] Top 100 albums it was on the charts for 108 weeks between December 18, 1982, and February 2, 1985.<ref>{{cite web|url=http://www.collectionscanada.gc.ca/obj/028020/f2/nlc008388.6177b.pdf| title=RPM Top 100 Albums - December 18, 1982}}</ref><ref>{{cite web|url=http://www.collectionscanada.gc.ca/obj/028020/f2/nlc008388.9555.pdf| title=RPM Top 100 Albums - February 2, 1985}}</ref>
+
+''Thriller'' was Jackson's global breakthrough, topping the charts in Australia, Austria, Canada, France, Italy, [[1984 in Japanese music#Number one albums and LPs|Japan]], the Netherlands, Switzerland and the United Kingdom. It has gained Diamond certifications in Argentina, Canada, Denmark, France, Mexico and the UK. ''Thriller'' sells an estimated 130,000 copies in the US per year; it reached number two in the [[Top Pop Catalog Albums|US Catalog charts]] in February 2003 and number 39 in the UK in March 2007.<ref name="Ultimate" /> It is the [[List of best-selling albums in the United Kingdom|sixth-best-selling album in the UK]].<ref>{{cite web |first= Rob |last= Copsey |title= The best-selling albums of all time on the Official UK Chart |publisher= [[Official Charts Company]] |date= April 11, 2019 |access-date= December 8, 2019 |url= https://www.officialcharts.com/chart-news/the-best-selling-albums-of-all-time-on-the-official-uk-chart__15551/ |archive-date= January 9, 2022 |archive-url= https://web.archive.org/web/20220109082630/https://www.officialcharts.com/chart-news/the-best-selling-albums-of-all-time-on-the-official-uk-chart__15551/ |url-status= live }}</ref>
+
+By the end of 1983, ''Thriller'' became the world's best-selling album, having sold 32 million copies.<ref>{{cite web | url=https://www.euronews.com/culture/2022/11/30/michael-jacksons-thriller-a-pop-revolution-launched-40-years-ago | title=Michael Jackson's "Thriller": A pop revolution launched 40 years ago | date=November 30, 2022 }}</ref><ref>{{cite web |first= Matt |last= White |title= 1984: Best-Selling Album of All Time |work= [[Guinness World Records]] |date= August 18, 2015 |access-date= October 18, 2019 |url= https://www.guinnessworldrecords.com/news/60at60/2015/8/1984-best-selling-album-of-all-time-392913 |archive-date= October 18, 2019 |archive-url= https://web.archive.org/web/20191018202023/https://www.guinnessworldrecords.com/news/60at60/2015/8/1984-best-selling-album-of-all-time-392913 |url-status= live }}</ref><ref>{{Cite news |date=March 26, 1984 |title=Music world back in grooves after 4 years singing blues |url=https://newspaperarchive.com/anderson-herald-bulletin-mar-26-1984-p-57/ |url-access=subscription |work=Anderson Herald Bulletin |pages=57}}</ref> By the end of the decade, it had reached sales of 48 million copies.<ref name="international">{{Cite web |last=Parales |first=John |date=November 14, 1991 |title=RECORDINGS VIEW; Michael Jackson in the Electronic Wilderness |url=https://www.nytimes.com/1991/11/24/arts/recordings-view-michael-jackson-in-the-electronic-wilderness.html |access-date=October 15, 2024 |website=New York Times}}</ref><ref>Note: Industry estimates & congressional hearings suggest an additional 15+ million international sales were lost to bootleg cassette sales by 1985, and millions more between 1987-1990. Bringing total circulation of Thriller to 70+ million by the end of the decade
+
+{{Cite book |last= |first= |url=https://books.google.com/books?id=ISQEAAAAMBAJ&dq=thriller+cassettes+pirated&pg=PT104 |title=Billboard - More Acts to pledge Money to IFPI Piracy Battle |date=July 20, 1985 |publisher=Nielsen Business Media, Inc. |language=en |quote=George Benson and Ahmet Ertegun (Atlantic Records President) estimated that Cassette Piracy has lost Epic Records between 10-20 million additional international sales of Michael Jackson's Thriller}}
+
+{{Cite book |last= |first= |url=https://books.google.com/books?id=WAkSAAAAIAAJ&dq=julia+pirate+michael+jackson+cassettes&pg=PA175 |title=Digital Audio Tape Recorder Act of 1990: Hearing Before the Subcommittee on Communications of the Committee on Commerce, Science, and Transportation, United States Senate, One Hundred First Congress, Second Session, on S. 2358 ... June 13, 1990 |date=1990 |publisher=[[U.S. Government Printing Office]] |language=en |quote=Julia Pirate is a copy criminal. She sells 2,000,000 Michael Jackson cassettes every year. Julia's profit is $1 million/year. She paid $5000 for a "professional" DAT recorder because she understood that $1000 consumer machines are hobbled by an act of Congress. DAT isn't useful in her piracy career, so she keeps her machine on her 75' sailboat. Commercial piracy will not be affected by the DAT Bill: Julia gave $4000 in windfall profit to a Japanese company and added $4000 to the trade deficit.}}
+</ref> It remains the [[List of best-selling albums|best-selling album of all time]], having sold over 70 million copies worldwide.{{refn|group=nb|Representatives for Sony and Jackson's estate say that ''Thriller'' has sold 105 million copies globally.<ref>{{cite magazine |first= Keith |last= Caulfield |title= Michael Jackson's 'Thriller' Extends Reign as Highest Certified Album in U.S. History |magazine= Billboard |date= February 16, 2017 |access-date= October 11, 2017 |url= http://www.billboard.com/articles/news/7693419/michael-jackson-thriller-highest-certified-album |archive-date= October 19, 2017 |archive-url= https://web.archive.org/web/20171019095515/http://www.billboard.com/articles/news/7693419/michael-jackson-thriller-highest-certified-album |url-status= live }}</ref> Although sales estimates for ''Thriller'' have been as high as 110 million copies,<ref name="Billboard November 30"/> these sales figures are unreliable according to various music specialists.<ref>{{cite magazine |first= Bill |last= Wyman |title= Did "Thriller" Really Sell a Hundred Million Copies? |magazine= [[The New Yorker]] |date= January 4, 2013 |access-date= January 10, 2013 |url= http://www.newyorker.com/culture/culture-desk/did-thriller-really-sell-a-hundred-million-copies |archive-date= May 15, 2015 |archive-url= https://web.archive.org/web/20150515103954/http://www.newyorker.com/culture/culture-desk/did-thriller-really-sell-a-hundred-million-copies |url-status= live }}</ref><ref>{{cite magazine |first= Carl |last= Bialik |title= How Many Albums Did Michael Jackson Sell? |magazine= [[The Wall Street Journal]] |date= July 14, 2009 |access-date= January 10, 2013 |url= https://blogs.wsj.com/numbers/how-many-albums-did-michael-jackson-sell-755/ |archive-date= January 29, 2015 |archive-url= https://web.archive.org/web/20150129053710/https://blogs.wsj.com/numbers/how-many-albums-did-michael-jackson-sell-755/ |url-status= live }}</ref><ref>{{cite news |first= David |last= Lara |title= Michael Jackson's 'Bad' Gets a Revamp and More Inflated Sales! |work= Impre |publisher= [[ImpreMedia]] |date= May 12, 2012 |access-date= January 10, 2013 |url= http://www.impre.com/la-gente-dice/viewArticle.action?articleId=281474978979962 |archive-date= July 3, 2014 |archive-url= https://web.archive.org/web/20140703115822/http://www.impre.com/la-gente-dice/viewArticle.action?articleId=281474978979962 |url-status= live }}</ref>}}<ref name="bbc">{{cite web |first= Del |last= Crookes |title= Adele's 21 overtakes sales of Thriller in UK album list |website= [[Newsbeat]] |date= May 4, 2012 |access-date= July 2, 2021 |url= https://www.bbc.com/news/newsbeat-17935650 |archive-date= June 11, 2021 |archive-url= https://web.archive.org/web/20210611174537/https://www.bbc.com/news/newsbeat-17935650 |url-status= live }}</ref><ref>{{Cite web |last=Six |first=David |date=August 9, 2009 |title=MICHAEL JACKSON'S 'THIS IS IT' TO BE PRESENTED IN THEATERS AROUND THE WORLD BY SONY PICTURES ENTERTAINMENT AND SONY MUSIC ENTERTAINMENT - Sony Music |url=https://www.sonymusic.com/sonymusic/michael-jacksons-this-is-it-to-be-presented-in-theaters-around-the-world-by-sony-pictures-entertainment-and-sony-music-entertainment/ |access-date=March 22, 2025 |website=Sony Music Entertainment |language=en-US |quote=Thriller" holds the distinction as the largest selling album worldwide in the history of the recording industry with more than 70 million units sold. Additionally, singles released from the Thriller album sold more than 100 million copies worldwide (110 Million copies from album and single sales)}}</ref><ref>{{Cite web |title=The fight over Michael Jackson's millions - Oct. 23, 2009 |url=https://money.cnn.com/2009/10/23/news/companies/michael_jackson_money_assets.fortune/index.htm?postversion=2009102304 |archive-url=https://web.archive.org/web/20091026105457/http://money.cnn.com/2009/10/23/news/companies/michael_jackson_money_assets.fortune/index.htm?postversion=2009102304 |url-status=dead |archive-date=October 26, 2009 |access-date=March 22, 2025 |website=[[CNN]] |quote=His album "Thriller" has sold more than 70 million copies, and he (Michael Jackson) is the biggest-selling recording artist of all time.}}</ref> On December 16, 2015, ''Thriller'' became the first album to be certified 30× platinum by the [[Recording Industry Association of America]] (RIAA), for shipments of at least 30 million units in the US.<ref name="Stutz">{{cite magazine |first= Colin |last= Stutz |title= Michael Jackson's 'Thriller' Becomes First-Ever 30 Times Multi-Platinum Album: Exclusive |magazine= [[Billboard (magazine)|Billboard]] |date= December 16, 2015 |access-date= December 16, 2015 |url= https://www.billboard.com/music/pop/michael-jackson-thriller-30x-multi-platinum-album-6812781/ |archive-date= December 18, 2015 |archive-url= https://web.archive.org/web/20151218030827/http://www.billboard.com/articles/columns/pop/6812781/michael-jackson-thriller-30x-multi-platinum-album |url-status= live }}</ref><ref>{{cite web |title= Michael Jackson's 'Thriller' First Ever 30X Multi-Platinum RIAA Certification |publisher= [[Recording Industry Association of America]] |date= December 16, 2015 |access-date= January 22, 2016 |url= https://www.riaa.com/michael-jacksons-thriller-first-ever-30x-multi-platinum-riaa-certification/ |archive-date= January 28, 2016 |archive-url= https://web.archive.org/web/20160128023221/http://www.riaa.com/michael-jacksons-thriller-first-ever-30x-multi-platinum-riaa-certification/ |url-status= live }}</ref> Following the inclusion of [[album-equivalent unit|streaming and tracks sales]] into the RIAA album awards in 2017, ''Thriller'' was certified 33× platinum, representing 33 million album-equivalent units.<ref>{{cite magazine |first= Hugh |last= McIntyre |title= Michael Jackson's 'Thriller' Has Now Been Certified 33-Times Platinum |magazine= [[Forbes]] |date= February 16, 2017 |access-date= February 18, 2017 |url= https://www.forbes.com/sites/hughmcintyre/2017/02/16/michael-jacksons-thriller-has-now-been-certified-33-times-platinum/ |archive-date= February 17, 2017 |archive-url= https://web.archive.org/web/20170217064839/http://www.forbes.com/sites/hughmcintyre/2017/02/16/michael-jacksons-thriller-has-now-been-certified-33-times-platinum/ |url-status= live }}</ref> As of August 2021, the album has been certified 34× platinum in the US, denoting 34 million album-equivalent units.<ref>{{cite web | url=https://www.nme.com/news/music/michael-jacksons-thriller-becomes-certified-34x-platinum-3028771 | title=Michael Jackson's 'Thriller' becomes certified 34x platinum | website=[[NME]] | date=August 25, 2021 }}</ref> 
+
+=== Singles ===
+Seven singles were released from ''Thriller''. The first, "[[The Girl Is Mine]]", was criticized as a poor choice; critics predicted that the album would disappoint and suggested that Jackson was bowing to a white audience.{{sfn|Taraborrelli|2004|pp=223–25}} "The Girl Is Mine" topped the [[Hot R&B/Hip-Hop Songs|''Billboard'' Hot Black Singles]] chart, reached number two on the [[Billboard Hot 100|''Billboard'' Hot 100]] and reached number one on the [[Adult Contemporary (chart)|Hot Adult Contemporary Tracks]] chart.{{sfn|George|2004|p=38}}
+
+"[[Billie Jean]]" was released in January 1983.{{sfn|George|2004|p=39}} It reached number one on the ''Billboard'' Hot 100 chart, where it remained for seven weeks. It also topped the ''Billboard'' Hot Black Singles chart within three weeks, and it remained at number one for nine weeks. ''[[Billboard (magazine)|Billboard]]'' ranked it as the No. 2 song for 1983.<ref>{{cite web |title= Top 100 Hits for 1983 |website= The Longbored Surfer |access-date= January 13, 2014 |url= http://longboredsurfer.com/charts/1983 |archive-date= August 23, 2013 |archive-url= https://web.archive.org/web/20130823110447/http://longboredsurfer.com/charts/1983.php |url-status= live }}</ref> It topped the charts in 9 countries and reached the top 10 in many others. "Billie Jean" was one of the best-selling singles of 1983, helping ''Thriller'' become the [[List of best-selling albums|best-selling album of all time]]. It also became Jackson's best-selling solo single. "Billie Jean" was described as a pioneer of "sleek, post-soul pop music" and also the beginning of a more paranoid lyrical style for Jackson, a trademark of his later music.<ref name="Blender" />
+
+The third single, "[[Beat It]]",<ref>{{cite web |title= Artist |url= http://www.stevelukather.com/artist.aspx |publisher= [[Steve Lukather]] |access-date= January 22, 2016 |archive-date= July 5, 2013 |archive-url= https://web.archive.org/web/20130705133138/http://www.stevelukather.com/artist.aspx |url-status= live }}</ref> also reached number one on the Black Singles chart.{{sfn|George|2004|p=39}} ''Billboard'' ranked it number five for 1983. "Beat It" reached number one in Spain and the Netherlands.{{sfn|George|2004|p=39}} "[[Wanna Be Startin' Somethin]]{{'-}}" was Jackson's fourth consecutive top-ten single from ''Thriller'' on the ''Billboard'' Hot 100, peaking at number five.<ref name="AllMusicAwards" /> "[[Human Nature (Michael Jackson song)|Human Nature]]" reached number seven on the ''Billboard'' Hot 100 and number 2 on the [[Adult Contemporary (chart)|''Billboard'' Adult Contemporary]] chart.<ref name="AllMusicAwards" /> "[[P.Y.T. (Pretty Young Thing)]]" charted at number ten on the ''Billboard'' Hot 100.<ref name="AllMusicAwards" />
+
+"Thriller", the final single, was released in November 1983.<ref>{{cite web |first= Tim |last= McPhate |title= Michael Jackson's "Thriller": For the Record |date= November 2, 2017 |access-date= November 17, 2019 |publisher= [[The Recording Academy]] |url= https://www.grammy.com/news/michael-jacksons-thriller-record-1 |archive-date= August 9, 2020 |archive-url= https://web.archive.org/web/20200809092005/https://www.grammy.com/grammys/news/michael-jacksons-thriller-record-1 |url-status= live }}</ref> It was not initially planned for release, as Epic saw it as a [[novelty song]];<ref>{{cite magazine |first= Aja |last= Romano |title= Michael Jackson's "Thriller" is the eternal Halloween bop — and so much more |website= [[Vox (website)|Vox]] |date= October 31, 2018 |access-date= November 25, 2021 |url= https://www.vox.com/2018/10/31/18046940/michael-jackson-thriller-facts-trivia-making-of-john-landis |archive-date= October 4, 2019 |archive-url= https://web.archive.org/web/20191004001542/https://www.vox.com/2018/10/31/18046940/michael-jackson-thriller-facts-trivia-making-of-john-landis |url-status= live }}</ref> according to executive [[Walter Yetnikoff]], "Who wants a single about monsters?"<ref name="Griffin">{{cite magazine |first= Nancy |last= Griffin |title= The "Thriller" Diaries |magazine= [[Vanity Fair (magazine)|Vanity Fair]] |date= June 24, 2010 |access-date= November 28, 2019 |url= http://www.vanityfair.com/hollywood/features/2010/07/michael-jackson-thriller-201007?printable=true&currentPage=2 |archive-date= October 30, 2014 |archive-url= https://web.archive.org/web/20141030215556/http://www.vanityfair.com/hollywood/features/2010/07/michael-jackson-thriller-201007?printable=true&currentPage=2 |url-status= live }}</ref> By mid-1983, when sales of ''Thriller'' began to decline, Jackson convinced Epic to release "Thriller", backed by a [[Michael Jackson's Thriller (music video)|new music video]].<ref name="Griffin" /><ref>{{cite book|first= Daniel |last= Eagan |year= 2012 |title= America's Film Legacy, 2009–2010: A Viewer's Guide to the 50 Landmark Movies Added to the National Film Registry in 2009–10 |publisher= [[Bloomsbury Publishing]] |page= 175 |isbn= 978-1-4411-9328-5 |url= https://books.google.com/books?id=g_moAwAAQBAJ&pg=PA175}}</ref> It reached number four on the ''Billboard'' Hot 100 and number three on the ''Billboard'' Hot Black Singles chart.<ref name="AllMusicAwards">{{cite web|title= Michael Jackson – Thriller – Awards |website= [[AllMusic]] |access-date= November 28, 2019 |url= http://www.allmusic.com/album/thriller-mw0000056882/awards |archive-date= July 27, 2013 |archive-url= https://web.archive.org/web/20130727114455/http://www.allmusic.com/album/thriller-mw0000056882/awards}}</ref>
+
+=== Music videos ===
+[[File:Michael Jackson Beat It Jacket (6043162620).jpg|thumb|upright=0.7|Jacket worn by Jackson in the video "[[Beat It]]" displayed at the Hard Rock On Wheels Exhibit in Miami]]
+The "Billie Jean" music video debuted on March 10, 1983, on [[MTV]].<ref>{{cite magazine |first= Tamara |last= Palmer |title= How the 'Billie Jean' Video Changed MTV |website= [[The Root (magazine)|The Root]] |date= March 10, 2013 |access-date= March 27, 2019 |url= https://www.theroot.com/how-the-billie-jean-video-changed-mtv-1790895543 |archive-date= December 2, 2020 |archive-url= https://web.archive.org/web/20201202163355/https://www.theroot.com/how-the-billie-jean-video-changed-mtv-1790895543 |url-status= live }}</ref> It brought MTV—until then a fairly new and unknown music channel—to mainstream attention. It was one of the first videos by a black artist to be aired regularly by the channel, as the network's executives felt [[African-American music|black music]] was not "[[Rock music|rock]]" enough.{{sfn|Campbell|1993|p=58}} Directed by [[Steve Barron]], the video shows a photographer who follows Jackson. The paparazzo never catches him, and when photographed Jackson fails to materialize on the developed picture. He dances to Billie Jean's hotel room and as he walks along a sidewalk, each tile lights up at his touch.{{sfn|Campbell|1993|p=58}}<ref name="Weitner2001">{{cite magazine|first= Sean |last= Weitner |title= Michael Jackson: A Life in Film |magazine= [[Flak Magazine]] |year= 2001 |url= http://www.flakmag.com/music/mj/videos.html |archive-date= March 6, 2003 |archive-url= https://web.archive.org/web/20030306071527/http://www.flakmag.com/music/mj/videos.html}}</ref>
+
+The "Beat It" music video had its premiere on MTV during primetime on March 31, 1983.<ref>{{cite news |first= Chris |last= Willman |title= Cover Story : Traveling Along the MTV Time Line... |newspaper= Los Angeles Times |date= July 28, 1991 |access-date= September 21, 2010 |url= https://www.latimes.com/archives/la-xpm-1991-07-28-ca-435-story.html |archive-date= October 11, 2012 |archive-url= https://web.archive.org/web/20121011072546/http://articles.latimes.com/1991-07-28/entertainment/ca-435_1_mtv-videos/2 |url-status= live }}</ref> To add authenticity to the production but also to foster peace between them, Jackson had the idea to cast members of rival Los Angeles street gangs the [[Crips]] and the [[Bloods]],<ref>{{cite magazine|first= Kevin |last= Ritchie |title= Q&A: Bob Giraldi on directing "Beat It" |magazine= [[Boards (magazine)|Boards]] |date= July 7, 2009 |url= http://www.boardsmag.com/articles/online/20090707/giraldibeatit.html |archive-date= March 28, 2012 |archive-url= https://web.archive.org/web/20120328131555/http://www.boardsmag.com/articles/online/20090707/giraldibeatit.html}}</ref> and included around 80 genuine gang members.<ref>{{cite magazine|first= J.D. |last= Reed |title= Music: New Rock on a Red-Hot Roll |magazine= [[Time (magazine)|Time]] |date= July 18, 1983 |url= http://www.time.com/time/magazine/article/0,9171,950986-4,00.html |url-status= dead |archive-date= November 6, 2012 |archive-url= https://web.archive.org/web/20121106040506/http://www.time.com/time/magazine/article/0,9171,950986-4,00.html}}</ref> Its plot is Jackson bringing two gangsters together through the power of music and dance. It is also notable for its "mass choreography" of synchronized dancers, which would become the hallmark of Jackson's music videos.<ref name="Weitner2001"/>
+
+The [[Thriller music video|"Thriller" music video]] premiered on MTV on December 2, 1983.<ref>{{cite magazine |first= Leslie |last= Richin |title= On This Day in 1983, Michael Jackson's 'Thriller' Premiered on MTV |magazine= Billboard |date= December 2, 2016 |access-date= November 28, 2019 |url= http://www.billboard.com/articles/news/6334779/michael-jackson-thriller-premiere-mtv-anniversary |archive-date= June 30, 2019 |archive-url= https://web.archive.org/web/20190630040926/https://www.billboard.com/articles/news/6334779/michael-jackson-thriller-premiere-mtv-anniversary |url-status= live }}</ref> In the video, Jackson and his girlfriend (played by [[Ola Ray]]) are confronted by  [[zombie]]s while walking home from a movie theater; Jackson becomes a zombie and performs a dance routine with a horde of the [[undead]].<ref name="Griffin" /> It was named the greatest video of all time by MTV in 1999,<ref name="mtvm.v.list2">{{cite web |title=MTV: 100 Greatest Music Videos Ever Made |url=http://www.rockonthenet.com/archive/1999/mtv100.htm |access-date=January 23, 2010 |work=RockOnTheNet.com |publisher=Rock on the Net |archive-date=June 30, 2013 |archive-url=https://web.archive.org/web/20130630124007/http://www.rockonthenet.com/archive/1999/mtv100.htm |url-status=live }}</ref> by VH1 in 2001,<ref name="abcnewsvh122">{{cite web |author=Vinny Marino |date=May 2, 2001 |title=VH1 Names '100 Greatest Videos of All Time' |url=https://abcnews.com/Entertainment/story?id=105861&page=1 |access-date=January 22, 2010 |publisher=[[ABC News (United States)|ABC News]] |archive-date=October 24, 2010 |archive-url=https://web.archive.org/web/20101024162824/http://abcnews.go.com/Entertainment/story?id=105861&page=1 |url-status=live }}</ref> and by [[Time (magazine)|''Time'']] in 2011.<ref>{{cite magazine |last=Duff |first=Craig |date=July 26, 2011 |title=The 30 All-TIME Best Music Videos – Michael Jackson, 'Thriller' (1984) |url=https://entertainment.time.com/2011/07/28/the-30-all-time-best-music-videos/slide/michael-jackson-thriller-1984/ |url-status=live |magazine=[[Time (magazine)|Time]] |archive-url=https://web.archive.org/web/20110728224445/http://www.time.com/time/specials/packages/article/0,28804,2085389_2085392_2085363,00.html |archive-date=July 28, 2011 |access-date=October 19, 2024}}</ref> In 2009, it became the first music video to be selected for the [[National Film Registry]] by the [[Library of Congress]].<ref name="ReutersRegistry">{{cite web |author=Alex Dobuzinskis |date=December 30, 2009 |title=Jackson "Thriller" film picked for U.S. registry |url=https://www.reuters.com/article/idUSTRE5BT43W20091230?type=musicNews |access-date=January 22, 2010 |work=[[Reuters]] |archive-date=January 16, 2010 |archive-url=https://web.archive.org/web/20100116143648/http://www.reuters.com/article/idUSTRE5BT43W20091230?type=musicNews |url-status=live }}</ref> The Library described it as "the most famous music video of all time".<ref>{{cite news |author=Dave Itzkoff |date=December 30, 2009 |title='Thriller' Video Added to U.S. Film Registry |work=[[The New York Times]] |url=https://www.nytimes.com/2009/12/31/arts/music/31arts-THRILLERVIDE_BRF.html |access-date=January 23, 2010 |archive-date=December 14, 2022 |archive-url=https://web.archive.org/web/20221214141903/https://www.nytimes.com/2009/12/31/arts/music/31arts-THRILLERVIDE_BRF.html |url-status=live }}</ref>
+
+== Critical reception ==
+{{Music ratings
+| rev1 = ''[[Melody Maker]]''
+| rev1score = {{Rating|5|5}}<ref>{{cite news|last=Barber|first=Lynden|title= Michael Jackson: Thriller |newspaper= [[Melody Maker]] |date= December 4, 1982}}</ref>
+| rev2 = ''[[News & Record|Greensboro Daily News]]''
+| rev2score = {{Rating|4|5}}<ref>{{cite news|last=Marsh|first=Dave|title= Michael Jackson: "Thriller" |newspaper= [[News & Record|Greensboro Daily News]] |date= January 7, 1983}}</ref>
+| rev3 = ''[[The Orlando Sentinel]]''
+| rev3score = {{Rating|4|5}}<ref>{{cite news|last=Johnson|first=Dean|title= 'Thriller' shows the serious side of singer Michael Jackson |newspaper= [[The Orlando Sentinel]] |date= January 5, 1983}}</ref>
+| rev4 = ''[[Record Mirror]]''
+| rev4score = {{Rating|4|5}}<ref>{{cite news|last=Gardner|first=Mike|author-link=|title=MICHAEL JACKSON: The velvet touch |newspaper=[[Record Mirror]]}}</ref>
+| rev5 = ''[[Rolling Stone]]''
+| rev5score = {{Rating|4|5}}<ref name="RSThriller" />
+| rev6 = ''[[Smash Hits]]''
+| rev6score = 7.5/10<ref>{{cite news|last=Hillier|first=Bev|title=MICHAEL JACKSON: Thriller |newspaper=[[Smash Hits]]}}</ref>
+| rev7 = ''[[The Village Voice]]''
+| rev7score = A−<ref name="Christgau1">{{cite news |first= Robert |last= Christgau |author-link= Robert Christgau |title= Consumer Guide |newspaper= [[The Village Voice]] |date= December 28, 1982 |access-date= October 31, 2025 |url= http://www.robertchristgau.com/xg/cg/cgv12-82.php }}</ref>
+}}Despite receiving positive reviews, some critics initially felt that ''Thriller'' was inferior to ''Off the Wall''. Mike Gardner of ''[[Record Mirror]]'' gave ''Thriller'' a positive review, though noted that the album "aims for cosy comfort" instead of the 'state of the art' technicality present in ''Off the Wall''.<ref name="themichaeljacksonarchives.com">{{Cite web |title=THRILLER ALBUM & SINGLES REVIEWS & ADS |url=http://themichaeljacksonarchives.com/promotion |access-date=November 2, 2025 |website=KEEP THE PULSE ON THE MUSIC |language=en-US}}</ref> [[Gavin Martin]] of ''[[NME]]'' gave an underwhelming review of ''Thriller'', claiming that it sounds like it was released before ''Off the Wall''.<ref name=":0">{{Cite news|title=Michael Jackson: Thriller (Epic)|last=Martin|first=Gavin|date=December 4, 1982|work=[[NME]]|author-link=Gavin Martin}}</ref> Martin was particularly critical of Jackson's songwriting: "the overall feeling that comes from ''Thriller'' is that of barely developed artist being given too much artistic control".<ref name=":0" /> Writing for ''[[Smash Hits]]'', Bev Hillier noted that while ''Thriller'' is not as "instant" as ''Off the Wall'', it is still a "first class product".<ref name="themichaeljacksonarchives.com"/> In another ''NME'' review, [[Paolo Hewitt]] wrote, "this is not a good LP", described the album as "bland", and opionated that it contains "lyrical cliches".<ref name=":1" /> Hewitt highlights "Wanna Be Startin' Somethin{{'-}}" and "Billie Jean" as the only songs "worthy of mention".<ref name=":1">{{Cite news|title=The thrill has gone|last=Hewitt|first=Paolo|work=[[NME]]|author-link=Paolo Hewitt}}</ref> {{Music ratings
+| rev1 = [[AllMusic]]
+| rev1Score = {{Rating|5|5}}<ref name="AMThriller" />
+| rev2 = ''[[Blender (magazine)|Blender]]''
+| rev2Score = {{Rating|5|5}}<ref>{{cite magazine|title= Michael Jackson: Thriller |magazine= [[Blender (magazine)|Blender]] |date= April 2007 |access-date= October 3, 2018 |url= http://www.blender.com/guide/back-catalogue/54450/thriller.html |archive-date= December 28, 2010 |archive-url= https://web.archive.org/web/20101228065501/http://www.blender.com/guide/back-catalogue/54450/thriller.html}}</ref>
+| rev3 = ''[[Christgau's Record Guide: The '80s|Christgau's Record Guide]]''
+| rev3Score = A<ref name="CG80s" />
+| rev4 = ''[[Encyclopedia of Popular Music]]''
+| rev4Score = {{Rating|5|5}}<ref>{{cite book|first= Colin |last= Larkin |author-link= Colin Larkin (writer) |year= 2011 |title= The Encyclopedia of Popular Music |title-link= Encyclopedia of Popular Music |edition= 5th concise |chapter= Jackson, Michael |publisher= [[Music Sales Group|Omnibus Press]] |isbn= 978-0-85712-595-8}}</ref>
+| rev5 = ''[[Entertainment Weekly]]''
+| rev5Score = A<ref>{{cite magazine |first= Leah |last= Greenblatt |title= Michael Jackson's albums |magazine= [[Entertainment Weekly]] |date= July 3, 2009 |access-date= August 21, 2016 |url= http://www.ew.com/article/2009/07/03/michael-jacksons-albums |archive-date= April 2, 2015 |archive-url= https://web.archive.org/web/20150402101413/http://www.ew.com/article/2009/07/03/michael-jacksons-albums |url-status= live }}</ref>
+| rev6 = ''[[MusicHound Rock]]''
+| rev6Score = {{Rating|5|5}}<ref>{{cite book|editor1-first= Gary |editor1-last= Graff |editor-link1= Gary Graff |editor2-first= Josh Freedom |editor2-last= du Lac |editor3-first= Jim |editor3-last= McFarlin |year= 1998 |title= MusicHound R&B: The Essential Album Guide |chapter= Michael Jackson |publisher= [[Visible Ink Press]] |isbn= 1-57859-026-4 |chapter-url= https://archive.org/details/musichoundrbesse00graf}}</ref>
+| rev7 = ''[[Q (magazine)|Q]]''
+| rev7score = {{Rating|5|5}}<ref>{{cite magazine|title= Michael Jackson: Thriller |magazine= [[Q (magazine)|Q]] |issue= 160 |date= January 2000 |page= 138}}</ref>
+| rev8 = ''[[The Rolling Stone Album Guide]]''
+| rev8score = {{Rating|5|5}}<ref name="RS Guide" />
+| rev9 = ''[[Slant Magazine]]''
+| rev9score = {{Rating|5|5}}<ref name="Slant" />
+| rev10 = ''[[Tom Hull (critic)|Tom Hull – on the Web]]''
+| rev10Score = {{Rating-Christgau|A}}<ref name="hull">{{cite web|last=Hull|first=Tom|author-link=Tom Hull (critic)|date=2022|url=http://tomhull.com/ocston/nm/get_gl.php?n=Michael+Jackson|title=Grade List: Michael Jackson|magazine= Tom Hull – on the Web|publisher=Official Tom Hull website|access-date=November 29, 2025}}</ref>
+| rev11 = ''[[Uncut (magazine)|Uncut]]''
+| rev11score = {{Rating|4|5}}<ref name="Stubbs">{{cite book|first= David |last= Stubbs |author-link= David Stubbs |year= 2001 |title= Michael Jackson: Off The Wall*****, Thriller**** and Bad**** (Epic) | publisher= [[Uncut (magazine)|Uncut]]}}</ref>
+| title = Retrospective ratings
+}}In ''[[Musician (magazine)|Musician]]'', [[J. D. Considine]] wrote that ''Thriller'' "sounds every bit like a winner" and that Jackson and Jones did a "magnificent job of recreating the lithe grooves and carefully manicured arrangements" that defined the sound of ''Off the Wall''.<ref name="themichaeljacksonarchives.com"/> [[John Rockwell]] wrote in ''[[The New York Times]]'' that ''Thriller'' is "a wonderful pop record, the latest statement by one of the great singers in popular music today" and that there are "hits here, too, lots of them". Rockwell believed it helped breach "the destructive barriers that spring up regularly between white and black music", especially as "white publications and radio stations that normally avoid ''black music'' seem willing to pretend he isn't black after all".<ref name="Rockwell">{{cite news |last=Rockwell |first=John |author-link=John Rockwell |date=December 19, 1982 |title=Michael Jackson's Thriller': Superb Job |url=https://www.nytimes.com/1982/12/19/arts/michael-jackson-s-thriller-superb-job.html |url-status=live |archive-url=https://web.archive.org/web/20180209003215/https://www.nytimes.com/1982/12/19/arts/michael-jackson-s-thriller-superb-job.html |archive-date=February 9, 2018 |access-date=July 3, 2008 |newspaper=[[The New York Times]]}}</ref> In a review for ''[[Rolling Stone]]'', [[Chris Connelly (journalist)|Christopher Connelly]] called ''Thriller'' "zesty" with a "harrowing, dark message". Connelly emphasized Jackson's musical progression from ''Off the Wall'', writing, "Jackson's new attitude gives ''Thriller'' a deeper, if less visceral, emotional urgency than any of his previous work, and marks another watershed in the creative development of this prodigiously talented performer."<ref name="RSThriller" /> In ''[[The Village Voice]]'', [[Robert Christgau]] said "this is virtually a hits-plus-filler job, but at such a high level it's almost classic anyway".<ref name="Christgau1"/>
+
+''Thriller'' soon garnered greater acclaim than it initially did upon release. In ''The New York Times'', Holden highlighted the album's significance: "Pop music will never be quite the same in the wake of Michael Jackson's <nowiki>''</nowiki>Thriller,<nowiki>''</nowiki> [...] Today echoes of Michael Jackson's quavering, exhilarated tenor resound across the pop spectrum, especially in the records of youthful pop- soul singers coming up the ladder."<ref>{{Cite news |date=April 1, 1984 |title=IT TAKES STAR QUALITY TO SHARE THE JACKSON LIMELIGHT (Published 1984) |url=https://www.nytimes.com/1984/04/01/arts/it-takes-star-quality-to-share-the-jackson-limelight.html |archive-url=https://web.archive.org/web/20241203231156/https://www.nytimes.com/1984/04/01/arts/it-takes-star-quality-to-share-the-jackson-limelight.html |archive-date=December 3, 2024 |access-date=January 24, 2026 |language=en}}</ref> [[Jay Cocks]] of ''[[Time (magazine)|Time]]'' summed up the three main singles from the album, saying, "The pulse of America and much of the rest of the world moves irregularly, beating in time to the tough strut of 'Billie Jean', the asphalt aria of 'Beat It', the supremely cool chills of 'Thriller'."<ref name="TIME" /> Cocks also praised ''Thriller'' for being "a thorough restoration of confidence, a rejuvenation" and "bringing black music back to mainstream radio".<ref name="TIME" />
+
+In 1989, ''[[Toronto Star]]'' music critics reflected on the albums they had reviewed in the past ten years in order to create a list judging them on the basis of "commercial impact to social import, to strictly musical merit." ''Thriller'' was placed at number one on the list, where it was referred to as his "master work" and that "commercial success has since overshadowed Jackson's artistic accomplishments on ''Thriller'', and that's a pity. It was a record for the times, brimming with breathless anticipation and a dread fear of the adult world, a brilliant fantasy that pumped with sexual heat, yet made room for serious reflection".<ref name="TS">{{cite news|first= Craig |last= MacInnis |title= The Top 100 Albums of the '80s |newspaper= [[Toronto Star]] |location= Toronto, Ontario |date= August 5, 1989 |page= G1 |issn= 0319-0781}}</ref> Christgau wrote in ''[[Christgau's Record Guide: The '80s]]'' (1990), "what we couldn't know is how brilliantly every hit but 'P.Y.T.' would thrive on mass exposure and public pleasure."<ref name="CG80s">{{cite book |last=Christgau |first=Robert |author-link=Robert Christgau |title=Christgau's Record Guide: The '80s |title-link=Christgau's Record Guide: The '80s |publisher=[[Pantheon Books]] |year=1990 |isbn=0-679-73015-X |chapter=Michael Jackson: Thriller |access-date=October 17, 2016 |chapter-url=http://www.robertchristgau.com/get_album.php?id=2373 |archive-url=https://web.archive.org/web/20160304041844/http://www.robertchristgau.com/get_album.php?id=2373 |archive-date=March 4, 2016 |url-status=live}}</ref>
+
+=== Awards ===
+[[File:Michael Jackson with Grammy Awards in 1984.jpg|thumb|291x291px|Jackson holding his record-breaking eight [[Grammy Awards]] at the [[1984 Grammy Awards|1984 ceremony]].]]
+Jackson was nominated for a record 12 [[Grammy Awards]] at the [[26th Annual Grammy Awards|26th Grammy Awards]].<ref>{{Cite web |date=February 29, 1984 |title=JACKSON WINS 8 GRAMMYS |url=https://www.nytimes.com/1984/02/29/arts/jackson-wins-8-grammys.html |website=The New York Times}}</ref> The album won a record-breaking eight Grammy Awards, including Album of the Year. Jackson won seven of the Grammy Awards for the album, while the eighth Grammy Award went to [[Bruce Swedien]].<ref>{{cite web |title=Winners: Michael Jackson |url=http://www.grammy.com/nominees/search?artist=%22Michael+Jackson%22 |access-date=November 12, 2016 |website=Grammy.com}}</ref><ref>{{cite web |title=Winners: Winners: Bruce Swedien |url=http://www.grammy.com/nominees/search?artist=%22Bruce+Swedien%22 |access-date=November 12, 2016 |website=Grammy.com}}</ref><ref>{{cite book |url=https://archive.org/details/guinnessworldrec2007guin |title=Guinness World Records 2007 |publisher=Guinness World Records Ltd |year=2006 |isbn=1-904994-12-1 |location=New York |url-access=registration}}</ref> Richard Harrington of ''[[The Washington Post]]'' described the ceremony as 'The Michael Jackson Show', writing "it was exactly the kind of one-man show that everyone had anticipated".<ref name="WaPo">{{Cite news |last=Harrington |first=Richard |date=February 29, 1984 |title=Jackson's Thriller Finish |url=https://www.washingtonpost.com/archive/lifestyle/1984/02/29/jacksons-thriller-finish/efe8020e-0900-4ff0-967c-47ac4faf729f/ |newspaper=The Washington Post}}</ref> In winning the Album of the Year award, Jackson became the third-youngest to win the award after [[Barbra Streisand]] at 22 and [[Stevie Wonder]] at 23.<ref name="WaPo" />
+
+Jackson also dominated the [[American Music Award]]s, winning a record-breaking eight awards, including both [[American Music Award for Favorite Pop/Rock Album|Favorite Pop/Rock Album]] and [[American Music Award for Favorite Soul/R&B Album|Favorite Soul/R&B Album]], as well as the special [[American Music Award of Merit|Merit]] award. Jackson won three awards for the music video for "Thriller" at the inaugural [[1984 MTV Video Music Awards|MTV Video Music Awards]]: [[MTV Video Music Award for Best Overall Performance|Best Overall Performance in a Video]], [[MTV Video Music Award for Best Choreography|Best Choreography in a Video]] and [[MTV Video Music Award for Viewer's Choice|Viewer's Choice]].<ref name="Ultimate">{{cite AV media notes|first= Michael |last= Jackson |title= [[Michael Jackson: The Ultimate Collection]] |type= booklet}}</ref> At the [[Brit Awards 1984|1984 Brit Awards]], Jackson was awarded [[Brit Award for International Artist|International Artist]] and ''Thriller'' won [[Brit Award for British Album of the Year|British Album of the Year]].<ref>{{Cite web |title=1984 |url=https://www.brits.co.uk/history/the-brits-1984/ |website=The BRIT Awards}}</ref>
+
+''Thriller'' topped ''The Village Voice''{{'}}s [[Pazz & Jop]] poll of 1983.<ref>{{cite news |title= Pazz & Jop: Top 10 Albums by Year, 1971–2017 |newspaper= [[The Village Voice]] |date= January 22, 2018 |access-date= March 27, 2020 |url= https://www.villagevoice.com/2018/01/22/pazz-jop-top-10-albums-by-year-1971-2016/ |archive-date= August 16, 2018 |archive-url= https://web.archive.org/web/20180816025450/https://www.villagevoice.com/2018/01/22/pazz-jop-top-10-albums-by-year-1971-2016/ |url-status= dead }}</ref> It was recognized as the best-selling album of all time on February 7, 1984, when it was inducted into the ''[[Guinness World Records|Guinness Book of World Records]]''.{{sfn|Taraborrelli|2004|p=482 (pictures)}} In 1992, ''Thriller'' was awarded the [[Billboard Music Award|Special ''Billboard'' Award]] to commemorate its 10th anniversary.<ref>{{cite web |title=Winners Database: Michael Jackson |url=https://www.billboardmusicawards.com/winners-database/?winnerKeyword=Michael+Jackson&winnerYear=&winnerCategory= |url-status=live |archive-url=https://web.archive.org/web/20170624120641/https://www.billboardmusicawards.com/winners-database/?winnerKeyword=michael+jackson&winnerYear=&winnerCategory= |archive-date=June 24, 2017 |access-date=November 27, 2019 |website=Billboard Music Awards}}</ref> At the [[2002 Billboard Music Awards|2002 ''Billboard'' Music Awards]], as a sign of the album's longevity, it was awarded a second Special ''Billboard'' Award as a recognition for spending more weeks at number one on the ''Billboard'' 200 than any other album in history.<ref>{{cite web |title=2002 Special Billboard Award |url=https://www.billboardmusicawards.com/winner-categories/special-billboard-award-michael-jackson-recognizing-his-1982-epic-album-thriller-which-spent-more-weeks-at-no-1-37-than-any-other-album-in-the-history-of-the-billboard-200/ |url-status=live |archive-url=https://web.archive.org/web/20191021151106/https://www.billboardmusicawards.com/winner-categories/special-billboard-award-michael-jackson-recognizing-his-1982-epic-album-thriller-which-spent-more-weeks-at-no-1-37-than-any-other-album-in-the-history-of-the-billboard-200/ |archive-date=October 21, 2019 |access-date=October 21, 2019 |publisher=Billboard Music Awards}}</ref>
+
+In 2008, 25 years after its release, ''Thriller'' was inducted into the [[List of Grammy Hall of Fame Award recipients (Q–Z)|Grammy Hall of Fame]] and, a few weeks later, was among 25 recordings preserved by the [[Library of Congress]] to the [[National Recording Registry]] as "culturally significant".<ref>{{cite web |title=GRAMMY Hall Of Fame – t |url=http://www.grammy.org/recording-academy/awards/hall-of-fame#t |url-status=dead |archive-url=https://web.archive.org/web/20110122042616/http://www.grammy.org/recording-academy/awards/hall-of-fame |archive-date=January 22, 2011 |access-date=January 14, 2013 |publisher=[[Grammy Hall of Fame Award]]}}</ref><ref>{{cite web |date=May 14, 2008 |title=Thriller, Joni Mitchell album make the cut for U.S. recording registry |url=https://www.cbc.ca/news/entertainment/thriller-joni-mitchell-album-make-the-cut-for-u-s-recording-registry-1.720520 |url-status=live |archive-url=https://web.archive.org/web/20090724175221/http://www.cbc.ca/arts/media/story/2008/05/14/08us-recregistry.html |archive-date=July 24, 2009 |access-date=February 3, 2009 |publisher=[[CBC News]]}}</ref>
+
+=== Rankings ===
+In 2000, ''Thriller'' was voted number 64 in [[Colin Larkin]]'s ''[[All Time Top 1000 Albums]]''. It was also ranked number two in the Soul/R&B – All Time Top 50 albums. The book states; it is the finest example of perfect [[disco-pop]], and a record that should be prescribed to musical snobs and manic depressives.<ref>{{cite book |title=All Time Top 1000 Albums |title-link=All Time Top 1000 Albums |publisher=[[Virgin Books]] |year=2000 |isbn=0-7535-0493-6 |editor-last=Larkin |editor-first=Colin |editor-link=Colin Larkin |edition=3rd |page=63}}</ref> In 2003, it was ranked at number 20 on the ''Rolling Stone'' [[Rolling Stone's 500 Greatest Albums of All Time|500 Greatest Albums of All Time]] list, maintaining the ranking in a 2012 revised list; it is the highest-ranked pop album on both lists.<ref name="RS500">{{cite magazine |date=May 31, 2012 |title=20: Michael Jackson, 'Thriller' |url=https://www.rollingstone.com/music/lists/500-greatest-albums-of-all-time-20120531/michael-jackson-thriller-20120524 |archive-url=https://web.archive.org/web/20121021053108/http://www.rollingstone.com/music/lists/500-greatest-albums-of-all-time-20120531/michael-jackson-thriller-20120524 |archive-date=October 21, 2012 |magazine=Rolling Stone}}</ref> In a 2020 updated list by ''Rolling Stone'', ''Thriller'' was ranked number 12.<ref>{{cite magazine |date=September 22, 2020 |title=The 500 Greatest Albums of All Time |url=https://www.rollingstone.com/music/music-lists/best-albums-of-all-time-1062063/ |url-status=live |archive-url=https://web.archive.org/web/20200922163403/https://www.rollingstone.com/music/music-lists/best-albums-of-all-time-1062063/ |archive-date=September 22, 2020 |access-date=October 5, 2020 |magazine=Rolling Stone}}</ref> It was ranked by the [[National Association of Recording Merchandisers]] (NARM), in conjunction with the [[Rock and Roll Hall of Fame]], at number three on its list of the Definitive 200 Albums of All Time.<ref name="D200">{{cite web |year=2007 |title=Definitive 200 |url=http://www.rockhall.com/pressroom/definitive-200 |url-status=dead |archive-url=https://web.archive.org/web/20080406020211/http://www.rockhall.com/pressroom/definitive-200 |archive-date=April 6, 2008 |publisher=[[Rock and Roll Hall of Fame|The Rock and Roll Hall of Fame and Museum]]}}</ref><ref>{{cite magazine |date=May 31, 2012 |title=500 Greatest Albums of All Time |url=https://www.rollingstone.com/music/music-lists/500-greatest-albums-of-all-time-156826/michael-jackson-thriller-2-170241/ |url-status=live |archive-url=https://web.archive.org/web/20190704094852/https://www.rollingstone.com/music/music-lists/500-greatest-albums-of-all-time-156826/michael-jackson-thriller-2-170241/ |archive-date=July 4, 2019 |access-date=September 23, 2019 |magazine=[[Rolling Stone]]}}</ref> "Beat It" and "Billie Jean" were both included in the Rock and Roll Hall of Fame's [[500 Songs that Shaped Rock and Roll|500 Songs That Shaped Rock and Roll]].<ref>{{cite web |title=Experience the Music: One Hit Wonders and the Songs that Shaped Rock and Roll |url=http://rockhall.com/exhibits/one-hit-wonders-songs-that-shaped-rock-and-roll/ |archive-url=https://web.archive.org/web/20120509180015/http://rockhall.com/exhibits/one-hit-wonders-songs-that-shaped-rock-and-roll/ |archive-date=May 9, 2012 |publisher=Rock and Roll Hall of Fame and Museum}}</ref> In 2006, ''[[Time (magazine)|Time]]'' included ''Thriller'' in its list of the All-TIME 100 Albums.<ref>{{cite magazine |date=November 2, 2006 |title=All-TIME 100 Albums |url=https://entertainment.time.com/2006/11/02/the-all-time-100-albums/slide/all/ |url-status=live |archive-url=https://web.archive.org/web/20260204120823/https://entertainment.time.com/2006/11/02/the-all-time-100-albums/slide/all/ |archive-date=February 4, 2026 |access-date=November 20, 2019 |magazine=[[Time (magazine)|Time]]}}</ref> In 2009, music critics for [[MTV Base (United Kingdom and Ireland)|MTV Base]] and [[VH1]] both listed ''Thriller'' as the best album released since 1981.<ref name="MTV">{{cite news |date=April 9, 2009 |title=MTV's Greatest Album Ever — Number 1 |url=https://www.mtv.co.uk/news/p26ix3/mtvs-greatest-album-ever-number-1 |url-status=live |archive-url=https://web.archive.org/web/20160128162426/http://www.mtv.co.uk/greatest-album-ever/news/mtvs-greatest-album-ever-number-1 |archive-date=January 28, 2016 |access-date=January 22, 2016 |publisher=[[MTV (UK and Ireland)|MTV]]}}</ref> ''Thriller'', along with other critic favorites, were then polled by the public. 40,000 people found ''Thriller'' to be the Best Album of all time by MTV Generation, gaining a third of all votes.<ref name="MTV" /><ref>{{cite news |date=April 9, 2009 |title=Michael Jackson's album Thriller voted best album since 1981 |url=https://www.mirror.co.uk/celebs/news/2009/04/09/michael-jackson-s-album-thriller-voted-best-album-since-1981-115875-21265620/ |url-status=live |archive-url=https://web.archive.org/web/20090715224715/http://www.mirror.co.uk/celebs/news/2009/04/09/michael-jackson-s-album-thriller-voted-best-album-since-1981-115875-21265620/ |archive-date=July 15, 2009 |access-date=January 22, 2016 |newspaper=[[Daily Mirror]]}}</ref> In 2012, ''[[Slant Magazine]]'' ranked ''Thriller'' as the best album of the 1980s.<ref>{{Cite web |author=Slant Staff|date=March 5, 2012 |title=The 100 Best Albums of the 1980s |url=https://www.slantmagazine.com/music/best-albums-of-the-1980s/ |access-date=January 7, 2025 |website=Slant Magazine |language=en-US}}</ref> ''Thriller'' was ranked third on the Greatest of All Time ''Billboard'' 200 Albums.<ref>{{cite magazine |title=Greatest of All Time Billboard 200 Albums |url=http://www.billboard.com/charts/greatest-billboard-200-albums |url-status=live |archive-url=https://web.archive.org/web/20161001122709/http://www.billboard.com/charts/greatest-billboard-200-albums |archive-date=October 1, 2016 |access-date=November 12, 2015 |magazine=[[Billboard (magazine)|Billboard]]}}</ref> ''Billboard'' also ranked the album fourth on its list of All 92 Diamond-Certified Albums Ranked from Worst to Best: Critic's Take.<ref>{{cite magazine |last=Unterberger |first=Andrew |date=September 29, 2016 |title=All 92 Diamond-Certified Albums Ranked from Worst to Best: Critic's Take |url=https://www.billboard.com/articles/news/billboard-lists/7526410/diamond-certified-album-riaa-ranked |url-status=live |archive-url=https://web.archive.org/web/20211013162126/https://www.billboard.com/articles/news/billboard-lists/7526410/diamond-certified-album-riaa-ranked/ |archive-date=October 13, 2021 |access-date=January 24, 2020 |magazine=Billboard}}</ref> In 2018, ''[[The Independent]]'' named ''Thriller'' the "most inspiring album of all time".<ref>{{cite news |last=Knight |first=Rob |date=September 14, 2018 |title=Michael Jackson's 'Thriller' named most inspiring album of all time |url=https://www.independent.co.uk/extras/lifestyle/michael-jackson-thriller-inspiring-album-uk-survey-a8537866.html |url-status=live |archive-url=https://ghostarchive.org/archive/20220507/https://www.independent.co.uk/extras/lifestyle/michael-jackson-thriller-inspiring-album-uk-survey-a8537866.html |archive-date=May 7, 2022 |access-date=October 21, 2019 |newspaper=[[The Independent]]}} {{cbignore}}</ref>
+
+== Legacy and influence ==
+=== Music industry ===
+[[File:President Ronald Reagan and Nancy Reagan with Michael Jackson at The Diplomatic Entrance During Ceremony to Present a Plaque to Michael Jackson in Recognition of His Lifetime of Ach - DPLA - a413ebe778f9d0d95384ce2418eeb0e1.jpg|thumb|upright=0.7|Jackson (center) with US [[President of the United States|President]] [[Ronald Reagan]] and [[First Lady of the United States|First Lady]] [[Nancy Reagan]] at the [[White House]] in 1984]]
+''Thriller''{{'}}s success gave Jackson [[Cultural impact of Michael Jackson|cultural significance]] never before attained by an [[African Americans|African American]] in the entertainment industry.<ref name="Vogel">{{cite magazine |first= Joseph |last= Vogel |title= How Michael Jackson Made 'Bad' |magazine= [[The Atlantic]] |date= September 10, 2012 |access-date= May 29, 2020 |url= https://www.theatlantic.com/entertainment/archive/2012/09/how-michael-jackson-made-bad/262162/ |archive-date= December 18, 2016 |archive-url= https://web.archive.org/web/20161218073140/http://www.theatlantic.com/entertainment/archive/2012/09/how-michael-jackson-made-bad/262162/ |url-status= live }}</ref> ''[[Blender (magazine)|Blender]]'' described Jackson as the "late 20th century's preeminent pop icon", while ''The New York Times'' wrote that he was a "musical phenomenon" and that "in the world of pop music, there is Michael Jackson and there is everybody else".<ref name="Blender">{{cite magazine|title= The 500 Greatest Songs Since You Were Born: Number 1: Michael Jackson, "Billy Jean" |magazine= [[Blender (magazine)|Blender]] |date= April 1, 2009 |url= http://www.blender.com/guide/articles.aspx?ID=1777 |url-status= dead |archive-date= March 27, 2009 |archive-url= https://web.archive.org/web/20090327230138/http://www.blender.com/guide/articles.aspx?ID=1777}}</ref><ref>{{cite news |first= Jon |last= Pareles |title= Michael Jackson at 25: A Musical Phenomenon |newspaper= The New York Times |date= January 14, 1984 |access-date= May 15, 2007 |url= https://www.nytimes.com/1984/01/14/arts/michael-jackson-at-25-a-musical-phenomenon.html |archive-date= December 14, 2022 |archive-url= https://web.archive.org/web/20221214050439/https://www.nytimes.com/1984/01/14/arts/michael-jackson-at-25-a-musical-phenomenon.html |url-status= live }}</ref> [[Richard Corliss]] of ''[[Time (magazine)|Time]]'' hailed ''Thriller'' as "the greatest pop album of all time".<ref>{{cite magazine |first= Lily |last= Rothman |title= Why Michael Jackson's Biggest Success Was a Surprise |magazine= [[Time (magazine)|Time]] |date= November 19, 2017 |access-date= December 29, 2019 |url= https://time.com/5033766/thriller-michael-jackson-anniversary/ |archive-date= June 5, 2019 |archive-url= https://web.archive.org/web/20190605134018/http://time.com/5033766/thriller-michael-jackson-anniversary/ |url-status= live }}</ref> ''[[The Times]]'' asserted that it is "still the best pop album" following the release of ''[[Thriller 40]]'', a 40th-anniversary reissue of the album.<ref>{{Cite web |last=Hodgkinson |first=Will |date=November 18, 2022 |title=Thriller 40 review — four decades on, Michael Jackson's masterpiece is still the best pop album |url=https://www.thetimes.com/life-style/article/thriller-40-review-michael-jackson-8dqfmc3rf |access-date=January 17, 2026 |website=www.thetimes.com |language=en}}</ref>
+
+Jackson changed the way the industry functioned, both as an artistic persona and as a financial, profitable entity. ''Thriller'' was released around the peak of the [[album era]], which had positioned full-length records ahead of singles as the dominant form of recorded-music consumption and artistic expression in the industry. The success of ''Thriller''{{'}}s singles marked a brief resurgence in the sales of the format,<ref>{{cite journal |last=Wachs |first=Jeffrey Philip |date=December 2012 |title=The Long-Playing Blues: Did the Recording Industry's Shift from Singles to Albums Violate Antitrust Law? |url=https://scholarship.law.uci.edu/ucilr/vol2/iss3/12/ |url-status=live |journal=[[University of California, Irvine School of Law|UC Irvine Law Review]] |volume=2 |issue=3 |page=1058 |archive-url=https://web.archive.org/web/20210626082055/https://scholarship.law.uci.edu/ucilr/vol2/iss3/12/ |archive-date=June 26, 2021 |access-date=July 23, 2021}}</ref> and changed notions about the number of singles that could be successfully released from an album.<ref name="allmusic" />
+
+His attorney John Branca said that Jackson had achieved the highest royalty rate in the music industry to that point: about $2 (${{formatnum:{{Inflation|US|2|1984|r=2}}}} in {{Inflation-year|US}} dollars{{inflation-fn|US}}) for each album sold. As a result, Jackson earned record-breaking profits from compact disc sales and from the sale of copies of the documentary, ''The Making of Michael Jackson's Thriller'', produced by Jackson and [[John Landis]]. Funded by MTV, the film sold over 350,000 copies in its first few months. More profits came from novelties such as the Michael Jackson doll, which appeared in stores in May 1984 at a price of $12 (${{formatnum:{{Inflation|US|12|1984}}}} in {{Inflation-year|US}} dollars{{inflation-fn|US}}).<ref name="TIME" /> ''Thriller''{{'}}s position in [[Culture of the United States|American culture]] was described by biographer J. Randy Taraborrelli: "At some point, ''Thriller'' stopped selling like a leisure item—like a magazine, a toy, tickets to a hit movie—and started selling like a household staple".{{sfn|Taraborrelli|2004|p=226}}
+
+In a statement at the album's release, Gil Friesen, then-president of [[A&M Records]], said, "The whole industry has a stake in this success".<ref name="TIME" /> Others later agreed. ''Time'' magazine speculated that "the fallout from ''Thriller'' has given the [music] business its best years since the heady days of 1978, when it had an estimated total domestic revenue of $4.1 billion".<ref name="TIME">{{cite magazine |first= Jay |last= Cocks |title= Why He's a Thriller |magazine= [[Time (magazine)|Time]] |date= March 1984 |access-date= March 17, 2007 |url= https://content.time.com/time/subscriber/article/0,33009,950053,00.html |archive-date= October 1, 2018 |archive-url= https://web.archive.org/web/20181001235725/http://content.time.com/time/subscriber/article/0,33009,950053,00.html |url-status= live }}</ref> ''Time'' summed up ''Thriller''{{'}}s impact as a "restoration of confidence" for an industry bordering on "the ruins of punk and the chic regions of synthesizer pop". The publication described Jackson's influence at that point as, "Star of records, radio, rock video. A one-man rescue team for the music business. A songwriter who sets the beat for a decade. A dancer with the fanciest feet on the street. A singer who cuts across all boundaries of taste and style and color too".<ref name="TIME" />
+
+{{quote box|quote=The '80s were when stars replaced artists as bearers of significance... When art is [[intellectual property]], image and aura subsume aesthetic substance, whatever exactly that is. When art is [[capital (economics)|capital]], sales interface with aesthetic quality—''Thriller''{{'}}s numbers are part of its experience.|source=—[[Robert Christgau]] in ''[[Christgau's Record Guide: The '80s]]'' (1990)<ref>{{cite web |first= Robert |last= Christgau |author-link= Robert Christgau |year= 1990 |title= CG 80s: Decade |via= Robertchristgau.com |access-date= April 12, 2019 |url= https://www.robertchristgau.com/xg/bk-cg80/in_decade.php |archive-date= April 13, 2019 |archive-url= https://web.archive.org/web/20190413024950/https://www.robertchristgau.com/xg/bk-cg80/in_decade.php |url-status= live }}</ref>|width=25em|align=left|style=padding:8px;}}
+
+As ''Thriller'' and "Billie Jean" sought to reach their market demographic, MTV and cable TV had a much smaller market share than broadcast television stations in the United States. CBS/Epic Records sought to promote ''Thriller with'' a national broadcast TV audience on ABC, NBC and CBS affiliate stations, as well as major independent TV stations. The national broadcast TV premiere of the ''Thriller'' album's first video, "Billie Jean", was during the week of Halloween in October 1984 and was the idea of [[Video Concert Hall]] executive producers [[C.W. Henderson|Charles Henderson]] and Jerry Crowe.<ref name="Vincent">{{cite news|title= Vincent Price's Halloween Thriller |type= fact sheet |publisher= Henderson-Crowe Syndications, Inc. |location= Atlanta |date= September 24, 1984}}</ref><ref name="Price">{{cite news|title= Vincent Price Hosts His First American Halloween Special |type= news release |publisher= Henderson-Crowe Syndications, Inc. |date= September 24, 1984}}</ref> Video Concert Hall, the first nationwide music video TV network, taped the one-hour special in Hollywood and Atlanta, where the TV studios of Video Concert Hall were located.<ref>{{cite magazine|first= Jim |last= McCullaugh |title= Atlanta Firm Claims First Ever Nationwide Cable Music Show |magazine= Billboard |date= May 3, 1980 |pages= 1, 38 |url= https://www.worldradiohistory.com/Archive-All-Music/Billboard/80s/1980/BB-1980-05-03.pdf}}</ref><ref>{{cite news|first= Bill |last= King |title= Atlantans Pioneering Cable Video Music Show |newspaper= [[The Atlanta Journal-Constitution|The Atlanta Constitution]] |date= June 3, 1980 |pages= 1-B, 10-B}}</ref><ref>{{cite news|first= Dianne |last= Werts |title= Din of Modern Hit Parade Invades Cable Homes |newspaper= [[The Dallas Morning News]] |date= May 23, 1980}}</ref><ref>{{cite book|first= Serge R |last= Denisoff |year= 1986 |title= Tarnished Gold: The record industry revisited |location= Oxford, UK |publisher= [[Transaction Publishers|Transaction Books]] |page= 369}}</ref> The ''Thriller'' TV special was hosted by ''Thriller'' video co-star [[Vincent Price]], distributed by Henderson-Crowe Syndications, Inc. and aired in the top 20 TV markets and much of the United States, including TV stations WNEW (New York), WFLD (Chicago), KTTV (Los Angeles), WPLG (Miami), WQTV (Boston) and WXIA (Atlanta), for a total of 150 TV stations.<ref name="Vincent" /><ref name="Price" />
+
+''Thriller'' had a pioneering impact on black-music genres and crossover. According to ethnomusicologist Miles White, the album completely defined the "sound of post-disco contemporary R&B" and "updated the crossover aesthetic that had been the holy grail of black popular music since [[Louis Jordan]] in the 1940s". Noting its unprecedented dominance of mainstream pop music by an African-American artist, White goes on to write that "the record's song selection and sound aesthetics played to soul and pop sensibilities alike, appealing to a broad audience and selling across lines of race, gender, class and generation", while demonstrating Jackson's emergence from Motown as "the king of pop-soul crossover".<ref>{{cite book |first= Miles |last= White |editor-first= David |editor-last= Horn |year= 2012 |title= Continuum Encyclopedia of Popular Music of the World |chapter= R&B, Contemporary |volume= 8 |pages= 372–377 |publisher= [[Bloomsbury Publishing]] |isbn= 978-1-4411-6078-2 |chapter-url= https://books.google.com/books?id=__DTvryrBZkC&pg=PA374 |access-date= July 23, 2021 |archive-date= February 23, 2023 |archive-url= https://web.archive.org/web/20230223083954/https://books.google.com/books?id=__DTvryrBZkC&pg=PA374 |url-status= live }}</ref> ''[[Entertainment Weekly]]'' writer Simon Vozick-Levinson praised it as "the greatest pop-soul album".<ref>{{cite magazine |first= Simon |last= Vozick-Levinson |title= How (and how not) to sample Michael Jackson |magazine= [[Entertainment Weekly]] |date= December 21, 2007 |access-date= June 24, 2021 |url= https://ew.com/article/2007/12/21/thriller-kanye/ |archive-date= June 25, 2021 |archive-url= https://web.archive.org/web/20210625034857/https://ew.com/article/2007/12/21/thriller-kanye/ |url-status= live }}</ref> Included in their list of The 40 Most Groundbreaking Albums of All Time, ''[[Rolling Stone]]'' wrote:<ref>{{cite magazine |title= 40 Most Groundbreaking Albums of All Time |magazine= Rolling Stone |access-date= November 6, 2019 |url= http://www.rollingstone.com/most-groundbreaking-albums-of-all-time |archive-date= February 22, 2018 |archive-url= https://web.archive.org/web/20180222185950/https://www.rollingstone.com/most-groundbreaking-albums-of-all-time |url-status= live }}</ref>
+
+<blockquote>It's hard to imagine the present-day musical landscape without ''Thriller'', which changed the game both sonically and marketwise. The album's nervy, outsized blend of pop, rock and soul would send seismic waves throughout radio, inviting both marquee crossovers (like Eddie Van Halen's guitar solo on "Beat It") and sneakier attempts at genre-meshing. The album's splashy, cinematic videos — from the John Landis-directed short film that promoted "Thriller" to the ''West Side Story'' homage accompanying "Beat It" — legitimized the still-nascent form and forced MTV to incorporate black artists into its playlists. Its promotional strategy, which led to seven of its nine tracks being released as singles, raised the bar for what, exactly, constituted a "hit-laden" LP. Beyond breaking ground, it broke records, showing just how far pop could reach: the biggest selling album of all time, the first album to win eight Grammys in a single night and the first album to stay in the Top 10 charts for a year.</blockquote>
+
+Epic Records also reflected on the importance of the album: "More than just an album, ''Thriller'' has remained a global cultural multi-media phenomenon for both the 20th and the 21st centuries, smashing musical barriers and changing the frontiers of pop forever. The music on ''Thriller'' is so dynamic and singular that it defied any definition of rock, pop or soul that had gone before."<ref>{{cite web |last1= Ducey |first1= Leah |title= Michael Jackson's Thriller Is the First Album Certified RIAA 30x Multi-Platinum |work= Epic Records |date= December 16, 2015 |access-date= October 21, 2019 |url= https://www.epicrecords.com/michael-jacksons-thriller-is-the-first-album-certified-riaa-30x-multi-platinum/ |archive-date= October 21, 2019 |archive-url= https://web.archive.org/web/20191021095023/https://www.epicrecords.com/michael-jacksons-thriller-is-the-first-album-certified-riaa-30x-multi-platinum/ |url-status= live }}</ref> [[Alan Light]] writing in ''Rolling Stone'' explained the historic significance of the album: "In today's world of declining sales and fragmented audiences, it is almost impossible to imagine how much this one album dominated and united the culture."<ref>{{cite magazine |last1=Light |first1=Alan |title='Thriller': How Michael Jackson and Quincy Jones Made the Bestselling Album of All Time |url=https://www.rollingstone.com/feature/thriller-how-michael-jackson-and-quincy-jones-made-the-bestselling-album-of-all-time-199391/ |magazine=Rolling Stone|date=October 30, 2009 }}</ref>
+
+From the moment ''Thriller'' was released, it set the standard for the music industry: artists, record labels, producers, marketers and even choreographers. The music video was ahead of its time and it is considered a monumental one—not only in Jackson's career, but also in the history of pop music. Epic Records' approach to creating a song and video that would appeal to the mass market ended up influencing the way that professionals now market and release their songs.<ref>{{cite magazine |first1= Gail |last1= Mitchell |first2= Melinda |last2= Newman |title= How "Thriller" Changed the Music Business |magazine= Billboard |date= July 11, 2009 |pages= 121, 22–25 |volume= 121 |issue= 28 |issn= 0006-2510 |url= https://books.google.com/books?id=T0sB47TxoCwC&pg=PT21 |access-date= November 1, 2020 |archive-date= February 23, 2023 |archive-url= https://web.archive.org/web/20230223083955/https://books.google.com/books?id=T0sB47TxoCwC&pg=PT21 |url-status= live }}</ref> John Landis' production of a mini-movie, rather than the usual short music video, would raise the bar for other directors and producers.<ref>{{cite magazine|first= Ayala |last= Ben-Yehuda |title= Video Thrilled the Radio Star |magazine= Billboard |date= July 11, 2009 |pages= 121, 26–27 |volume= 121 |issue= 28 |issn= 0006-2510 |url= https://books.google.com/books?id=T0sB47TxoCwC&pg=PT25}}</ref>
+
+=== Music videos and racial equality ===
+[[File:Paul McCartney 930-6404 (cropped).jpg|thumb|233x233px|''Thriller''{{'}}s music videos and singles—including the [[Paul McCartney]] duet "[[The Girl Is Mine]]"—are credited with helping promote [[racial equality in the United States]].]]
+Before the success of ''Thriller'', many felt Jackson had struggled to get MTV airtime due to being black.<ref name="Blender" /> [[Columbia Records|CBS Records]] president [[Walter Yetnikoff]] told MTV: "I'm not going to give you any more videos and I'm going to go public and fucking tell them about the fact you don't want to play music by a black guy."<ref name="Blender" /> Yetnikoff persuaded MTV to begin airing "Billie Jean" and "Beat It", which led to a long partnership and helped other black artists to gain mainstream recognition.<ref name="USAToday">{{cite news |first= Edna |last= Gundersen |title= Music videos changing places |newspaper= USA Today |date= August 25, 2005 |access-date= April 6, 2008 |url= https://www.usatoday.com/life/television/news/2005-08-25-mtv_x.htm |archive-date= October 30, 2005 |archive-url= https://web.archive.org/web/20051030101653/http://www.usatoday.com/life/television/news/2005-08-25-mtv_x.htm |url-status= live }}</ref> MTV denies claims of racism in their broadcasting.<ref>{{cite magazine |first= Margena A. |last= Christian |title= Why it took MTV so long to play black music videos |magazine= [[Jet (magazine)|Jet]] |date= October 9, 2006 |volume= 110 |issue= 14 |pages= 16–18, 53–54 |issn= 0021-5996 |access-date= September 2, 2009 |url= https://books.google.com/books?id=fDoDAAAAMBAJ&pg=PA16 |archive-date= February 23, 2023 |archive-url= https://web.archive.org/web/20230223093957/https://books.google.com/books?id=fDoDAAAAMBAJ&pg=PA16 |url-status= live }}</ref>
+
+The popularity of Jackson's videos, such as "Beat It" and "Billie Jean", helped popularize MTV, and its focus shifted towards pop and R&B.<ref name="USAToday" /><ref>{{cite news |first= Brian |last= Robinson |title= Why Are Michael Jackson's Fans So Devoted? |publisher= [[ABC News (United States)|ABC News]] |date= February 23, 2005 |access-date= April 6, 2007 |url= https://abcnews.com/Entertainment/LegalCenter/story?id=464753&page=1 |archive-date= October 20, 2013 |archive-url= https://web.archive.org/web/20131020041828/http://abcnews.go.com/Entertainment/LegalCenter/story?id=464753 |url-status= live }}</ref> Jackson transformed the medium of music video into an artform and promotional tool through the use of complex storylines, dance routines, special effects, and celebrity cameos.<ref name="allmusic">{{cite web|first= Steve |last= Huey |title= Michael Jackson – Artist Biography |publisher= [[AllMusic]] |access-date= November 11, 2006 |url= http://www.allmusic.com/artist/michael-jackson-mn0000467203/biography |archive-url= https://web.archive.org/web/20150507080746/http://www.allmusic.com/artist/michael-jackson-mn0000467203/biography |archive-date= May 7, 2015}}</ref>
+
+When the 14-minute-long "Thriller" video aired, MTV ran it twice an hour to meet demand.{{sfn|Taraborrelli|2004|pp=270–71}} The video marked an increase in scale for music videos and has been routinely named the best music video ever.<ref name="allmusic" /> The video is credited with transforming music videos into a serious art form, breaking down racial barriers in popular entertainment, and popularizing the making-of documentary format.<ref name="Guardian">{{cite news |first= Phil |last= Hebblethwaite |title= How Michael Jackson's Thriller changed music videos for ever |newspaper= [[The Guardian]] |date= November 21, 2013 |access-date= November 28, 2019 |url= https://www.theguardian.com/music/2013/nov/21/michael-jackson-thriller-changed-music-videos |archive-date= December 18, 2019 |archive-url= https://web.archive.org/web/20191218125357/https://www.theguardian.com/music/2013/nov/21/michael-jackson-thriller-changed-music-videos |url-status= live }}</ref> Many elements have had a lasting impact on popular culture such as the zombie dance and [[Michael Jackson's Thriller jacket|Jackson's red jacket]] designed by Landis's wife [[Deborah Nadoolman Landis|Deborah Nadoolman]].<ref name="Guardian" />
+
+Author, music critic and journalist [[Nelson George]] wrote in 2004, "It's difficult to hear the songs from ''Thriller'' and disengage them from the videos. For most of us the images define the songs. In fact it could be argued that Michael is the first artist of the MTV age to have an entire album so intimately connected in the public imagination with its imagery".{{sfn|George|2004|p=23}} Short films like ''Thriller'' largely remained unique to Jackson, while the group dance sequence in "Beat It" has been frequently imitated.<ref name="SpecialEdition" /> The choreography in ''Thriller'' has become a part of global pop culture, replicated everywhere from [[Bollywood]] to prisons in the Philippines.<ref>{{cite news |title= Jacko Goes Bollywood |work= [[TMZ]] |date= October 3, 2006 |access-date= April 8, 2008 |url= http://www.tmz.com/2006/10/03/jacko-goes-bollywood/ |archive-date= December 16, 2008 |archive-url= https://web.archive.org/web/20081216132107/http://www.tmz.com/2006/10/03/jacko-goes-bollywood/ |url-status= live }}</ref><ref>{{cite web|title= 1500 Prisoners Perform Thriller Dance |website= The Wrong Advices |date= July 21, 2007 |url= http://thewrongadvices.com/lazy-monkey/1500-prisoners-perform-thriller-dance/ |archive-url= https://web.archive.org/web/20100210003610/http://thewrongadvices.com/lazy-monkey/1500-prisoners-perform-thriller-dance/ |archive-date= February 10, 2010}}</ref>
+
+Jackson's success as a black artist was unprecedented. ''Time'' wrote in 1984: "Jackson is the biggest thing since [[the Beatles]]. He is the hottest single phenomenon since [[Elvis Presley]]. He just may be the most popular black singer ever."<ref name="TIME" /> According to ''The Washington Post'', ''Thriller'' paved the way for other African-American artists to achieve mainstream recognition, such as [[Prince (musician)|Prince]].<ref>{{cite news |first= Richard |last= Harrington |title= Prince & Michael Jackson: Two Paths to the Top of Pop |newspaper= [[The Washington Post]] |date= October 9, 1988 |access-date= May 21, 2007 |url= https://www.washingtonpost.com/archive/lifestyle/style/1988/10/09/prince-michael-jackson-two-paths-to-the-top-of-pop/4ff69a1b-e67c-4f54-8d98-58be1453867f/ |archive-date= October 29, 2018 |archive-url= https://web.archive.org/web/20181029152418/https://www.washingtonpost.com/archive/lifestyle/style/1988/10/09/prince-michael-jackson-two-paths-to-the-top-of-pop/4ff69a1b-e67c-4f54-8d98-58be1453867f/ |url-status= live }}</ref> Christgau credited "The Girl Is Mine" for giving radio exposure to the idea of [[Interracial marriage|interracial]] love.<ref name="CG80s" />
+
+=== Reappraisal ===
+''Thriller'' has continued to receive critical acclaim. In 2024, Andrew R. Chow wrote in ''Time'' that ''Thriller'' is "a towering pillar of [[American culture]]" and "the gold standard to which all pop artists aspire in its beloved omnipresence".<ref>{{Cite magazine |last=Chow |first=Andrew R. |date=November 4, 2024 |title=How Quincy Jones Helped Make 'Thriller' The Biggest Album of All Time |url=https://time.com/7171996/quincy-jones-legacy-thriller/ |access-date=January 7, 2025 |magazine=TIME |language=en}}</ref> In 2026, ''The'' ''Washington Post'' included ''Thriller'' in its list of 'The 25 most influential works of American culture in celebration of the United States' [[United States Semiquincentennial|250th]] birthday.<ref>{{Cite web |date=2026-07-15 |title=The 25 most influential works of American culture |url=https://www.washingtonpost.com/style/interactive/2026/07/15/25-most-influential-works-american-culture/ |access-date=2026-08-16 |website=The Washington Post |language=en}}</ref>
+
+[[Stephen Thomas Erlewine]] of [[AllMusic]] wrote that it had something to interest everyone. He believed it showcased harder funk and hard rock while remaining "undeniably fun", and wrote that "Wanna Be Startin' Somethin'", was "the freshest funk on the album [but] the most claustrophobic, scariest track Jackson ever recorded." Erlewine felt it was an improvement on Jackson's previous album, although he was critical of the title track, describing it as "ridiculous" and "sucked out the momentum" of the record.<ref name="AMThriller" /> In ''[[The New Rolling Stone Album Guide]]'' (2004), [[Jon Pareles]] wrote that Jackson had "doubled his ambitions and multiplied his audience ... ''Thriller'' had extra musical help in becoming the best-selling non compilation album of all time: Jackson's dancing feet and dazzling stage presence, amplified by the newfound promotional reach of music video and the [[Reagan Era|Reagan era]]'s embrace of glossy celebrity. But especially in the album's seven hit singles (out of nine songs), the music stands on its own."<ref name="RS Guide">{{cite book |first= Jon |last= Pareles |editor1-first= Nathan |editor1-last= Brackett |editor2-first= Christian |editor2-last= Hoard |year= 2004 |title= The New Rolling Stone Album Guide |title-link= The Rolling Stone Album Guide |edition= 4th |publisher= [[Simon & Schuster]] |chapter= Michael Jackson |chapter-url= https://books.google.com/books?id=t9eocwUfoSoC&pg=PA414 |access-date= October 17, 2016 |pages= [https://archive.org/details/newrollingstonea00brac/page/414 414–15] |isbn= 0-7432-0169-8 |archive-date= February 23, 2023 |archive-url= https://web.archive.org/web/20230223083958/https://books.google.com/books?id=t9eocwUfoSoC&pg=PA414 |url-status= live }}</ref> Culture critic [[Nelson George]] wrote that Jackson "has educated [[R. Kelly]], [[Usher (singer)|Usher]], [[Justin Timberlake]] and countless others with ''Thriller'' as a textbook".{{sfn|George|2004|p=24}}
+
+== Reissues and catalog sales ==
+''Thriller'' was reissued on October 16, 2001, in an expanded set, ''Thriller: Special Edition''. The album is [[remaster]]ed and includes a new booklet and bonus material, including the songs "Someone in the Dark", "Carousel" and Jackson's original "Billie Jean" demo, as well as audio interviews with Jones and Temperton.<ref name="SpecialEdition" /><ref>{{cite AV media notes|first= Michael |last= Jackson |title= Thriller Special Edition |type= booklet}}</ref><ref name="d007">{{cite magazine | title=Jackson Reissues Loaded With Rarities | magazine=Billboard | date=October 12, 2001 | url=https://www.billboard.com/music/music-news/jackson-reissues-loaded-with-rarities-78109/ | access-date=September 4, 2025}}</ref> Sony also hired sound engineer and mixer [[Mick Guzauski]]<ref>{{cite magazine |first= Paul |last= Verna |title= Mick Guzauski |magazine= [[Mix (magazine)|Mix]] |date= May 1, 2001 |access-date= July 7, 2009 |url= https://www.mixonline.com/recording/mick-guzauski-365129 |archive-date= June 27, 2015 |archive-url= https://web.archive.org/web/20150627015945/http://www.mixonline.com/news/profiles/mick-guzauski/365129 |url-status= live }}</ref><ref>{{cite magazine |first= Kevin |last= Becka |title= Mix Interview: Mick Guzauski |magazine= Mix |date= June 1, 2006 |access-date= July 7, 2009 |url= https://www.mixonline.com/recording/mix-interview-mick-guzauski-365646 |archive-date= December 31, 2014 |archive-url= https://web.archive.org/web/20141231212805/http://www.mixonline.com/news/profiles/mix-interview-mick-guzauski/365646 |url-status= live }}</ref> to create 5.1-channel [[surround sound]] mixes of ''Thriller'' and Jackson's other albums for the [[Super Audio CD]] format, but Jackson did not approve the mixes.<ref>{{cite news|first= Roger |last= Friedman |title= First Jackson Effort Rejected, New One Not Ready |publisher= [[Fox News Channel]] |date= July 23, 2001 |access-date= July 7, 2009 |url= http://www.foxnews.com/story/0,2933,30233,00.html |url-status= dead |archive-date= March 5, 2009 |archive-url= https://web.archive.org/web/20090305073356/http://www.foxnews.com/story/0,2933,30233,00.html}}</ref> Consequently, ''Thriller'' was issued on SACD only in a stereo version.<ref>{{cite web |title= Michael Jackson on SACD |website= PS3SACD.com |date= July 9, 2009 |access-date= July 26, 2009 |url= http://www.ps3sacd.com/news.html#_20090709 |archive-date= September 29, 2018 |archive-url= https://web.archive.org/web/20180929020229/http://www.ps3sacd.com/news.html#_20090709 |url-status= live }}</ref> A surround sound version of ''Thriller'' would not be realized until November 2022, when Sony created and released [[MPEG-H 3D Audio|360 Reality Audio]] and [[Dolby Atmos]] mixes of ''Thriller'' for [[Amazon Music]] and [[Apple Music]] respectively in honor of the album's 40th anniversary.<ref>{{Cite web |date=November 18, 2022 |title=Thriller 40 – A Double CD Set Of Michael Jackson's Original Masterpiece Thriller & Bonus Disc Out Now |url=https://www.legacyrecordings.com/2022/11/18/thriller-40-a-double-cd-set-of-michael-jacksons-original-masterpiece-thriller-bonus-disc-out-now/ |access-date=November 18, 2022 |website=Legacy Recordings |language=en-US |quote=Immersive audio mixes of Thriller are now available at various DSPs, including 360 Reality Audio on Amazon, Spatial Audio on Apple Music, mixed by Şerban Ghenea from the original masters for immersive audio, with the immersive mixes by John Hanes. |archive-date=November 18, 2022 |archive-url=https://web.archive.org/web/20221118202102/https://www.legacyrecordings.com/2022/11/18/thriller-40-a-double-cd-set-of-michael-jacksons-original-masterpiece-thriller-bonus-disc-out-now/ |url-status=live }}</ref>
+
+In February 2008, [[Epic Records]] released ''[[Thriller 25]]''; Jackson served as executive producer.<ref name="Reuters">{{cite press release|title= Epic Records/Legacy Recordings Unveil the 25th Anniversary Edition of Michael Jackson's... |work= [[Reuters]] |date= November 30, 2007 |url= https://www.reuters.com/article/2007/11/30/idUS58333%2B30-Nov-2007%2BPRN20071130 |url-status= dead |archive-date= November 3, 2013 |archive-url= https://web.archive.org/web/20131103161426/https://www.reuters.com/article/2007/11/30/idUS58333%2B30-Nov-2007%2BPRN20071130}}</ref> ''Thriller 25'' appeared on CD, USB and [[Gramophone record|vinyl]] with seven bonus tracks, the new song "For All Time", a snippet of Price's voiceover and five remixes featuring American artists [[Fergie (singer)|Fergie]], [[will.i.am]], [[Kanye West]] and [[Akon]].<ref name="Reuters" /><ref>{{cite news |title= Kanye West, Will.I.Am on New Edition of Michael Jackson's ''Thriller''; Plus Britney Spears, Lindsay Lohan, 'High School Musical' & More, In For the Record |publisher= [[MTV]] |access-date= December 7, 2007 |url= http://www.mtv.com/news/articles/1575462/20071130/west_kanye.jhtml |archive-date= October 2, 2010 |archive-url= https://web.archive.org/web/20101002032520/http://www.mtv.com/news/articles/1575462/20071130/west_kanye.jhtml |url-status= dead }}</ref><ref>{{cite web |title= Kanye, Akon Help Jackson Revisit 'Thriller' |magazine= Billboard |date= November 30, 2007 |access-date= June 23, 2008 |url= http://www.billboard.com/articles/news/1047176/kanye-akon-help-jackson-revisit-thriller |archive-date= July 23, 2013 |archive-url= https://web.archive.org/web/20130723065958/http://www.billboard.com/articles/news/1047176/kanye-akon-help-jackson-revisit-thriller |url-status= live }}</ref> It also included a DVD featuring three music videos, the ''[[Motown 25: Yesterday, Today, Forever|Motown 25]]'' "Billie Jean" performance and a booklet with a message from Jackson.<ref name="Reuters" /> The [[ballad]] "For All Time" supposedly dates from 1982, but is often credited as being from the ''[[Dangerous (Michael Jackson album)|Dangerous]]'' sessions.<ref>{{cite news|first= Pete |last= Paphides |title= Michael Jackson: Thriller 25 |newspaper= [[The Times]] |date= February 8, 2008 |url= http://entertainment.timesonline.co.uk/tol/arts_and_entertainment/music/cd_reviews/article3327950.ece |archive-date= May 17, 2011 |archive-url= https://web.archive.org/web/20110517082449/http://entertainment.timesonline.co.uk/tol/arts_and_entertainment/music/cd_reviews/article3327950.ece}}</ref>
+
+''Thriller 25'' was a commercial success and did particularly well as a reissue. It peaked at number one in eight countries and Europe. It peaked at number two in the US, number three in the UK and reached the top 10 in over 30 national charts. It was certified Gold in 11 countries including the UK, received a 2× Gold certification in France and received platinum certification in Poland.<ref>{{cite web|title= Zona Musical |website= Zm.nu |access-date= April 5, 2008 |url= http://zm.nu/detalle.php?base=zmnews&lay=cgi&form=detalle&tok4=notici&tok5=Noticias&id=17840 |language= es}} {{cbignore}}</ref><ref>{{cite news |title= Michael Jackson's Thriller 25 – The 25th Anniversary Edition of the World's Top-Selling Album of All Time – Is America's #2 Best-Selling Album This Week!!! |work= Digital Producer |agency= [[PR Newswire]] |date= February 20, 2008 |url= http://www.digitalproducer.com/articles/viewarticle.jsp?id=312105&afterinter=true |access-date= January 22, 2016 |archive-date= October 5, 2018 |archive-url= https://web.archive.org/web/20181005171334/http://www.digitalproducer.com/articles/viewarticle.jsp?id=312105&afterinter=true |url-status= live }}</ref><ref>{{cite web |title= Michael Jackson – Thriller 25 |publisher= [[Ultratop]]. Hung Medien |access-date= January 22, 2016 |url= http://www.ultratop.be/nl/album/14252/Michael-Jackson-Thriller-25 |language= nl |archive-date= January 22, 2016 |archive-url= https://web.archive.org/web/20160122182736/http://www.ultratop.be/nl/album/14252/Michael-Jackson-Thriller-25 |url-status= live }}</ref> In the United States, ''Thriller 25'' was the second-best-selling album of its release week, selling one hundred and sixty six thousand copies, just fourteen thousand short of reaching the number one position. It was ineligible for the [[Billboard 200|''Billboard'' 200]] chart as a re-release but entered the [[Top Pop Catalog Albums|Pop Catalog Charts]] at number one (where it stayed for ten non-consecutive weeks),<ref>{{cite web|first= Paul |last= Grein |title= Week Ending May 18, 2008: Diva Smackdown Ends with Ingenues on Rise |date= May 18, 2008 |publisher= [[Yahoo! Music]] |url= http://new.music.yahoo.com/blogs/chart_watch/7658/week-ending-may-18-2008-diva-smackdown-ends-with-ingenues-on-rise |url-status= dead |archive-url= https://web.archive.org/web/20110519145210/http://new.music.yahoo.com/blogs/chart_watch/7658/week-ending-may-18-2008-diva-smackdown-ends-with-ingenues-on-rise |archive-date= May 19, 2011}}</ref> with the best sales on that chart since December 1996.<ref>{{cite news |first= Gary |last= Trust |title= Big Grammy Gains For Many; King of Pop Returns |magazine= Billboard |date= February 20, 2008 |access-date= February 20, 2008 |url= http://www.billboard.com/biz/articles/news/1312521/big-grammy-gains-for-many-king-of-pop-returns |archive-date= July 14, 2015 |archive-url= https://web.archive.org/web/20150714080149/http://www.billboard.com/biz/articles/news/1312521/big-grammy-gains-for-many-king-of-pop-returns |url-status= live }}</ref><ref>{{cite news |first= Katy |last= Hasty |title= Johnson Remains No. 1; Winehouse, Hancock Soar |magazine= Billboard |date= February 20, 2008 |access-date= February 20, 2008 |url= http://www.billboard.com/articles/news/1046492/johnson-remains-no-1-winehouse-hancock-soar |archive-date= January 1, 2016 |archive-url= https://web.archive.org/web/20160101131052/http://www.billboard.com/articles/news/1046492/johnson-remains-no-1-winehouse-hancock-soar |url-status= live }}</ref><ref>{{cite news |title= US fans shun CD |publisher= BBC |date= July 30, 2005 |access-date= April 7, 2008 |url= https://news.bbc.co.uk/2/hi/entertainment/4730407.stm |archive-date= September 20, 2008 |archive-url= https://web.archive.org/web/20080920030746/http://news.bbc.co.uk/1/low/entertainment/music/4730407.stm |url-status= live }}</ref> With the arrival of Halloween, ''Thriller 25'' spent an eleventh non-consecutive week atop the US catalog chart. This brought US sales of the album to 688,000 copies, making it the [[Top Pop Catalog Albums|best-selling catalog album]] of 2008.<ref>{{cite magazine |first= Ray |last= Waddell |title= Michael Jackson Eyeing London Run? |magazine= Billboard |date= November 7, 2008 |access-date= November 8, 2008 |url= http://www.billboard.com/articles/news/1043559/michael-jackson-eyeing-london-run |archive-date= July 4, 2013 |archive-url= https://web.archive.org/web/20130704090734/http://www.billboard.com/articles/news/1043559/michael-jackson-eyeing-london-run |url-status= live }}</ref> This was Jackson's best launch since ''[[Invincible (Michael Jackson album)|Invincible]]'' in 2001, selling three million copies worldwide in 12 weeks.<ref>{{cite news|first= Roger |last= Friedman |title= Jacko: Neverland East in Upstate New York |publisher= Fox News Channel |date= May 16, 2008 |access-date= May 22, 2008 |url= http://www.foxnews.com/story/0,2933,356282,00.html#3 |url-status= dead |archive-date= May 19, 2008 |archive-url= https://web.archive.org/web/20080519112250/http://www.foxnews.com/story/0,2933,356282,00.html#3}}</ref>
+
+After [[Death of Michael Jackson#Record sales|Jackson's death]] in June 2009, ''Thriller'' set additional records. The album sold 101,000 units in the US on the chart week ending July 1, 2009 and was the third biggest-selling album of the week. The album placed at number three on the [[Top Pop Catalog Albums]] chart.<ref>{{cite news | url=https://www.nytimes.com/2009/07/02/arts/music/02sales.html | title=In Death as in Life, Michael Jackson Sets Music Sales Records | work=The New York Times | date=July 2009 | last1=Sisario | first1=Ben | access-date=December 6, 2022 | archive-date=July 10, 2022 | archive-url=https://web.archive.org/web/20220710212539/https://www.nytimes.com/2009/07/02/arts/music/02sales.html | url-status=live }}</ref> The following week the album sold 187,000 units in the US on the chart week ending July 8, 2009 and was the second biggest-selling album of the week.<ref>{{cite web | url=https://www.mtv.com/news/c8ojrs/michael-jackson-dominates-billboard-charts | title=Michael Jackson Dominates 'Billboard' Charts | website=[[MTV]] | access-date=December 6, 2022 | archive-date=December 6, 2022 | archive-url=https://web.archive.org/web/20221206055719/https://www.mtv.com/news/c8ojrs/michael-jackson-dominates-billboard-charts | url-status=dead }}</ref> Songs from ''Thriller'' also helped Jackson become the first artist to sell more than one million [[music download|song downloads]] in a week.<ref>{{cite magazine |title= Michael Jackson Breaks Billboard Charts Records |magazine= Billboard |date= June 30, 2009 |access-date= July 3, 2009 |url= http://www.billboard.com/articles/news/268238/michael-jackson-breaks-billboard-charts-records |archive-date= January 30, 2013 |archive-url= https://web.archive.org/web/20130130032031/http://www.billboard.com/articles/news/268238/michael-jackson-breaks-billboard-charts-records |url-status= live }}</ref> According to [[Nielsen SoundScan]], ''Thriller'' was the 14th best-selling album of 2009 in the United States, with 1.27 million copies sold.<ref>{{cite magazine |first= Keith |last= Caulfield |title= Taylor Swift Edges Susan Boyle For 2009's Top-Selling Album |magazine= Billboard |date= January 6, 2010 |access-date= January 18, 2010 |url= http://www.billboard.com/articles/news/960801/taylor-swift-edges-susan-boyle-for-2009s-top-selling-album |archive-date= April 27, 2014 |archive-url= https://web.archive.org/web/20140427000452/http://www.billboard.com/articles/news/960801/taylor-swift-edges-susan-boyle-for-2009s-top-selling-album |url-status= live }}</ref> ''Thriller'' sold 350,000 copies in France,<ref>{{Cite web |title=Cité de la musique: Rapport annuel 2009 |url=http://observatoire.cite-musique.fr/observatoire/document/MME_Ann%C3%A9e_2009.pdf |archive-url=https://web.archive.org/web/20160303173647/http://observatoire.cite-musique.fr/observatoire/document/MME_Ann%C3%A9e_2009.pdf |archive-date=March 3, 2016 |access-date=June 24, 2025 |website=observatoire.cite-musique.fr}}</ref> 1.27 million in the United States  and an estimated 4 million copies worldwide in 2009 following his death.<ref>{{Cite web |last=ME-Redaktion |date=January 21, 2019 |title=Die 11 erfolgreichsten Alben der Welt |url=https://www.musikexpress.de/die-10-erfolgreichsten-alben-der-welt-982161/ |access-date=June 24, 2025 |website=Musikexpress |language=de-DE}}</ref> Since 2022, Thriller has sold over 740,000 vinyl records alone worldwide according to the IFPI <ref>{{Cite web |last=Amy |date=February 18, 2025 |title=Taylor Swift makes music history as IFPI's Biggest-Selling Global Recording Artist of the Year for the fifth time |url=https://www.ifpi.org/taylor-swift-makes-music-history-as-ifpis-biggest-selling-global-recording-artist-of-the-year-for-the-fifth-time/ |access-date=June 24, 2025 |website=IFPI}}</ref> Having been certified for 29x Platinum by August 2009, Thriller has gone onto sell over 6,000,000 units in the United States since Michael Jackson's death according to Luminate,<ref>{{Cite magazine |last=Caulfield |first=Keith |date=June 25, 2011 |title=Michael Jackson: Two Years Since His Death How Much Has He Sold? |url=https://www.billboard.com/music/music-news/michael-jackson-two-years-since-his-death-how-much-has-he-sold-1177325/ |access-date=July 14, 2025 |magazine=Billboard |language=en-US |quote=Thriller Sales (June 2009-June 2011) - 1,500,000+ copies}}</ref><ref>{{Cite magazine |last=Knopper |first=Steve |date=November 30, 2022 |title='Thriller' Turns 40: How Michael Jackson Moonwalked the Music Business Out of a Recession |url=https://www.billboard.com/pro/michael-jackson-thriller-40-impact-music-industry-execs/ |access-date=July 14, 2025 |magazine=Billboard |language=en-US |quote=3.9 million U.S. album-equivalent units sold in the past 10 years (2012 to November 30th 2022)}}</ref><ref>{{Cite web |last=Friedman |first=Roger |date=June 7, 2024 |title=So Far, Michael Jackson Has Sold Over 500,000 Albums in 2024 (Just Behind the Beatles) |url=https://www.showbiz411.com/2024/06/06/so-far-michael-jackson-has-sold-over-500000-albums-in-2024-just-behind-the-beatles |access-date=July 14, 2025 |website=Showbiz411 |language=en-US |quote=Michael's total sales for 2024 so far are up over 566,000 (January to June 2024),  He's sold over 227,000 copies of his "Thriller" album since January 1st including streaming. (227,000 / 566,000 = 40% of overall album sales come from Thriller)}}</ref><ref>{{Cite magazine |last=Christman |first=Ed |date=February 9, 2024 |title=Sony Music Buys Stake in Michael Jackson Catalog, Valuing Rights at Over $1.2B |url=https://www.billboard.com/business/business-news/michael-jackson-estate-sells-music-rights-sony-valuation-1235604155/ |access-date=July 14, 2025 |magazine=Billboard |language=en-US |quote=Michael Jackson registered 1.47 million album units in the United States during 2023 according to Luminate}}</ref> with estimated sales of 36 million units to date.<ref>29 Million copies sold by August 2009 [https://www.riaa.com/gold-platinum/?tab_active=default-award&se=michael+jackson#search_section] (RIAA)
+
+1.5 Million copies sold between June 2009 - June 2011 [https://www.billboard.com/music/music-news/michael-jackson-two-years-since-his-death-how-much-has-he-sold-1177325/]
+
+31-32 Million Copies sold by end of 2012 [https://www.newyorker.com/culture/culture-desk/did-thriller-really-sell-a-hundred-million-copies] (NewYorker)
+
+4 Million copies/units sold between 2012 to 2022 (Luminate) [https://www.billboard.com/pro/michael-jackson-thriller-40-impact-music-industry-execs/]
+
+227,000 copies/units sold in January to June 2024 (40% of total catalog sales) (Luminate) [https://www.showbiz411.com/2024/06/06/so-far-michael-jackson-has-sold-over-500000-albums-in-2024-just-behind-the-beatles]
+
+1.47 million album units sold in 2023 (Luminate) [https://www.billboard.com/business/business-news/michael-jackson-estate-sells-music-rights-sony-valuation-1235604155/]</ref>
+
+For one week beginning November 20, 2015, [[Google Play Music]] offered an exclusive free copy of the album to its users in the US which included the 1981 demo of "Billie Jean" as an additional track.<ref>{{cite news |first= Gerrick D. |last= Kennedy |title= Google Play is giving away Michael Jackson's 'Thriller' album for free |newspaper= [[Los Angeles Times]] |date= November 20, 2015 |access-date= November 21, 2015 |url= http://www.latimes.com/entertainment/music/posts/la-et-ms-google-play-michael-jackson-thriller-20151120-story.html |archive-date= November 21, 2015 |archive-url= https://web.archive.org/web/20151121102436/http://www.latimes.com/entertainment/music/posts/la-et-ms-google-play-michael-jackson-thriller-20151120-story.html |url-status= live }}</ref> On November 18, 2022, Sony Music released ''Thriller 40'', a 40th-anniversary reissue of ''Thriller'' including a bonus disc containing outtakes from the original recording sessions.<ref name="Sinclair 2022">{{cite news |last1=Sinclair |first1=Paul |title=Michael Jackson / Thriller 40 |url=https://superdeluxeedition.com/news/michael-jackson-thriller-40/ |access-date=May 20, 2022 |work=SuperDeluxeEdition |date=May 16, 2022 |ref=Sinclair 2022 |archive-date=May 16, 2022 |archive-url=https://web.archive.org/web/20220516143735/https://superdeluxeedition.com/news/michael-jackson-thriller-40/ |url-status=live }}</ref> The 2022 reissue was followed by a [[Thriller 40 (film)|2023 documentary]].
+
+== Track listing ==
+{{Track listing
+| headline      = Side one
+| title1        = [[Wanna Be Startin' Somethin'|Wanna Be Startin' Somethin{{'-}}]]
+| writer1       = [[Michael Jackson]]
+| length1       = 6:03
+| title2        = [[Baby Be Mine (Michael Jackson song)|Baby Be Mine]]
+| writer2       = [[Rod Temperton]]
+| length2       = 4:20
+| title3        = [[The Girl Is Mine]]
+| note3         = with [[Paul McCartney]]
+| writer3       = Jackson
+| length3       = 3:42
+| title4        = [[Thriller (song)|Thriller]]
+| writer4       = Temperton
+| length4       = 5:58
+| total_length  = 20:03
+}}
+{{Track listing
+| headline      = Side two
+| title5        = [[Beat It]]
+| writer5       = Jackson
+| length5       = 4:17
+| title6        = [[Billie Jean]]
+| writer6       = Jackson
+| length6       = 4:57
+| title7        = [[Human Nature (Michael Jackson song)|Human Nature]]
+| writer7       = {{hlist|[[Steve Porcaro]]|[[John Bettis]]}}
+| length7       = 4:06
+| title8        = [[P.Y.T. (Pretty Young Thing)]]
+| writer8       = {{hlist|[[James Ingram]]|[[Quincy Jones]]}}
+| length8       = 3:58
+| title9        = [[The Lady in My Life]]
+| writer9       = Temperton
+| length9       = 5:00
+| total_length  = 22:18
+42:21
+}}
+
+'''Notes'''
+* The first pressings contain the original album mix of "Billie Jean". The main difference is the low volume "oh no" ad-lib in the second verse.
+
+== Personnel ==
+Credits adapted from the album's [[liner notes]].<ref>{{cite AV media notes |title= Thriller |year= 1982 |type= Booklet |others= [[Michael Jackson]] |publisher= [[Epic Records]]}}</ref>
+
+=== Musicians ===
+{{div col|colwidth=25em}}
+
+* [[Michael Jackson]] – lead vocals, background vocals {{small|(1–7, 9)}}, drum programming {{small|(1, 4)}}, drum case beater {{small|(5)}}, handclaps {{small|(8)}}, bathroom stomp board {{small|(1)}}, vocal arrangements {{small|(1, 3, 5, 6)}}, rhythm arrangements {{small|(1, 5, 6)}}, horn arrangements {{small|(1)}}, synthesizer arrangements {{small|(6)}}
+* [[Quincy Jones]] – rhythm arrangements {{small|(1, 3, 5)}}, vocal arrangements {{small|(3)}}, arrangements {{small|(8)}}
+* [[Paul McCartney]] – lead vocals {{small|(3)}}
+* [[Vincent Price]] – [[voice-over]] {{small|(4)}}
+* [[Paul Jackson Jr.]] – guitar {{small|(5, 8, 9)}}
+* [[Steve Lukather]] – guitars {{small|(3, 5, 7)}}, bass guitar {{small|(5)}}, arrangements {{small|(7)}}
+* [[Dean Parks]] – guitar {{small|(3)}}
+* [[Eddie Van Halen]] – guitar solo {{small|(5)}}
+* [[David Williams (guitarist)|David Williams]] – guitar {{small|(1, 2, 4, 6)}}
+* [[Louis Johnson (bassist)|Louis Johnson]] – bass guitar {{small|(1, 3, 6, 8, 9)}}, handclaps {{small|(8)}}
+* [[Tom Bahler]] – [[Synclavier]] {{small|(5)}}
+* Brian Banks – synthesizer {{small|(4)}}, synthesizer programming {{small|(2)}}
+* [[Michael Boddicker]] – synthesizers {{small|(1, 2)}}, [[E-mu Emulator|Emulator]] {{small|(6–9)}}, [[Vocoder]] {{small|(8)}}, background vocals {{small|(1)}}
+* [[Bruce Swedien]] – effects {{small|(4)}}
+* Bruce Cannon – effects {{small|(4)}}
+* [[David Foster]] – synthesizer {{small|(3)}}, synthesizer arrangements {{small|(3)}}
+* [[James Ingram]] – background vocals {{small|(1, 8)}}, keyboards {{small|(8)}}, handclaps {{small|(8)}}, arrangements {{small|(8)}}
+* [[Anthony Marinelli]] – synthesizer programming {{small|(2, 4)}}
+* [[David Paich]] – synthesizers {{small|(2, 7, 9)}}, piano {{small|(3)}}, rhythm arrangements{{small|(3)}}, arrangements {{small|(7)}}
+* [[Greg Phillinganes]] – [[Fender Rhodes]] {{small|(1, 3, 5, 6, 9)}}, synthesizers {{small|(1, 2, 4–6, 8)}}, keyboards {{small|(2, 4)}}, synthesizer programming {{small|(8)}}, handclaps {{small|(8)}}
+* [[Steve Porcaro]] – synthesizer programming {{small|(2, 3, 5, 7)}}, synthesizers {{small|(5, 7, 9)}}, arrangements {{small|(7)}}
+* Greg Smith – Synergy {{small|(5)}}, synthesizers {{small|(6)}}
+* [[Rod Temperton]] – synthesizers {{small|(4)}}, rhythm and vocal arrangements {{small|(2, 4, 9)}}
+* Bill Wolfer – synthesizers {{small|(1, 6)}}, keyboards {{small|(5)}}, programming {{small|(6)}}
+* [[Leon "Ndugu" Chancler]] – drums {{small|(2, 6, 8)}}
+* [[Jeff Porcaro]] – drums {{small|(3, 5, 7, 9)}}
+* [[Paulinho da Costa]] – percussion {{small|(1, 7)}}
+* Nelson Hayes – bathroom stomp board {{small|(1)}}
+* Steven Ray – bathroom stomp board {{small|(1)}}, handclaps {{small|(8)}}
+* Chris Shepard – [[vibraslap]] {{small|(5)}}
+* [[Jerry Hey]] – trumpet {{small|(1, 2, 4)}}, [[flugelhorn]] {{small|(1, 2, 4)}}, string arrangements {{small|(3, 6)}}, strings conductor {{small|(3)}}, horn arrangements
+* [[Gary Grant (musician)|Gary Grant]] – trumpet {{small|(1, 2, 4)}}, flugelhorn {{small|(1, 2, 4)}}
+* [[Bill Reichenbach Jr.|Bill Reichenbach]] – [[trombone]] {{small|(1, 2, 4)}}
+* [[Larry Williams (jazz musician)|Larry Williams]] – saxophone {{small|(1, 2, 4)}}, [[flute]] {{small|(1, 2, 4)}}
+* Jerry Vinci – [[concertmaster]] {{small|(3)}}
+* Jerry Lubbock – strings conductor {{small|(6)}}
+* [[Julia Waters Tillman|Julia Waters]] – background vocals {{small|(1)}}
+* [[Maxine Waters Willard]] – background vocals {{small|(1)}}
+* [[Oren Waters]] – background vocals {{small|(1)}}
+* Becky López – background vocals {{small|(1, 8)}}
+* [[Janet Jackson]] – background vocals {{small|(8)}}
+* [[La Toya Jackson]] – background vocals {{small|(8)}}
+* [[Howard Hewett]] – background vocals {{small|(8)}}
+* [[Bunny Hull]] – background vocals {{small|(1, 8)}}
+{{div col end}}
+
+=== Technical ===
+* Produced by Quincy Jones
+* Co-produced by Michael Jackson <small>(1, 5, 6)</small>
+* Engineered and mixed by Bruce Swedien
+* Technical engineer – Matt Forger
+* Additional engineers – Matt Forger <small>(2, 3, 7–9)</small>, [[Humberto Gatica]] <small>(3, 7–9)</small>, and [[Donn Landee]] <small>(track 5 guitar solo)</small>
+* Assistant engineers – Steve Bates and Mark Ettel <small>(3, 7–9)</small>
+* Mastered by [[Bernie Grundman]] at Bernie Grundman Mastering (Hollywood, CA)
+* Art direction – [[Tony Lane]] and Nancy Donald
+* Photography – Dick Zimmerman
+* Lettering – Mac James
+* Styling – Valadé (Design Pool)
+
+== Charts ==
+{{col-begin}}
+{{col-2}}
+
+=== Weekly charts ===
+{|class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Weekly chart performance}}
+
+!scope="col"|Chart (1982–2026)
+!scope="col"|Peak<br />position
+|-
+!scope="row"|Australian Albums ([[Kent Music Report]])<ref name="auchart">{{cite book|first= David |last= Kent |author-link= David Kent (historian) |year= 1993 |title= Australian Chart Book 1970–1992 |publisher= Australian Chart Book |location= [[St Ives, New South Wales|St Ives, N.S.W.]] |isbn= 0-646-11917-6}}</ref>
+|1
+|-
+{{album chart|Austria|3|artist=Michael Jackson|album=Thriller|rowheader=true|access-date=August 22, 2021}}
+|-
+{{album chart|Flanders|3|artist=Michael Jackson|album=Thriller|rowheader=true|access-date=May 31, 2026}}
+|-
+{{album chart|Wallonia|1|artist=Michael Jackson|album=Thriller|rowheader=true|access-date=May 10, 2026}}
+|-
+{{album chart|Canada RPM|1|chartid=4123|access-date=August 22, 2021|rowheader=true}}
+|-
+{{album chart|BillboardCanada|3|artist=Michael Jackson|rowheader=true|access-date=November 10, 2026}}
+|-
+! scope="row"| Croatian International Albums ([[Top of the Shops|HDU]])<ref>{{cite web |url=https://www.top-lista.hr/www/lista-prodaje-strano-46-tjedan-2026/ |title=Lista prodaje 46. tjedan 2026. (09.11.2026. - 15.11.2026.)|date=November 15, 2026 |trans-title=Sales list Week 46 2026 |publisher=[[Top of the Shops|HDU]] |language=hr |access-date=November 27, 2026|archive-url=https://web.archive.org/web/20261127183014/https://www.top-lista.hr/www/lista-prodaje-strano-46-tjedan-2026/|archive-date=November 27, 2026}}</ref>
+| 6
+|-
+! scope="row"| Danish Albums ([[Hitlisten]])<ref>{{cite web |url=http://hitlisten.nu/default.asp?w=44&y=2026&list=a40 |title=Album Top-40 Uge 44, 2026 |publisher=[[Hitlisten]] |access-date=November 11, 2026}}</ref>
+| 13
+|-
+{{album chart|Netherlands|1|artist=Michael Jackson|album=Thriller|rowheader=true|access-date=August 22, 2021}}
+|-
+!scope="row"|European Albums ([[European Top 100 Albums]])<ref>{{cite magazine|url=https://worldradiohistory.com/UK/Music-and-Media/80s/1984/M%26M-1984-04-09.pdf#page=9|title=European Top 100 Albums|magazine=[[Music & Media]]|date=April 9, 1984|page=17|access-date=May 15, 2022|via=World Radio History|archive-date=May 16, 2022|archive-url=https://web.archive.org/web/20220516020008/https://worldradiohistory.com/UK/Music-and-Media/80s/1984/M%26M-1984-04-09.pdf#page=9|url-status=live}}</ref>
+| 1
+|-
+!scope="row"|Finnish Albums ([[Suomen virallinen lista|Suomen virallinen albumilista]])<ref>{{cite book|url=https://musiikkiarkisto.fi/oa/_tiedostot/julkaisut/sisaltaa-hitin.pdf#page=113|first=Timo|last=Pennanen|year=2021|title=Sisältää hitin – 2. laitos Levyt ja esittäjät Suomen musiikkilistoilla 1.1.1960–30.6.2021|section=Michael Jackson|page=113|publisher=Kustannusosakeyhtiö Otava|location=Helsinki|access-date=May 29, 2022|archive-date=January 22, 2022|archive-url=https://web.archive.org/web/20220122233715/https://musiikkiarkisto.fi/oa/_tiedostot/julkaisut/sisaltaa-hitin.pdf#page=113|url-status=live}}</ref>
+| 1
+|-
+!scope="row"|French Albums ([[SNEP]])<ref name="FR">{{cite web|title= Les Albums (CD) de 1983 par InfoDisc |website= InfoDisc |url= http://www.infodisc.fr/B-CD_1987.php |archive-url= https://web.archive.org/web/20160201073400/http://www.infodisc.fr/B-CD_1987.php |archive-date= February 1, 2016 |language= fr}}</ref>
+| 1
+|-
+{{album chart|Germany|id=12|1|artist=Michael Jackson|album=Thriller|rowheader=true|access-date=August 22, 2021}}
+|-
+! scope="row"| German Pop Albums ([[Offizielle Top 100]])<ref>{{cite web|url=https://www.offiziellecharts.de/charts/pop/for-date-1782460880000|title=Offizielle Deutsche Charts: Top 20 Pop-Charts – 26 Juni 2026|publisher=[[GfK Entertainment charts]]|access-date=June 29, 2026|language=de}}</ref>
+| 2
+|-
+! scope="row"| Greek Albums ([[IFPI Greece|IFPI]])<ref>{{cite web |title=Official IFPI Charts – Top-75 Albums Sales Chart (Week: 1/2024) |url=http://www.ifpi.gr/charts_en.html |archive-url=https://web.archive.org/web/20240110203625/https://www.ifpi.gr/digital_iel.html |archive-date=January 10, 2024 |access-date=January 10, 2024 |publisher=[[IFPI Greece]]}}</ref>
+| 8
+|-
+!scope="row"|Greece Albums ([[Billboard (magazine)|''Billboard'']])<ref>{{cite magazine |title= Michael Jackson Chart History (Greece Albums) |magazine= [[Billboard (magazine)|Billboard]] |access-date= March 14, 2024 |url= https://www.billboard.com/artist/michael-jackson/chart-history/gra/ |archive-date= June 26, 2022 |archive-url= https://web.archive.org/web/20220626063337/https://www.billboard.com/artist/michael-jackson/chart-history/gra/ |url-status= live }}</ref>
+|1
+|-
+{{album chart|Hungary|1|year=2009|week=28|rowheader=true|access-date=May 12, 2026}}
+|-
+! scope="row"| Iceland Albums ([[Íslenski listinn|Íslenski Listinn]])<ref>{{cite magazine |url=https://timarit.is/page/2474843#page/n31/mode/2up |title=Íslenski Listinn 85. tölublað |newspaper=Dagblaðið Vísir |page=40 |date=April 15, 1983 |access-date=October 15, 2025}}</ref>
+|4
+|-
+! scope="row"| Israeli Albums (''[[Kol Yisrael]]'')<ref>{{cite magazine|url=https://www.worldradiohistory.com/Archive-All-Music/Billboard/80s/1983/BB-1983-08-06.pdf|title=Hits of the World|magazine=[[Billboard Magazine|Billboard]]|pages=54|date=August 6, 1983|access-date=May 21, 2026|via=worldradiohistory.com}}</ref>
+| 2
+|-
+{{album chart|Italy|1|artist=Michael Jackson|album=Thriller|rowheader=true|access-date=March 15, 2024}}
+|-
+!scope="row"|[[1984 in Japanese music#Number one albums and LPs|Japanese LPs]] ([[Oricon]])<ref>[https://www.musicman.co.jp/artist/498196 マイケル・ジャクソン、「スリラー」40周年記念盤に未発表デモ&レア音源を含む全10曲を追加収録]. Musicman. 30 August 2022.</ref>
+| 1
+|-
+! scope="row"| Japanese Hot Albums (''[[Billboard Japan]]'')<ref name="bbjapanpeak">{{cite web |title=Billboard Japan Hot Albums – Michael Jackson Chart History |url=https://www.billboard-japan.com/artists/detail/335957 |access-date=May 7, 2026 |website=[[Billboard Japan]] |language=ja}}</ref>
+| 13
+|-
+! scope="row"| Lithuanian Albums ([[AGATA (organization)|AGATA]])<ref>{{cite web |url=https://www.agata.lt/lt/naujienos/s20-5/|title=2026 20-os savaitės klausomiausi (Top 100)|publisher=[[AGATA (organization)|AGATA]]|language=lt|date=May 15, 2026|access-date=May 15, 2026}}</ref>
+| 3
+|-
+{{album chart|New Zealand|1|artist=Michael Jackson|album=Thriller|rowheader=true|access-date=August 22, 2021}}
+|-
+{{album chart|Norway|6|artist=Michael Jackson|album=Thriller|rowheader=true|access-date=August 22, 2021}}
+|-
+{{album chart|Poland2|5|date=08.05.2026–14.05.2026|rowheader=true|access-date=May 21, 2026}}
+|-
+{{album chart|Portugal|29|artist=Michael Jackson|album=Thriller|rowheader=true|access-date=May 7, 2026}}
+|-
+{{album chart|Spain|4|M|url=https://www.elportaldemusica.es/lists/top-100-albums/2022/47|title=Top 100 Albums Weekly|publisher=[[Promusicae]]|work=El portal de Música|artist=Michael Jackson|album=Thriller|rowheader=true|access-date=November 29, 2022}}
+|-
+{{album chart|Sweden|1|artist=Michael Jackson|album=Thriller|rowheader=true|access-date=August 22, 2021}}
+|-
+{{album chart|Switzerland|4|artist=Michael Jackson|album=Thriller|rowheader=true|access-date=August 22, 2021}}
+|-
+{{album chart|UK2|1|date=19830227|rowheader=true|access-date=August 22, 2021}}
+|-
+{{album chart|Billboard200|1|artist=Michael Jackson|rowheader=true|access-date=August 22, 2021}}
+|-
+{{album chart|BillboardRandBHipHop|1|artist=Michael Jackson|rowheader=true|access-date=August 22, 2021}}
+|}
+
+{{col-2}}
+
+=== Year-end charts ===
+{|class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+
+!Chart (1983)
+!Position
+|-
+!scope="row"|Australia ([[Kent Music Report]])<ref name="auchart" />
+|1
+|-
+!scope="row"|Austria ([[Ö3 Austria Top 40]])<ref>{{cite web |title= Jahreshitparade Alben 1983 |publisher= Austriancharts.at. Hung Medien |access-date= January 22, 2016 |url= http://www.austriancharts.at/year.asp?cat=a&id=1983 |language= de |archive-date= March 8, 2016 |archive-url= https://web.archive.org/web/20160308232726/http://www.austriancharts.at/year.asp?cat=a&id=1983 |url-status= live }}</ref>
+|1
+|-
+!scope="row"|Canada ([[RPM (magazine)|''RPM'' Top Albums]])<ref>{{cite magazine |title= The Top Albums of 1983 |volume= 39 |issue= 17 |date= December 24, 1983 |magazine= [[RPM (magazine)|RPM]] |publisher= [[Library and Archives Canada]] |url= https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?IdNumber=3039&app=rpm |access-date= February 3, 2018 |archive-date= February 3, 2018 |archive-url= https://web.archive.org/web/20180203131734/http://www.bac-lac.gc.ca/eng/discover/films-videos-sound-recordings/rpm/Pages/image.aspx?Image=nlc008388.4435&URLjpg=http%3a%2f%2fwww.collectionscanada.gc.ca%2fobj%2f028020%2ff4%2fnlc008388.4435.gif&Ecopy=nlc008388.4435 |url-status= live }}</ref>
+|1
+|-
+!scope="row"|Germany ([[GfK Entertainment Charts|Official German Charts]])<ref>{{cite web|title= Top 100 AlbumJahrescharts – 1983 |publisher= Offiziellecharts.de. GfK Entertainment |url= https://www.offiziellecharts.de/charts/album-jahr/for-date-1983 |archive-date= May 9, 2015 |archive-url= https://web.archive.org/web/20150509152332/https://www.offiziellecharts.de/charts/album-jahr/for-date-1983 |language= de}}</ref>
+|2
+|-
+!scope="row"|Japan ([[Oricon]])<ref>{{cite web|script-title= ja:1983年アルバム年間ヒットチャート |trans-title= Japanese Year-End Albums Chart 1983 |publisher= [[Oricon]] |via= Entamedata.web.fc2.com |access-date= January 22, 2016 |url= http://entamedata.web.fc2.com/music/music_a1983.html |archive-date= October 23, 2013 |archive-url= https://web.archive.org/web/20131023062436/http://entamedata.web.fc2.com/music/music_a1983.html |url-status= dead |language= ja}}</ref>
+|6
+|-
+!scope="row"|Netherlands ([[Dutch Album Top 100|Album Top 100]])<ref>{{cite web |title= Jaaroverzichten – Album 1983 |publisher= Dutchcharts.nl. Hung Medien |access-date= January 22, 2016 |url= http://dutchcharts.nl/jaaroverzichten.asp?year=1983&cat=a |language= nl |archive-date= May 12, 2014 |archive-url= https://web.archive.org/web/20140512105045/http://dutchcharts.nl/jaaroverzichten.asp?year=1983&cat=a |url-status= live }}</ref>
+|1
+|-
+!scope="row"|New Zealand ([[Recorded Music NZ|RMNZ]])<ref>{{cite web |title= End of Year Charts 1983 |publisher= [[Recorded Music NZ]] |access-date= May 3, 2022 |url= https://aotearoamusiccharts.co.nz/archive/annual-albums/1983-12-31 |archive-date= February 17, 2022 |archive-url= https://web.archive.org/web/20220217141802/https://nztop40.co.nz/chart/albums?chart=3872 |url-status= live }}</ref>
+|2
+|-
+!scope="row"|UK Albums ([[Official Charts Company|OCC]])<ref name="Billboard83">{{cite magazine |title= Talent Almanac 1984 |magazine= Billboard |date= December 24, 1983 |access-date= January 22, 2016 |url= https://www.worldradiohistory.com/Archive-All-Music/Billboard/80s/1983/BB-1983-12-24.pdf |archive-date= January 27, 2016 |archive-url= https://wayback.archive-it.org/all/20160127191729/http://www.americanradiohistory.com/Archive-Billboard/80s/1983/BB-1983-12-24.pdf |url-status= live }}</ref>
+|1
+|-
+!scope="row"|US [[Billboard 200|''Billboard'' Top LPs & Tape]]<ref name="Billboard83" />
+|1
+|-
+!scope="row"|US [[Top R&B/Hip-Hop Albums|Hot Black Albums]]<ref name="Billboard83" />
+|1
+|}
+
+{|class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+
+!Chart (1984)
+!Position
+|-
+!scope="row"|Australia ([[Kent Music Report]])<ref name="auchart" />
+|2
+|-
+!scope="row"|Austria ([[Ö3 Austria Top 40]])<ref>{{cite web |title= Jahreshitparade Alben 1984 |publisher= Austriancharts.at. Hung Medien |access-date= January 22, 2016 |url= http://www.austriancharts.at/year.asp?cat=a&id=1984 |language= de |archive-date= March 8, 2016 |archive-url= https://web.archive.org/web/20160308232729/http://www.austriancharts.at/year.asp?cat=a&id=1984 |url-status= live }}</ref>
+|3
+|-
+!scope="row"|Canada ([[RPM (magazine)|''RPM'' Top Albums]])<ref>{{cite magazine |title= Top 100 Albums of 1985 |volume= 41 |issue= 17 |date= January 5, 1985 |magazine= [[RPM (magazine)|RPM]] |publisher= [[Library and Archives Canada]] |url= https://recherche-collection-search.bac-lac.gc.ca/eng/home/record?IdNumber=5259&app=rpm |access-date= February 3, 2018 |archive-date= February 3, 2018 |archive-url= https://web.archive.org/web/20180203130922/http://www.bac-lac.gc.ca/eng/discover/films-videos-sound-recordings/rpm/Pages/image.aspx?Image=nlc008388.9642&URLjpg=http%3a%2f%2fwww.collectionscanada.gc.ca%2fobj%2f028020%2ff4%2fnlc008388.9642.gif&Ecopy=nlc008388.9642 |url-status= live }}</ref>
+|4
+|-
+!scope="row"|Germany ([[GfK Entertainment Charts|Official German Charts]])<ref>{{cite web|title= Top 100 AlbumJahrescharts – 1984 |publisher= Offiziellecharts.de. GfK Entertainment |url= https://www.offiziellecharts.de/charts/album-jahr/for-date-1984 |archive-date= May 9, 2015 |archive-url= https://web.archive.org/web/20150509152335/https://www.offiziellecharts.de/charts/album-jahr/for-date-1984 |language= de}}</ref>
+|5
+|-
+!scope="row"|Japan ([[Oricon]])<ref>{{cite web|script-title= ja:1984年アルバム年間ヒットチャート |trans-title= Japanese Year-End Albums Chart 1984 |publisher= [[Oricon]] |via= Entamedata.web.fc2.com |access-date= January 22, 2016 |url= http://entamedata.web.fc2.com/music/music_a1984.html |archive-date= January 7, 2016 |archive-url= https://web.archive.org/web/20160107042704/http://entamedata.web.fc2.com/music/music_a1984.html |url-status= dead |language= ja}}</ref>
+|1
+|-
+!scope="row"|Netherlands ([[Dutch Album Top 100|Album Top 100]])<ref>{{cite web |title= Jaaroverzichten – Album 1984 |publisher= Dutchcharts.nl. Hung Medien |access-date= January 22, 2016 |url= http://dutchcharts.nl/jaaroverzichten.asp?year=1984&cat=a |language= nl |archive-date= January 7, 2016 |archive-url= https://web.archive.org/web/20160107042704/http://dutchcharts.nl/jaaroverzichten.asp?year=1984&cat=a |url-status= live }}</ref>
+|4
+|-
+!scope="row"|New Zealand ([[Recorded Music NZ|RMNZ]])<ref>{{cite web |title= End of Year Charts 1984 |publisher= [[Recorded Music NZ]] |access-date= May 3, 2022 |url= https://aotearoamusiccharts.co.nz/archive/annual-albums/1984-12-31 |archive-date= July 6, 2019 |archive-url= https://web.archive.org/web/20190706133652/https://nztop40.co.nz/chart/albums?chart=3873 |url-status= live }}</ref>
+|4
+|-
+!scope="row"|Switzerland ([[Swiss Hitparade|Schweizer Hitparade]])<ref>{{cite web |title= Schweizer Jahreshitparade 1984 |publisher= Hitparade.ch. Hung Medien |access-date= January 22, 2016 |url= http://hitparade.ch/charts/jahreshitparade/1984 |language= de |archive-date= January 13, 2016 |archive-url= https://web.archive.org/web/20160113000325/http://hitparade.ch/charts/jahreshitparade/1984 |url-status= live }}</ref>
+|1
+|-
+!scope="row"|UK Albums ([[Official Charts Company|OCC]])<ref name="everyhit">{{cite web |title= Chart Archive – 1980s Albums |website= Everyhit.com |access-date= January 22, 2016 |url= http://www.everyhit.com/chartalb4.html |archive-date= June 14, 2002 |archive-url= https://web.archive.org/web/20020614180010/http://www.everyhit.com/chartalb4.html |url-status= live }}</ref>
+|6
+|-
+!scope="row"|US [[Billboard 200|''Billboard'' Top LPs & Tape]]<ref name="Billboard84">{{cite magazine |title= Talent Almanac 1985 |magazine= Billboard |volume= 96 |issue= 51 |date= December 22, 1984 |access-date= January 22, 2016 |url= https://www.worldradiohistory.com/Archive-All-Music/Billboard/80s/1984/BB-1984-12-22.pdf |archive-date= January 27, 2016 |archive-url= https://wayback.archive-it.org/all/20160127192114/http://www.americanradiohistory.com/Archive-Billboard/80s/1984/BB-1984-12-22.pdf |url-status= live }}</ref>
+|1
+|-
+!scope="row"|US [[Top R&B/Hip-Hop Albums|Hot Black Albums]]<ref name="Billboard84" />
+|2
+|}
+
+{|class="wikitable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+
+!Chart (1988)
+!Position
+|-
+!scope="row"|German Albums ([[GfK Entertainment charts|Official German Charts]])<ref>{{cite web|title= Top 100 Album-Jahrescharts: 1988 |website= Offiziellecharts.de |publisher= GfK Entertainment |url= https://www.offiziellecharts.de/charts/album-jahr/for-date-1988 |archive-url= https://web.archive.org/web/20150509155315/https://www.offiziellecharts.de/charts/album-jahr/for-date-1988 |archive-date= May 9, 2015 |language= de}}</ref>
+|38
+|}
+
+{|class="wikitable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+
+!Chart (2003)
+!Position
+|-
+!scope="row"|UK Albums ([[Official Charts Company|OCC]])<ref>{{cite web |title= ChartsPlusYE2003 |publisher= [[UKChartsPlus]] |access-date= November 21, 2021 |url= http://www.ukchartsplus.co.uk/ChartsPlusYE2003.pdf |archive-date= March 20, 2009 |archive-url= https://web.archive.org/web/20090320090854/http://www.ukchartsplus.co.uk/ChartsPlusYE2003.pdf |url-status= live }}</ref>
+|143
+|}
+
+{|class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+
+!Chart (2009)
+!Position
+|-
+!scope="row"|Australia ([[ARIA Charts|ARIA]])<ref>{{cite web |title= ARIA Charts – End of Year Charts – Top 100 Albums 2009 |publisher= [[ARIA Charts]] |access-date= May 2, 2013 |url= http://www.aria.com.au/pages/aria-charts-end-of-year-charts-top-100-albums-2009.htm |archive-date= April 13, 2010 |archive-url= https://web.archive.org/web/20100413111457/http://www.aria.com.au/pages/aria-charts-end-of-year-charts-top-100-albums-2009.htm |url-status= live }}</ref>
+|32
+|-
+!scope="row"|Germany ([[GfK Entertainment Charts|Official German Charts]])<ref>{{cite web|title= Album Jahrescharts 2009 |website= Mtv.de |url= http://www.mtv.de/charts/Album_Jahrescharts_2009 |url-status= dead |archive-date= January 18, 2010 |archive-url= https://web.archive.org/web/20100118144820/http://www.mtv.de/charts/Album_Jahrescharts_2009 |language= de}}</ref>
+|40
+|-
+!scope="row"|US [[Billboard Comprehensive Albums|''Billboard'' Comprehensive Albums]]<ref>{{cite magazine |title= Top Comprehensive Albums |magazine= Billboard |date= October 3, 2009 |volume= 121 |issue= 39 |page= 80 |issn= 0006-2510 |url= https://books.google.com/books?id=EX4yD1pJCxUC&pg=RA11-PA80 |access-date= November 1, 2020 |archive-date= February 23, 2023 |archive-url= https://web.archive.org/web/20230223084000/https://books.google.com/books?id=EX4yD1pJCxUC&pg=RA11-PA80 |url-status= live }}</ref>
+|16
+|-
+!scope="row"|US ''Billboard'' [[Top Internet Albums]]<ref>{{cite magazine |title= Top Internet Albums |magazine= Billboard |date= October 3, 2009 |volume= 121 |issue= 39 |page= 81 |issn= 0006-2510 |url= https://books.google.com/books?id=EX4yD1pJCxUC&pg=RA11-PA81 |access-date= November 1, 2020 |archive-date= February 23, 2023 |archive-url= https://web.archive.org/web/20230223084000/https://books.google.com/books?id=EX4yD1pJCxUC&pg=RA11-PA81 |url-status= live }}</ref>
+|16
+|-
+!scope="row"|US ''Billboard'' [[Top Pop Catalog Albums]]<ref>{{cite magazine |title= Top Pop Catalog Albums |magazine= Billboard |date= October 3, 2009 |volume= 121 |issue= 39 |issn= 0006-2510 |url= https://books.google.com/books?id=EX4yD1pJCxUC&pg=RA11-PA113 |access-date= November 1, 2020 |archive-date= February 23, 2023 |archive-url= https://web.archive.org/web/20230223084002/https://books.google.com/books?id=EX4yD1pJCxUC&pg=RA11-PA113 |url-status= live }}</ref>
+|16
+|}
+
+{|class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+
+!Chart (2010)
+!Position
+|-
+!scope="row"|Australian Catalogue Albums ([[ARIA Charts|ARIA]])<ref>{{cite web |title= 2010 End of Year Charts – Top 50 Catalogue Albums |publisher= [[ARIA Charts]] |access-date= May 2, 2013 |url= http://www.aria.com.au/pages/2010EndofYearCharts-Top50CatalogueAlbums.htm |archive-date= April 10, 2013 |archive-url= https://web.archive.org/web/20130410110827/http://www.aria.com.au/pages/2010EndofYearCharts-Top50CatalogueAlbums.htm |url-status= live }}</ref>
+|47
+|-
+!scope="row"|US ''[[Billboard 200]]''<ref>{{cite magazine|title= Top Billboard 200 Albums |magazine= Billboard |date= October 2, 2010 |volume= 122 |issue= 39 |page= 94 |issn= 0006-2510 |url= https://books.google.com/books?id=xGl78gyjknMC&pg=RA11-PA94}}</ref>
+|137
+|-
+!scope="row"|US ''Billboard'' [[Top Pop Catalog Albums]]<ref>{{cite magazine |title= Top Pop Catalog Albums |magazine= Billboard |date= October 2, 2010 |volume= 122 |issue= 39 |page= 97 |issn= 0006-2510 |url= https://books.google.com/books?id=xGl78gyjknMC&pg=RA11-PA97 |access-date= November 1, 2020 |archive-date= February 23, 2023 |archive-url= https://web.archive.org/web/20230223084008/https://books.google.com/books?id=xGl78gyjknMC&pg=RA11-PA97 |url-status= live }}</ref>
+|7
+|}
+
+{|class="wikitable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+
+!Chart (2016)
+!Position
+|-
+!scope="row"|US ''Billboard'' 200<ref>{{cite magazine |title= Year-end Charts: Top Billboard 200 Albums |magazine= Billboard |access-date= January 14, 2020 |url= https://www.billboard.com/charts/year-end/2016/top-billboard-200-albums |archive-date= December 8, 2016 |archive-url= https://web.archive.org/web/20161208120131/http://www.billboard.com/charts/year-end/2016/top-billboard-200-albums |url-status= live }}</ref>
+|178
+|}
+
+{|class="wikitable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+
+!Chart (2018)
+!Position
+|-
+!scope="row"|US ''Billboard'' 200<ref name="Billboard200">{{cite magazine |title= Year-end Charts: Top Billboard 200 Albums |magazine= Billboard |date= January 2, 2013 |access-date= January 14, 2020 |url= https://www.billboard.com/charts/year-end/2018/top-billboard-200-albums |archive-date= March 21, 2020 |archive-url= https://web.archive.org/web/20200321134659/https://www.billboard.com/charts/year-end/2018/top-billboard-200-albums |url-status= live }}</ref>
+|190
+|}
+
+{|class="wikitable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+
+!Chart (2019)
+!Position
+|-
+!scope="row"|US ''Billboard'' 200<ref name="Billboard200" />
+|129
+|}
+
+{|class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+
+!Chart (2020)
+!Position
+|-
+!scope="row"|US ''Billboard'' 200<ref>{{cite magazine |title= Year-End Charts: Billboard 200 Albums |magazine= Billboard |access-date= December 7, 2020 |url= https://www.billboard.com/charts/year-end/2020/top-billboard-200-albums |archive-date= December 3, 2020 |archive-url= https://web.archive.org/web/20201203134431/https://www.billboard.com/charts/year-end/2020/top-billboard-200-albums |url-status= live }}</ref>
+|111
+|-
+!scope="row"|US Top R&B/Hip-Hop Albums (''Billboard'')<ref>{{cite magazine |title= Top R&B/Hip-Hop Albums – Year-End 2020 |magazine= Billboard |date= January 2, 2013 |access-date= October 2, 2021 |url= https://www.billboard.com/charts/year-end/2020/top-r-and-b-hip-hop-albums |archive-date= December 7, 2020 |archive-url= https://web.archive.org/web/20201207204435/https://www.billboard.com/charts/year-end/2020/top-r-and-b-hip-hop-albums |url-status= live }}</ref>
+|97
+|}
+
+{|class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+
+!Chart (2021)
+!Position
+|-
+!scope="row"|Belgian Albums (Ultratop Flanders)<ref>{{cite web |title= Jaaroverzichten 2021 |website= Ultratop |access-date= May 3, 2022 |url= http://www.ultratop.be/nl/annual.asp?year=2021&cat=a |language= nl |archive-date= January 4, 2022 |archive-url= https://web.archive.org/web/20220104110928/https://www.ultratop.be/nl/annual.asp?year=2021&cat=a |url-status= live }}</ref>
+|182
+|-
+!scope="row"|Dutch Albums (Album Top 100)<ref>{{cite web |title= Jaaroverzichten – Album 2021 |website= Dutchcharts.nl |access-date= May 3, 2022 |url= https://dutchcharts.nl/jaaroverzichten.asp?year=2021&cat=a |language= nl |archive-date= January 3, 2022 |archive-url= https://web.archive.org/web/20220103144437/https://dutchcharts.nl/jaaroverzichten.asp?year=2021&cat=a |url-status= live }}</ref>
+|87
+|-
+!scope="row"|US ''Billboard'' 200<ref>{{cite magazine |title= Year-End Charts: Billboard 200 Albums |magazine= Billboard |access-date= December 2, 2021 |url= https://www.billboard.com/charts/year-end/2021/top-billboard-200-albums/ |archive-date= December 3, 2021 |archive-url= https://web.archive.org/web/20211203104042/https://www.billboard.com/charts/year-end/2021/top-billboard-200-albums/ |url-status= live }}</ref>
+|73
+|-
+!scope="row"|US Top R&B/Hip-Hop Albums (''Billboard'')<ref>{{cite magazine |title= Year-End Charts: Top R&B/Hip-Hop Albums |magazine= Billboard |access-date= May 3, 2022 |url= https://www.billboard.com/charts/year-end/2021/top-r-and-b-hip-hop-albums/ |archive-date= December 2, 2021 |archive-url= https://web.archive.org/web/20211202151327/https://www.billboard.com/charts/year-end/2021/top-r-and-b-hip-hop-albums/ |url-status= live }}</ref>
+|52
+|}
+
+{|class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+
+!Chart (2022)
+!Position
+|-
+! scope="row"| Belgian Albums (Ultratop Flanders)<ref>{{cite web|url=https://www.ultratop.be/nl/annual.asp?year=2022&cat=a|title=Jaaroverzichten 2022|publisher=[[Ultratop]]|language=nl|access-date=January 13, 2023|archive-date=January 13, 2023|archive-url=https://web.archive.org/web/20230113102633/https://www.ultratop.be/nl/annual.asp?year=2022&cat=a|url-status=live}}</ref>
+| 79
+|-
+! scope="row"| Belgian Albums (Ultratop Wallonia)<ref>{{cite web|url=https://www.ultratop.be/fr/annual.asp?year=2022&cat=a|title=Rapports annuels 2022|publisher=[[Ultratop]]|language=fr|access-date=January 13, 2023|archive-date=January 13, 2023|archive-url=https://web.archive.org/web/20230113102645/https://www.ultratop.be/fr/annual.asp?year=2022&cat=a|url-status=live}}</ref>
+| 79
+|-
+! scope="row"| Dutch Albums (Album Top 100)<ref>{{cite web|url=https://dutchcharts.nl/jaaroverzichten.asp?year=2022&cat=a|title=Jaaroverzichten – Album 2022|website=dutchcharts.nl|language=nl|access-date=January 4, 2023|archive-date=January 3, 2023|archive-url=https://web.archive.org/web/20230103203712/https://dutchcharts.nl/jaaroverzichten.asp?year=2022&cat=a|url-status=live}}</ref>
+|36
+|-
+!scope="row"|US ''Billboard'' 200<ref>{{cite magazine |title= Billboard 200 Albums – Year-End 2022 |magazine= Billboard |access-date= December 3, 2022 |url= https://www.billboard.com/charts/year-end/2022/top-billboard-200-albums/ |archive-date= December 2, 2022 |archive-url= https://web.archive.org/web/20221202030432/https://www.billboard.com/charts/year-end/2022/top-billboard-200-albums/ |url-status= live }}</ref>
+|94
+|-
+!scope="row"|US Top R&B/Hip-Hop Albums (''Billboard'')<ref>{{cite magazine |title= Top R&B/Hip-Hop Albums – Year-End 2022 |magazine= Billboard |access-date= December 3, 2022 |url= https://www.billboard.com/charts/year-end/2022/top-r-and-b-hip-hop-albums/ |archive-date= December 21, 2022 |archive-url= https://web.archive.org/web/20221221045522/https://www.billboard.com/charts/year-end/2022/top-r-and-b-hip-hop-albums/ |url-status= live }}</ref>
+|65
+|}
+
+{|class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+
+!Chart (2023)
+!Position
+|-
+! scope="row"| Belgian Albums (Ultratop Flanders)<ref>{{cite web|url=https://www.ultratop.be/nl/annual.asp?year=2023&cat=a|title=Jaaroverzichten 2023|publisher=[[Ultratop]]|language=nl|access-date=January 7, 2024}}</ref>
+| 118
+|-
+! scope="row"| Belgian Albums (Ultratop Wallonia)<ref>{{cite web|url=https://www.ultratop.be/fr/annual.asp?year=2023&cat=a|title=Rapports annuels 2023|publisher=[[Ultratop]]|language=fr|access-date=January 7, 2024}}</ref>
+| 135
+|-
+! scope="row"| Dutch Albums (Album Top 100)<ref>{{cite web|url=https://dutchcharts.nl/jaaroverzichten.asp?year=2023&cat=a|title=Jaaroverzichten – Album 2023|website=dutchcharts.nl|language=nl|access-date=January 3, 2024}}</ref>
+| 60
+|-
+! scope="row"| US ''Billboard'' 200<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2023/top-billboard-200-albums/|title=Billboard 200 Albums – Year-End 2023|magazine=[[Billboard (magazine)|Billboard]]|access-date=November 23, 2023}}</ref>
+| 59
+|-
+! scope="row"| US Top R&B/Hip-Hop Albums (''Billboard'')<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2023/top-r-and-b-hip-hop-albums/|title=Top R&B/Hip-Hop Albums – Year-End 2023|magazine=[[Billboard (magazine)|Billboard]]|access-date=November 23, 2023}}</ref>
+| 36
+|}
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+
+! scope="col"| Chart (2024)
+! scope="col"| Position
+|-
+! scope="row"| Belgian Albums (Ultratop Flanders)<ref>{{cite web|url=https://www.ultratop.be/nl/annual.asp?year=2024&cat=a|title=Jaaroverzichten 2024|publisher=[[Ultratop]]|language=nl|access-date=January 3, 2025}}</ref>
+| 121
+|-
+! scope="row"| Belgian Albums (Ultratop Wallonia)<ref>{{cite web|url=https://www.ultratop.be/fr/annual.asp?year=2024&cat=a|title=Rapports annuels 2024|publisher=[[Ultratop]]|language=fr|access-date=January 3, 2025}}</ref>
+| 169
+|-
+! scope="row"| Dutch Albums (Album Top 100)<ref>{{cite web|url=https://dutchcharts.nl/jaaroverzichten.asp?year=2024&cat=a|title=Jaaroverzichten – Album 2024|website=dutchcharts.nl|language=nl|access-date=January 3, 2025}}</ref>
+| 55
+|-
+! scope="row"| US ''Billboard'' 200<ref>{{cite web|url=https://www.billboard.com/charts/year-end/2024/top-billboard-200-albums/|title=Billboard 200 Albums – Year-End 2024|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 30, 2024}}</ref>
+| 97
+|-
+! scope="row"| US Top R&B/Hip-Hop Albums (''Billboard'')<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2024/top-r-and-b-hip-hop-albums/|title=Top R&B/Hip-Hop Albums – Year-End 2024|magazine=[[Billboard (magazine)|Billboard]]|access-date=January 1, 2025}}</ref>
+| 42
+|}
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+! scope="col"| Chart (2025)
+! scope="col"| Position
+|-
+! scope="row"| Belgian Albums (Ultratop Flanders)<ref>{{cite web|url=https://www.ultratop.be/nl/annual.asp?year=2025&cat=a|title=Jaaroverzichten 2025|publisher=[[Ultratop]]|language=nl|access-date=January 9, 2026}}</ref>
+| 94
+|-
+! scope="row"| Belgian Albums (Ultratop Wallonia)<ref>{{cite web|url=https://www.ultratop.be/fr/annual.asp?year=2025&cat=a|title=Rapports annuels 2025|publisher=[[Ultratop]]|language=fr|access-date=January 9, 2026}}</ref>
+| 115
+|-
+! scope="row"| Dutch Albums (Album Top 100)<ref>{{cite web|url=https://dutchcharts.nl/jaaroverzichten.asp?year=2025&cat=a|title=Jaaroverzichten – Album 2025|publisher=[[MegaCharts]]|language=nl|access-date=December 31, 2025}}</ref>
+| 36
+|-
+! scope="row"| German Albums (Offizielle Top 100)<ref>{{cite web|url=https://www.offiziellecharts.de/charts/album-jahr/for-date-2025|title=Top 100 Album-Jahrescharts 2025|publisher=[[GfK Entertainment]]|language=de|access-date=December 8, 2025}}</ref>
+| 52
+|-
+! scope="row"| US ''Billboard'' 200<ref>{{Cite web|url=https://www.billboard.com/charts/year-end/2025/top-billboard-200-albums/|title=Year-End Charts: Billboard 200 Albums (2025)|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 9, 2025}}</ref>
+| 95
+|}
+
+{| class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Year-end chart performance}}
+! scope="col"| Chart (2026)
+! scope="col"| Position
+|-
+! scope="row"| Austrian Albums (Ö3 Austria)<ref>{{cite web|url=https://austriancharts.at/jahrescharts/alben/2026|title=Album-Jahreshitparade 2026|website=austriancharts.at|language=de|access-date=December 24, 2026}}</ref>
+| 13
+|-
+! scope="row"| German Albums (Offizielle Top 100)<ref>{{cite web|url=https://www.offiziellecharts.de/charts/album-jahr/for-date-2026|title=Offizielle Deutsche Charts – Top 100 Album-Jahrescharts – 2026|publisher=[[GfK Entertainment]]|language=de|access-date=December 16, 2026}}</ref>
+| 10
+|-
+! scope="row"| Japanese Hot Albums (''Billboard Japan'')<ref>{{cite web|url=https://www.billboard-japan.com/charts/detail?a=hot_albums_year&year=2026|title=Billboard Japan Hot Albums – 2026 Year-End|website=[[Billboard Japan]]|language=ja|access-date=December 13, 2026}}</ref>
+| 50
+|-
+! scope="row"| US ''Billboard'' 200<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2026/top-billboard-200-albums/|title=Billboard 200 Albums – Year-End 2026|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 1, 2026}}</ref>
+| 19
+|-
+! scope="row"| US Top R&B/Hip-Hop Albums (''Billboard'')<ref>{{cite magazine|url=https://www.billboard.com/charts/year-end/2026/top-r-and-b-hip-hop-albums/|title=Billboard Top R&B/Hip-Hop Albums – Year-End 2026|magazine=[[Billboard (magazine)|Billboard]]|access-date=December 1, 2026}}</ref>
+| 4
+|}
+{{col-end}}
+
+=== Decade-end charts ===
+{|class="wikitable sortable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Decade-end chart performance}}
+
+!scope="col"|Chart (1980–1989)
+!scope="col"|Position
+|-
+!scope="row"|Australia ([[Kent Music Report]])<ref name="auchart" />
+|3
+|-
+!scope="row"|Japan ([[Oricon]])<ref>{{cite book|title= Oricon Album Chart Book: Complete Edition 1970–2005 |year= 2006 |publisher= Oricon Entertainment |location= [[Roppongi, Minato, Tokyo|Roppongi, Tokyo]] |isbn= 4-87131-077-9}}</ref>
+|2
+|-
+!scope="row"|UK Albums ([[Official Charts Company|OCC]])<ref name="everyhit" />
+|3
+|}
+
+{|class="wikitable plainrowheaders" style="text-align:center"
+|+ {{Screen reader-only|Decade-end chart performance}}
+
+!scope="col"|Chart (2010–2019)
+!scope="col"|Position
+|-
+!scope="row"|UK Vinyl Albums (OCC)<ref>{{cite web |first= Justin |last= Myers |title= Official Top 100 biggest selling vinyl albums of the decade |publisher= [[Official Charts Company]] |date= December 14, 2019 |access-date= March 5, 2021 |url= https://www.officialcharts.com/chart-news/official-top-100-biggest-selling-vinyl-albums-of-the-decade__27798/ |archive-date= March 10, 2020 |archive-url= https://web.archive.org/web/20200310033722/https://www.officialcharts.com/chart-news/official-top-100-biggest-selling-vinyl-albums-of-the-decade__27798/ |url-status= live }}</ref>
+|align="center"|74
+|}
+
+== Certifications and sales ==
+{{Certification Table Top|caption={{Screen reader-only|Certifications and sales}}}}
+{{Certification Table Entry|region=Argentina|type=album|artist=Michael Jackson|title=Thriller|award=Diamond|certyear=2000|certref=<ref>{{cite web|title= Los premiados |publisher= [[Cámara Argentina de Productores de Fonogramas y Videogramas]] |url= http://www.capif.org.ar/default.asp?CodOp=DILP&CO=2 |url-status= dead |archive-url= https://web.archive.org/web/20050318194333/http://www.capif.org.ar/default.asp?CodOp=DILP&CO=2 |archive-date= March 18, 2005 |language= es}}</ref>|salesamount=576,779|salesref=<ref>{{cite news |first= Adriana |last= Franco |title= Nuevo galardón en la industria del disco |newspaper= [[La Nación (Argentina)|La Nación]] |date= October 27, 1999 |access-date= February 19, 2021 |url= https://www.lanacion.com.ar/espectaculos/nuevo-galardon-en-la-industria-del-disco-nid158931/ |language= es |archive-date= June 3, 2021 |archive-url= https://web.archive.org/web/20210603164627/https://www.lanacion.com.ar/espectaculos/nuevo-galardon-en-la-industria-del-disco-nid158931/ |url-status= live }}</ref>}}
+{{Certification Table Entry|region=Australia|type=album|artist=Michael Jackson|title=Thriller|award=Platinum|number=17|certyear=2023|access-date=May 3, 2023}}
+{{Certification Table Entry|region=Austria|type=album|artist=Jackson, Michael|title=Thriller|award=Platinum|number=8|relyear=1982|certyear=2008|access-date=July 17, 2020}}
+{{Certification Table Entry|region=Belgium|type=album|award=|artist=Michael Jackson|title=Thriller|nocert=true|salesamount=300,000|relyear=1982|salesref=<ref>{{cite magazine |first= Marc |last= Maes |title= Top-Seller Lotti Looks South |magazine= Billboard |date= January 20, 1996 |volume= 108 |issue= 3 |page= 39 |issn= 0006-2510 |url= https://books.google.com/books?id=3g4EAAAAMBAJ&q=%22300,000%22&pg=PA39 |access-date= November 1, 2020 |archive-date= February 23, 2023 |archive-url= https://web.archive.org/web/20230223084511/https://books.google.com/books?id=3g4EAAAAMBAJ&q=%22300,000%22&pg=PA39 |url-status= live }}</ref>|note=sales as of 1984}}
+{{Certification Table Entry|region=Brazil|artist=Michael Jackson|title=Thriller|type=album|award=|nocert=yes|relyear=1983|access-date=March 31, 2020|salesamount=2,000,000|salesref=<ref name="BrazilSalesMJ">{{cite journal |last1=Fernandez |first1=Alexandre |title=Michael Jackson: 50 anos |url=http://memoria.bn.gov.br/DocReader/893978/94473 |journal=Expresso Popular |access-date=July 8, 2024  |language=pt |date=August 29, 2008|page=24|edition=2.321}}</ref>|note=sales as of 2008}}
+{{Certification Table Entry|region=Canada|type=album|artist=Michael Jackson|title=Thriller|award=Diamond|number=3|relyear=1982|certyear=2022|access-date=December 15, 2022}}
+{{Certification Table Entry|region=Chile|type=album|award=|artist=Michael Jackson|title=Thriller|nocert=true|salesamount=40,000|relyear=1982|salesref=<ref>{{cite book |first= Eduardo |last= Berti |author-link= Eduardo Berti |year= 1994 |title= Rockología: Documentos de los '80 |publisher= Beas Ediciones |page= 70 |isbn= 9508341114 |via= [[Google Books]] |url-access= limited |url= https://books.google.com/books?id=S4NaAAAAMAAJ |quote= En Chile, donde Thriller de Michael Jackson había vendido 40 mil ejemplares hacia 1987, el disco Nada personal de Soda ya superaba las 60 mil copias |language= es |access-date= February 12, 2022 |archive-date= May 3, 2022 |archive-url= https://web.archive.org/web/20220503030921/https://books.google.com/books?id=S4NaAAAAMAAJ |url-status= live }}</ref>}}ndi
+{{Certification Table Entry|region=Colombia|type=album|award=|artist=Michael Jackson|title=Thriller|nocert=true|salesamount=300,000|relyear=1982|salesref=<ref>{{cite news |first= Andres |last= Zambrano D. |title= Jackson, De Vuelta al Futuro |newspaper= [[El Tiempo (Colombia)|El Tiempo]] |date= June 10, 1995 |access-date= May 3, 2022 |url= https://www.eltiempo.com/archivo/documento/MAM-342334 |language= es |archive-date= January 8, 2022 |archive-url= https://web.archive.org/web/20220108220600/https://www.eltiempo.com/archivo/documento/MAM-342334 |url-status= live }}</ref>}}
+{{Certification Table Entry|region=Denmark|type=album|artist=Michael Jackson|title=Thriller|award=Platinum|number=6|relyear=1982|certyear=2008|certref=<ref>{{cite web |title= Guld og platin i 2008 |publisher= [[IFPI Danmark]] |page= 40 |year= 2009 |access-date= July 2, 2021 |url= http://www.ifpi.dk/sites/default/files/2018-06/pladebranchen08.pdf |language= da |archive-date= July 9, 2021 |archive-url= https://web.archive.org/web/20210709183432/http://www.ifpi.dk/sites/default/files/2018-06/pladebranchen08.pdf |url-status= live }}</ref>}}
+{{Certification Table Entry|region=Denmark|type=album|artist=Michael Jackson|title=Thriller|award=Platinum|number=5|relyear=1982|certyear=2026|note=reissue|id=16582|access-date=February 18, 2026}}
+{{Certification Table Entry|region=Finland|type=album|artist=Michael Jackson|title=Thriller|award=Platinum|salesamount=119,061}}
+{{Certification Table Entry|region=France|type=album|artist=Michael Jackson|title=Thriller|award=Diamond|source=infodisc|certyear=1988|salesamount=3,500,000|salesref=<ref>{{Cite web|url=https://www.letelegramme.fr/soir/quel-est-le-disque-le-plus-vendu-en-france-de-tous-les-temps-25-09-2020-12625130.php|title=Quel est le disque le plus vendu en France de tous les temps ?|date=September 25, 2020|website=Le Telegramme|access-date=June 19, 2022|archive-date=June 19, 2022|archive-url=https://web.archive.org/web/20220619081428/https://www.letelegramme.fr/soir/quel-est-le-disque-le-plus-vendu-en-france-de-tous-les-temps-25-09-2020-12625130.php|url-status=live}}</ref>}}
+{{Certification Table Entry|region=Germany|type=album|artist=Michael Jackson|title=Thriller|award=Platinum|number=3|relyear=1982}}
+{{Certification Table Entry|region=Hong Kong|type=album|artist=Michael Jackson|title=Thriller|award=Platinum|relyear=1982|certyear=1984|salesamount=50,000|salesref=<ref>{{cite magazine |first= Christie |last= Leo |title= Hong Kong Readies Thriller |magazine= Billboard |volume= 99 |issue= 27 |page= 64 |date= July 4, 1987 |issn= 0006-2510 |access-date= May 28, 2020 |url= https://www.worldradiohistory.com/Archive-All-Music/Billboard/80s/1987/Billboard-1987-07-04.pdf |archive-date= February 23, 2023 |archive-url= https://web.archive.org/web/20230223084512/https://worldradiohistory.com/Archive-All-Music/Billboard/80s/1987/Billboard-1987-07-04.pdf |url-status= live }}</ref>}}
+{{Certification Table Entry|type=album|award=|region=India|artist=Michael Jackson|title=Thriller|nocert=yes|relyear=1982|salesamount=100,000|salesref=<ref name="Global">{{cite magazine |title= Michael Jackson Remains a Global Phenomenon |magazine= Billboard |date= July 2, 2009 |access-date= May 28, 2020 |url= http://www.billboard.com/articles/news/268216/michael-jackson-remains-a-global-phenomenon |archive-date= April 23, 2013 |archive-url= https://web.archive.org/web/20130423120818/http://www.billboard.com/articles/news/268216/michael-jackson-remains-a-global-phenomenon |url-status= live |quote= "more than 100,000 copies sold not including the millions more sold through unofficial releases" }}</ref>}}
+{{Certification Table Entry|region=Israel|type=album|title=Thriller|artist=Michael Jackson|award=Platinum|number=2|relyear=1982|salesamount=80,000|salesref=<ref name="M&M">{{cite magazine |title= Jackson Awarded for Israeli Success |magazine= [[Music & Media]] |volume= 10 |issue= 45 |page= 6 |date= November 6, 1993 |access-date= May 28, 2020 |url= https://worldradiohistory.com/UK/Music-and-Media/90s/1993/MM-1993-11-06.pdf |archive-date= February 23, 2023 |archive-url= https://web.archive.org/web/20230223084510/https://worldradiohistory.com/UK/Music-and-Media/90s/1993/MM-1993-11-06.pdf |url-status= live }}</ref>|certref=<ref name="M&M" />}}
+{{Certification Table Entry|type=album|award=|title=Thriller|artist=Michael Jackson|relyear=1982|region=Italy|nocert=yes|salesamount=1,000,000|salesref=<ref>{{cite web|title=Michael Jackson, il record di Thriller: re delle vendite|newspaper=[[Il Tempo]]|date=September 26, 2022|access-date=June 8, 2025|url=https://www.iltempo.it/blog/carlo-antini/2022/09/26/news/michael-jackson-record-thriller-re-vendite-album-bestseller-acdc-pink-floyd-33225434/|language=it}}</ref>}}
+{{Certification Table Entry|region=Italy|artist=Michael Jackson|title=Thriller|type=album|award=Platinum|number=5|note=sales + streams since 2009|relyear=2008|certyear=2026|id=14691|access-date=June 22, 2026}}
+{{Certification Table Entry|region=Japan|artist=Michael Jackson|title=Thriller (reissue)|type=album|award=Gold|certyear=1994|certmonth=3|relyear=1991|salesamount=2,500,000|salesref=<ref name="Global" />|access-date=July 21, 2022}}
+{{Certification Table Entry|region=Mexico|artist=Michael Jackson|title=Thriller|type=album|award=Diamond+Platinum+Gold|number=2|number2=2|relyear=1982|certyear=2022|access-date=April 22, 2022}}
+{{Certification Table Entry|region=Netherlands|type=album|artist=Michael Jackson|title=Thriller|award=Platinum|number=8|salesamount=2,000,000|salesref=<ref>{{Cite web |date=December 16, 2015 |title=Michael Jackson vestigt verkooprecord in Verenigde Staten |url=https://www.nu.nl/muziek/4183960/michael-jackson-vestigt-verkooprecord-in-verenigde-staten.html |access-date=April 10, 2025 |website=[[NU.nl]] |quote=In Nederland ging de plaat twee miljoen keer over de toonbank. Met meer dan een miljard verkochte albums is de King of Pop nog steeds de bestverkopende artiest ooit.}}</ref>}}
+{{Certification Table Entry|region=New Zealand|type=album|artist=Michael Jackson|title=Thriller|award=Platinum|number=12|relyear=1982|certyear=2009|source=archive}}
+{{Certification Table Entry|region=Norway|title=|artist=|type=|award=|nocert=true|salesamount=150,000|salesref=<ref name="Norwaysales">{{cite news|url=http://www.nystrom.no/okn/musikk/09.htm|title=9: Perfekt kommerskunst|work=[[Aftenposten]]|date=July 15, 1999|access-date=May 21, 2022|language=no|archive-date=August 2, 2002|archive-url=https://web.archive.org/web/20020802224135/http://www.nystrom.no/okn/musikk/09.htm|via=Nystrom|first=Asbjørn|last=Bakke}}</ref>}}
+{{Certification Table Entry|type=album|award=|region=Singapore|artist=Michael Jackson|title=Thriller|nocert=yes|relyear=1982|salesamount=25,000|salesref=<ref name="Singapore">{{cite magazine |url=https://books.google.com/books?id=ya8DAAAAMBAJ&pg=PA61|title=Michael Jackson's 'Bad' Top Seller In Singapore|magazine=Jet|access-date=June 14, 2024|date=October 26, 1987|page=61}}</ref>}}
+{{Certification Table Entry|region=South Africa|title=Thriller|artist=Michael Jackson|award=Platinum|number=3|type=album|relyear=1982|certyear=1984|certref=<ref name="MVHits">{{cite magazine |title= Music Video Hits South Africa |magazine= Billboard |volume= 96 |issue= 20 |page= 61 |issn= 0006-2510 |date= May 19, 1984 |access-date= May 28, 2020 |url= https://www.worldradiohistory.com/Archive-All-Music/Billboard/80s/1984/BB-1984-05-19.pdf |archive-date= February 23, 2023 |archive-url= https://web.archive.org/web/20230223084513/https://worldradiohistory.com/Archive-All-Music/Billboard/80s/1984/BB-1984-05-19.pdf |url-status= live }}</ref>|salesamount=120,000|salesref=<ref name="MVHits" />}}
+{{certification Table Entry|region=South Korea|type=album|title=Thriller|artist=Michael Jackson|relyear=1982|award=Platinum|number=4|nocert=yes|salesamount=50,000|salesref=<ref>{{cite web |title= 1984년 3월 21일 동아일보 :: 네이버 뉴스 라이브러리 ver 1.4.1 |date= March 21, 1984 |access-date= January 22, 2016 |url= http://newslibrary.naver.com/viewer/index.nhn?articleId=1984032100209212012&editNo=2&printCount=1&publishDate=1984-03-21&officeId=00020&pageNo=12&printNo=19220&publishType=00020 |language= ko |archive-date= January 7, 2016 |archive-url= https://web.archive.org/web/20160107042704/http://newslibrary.naver.com/viewer/index.nhn?articleId=1984032100209212012&editNo=2&printCount=1&publishDate=1984-03-21&officeId=00020&pageNo=12&printNo=19220&publishType=00020 |url-status= live }}</ref>}}
+{{Certification Table Entry|type=album|award=|region=Spain|artist=Michael Jackon|title=Thriller|salesamount=500,000|nocert=true|salesref=<ref>{{cite news|url=https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=722058&posicion=31&presentacion=pagina|title=Michael Jackson, "grammysimo"|last=Alejandro|first=Daniel|date=March 1, 1984|page=35|language=es|work=[[Diario de Burgos]]|access-date=December 5, 2023|archive-url=https://web.archive.org/web/20231204231639/https://prensahistorica.mcu.es/es/catalogo_imagenes/grupo.do?path=722058&posicion=31&presentacion=pagina|archive-date=December 4, 2023|url-status=dead}}</ref>}}
+{{Certification Table Entry|region=Sweden|type=album|artist=Michael Jackson|title=Thriller|award=Platinum|number=4|certyear=2008|relyear=1982}}
+{{Certification Table Entry|region=Switzerland|artist=Michael Jackson|title=Thriller|type=album|award=Platinum|number=6|relyear=1982}}
+{{Certification Table Entry|type=album|award=|title=Thriller|artist=Michael Jackson|relyear=1982|region=Taiwan|nocert=true|salesamount=140,000|salesref=<ref>{{Cite web |last=記者陳慧玲 |date=June 27, 2009 |title=歷年作品 他的歷史在台最賣 |url=https://ent.ltn.com.tw/news/paper/314466 |website=ent.ltn.com.tw |language=zh-TW|trans-title=His works over the years; his best-selling works in Taiwan.|access-date=May 19, 2026|archive-date=May 9, 2026|archive-url=https://web.archive.org/web/20260509033259/https://ent.ltn.com.tw/news/paper/314466|url-status=live}}</ref>|note=sales as of 2009}}
+{{Certification Table Entry|region=United Kingdom|artist=Michael Jackson|title=Thriller|type=album|award=Platinum|number=16|relyear=1982|id=3_143_12344|certyear=2026}}
+{{Certification Table Entry|region=United States|artist=Michael Jackson|title=Thriller|type=album|award=Platinum|number=34|relyear=1982|certyear=2021|access-date=November 2, 2026}}
+{{Certification Table Entry|region=Yugoslavia|type=album|award=|artist=Michael Jackson|title=Thriller|nocert=true|salesamount=112,000|relyear=1982|salesref=<ref>{{cite magazine |first= Mitja |last= Volvic |title= Pervasive Economic Slump Hits Yugoslav Industry Hard |magazine= Billboard |date= January 12, 1985 |volume= 97 |issue= 2 |page= 57 |issn= 0006-2510 |url= https://books.google.com/books?id=DiUEAAAAMBAJ&pg=PT98 |access-date= May 28, 2020 |archive-date= February 23, 2023 |archive-url= https://web.archive.org/web/20230223084513/https://books.google.com/books?id=DiUEAAAAMBAJ&pg=PT98 |url-status= live }}</ref>}}
+{{Certification Table Entry|region=Zimbabwe|type=album|award=|artist=Michael Jackson|title=Thriller|nocert=true|salesamount=8,000|relyear=1982|salesref=<ref>{{cite magazine |first= Glenn A. |last= Baker |title= Record Industry Resists Piracy in Zimbabwe |magazine= [[Billboard (magazine)|Billboard]] |date= December 19, 1987 |volume= 99 |issue= 51 |page= 59 |issn= 0006-2510 |url= https://worldradiohistory.com/Archive-All-Music/Billboard/80s/1987/Billboard-1987-12-19.pdf |access-date= February 15, 2022 |archive-date= June 24, 2021 |archive-url= https://web.archive.org/web/20210624024406/https://worldradiohistory.com/Archive-All-Music/Billboard/80s/1987/Billboard-1987-12-19.pdf |url-status= live }}</ref>}}
+{{Certification Table Summary}}
+{{Certification Table Entry|region=Europe|artist=Michael Jackson|title=Thriller|type=album|award=|nocert=true|salesamount=18,000,000|note=1982–1987 sales|salesref=<ref>{{cite magazine|url=https://books.google.com/books?id=4Li0JBWU6E0C&pg=PA146|magazine=[[Ebony (magazine)|Ebony]]|title=Michael Jackson ... continued|page=146|date=September 1987|via=Google Books|access-date=December 18, 2022|archive-date=February 23, 2023|archive-url=https://web.archive.org/web/20230223084512/https://books.google.com/books?id=4Li0JBWU6E0C&pg=PA146|url-status=live}}</ref>}}
+{{Certification Table Entry|region=Europe|artist=Michael Jackson|title=Thriller|type=album|award=Platinum|certyear=2009|note=For sales in 2009}}
+{{Certification Table Entry|region=International|title=Thriller|artist=Michael Jackson|type=album|award=|nocert=true|salesamount=27,000,000|salesref=<ref name="international"/>|note=1982–1991 sales}}
+{{Certification Table Entry|region=Worldwide|title=|artist=|type=|award=|nocert=true|salesamount=70,000,000|salesref=<ref name="bbc" />}}
+{{Certification Table Bottom|streaming=yes}}
+
+== Release history ==
+{| class="wikitable sortable plainrowheaders"
+|+ {{Screen reader-only|Release dates and formats}}
+! scope="col"| Region
+! scope="col"| Date
+! scope="col"| Edition(s)
+! scope="col"| Format(s)
+! scope="col"| Label(s)
+! scope="col"| {{Ref.}}
+|-
+! scope="row"| United States
+| rowspan="4"| November 29, 1982
+| rowspan="3"| Standard
+| rowspan="3"| {{flatlist|
+* [[Phonograph record|LP]]
+* [[Cassette tape (format)|Cassette]]
+}}
+| [[Epic Records|Epic]]
+| align="center"| <ref name="Bb6Nov82"/>
+|-
+! scope="row"| United Kingdom
+| rowspan="2"| {{hlist|Epic|[[CBS Records International|CBS]]}}
+| align="center"| <ref>{{cite web |title=Regional: New Albums |url=https://www.worldradiohistory.com/UK/Record-Business-UK/1982/Record-Business-1982-11-29-S-OCR.pdf |publisher=Record Business |access-date=September 6, 2025 |pages=13 |date=November 29, 1982|via=worldradiohistory.com}}</ref>
+|-
+! scope="row"| Various
+| align="center"| <ref name="Bb29Nov2012"/>
+|-
+! scope="row"| Japan
+| {{hlist|Standard|Limited}}
+| {{flatlist|
+* LP
+* Cassette
+* [[Picture disc]]
+}}
+| [[Epic Records Japan|Epic]]/[[Sony Music Entertainment Japan|Sony]]
+| align="center"| <ref>{{Cite AV media notes |title=Thriller |title-link=Thriller (album) |others=[[Michael Jackson]] |date=1982 |type=booklet |publisher=[[Epic Records Japan|Epic]]/[[Sony Music Entertainment Japan|Sony]] |id=28・3P-455 }}</ref>
+|-
+! scope="row"| Various
+| 1983
+| Standard
+| rowspan="3"| [[Compact disc|CD]]
+| {{hlist|Epic|CBS}}
+| align="center"| <ref>{{Cite AV media notes |title=Thriller |title-link=Thriller (album) |others=[[Michael Jackson]] |date=1983 |type=booklet |publisher=[[Epic Records|Epic]] |id=EK 38112 }}</ref>
+|-
+! scope="row" rowspan="2"| Japan
+| October 26, 1988
+| [[Bad (tour)|Tour Edition]]
+| Epic/Sony
+| align="center"| <ref>{{cite web |title=スリラー {{!}} マイケル・ジャクソン |url=https://www.oricon.co.jp/prof/160291/products/10177/1/ |website=Oricon |access-date=September 6, 2025}}</ref>
+|-
+| July 25, 1991
+| Standard
+| {{hlist|Epic|Sony Japan}}
+| align="center"| <ref>{{cite web |title=スリラー {{!}} マイケル・ジャクソン |url=https://www.oricon.co.jp/prof/160291/products/104476/1/ |website=Oricon |access-date=September 6, 2025}}</ref>
+|-
+! scope="row"| Japan
+| April 1, 2000
+| Reissue
+| [[Super Audio CD|SACD]]
+| {{hlist|Epic|Sony Japan}}
+| align="center"| <ref>{{cite web |title=スリラー {{!}} マイケル・ジャクソン |url=https://www.oricon.co.jp/prof/160291/products/108627/1/ |website=Oricon |access-date=September 6, 2025}}</ref>
+|-
+! scope="row"| Various
+| October 16, 2001
+| rowspan="2"| Special (re-issue){{ref|a|[a]}}
+| {{hlist|CD|Gold CD|Cassette}}
+| {{hlist|Epic|[[Legacy Recordings|Legacy]]|Sony|MJJ}}
+| align="center"| <ref name="d007"/>
+|-
+! scope="row"| Japan
+| October 31, 2001
+| {{hlist|CD|Gold CD}}
+| {{hlist|Epic|Sony Japan|MJJ}}
+| align="center"| <ref>{{cite web |title=スリラー {{!}} マイケル・ジャクソン |url=https://www.oricon.co.jp/prof/160291/products/432855/1/ |website=Oricon |access-date=September 6, 2025}}</ref>
+|-
+! scope="row"| Various
+| February 8, 2008
+| rowspan="2"| {{hlist|''[[Thriller 25]]''|25th Anniversary|Deluxe{{ref|b|[b]}}}}
+| rowspan="2"| {{hlist|CD|LP|[[DVD]]|[[Music download|Digital download]]}}
+| {{hlist|Epic|Legacy|MJJ}}
+| align="center"| <ref name="Reuters"/><ref>{{cite web | title=25 Years Later, Jackson's 'Thriller' Remains the One to Beat | website=ABC News | date=February 12, 2008 | url=https://abcnews.com/Entertainment/BlackHistory/story?id=4278280&page=1 | access-date=September 4, 2025}}</ref>
+|-
+! scope="row"| Japan
+| February 20, 2008
+| {{hlist|Epic|Sony Japan|MJJ}}
+| align="center"| <ref>{{cite web |title=スリラー25周年記念リミテッド・デラックス・エディション {{!}} マイケル・ジャクソン |url=https://www.oricon.co.jp/prof/160291/products/750071/1/ |website=Oricon |access-date=September 6, 2025}}</ref>
+|-
+! scope="row"| Various
+| rowspan="2"| November 18, 2022
+| Audiophile Edition{{ref|c|[c]}}
+| {{hlist | Hybrid SACD | LP}}
+| {{hlist |[[Mobile Fidelity Sound Lab]]|Epic}}
+| align="center"| <ref name="e342">{{cite web | last=Scott | first=Tone | title=Full analysis on Mobile Fidelity's 40th Anniversary 'Thriller' Ultradisc One-Step and UHR remasters | website=Goldmine Magazine: Record Collector & Music Memorabilia | date=December 12, 2022 | url=https://www.goldminemag.com/columns/adventures-of-a-music-collector/full-analysis-on-mobile-fidelity-40th-anniversary-thriller-ultradisc-one-step-and-uhr-remasters/ | access-date=September 5, 2025}}</ref>
+|-
+! scope="row"| Various
+| {{hlist|''[[Thriller 40]]''|40th Anniversary|Deluxe{{ref|b|[b]}}}}
+| {{hlist|CD|LP|Digital download|[[Streaming media|Streaming]]}}
+| {{hlist|Epic|Legacy|MJJ}}
+| align="center"| <ref name="Sinclair 2022"/><ref name="u284">{{cite web | last=Aswad | first=Jem | title=Michael Jackson's 'Thriller 40' Anniversary Edition Due in the Fall: Unreleased Tracks, Other 'Surprises' | website=Variety | date=May 16, 2022 | url=https://variety.com/2022/music/news/michael-jackson-thriller-40-anniversary-unreleased-tracks-1235267669/#:~:text=Sony%20Music%20and%20the%20estate%20of%20Michael,which%20features%20several%20songs%20from%20the%20album. | access-date=September 4, 2025}}</ref>
+|}
+
+'''Notes'''
+* <sup>{{note|a|[a]}}</sup> part of a re-issue promotion of solo albums released under Epic.
+* <sup>{{note|b|[b]}}</sup> deluxe edition available exclusively on digital platforms.
+* <sup>{{note|c|[c]}}</sup> sourced from the original master tapes.
+
+== See also ==
+{{div col|colwidth=35em}}
+* [[Behind the Mask (song)|"Behind the Mask" (song)]]
+* [[List of 1980s albums considered the best]]
+* [[List of best-selling albums]]
+* [[List of best-selling albums by country]]
+* [[List of best-selling albums in Argentina]]
+* [[List of best-selling albums in Australia]]
+* [[List of best-selling albums in Austria]]
+* [[List of best-selling albums in Belgium]]
+* [[List of best-selling albums in Brazil]]
+* [[List of best-selling albums in Canada]]
+* [[List of best-selling albums in Colombia]]
+* [[List of best-selling albums in Europe]]
+* [[List of best-selling albums in Finland]]
+* [[List of best-selling albums in France]]
+* [[List of best-selling albums in Germany]]
+* [[List of best-selling albums in Italy]]
+* [[List of best-selling albums in Japan]]
+* [[List of best-selling albums in Mexico]]
+* [[List of best-selling albums in the Netherlands]]
+* [[List of best-selling albums in New Zealand]]
+* [[List of best-selling albums in Spain]]
+* [[List of best-selling albums in the United Kingdom]]
+* [[List of best-selling albums in the United States]]
+* [[List of diamond-certified albums in Argentina]]
+* [[List of diamond-certified albums in Canada]]
+* [[List of number-one dance singles of 1983 (U.S.)]]
+{{div col end}}
+
+== Notes ==
+{{Reflist|group=nb}}
+
+==References==
+{{Reflist}}
+
+=== Bibliography ===
+{{Refbegin|30em}}
+* {{cite book|first=Geoff|last=Brown|year=1996|title=The Complete Guide to the Music of Michael Jackson & The Jackson Family|publisher=[[Omnibus Press]]|location=New York City, New York|isbn=0-7119-5303-1}}
+* {{cite book|first=Lisa|last=Campbell|year=1993|title=Michael Jackson: The King of Pop|publisher=Branden|isbn=0-8283-1957-X}}
+* {{cite book|first=Michael Eric|last=Dyson|year=1993|title=Reflecting Black: African-American Cultural Criticism|publisher=[[University of Minnesota Press]]|isbn=0-8166-2141-1|url=https://books.google.com/books?id=i2KNkKojBHIC|access-date=April 26, 2017|archive-date=February 23, 2023|archive-url=https://web.archive.org/web/20230223084550/https://books.google.com/books?id=i2KNkKojBHIC|url-status=live}}
+* {{cite book|first=Craig|last=Halstead|year=2007|title=Michael Jackson: For the Record|publisher=Authors OnLine|isbn=978-0-7552-0267-6}}
+* {{cite AV media notes|last=George|first=Nelson|author-link=Nelson George|year=2004|title=[[Michael Jackson: The Ultimate Collection]]|type=booklet |publisher=[[Sony BMG]]}}
+* {{cite book|first=J. Randy|last=Taraborrelli|author-link=J. Randy Taraborrelli|year=2004|title=The Magic and the Madness|publisher=Headline|location=Terra Alta, WV|isbn=0-330-42005-4}}
+{{Refend}}
+
+== External links ==
+* {{Discogs master}}
+* {{MBrgID}}
+
+{{Thriller (album)|state=expanded}}
+{{Michael Jackson}}
+{{Quincy Jones}}
+{{Navboxes
+| title = Awards for ''Thriller''
+| titlestyle = background: lightblue
+| list1 =
+{{Brit British Album}}
+{{Grammy Award for Album of the Year 1980s}}
+{{Grammy Award for Best Male Pop Vocal Performance}}
+}}
+{{Billboard Year-End number one albums 1970–1989}}
+{{UK best-selling albums (by year) 1970–1989}}
+{{Authority control}}
+
+[[Category:1982 albums]]
+[[Category:Michael Jackson albums]]
+[[Category:Epic Records albums]]
+[[Category:Albums produced by Michael Jackson]]
+[[Category:Albums produced by Quincy Jones]]
+[[Category:Albums recorded at Westlake Recording Studios]]
+[[Category:Brit Award for British Album of the Year]]
+[[Category:Grammy Hall of Fame Award recipients]]
+[[Category:Grammy Award for Album of the Year]]
+[[Category:Grammy Award for Best Engineered Album, Non-Classical]]
+[[Category:Grammy Award for Best Male Pop Vocal Performance]]
+[[Category:United States National Recording Registry albums]]
+[[Category:World record holders]]
+[[Category: Synth-pop albums by American artists]]
+[[Category:Dolby Atmos albums]]

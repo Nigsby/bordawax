@@ -7,7 +7,20 @@
     "directory": ".",
     "binding": "ASSETS",
     // Only the API runs the Worker first; every other path is served straight from static assets.
-    "run_worker_first": ["/api/*", "/album/*", "/list/*", "/sitemap.xml"]
+    "run_worker_first": ["/api/*", "/album/*", "/list/*", "/sitemap.xml", "/media/*"]
+  },
+  // Album covers, served at /media/covers/<hash>.<ext> (keys are content-hashed, so cached forever).
+  "r2_buckets": [
+    {
+      "binding": "COVERS",
+      "bucket_name": "bordawax-covers"
+    }
+  ],
+  // Album imports started from Admin → Imports run in the queue consumer (src/worker.js),
+  // one at a time so Wikipedia and iTunes see polite, sequential requests.
+  "queues": {
+    "producers": [{ "binding": "IMPORT_QUEUE", "queue": "bordawax-imports" }],
+    "consumers": [{ "queue": "bordawax-imports", "max_batch_size": 1, "max_retries": 2 }]
   },
   "d1_databases": [
     {
