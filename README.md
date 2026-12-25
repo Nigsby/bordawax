@@ -113,7 +113,7 @@ Signed-in users can post public, plain-text comments (1–1000 characters) on an
 Admins (`users.is_admin = 1`) get **Admin** in the account menu, `#/admin/<tab>`:
 
 - **Submissions**: approve or reject suggested albums; rebuild the Community ranking.
-- **Imports**: approved submissions waiting for `scripts/import_albums.py`, with the commands to run locally.
+- **Imports**: approved albums with their import status, errors and warnings; **Import** / **Retry**.
 - **Comments**: recent or reported (`#/admin/comments/reported`); remove with a reason, restore, or keep (mark reviewed).
 - **Users**: search by handle or name (`#/admin/users/<query>`), see comment counts and recent comments, block or unblock commenting.
 
