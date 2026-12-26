@@ -1,0 +1,93 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[Stevie Wonder]]
+}}
+
+==Track listing==
+{{tracklisting
+|headline=Side one
+|all_writing=[[Stevie Wonder]], unless otherwise noted
+|title1=[[You Are the Sunshine of My Life]]
+|length1=2:58
+|title2=Maybe Your Baby
+|length2=6:45
+|title3=[[You and I (We Can Conquer the World)]]
+|length3=4:39
+|title4=Tuesday Heartbreak
+|length4=3:09
+|title5=You've Got It Bad Girl
+|length5=4:55
+|writer5= {{flatlist|
+*Wonder
+*[[Yvonne Wright]]
+}}
+|total_length=22:13
+}}
+{{tracklisting
+|headline=Side two
+|title1=[[Superstition (song)|Superstition]]
+|length1=4:26
+|title2=Big Brother
+|length2=3:35
+|title3=Blame It on the Sun
+|length3=3:28
+|writer3= {{flatlist|*Wonder
+*[[Syreeta Wright]]}}
+|title4=Lookin' for Another Pure Love
+|length4=4:45
+|writer4= {{flatlist|*Wonder
+*S. Wright}}
+|title5=[[I Believe (When I Fall in Love It Will Be Forever)]]
+|length5=4:48
+|writer5= {{flatlist|*Wonder
+*Y. Wright}}
+|total_length=21:16
+}}
+
+
+
+==Personnel==
+'''"You Are the Sunshine of My Life"'''
+*{{small|Stevie Wonder – lead vocal, background vocal, [[Fender Rhodes]], drums}}
+*{{small|[[Jim Gilstrap]] – first lead vocal, background vocal}}
+*{{small|Lani Groves – second lead vocal, background vocal}}
+*{{small|Gloria Barley – background vocal}}
+*{{small|Scott Edwards – electric bass}}
+*{{small|Daniel Ben Zebulon – congas}}
+*{{small|Uncredited - horn section}}
+'''"Maybe Your Baby"'''
+*{{small|Stevie Wonder – lead vocal, background vocal, [[Hohner Clavinet]], drums, [[Moog bass]]}}
+*{{small|[[Ray Parker Jr.]] – electric guitar}}
+'''"You and I (We Can Conquer the World)"'''
+*{{small|Stevie Wonder – lead vocal, piano, [[T.O.N.T.O. synthesizer]], Moog bass}}
+'''"Tuesday Heartbreak'''"
+*{{small|Stevie Wonder – lead vocal, background vocal, Fender Rhodes, Hohner Clavinet, drums, Moog bass}}
+*{{small|[[Deniece Williams]] – background vocal}}
+*{{small|Shirley Brewer – background vocal}}
+*{{small|[[David Sanborn]] – alto saxophone}}
+'''"You've Got It Bad Girl"'''
+*{{small|Stevie Wonder – lead vocal, background vocal, Fender Rhodes, drums, Moog bass, T.O.N.T.O. synthesizer}}
+*{{small|Jim Gilstrap – background vocal}}
+*{{small|Lani Groves – background vocal}}
+*{{small|Daniel Ben Zebulon – congas}}
+'''"Superstition"'''
+*{{small|Stevie Wonder – lead vocal, Hohner Clavinet, drums, Moog bass}}
+*{{small|[[Trevor Lawrence (musician)|Trevor Lawrence]] – tenor saxophone}}
+*{{small|Steve Madaio – trumpet}}
+'''"Big Brother"'''
+*{{small|Stevie Wonder – lead vocals, Hohner Clavinet, drums/percussion, harmonica, Moog bass}}
+'''"Blame It on the Sun"'''
+*{{small|Stevie Wonder – lead vocal, background vocal, piano, harpsichord, drums, Moog bass, T.O.N.T.O. synthesizer}}
+*{{small|Jim Gilstrap – background vocal}}
+*{{small|Lani Groves – background vocal}}
+'''"Lookin' for Another Pure Love"'''
+*{{small|Stevie Wonder – lead vocal, background vocal, Fender Rhodes, drums, Moog bass}}
+*{{small|Debra Wilson – background vocal}}
+*{{small|Shirley Brewer – background vocal}}
+*{{small|Loris Harvin (Delores Harvin) – background vocal}}
+*{{small|[[Jeff Beck]] – electric guitar}}
+*{{small|[[Buzz Feiten]] (Howard "Buzz" Feiten) – electric guitar}}
+'''"I Believe (When I Fall in Love It Will Be Forever)"'''
+*{{small|Stevie Wonder – lead vocal, background vocal, piano, Hohner Clavinet, drums, Moog bass}}
+
+

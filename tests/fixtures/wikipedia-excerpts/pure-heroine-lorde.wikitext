@@ -1,0 +1,81 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[Lorde]]
+}}
+
+==Track listing==
+All tracks written by [[Lorde|Ella Yelich-O'Connor]] and [[Joel Little]], and produced by Little, except where noted.
+{{Track listing
+| all_writing = 
+| headline = ''Pure Heroine''&nbsp;– {{nobold|Standard version}}
+| title1 = [[Tennis Court (song)|Tennis Court]]
+| length1 = 3:18
+| title2 = 400 Lux
+| length2 = 3:54
+| title3 = [[Royals (Lorde song)|Royals]]
+| length3 = 3:10
+| title4 = [[Ribs (song)|Ribs]]
+| length4 = 4:18
+| title5 = [[Buzzcut Season]]
+| length5 = 4:06
+| title6 = [[Team (Lorde song)|Team]]
+| note6 = {{small|producers: Little, Yelich-O'Connor{{ref|a|[a]}}}}
+| length6 = 3:13
+| title7 = [[Glory and Gore]]
+| length7 = 3:30
+| title8 = Still Sane
+| length8 = 3:08
+| title9 = White Teeth Teens
+| length9 = 3:36
+| title10 = A World Alone
+| note10 = {{small|producers: Little, Yelich-O'Connor{{ref|a|[a]}}}}
+| length10 = 4:54
+| total_length = 37:07
+}}
+{{Track listing
+| headline = ''Pure Heroine''&nbsp;– {{nobold|Japanese version (bonus tracks)}}<ref>{{cite web |url=http://tower.jp/item/3351720 |title=ピュア･ロイン Lorde |trans-title=Pure Heroine Lorde |publisher=Tower Records |language=ja |access-date=9 January 2014 |archive-date=3 March 2016 |archive-url=https://web.archive.org/web/20160303185605/http://tower.jp/item/3351720 |url-status=live }}</ref>
+| title11 = Bravado
+| length11 = 3:41
+| title12 = [[Swingin Party]]
+| note12 = {{small|writer: [[Paul Westerberg]]}}
+| length12 = 3:42
+| title13 = Bravado
+| note13 = {{small|Fffrrannno remix}}
+| length13 = 3:43
+| total_length = 48:13
+}}
+{{Track listing
+| headline = ''Pure Heroine''&nbsp;– {{nobold|Digital extended version (bonus tracks)}}<ref>{{cite web|url=https://itunes.apple.com/us/album/pure-heroine-extended/id773618496|title=Pure Heroine (Extended)|publisher=iTunes Store|date=13 December 2013|access-date=14 December 2013|archive-date=12 October 2014|archive-url=https://web.archive.org/web/20141012223829/https://itunes.apple.com/us/album/pure-heroine-extended/id773618496|url-status=dead}}</ref>
+| total_length = 56:32
+| title11 = [[No Better]]{{ref|b|[b]}}
+| length11 = 2:50
+| title12 = [[Bravado (song)|Bravado]]
+| length12 = 3:41
+| title13 = Million Dollar Bills
+| length13 = 2:18
+| title14 = [[The Love Club (song)|The Love Club]]
+| length14 = 3:21
+| title15 = Biting Down
+| length15 = 3:33
+| title16 = Swingin Party
+| note16 = {{small|writer: Westerberg}}
+| length16 = 3:42
+}}
+
+'''Notes'''
+* {{sup|{{note|a|[a]}}}} signifies an additional producer
+* {{sup|{{note|b|[b]}}}} "No Better" was an [[iTunes Store|iTunes]] and [[Apple Music]] exclusive from 2013–2021.
+
+
+
+==Personnel==
+Credits adapted from the liner notes of ''Pure Heroine''.<ref>{{cite AV media notes |title=Pure Heroine |type=CD liner notes |others=[[Lorde]] |year=2013 |publisher=[[Universal Music Group|Universal Music New Zealand]] |id=3751900}}</ref>
+
+* [[Lorde|Ella Yelich-O'Connor]] – vocals, additional production {{small|(tracks 5, 6 and 10)}}
+* [[Joel Little]] – production, mixing, engineering, instrumentation
+* Stuart Hawkes – mastering
+* Charles Howells – photography
+* Mario Hugo – design, illustration
+* Ania Nowak – design support
+
+

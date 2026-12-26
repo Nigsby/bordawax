@@ -1,0 +1,154 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[Patti Smith]]
+}}
+
+==Track listing==
+{{Track listing
+| headline      = Side one
+| title1        = Gloria
+| note1         = part one: "In Excelsis Deo" / part two: "[[Gloria (Them song)#Patti Smith version|Gloria (Version)]]"
+| writer1       = {{hlist|[[Patti Smith]] (part one)|[[Van Morrison]] (part two)}}
+| length1       = 5:54
+| title2        = [[Redondo Beach (song)|Redondo Beach]]
+| writer2       = {{hlist|Smith|[[Richard Sohl]]|[[Lenny Kaye]]}}
+| length2       = 3:24
+| title3        = Birdland
+| writer3       = {{hlist|Smith|Sohl|Kaye|[[Ivan Král]]}}
+| length3       = 9:16
+| title4        = [[Free Money (song)|Free Money]]
+| writer4       = {{hlist|Smith|Kaye}}
+| length4       = 3:47
+| total_length  = 22:21
+}}
+{{Track listing
+| headline      = Side two
+| title1        = Kimberly
+| writer1       = {{hlist|Smith|[[Allen Lanier]]|Král}}
+| length1       = 4:26
+| title2        = Break It Up
+| writer2       = {{hlist|Smith|[[Tom Verlaine]]}}
+| length2       = 4:05
+| title3        = Land
+| note3         = part one: "Horses" / part two: "[[Land of a Thousand Dances]]" / part three: "La Mer(de)"
+| writer3       = {{hlist|Smith (parts one and three)|[[Chris Kenner]] (part two)|[[Fats Domino|Antoine Domino]] (part two)}}
+| length3       = 9:36
+| title4        = Elegie
+| writer4       = {{hlist|Smith|Lanier}}
+| length4       = 2:42
+| total_length  = 20:49
+}}
+
+{{Track listing
+| headline      = CD reissue bonus track
+| title9        = [[My Generation]]
+| note9         = live at the [[Agora Theatre and Ballroom|Agora]], Cleveland, Ohio, January 26, 1976
+| writer9       = [[Pete Townshend]]
+| length9       = 3:16
+| total_length  = 46:09
+}}
+
+{{Track listing
+| headline      = ''Horses/Horses'' live bonus disc
+| title1        = Gloria
+| note1         = part one: "In Excelsis Deo" / part two: "Gloria (Version)"
+| writer1       = {{hlist|Smith (part one)|Morrison (part two)}}
+| length1       = 7:00
+| title2        = Redondo Beach
+| writer2       = {{hlist|Smith|Sohl|Kaye}}
+| length2       = 4:29
+| title3        = Birdland
+| writer3       = {{hlist|Smith|Sohl|Kaye|Král}}
+| length3       = 9:52
+| title4        = Free Money
+| writer4       = {{hlist|Smith|Kaye}}
+| length4       = 5:29
+| title5        = Kimberly
+| writer5       = {{hlist|Smith|Lanier|Král}}
+| length5       = 5:29
+| title6        = Break It Up
+| writer6       = {{hlist|Smith|Verlaine}}
+| length6       = 5:23
+| title7        = Land
+| note7         = part one: "Horses" / part two: "Land of a Thousand Dances" / part three: "La Mer(de)"
+| writer7       = {{hlist|Smith (parts one and three)|Kenner (part two)}}
+| length7       = 17:35
+| title8        = Elegie
+| writer8       = {{hlist|Smith|Lanier}}
+| length8       = 4:59
+| title9        = My Generation
+| writer9       = Townshend
+| length9       = 6:59
+| total_length  = 67:15
+}}
+
+{{Track listing
+| headline      = 50th anniversary edition bonus disc
+| title1        = Gloria
+| note1         = [[RCA Records|RCA]] demo; part one: "In Excelsis Deo" / part two: "Gloria (Version)"
+| writer1       = {{hlist|Smith (part one)|Morrison (part two)}}
+| length1       = 6:20
+| title2        = Redondo Beach
+| note2         = RCA demo
+| writer2       = {{hlist|Smith|Sohl|Kaye}}
+| length2       = 3:46
+| title3        = Birdland
+| note3         = alternate take
+| writer3       = {{hlist|Smith|Sohl|Kaye|Král}}
+| length3       = 5:54
+| title4        = Snowball
+| note4         = outtake
+| writer4       = {{hlist|Smith|Kaye}}
+| length4       = 3:14
+| title5        = Kimberly
+| note5         = alternate take
+| writer5       = {{hlist|Smith|Lanier|Král}}
+| length5       = 4:11
+| title6        = Break It Up
+| note6         = alternate take
+| writer6       = {{hlist|Smith|Verlaine}}
+| length6       = 3:44
+| title7        = Distant Fingers
+| note7         = outtake
+| writer7       = {{hlist|Smith|Lanier}}
+| length7       = 3:46
+| title8        = [[The Hunter Gets Captured by the Game]]
+| note8         = outtake
+| writer8       = [[Smokey Robinson]]
+| length8       = 2:56
+| title9        = We Three
+| note9         = outtake
+| writer9       = Smith
+| length9       = 4:34
+| total_length  = 38:25
+}}
+
+'''Notes'''
+* On CD reissues of the album, Chris Kenner is credited as the sole writer of part two of "Land" ("Land of a Thousand Dances").<ref>{{cite AV media notes |title=Horses |others=Patti Smith |publisher=Arista Records |year=1996 |id=07822-18827-2 |type=liner notes}}</ref>
+
+
+
+==Personnel==
+Credits are adapted from the album's liner notes.<ref name="2005Notes"/><ref>{{cite AV media notes |title=Horses |others=Patti Smith |publisher=Arista Records |year=1975 |id=AL 4066 |type=liner notes}}</ref>
+
+{{columns-start}}
+'''Band'''
+* [[Patti Smith]]{{nbsp}}– vocals
+* [[Jay Dee Daugherty]]{{nbsp}}– drums
+* [[Lenny Kaye]]{{nbsp}}– lead guitar
+* [[Ivan Král]]{{nbsp}}– guitar, bass
+* [[Richard Sohl]]{{nbsp}}– piano
+
+{{column}}
+'''Additional personnel'''
+* [[John Cale]]{{nbsp}}– production
+* Frank D'Augusta{{nbsp}}– [[audio engineer|engineering]] (assistant)
+* Bob Heimall{{nbsp}}– design
+* Bernie Kirsh{{nbsp}}– engineering, [[mastering (audio)|mastering]]
+* [[Allen Lanier]]{{nbsp}}– guitar on "Elegie"
+* [[Bob Ludwig]]{{nbsp}}– mastering
+* [[Robert Mapplethorpe]]{{nbsp}}– photography
+* [[Tom Verlaine]]{{nbsp}}– guitar on "Break It Up"
+{{columns-end}}
+
+

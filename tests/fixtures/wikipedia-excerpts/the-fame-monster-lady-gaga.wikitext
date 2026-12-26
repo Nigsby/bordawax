@@ -1,0 +1,117 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[Lady Gaga]]
+}}
+
+== Track listing ==
+{{Track listing
+| headline      = ''The Fame Monster'' track listing<ref name="deluxetracklist">{{cite web|url=https://www.allmusic.com/album/release/the-fame-monster-deluxe-edition-mr0002856256|title=Lady Gaga – The Fame Monster (Deluxe Edition)|website=[[AllMusic]]|archive-url=https://web.archive.org/web/20160515223719/http://www.allmusic.com/album/release/the-fame-monster-deluxe-edition-mr0002856256|archive-date=May 15, 2016|access-date=May 15, 2016|url-status=dead}}</ref><ref>{{cite web|url=https://www.amazon.com/dp/B002W6Z0UK|title=Lady Gaga: The Fame Monster|website=[[Amazon (company)|Amazon]]|location=United States|access-date=December 30, 2016|url-status=live|archive-url=https://web.archive.org/web/20110303045618/http://www.bravado.de/p6-i0602527291567/lady-gaga/the-fame-monster-8-track-/index.html|archive-date=March 3, 2011}}</ref>
+| extra_column  = Producer(s)
+| total_length  = 34:15
+| title1        = [[Bad Romance]]
+| writer1       = {{hlist|[[RedOne]]|[[Lady Gaga]]}}
+| extra1        = {{hlist|RedOne|Gaga{{ref|a|[a]}}}}
+| length1       = 4:54
+| title2        = [[Alejandro (song)|Alejandro]]
+| writer2       = {{hlist|RedOne|Gaga}}
+| extra2        = {{hlist|RedOne|Gaga{{ref|a|[a]}}}}
+| length2       = 4:34
+| title3        = [[Monster (Lady Gaga song)|Monster]]
+| writer3       = {{hlist|RedOne|Gaga|[[Space Cowboy (musician)|Space Cowboy]]}}
+| extra3        = {{hlist|RedOne|Gaga{{ref|a|[a]}}}}
+| length3       = 4:10
+| title4        = [[Speechless (Lady Gaga song)|Speechless]]
+| writer4       = Gaga
+| extra4        = {{hlist|[[Ron Fair]]|Gaga{{ref|a|[a]}}|Tal Herzberg{{ref|a|[a]}}}}
+| length4       = 4:31
+| title5        = [[Dance in the Dark]]
+| writer5       = {{hlist|Gaga|[[Fernando Garibay]]|}}
+| extra5        = {{hlist|Garibay|Gaga{{ref|a|[a]}}}}
+| length5       = 4:49
+| title6        = [[Telephone (song)|Telephone]]
+| note6         = featuring [[Beyoncé]]
+| writer6       = {{hlist|Gaga|[[Rodney Jerkins]]|[[LaShawn Daniels]]|Lazonate Franklin|Beyoncé}}
+| extra6        = {{hlist|Jerkins|Gaga{{ref|a|[a]}}|Mike "Handz" Donaldson{{ref|b|[b]}}}}
+| length6       = 3:41
+| title7        = [[So Happy I Could Die]]
+| writer7       = {{hlist|Gaga|RedOne|Space Cowboy}}
+| extra7        = {{hlist|RedOne|Gaga|Space Cowboy}}
+| length7       = 3:55
+| title8        = [[Teeth (Lady Gaga song)|Teeth]]
+| writer8       = {{hlist|Gaga|Taja Riley|Pete Wyoming Bender{{ref|c|[c]}}|[[Teddy Riley]]{{ref|c|[c]}}}}
+| extra8        = {{hlist|Teddy Riley|Gaga{{ref|a|[a]}}}}
+| length8       = 3:41
+}}
+
+=== Notes ===
+* {{sup|{{note|a|[a]}}}} signifies a co-producer
+* {{sup|{{note|b|[b]}}}} signifies an additional vocal producer
+* {{sup|{{note|c|[c]}}}} While Bender and Teddy Riley are not credited as songwriters of "Teeth" in the album liner notes, they are listed as songwriters by [[Broadcast Music, Inc.]] (BMI).<ref>{{cite web|url=http://repertoire.bmi.com/DetailView.aspx?detail=titleid&keyid=11129493&ShowNbr=0&ShowSeqNbr=0&blnWriter=True&blnPublisher=True&blnArtist=True|title=Teeth (Legal Title): BMI Work #11129493|publisher=[[Broadcast Music, Inc.]]|access-date=July 26, 2015|url-status=live|archive-url=https://web.archive.org/web/20110303045618/http://www.bravado.de/p6-i0602527291567/lady-gaga/the-fame-monster-8-track-/index.html|archive-date=March 3, 2011}}</ref>
+* Deluxe edition disc two mirrors the track listing of ''[[The Fame#Track listing|The Fame]]''.<ref name="deluxetracklist" /><ref>{{cite web | title=The Fame Monster (Deluxe Edition) | website=Spotify | date=2009-08-05 | url=https://open.spotify.com/album/6DGZdMi124iOOih9GMlhN2 | ref={{sfnref | Spotify | 2009}} | access-date=2024-07-10 | archive-date=July 10, 2024 | archive-url=https://web.archive.org/web/20240710233453/https://open.spotify.com/album/6DGZdMi124iOOih9GMlhN2 | url-status=live }}</ref>
+* [[iTunes Store]] edition includes the [[Starsmith]] Remix of "Bad Romance" as track 9.<ref>{{cite web|url=https://music.apple.com/us/album/the-fame-monster/902103972|title=Lady Gaga: The Fame Monster|website=iTunes Store|date=January 2010 |location=United States|access-date=February 8, 2015|url-status=live|archive-url=https://web.archive.org/web/20150105110608/https://itunes.apple.com/us/album/the-fame-monster/id902103972|archive-date=January 5, 2015}}</ref>
+* USB edition includes eight remixes of "Bad Romance", "Telephone", "[[Paparazzi (Lady Gaga song)|Paparazzi]]", "[[Just Dance (song)|Just Dance]]", "[[LoveGame]]" and "[[Eh, Eh (Nothing Else I Can Say)]]", plus a live piano version of "[[Poker Face (song)|Poker Face]]" recorded at The Cherrytree House.<ref>{{cite web|url=https://www.amazon.com/dp/B003E73FG2|title=Lady Gaga: The Fame Monster USB Edition|website=Amazon|location=United States|access-date=December 30, 2016|url-status=live|archive-url=https://web.archive.org/web/20110303045618/http://www.bravado.de/p6-i0602527291567/lady-gaga/the-fame-monster-8-track-/index.html|archive-date=March 3, 2011}}</ref>
+* Japanese edition includes a DVD which features the music video and behind the scenes of "Bad Romance".<ref>{{cite AV media notes|title=The Fame Monster|author=[[Lady Gaga]]|year=2010|publisher=Interscope Records|id=4988005605955}}</ref>
+
+
+
+== Personnel ==
+Credits adapted from the liner notes of ''The Fame Monster''.<ref>{{cite AV media notes|title=The Fame Monster|author=[[Lady Gaga]]|type=liner notes|publisher=[[Interscope Records]]|id=B0013535-72|year=2009}}</ref>
+
+=== Musicians ===
+{{Div col}}
+* [[Lady Gaga]] – vocals (all tracks); vocal arrangement, background vocals (tracks 1–3, 7); piano (track 4); additional instrumentation, arrangement (track 5); all instruments, programming (track 7)
+* [[RedOne]] – all instruments, programming, vocal arrangement, background vocals (tracks 1–3, 7)
+* [[Space Cowboy (musician)|Space Cowboy]] – background vocals (track 3); all instruments, programming (track 7)
+* [[Ron Fair]] – arrangement, conducting (track 4)
+* [[Abraham Laboriel Jr.]] – drums (track 4)
+* Tal Herzberg – bass (track 4)
+* John Goux – all guitars (track 4)
+* [[Fernando Garibay]] – instrumentation, programming, arrangement (track 5)
+* [[Beyoncé]] – vocals (track 6)
+* [[Rodney "Darkchild" Jerkins]] – all music (track 6)
+* The Regiment Horns – horn (track 8)
+* Eric Jackson – guitars (track 8)
+* Teyonie – background vocals (track 8)
+* Stacy Dulan – background vocals (track 8)
+{{Div col end}}
+
+=== Technical ===
+{{Div col}}
+* RedOne – production, vocal editing, recording, engineering (tracks 1–3, 7)
+* Lady Gaga – co-production (tracks 1–6, 8); production (track 7)
+* Johnny Severin – vocal editing (tracks 1–3, 7); engineering (tracks 3, 7)
+* Dave Russell – engineering (tracks 1, 3, 7); tracking engineering, mixing (track 8)
+* Eelco Bakker – engineering (tracks 1, 2)
+* [[Mark "Spike" Stent]] – mixing (tracks 1, 6)
+* Matty Green – mixing assistance (tracks 1, 6)
+* [[Robert Orton (audio engineer)|Robert Orton]] – mixing (tracks 2, 3, 5, 7)
+* Space Cowboy – recording (track 3); production (track 7)
+* Ron Fair – production (track 4)
+* Tal Herzberg – co-production, recording engineering (track 4)
+* [[Jack Joseph Puig]] – mixing {track 4)
+* Frank Wolff – recording engineering (track 4)
+* Ryan Kennedy – engineering assistance (track 4)
+* Tal Oz – engineering assistance (track 4)
+* Joe Cory – engineering assistance (track 4)
+* Fernando Garibay – production (track 5)
+* Jonas Wetling – recording engineering, tracking engineering (track 5)
+* Dan Parry – recording engineering, tracking engineering (track 5)
+* Christian Delano – recording engineering, tracking engineering (track 5)
+* Rodney "Darkchild" Jerkins – production, mixing (track 6)
+* Paul Foley – recording (track 6)
+* Mike "Handz" Donaldson – recording (Lady Gaga's vocals), additional vocal production, special effects (track 6)
+* Hisashi Mizoguchi – recording (Beyoncé's vocals) (track 6)
+* Takayuki Matsushima – recording assistance (Beyoncé's vocals) (track 6)
+* Teddy Riley – production, mixing (track 8)
+* Mike Daly – mixing assistance (track 8)
+* [[Vincent Herbert]] – executive production
+* Lisa Einhorn Gilder – production coordination
+* Andrea Ruffalo – production coordination
+* Gretchen Anderson – production
+{{Div col end}}
+
+=== Artwork ===
+* Julian Peploe Studio – art direction
+* [[Hedi Slimane]] – photography
+
+

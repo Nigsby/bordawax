@@ -1,0 +1,180 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[Solange Knowles|Solange]]
+}}
+
+== Track listing ==
+{{Track listing
+| headline = ''A Seat at the Table'' standard track listing
+| extra_column = Producer(s)
+| total_length = 51:43
+| title_width = 
+| extra_width = 
+| title1 = Rise
+| writer1 = [[Solange Knowles]]
+| extra1 = {{hlist|Knowles|[[Raphael Saadiq]]|[[Questlove]]|[[Raymond Angry|Ray Angry]]|[[Majical Cloudz]]}}
+| length1 = 1:41
+| title2 = Weary
+| writer2 = Knowles
+| extra2 = {{hlist|Knowles|Saadiq|[[Dylan Wiggins|Sir Dylan]]}}
+| length2 = 3:14
+| title3 = Interlude: The Glory Is in You
+| writer3 = Knowles
+| extra3 = {{hlist|Knowles|Saadiq|Dylan}}
+| length3 = 0:17
+| title4 = [[Cranes in the Sky]]
+| writer4 = Knowles
+| extra4 = {{hlist|Knowles|Saadiq}}
+| length4 = 4:10
+| title5 = Interlude: Dad Was Mad
+| writer5 = Knowles
+| extra5 = {{hlist|Knowles|Saadiq|Dylan|[[David Longstreth|Dave Longstreth]]}}
+| length5 = 0:46
+| title6 = Mad
+| note6 = featuring [[Lil Wayne]]
+| writer6 = {{hlist|Knowles|[[Lil Wayne|Dwayne Carter]]}}
+| extra6 = {{hlist|Knowles|Saadiq|Dylan|Longstreth}}
+| length6 = 3:55
+| title7 = Don't You Wait
+| writer7 = Knowles
+| extra7 = {{hlist|Knowles|[[Sampha]]|Longstreth|[[Olugbenga Adelekan|Olugbenga]]|[[Troy Johnson (producer)|Troy Johnson]]|[[Kwes.|Kwes]]|[[Kindness (musician)|Adam Bainbridge]]}}
+| length7 = 4:05
+| title8 = Interlude: Tina Taught Me
+| writer8 = Knowles
+| extra8 = {{hlist|Knowles|Sampha|[[Dave Sitek|Dave Andrew Sitek]]|[[Patrick Wimberly]]|[[Bryndon Cook]]}}
+| length8 = 1:14
+| title9 = [[Don't Touch My Hair]]
+| writer9 = {{hlist|Knowles|[[Sampha|Sampha Sisay]]}}
+| note9 = featuring [[Sampha]]
+| extra9 = {{hlist|Knowles|Sampha|Sitek|Wimberly|Cook}}
+| length9 = 4:17
+| title10 = Interlude: This Moment
+| writer10 = Knowles
+| extra10 = {{hlist|Knowles|Bainbridge}}
+| length10 = 0:49
+| title11 = Where Do We Go
+| writer11 = Knowles
+| extra11 = {{hlist|Knowles|Saadiq|Dylan|Wimberly|Kwes|[[Sean Nicholas Savage]]}}
+| length11 = 4:24
+| title12 = Interlude: For Us by Us
+| writer12 = Knowles
+| extra12 = {{hlist|Knowles|[[John Carroll Kirby|John Kirby]]}}
+| length12 = 0:52
+| title13 = F.U.B.U.
+| note13 = featuring [[The-Dream|The Dream]] and [[BJ the Chicago Kid]]
+| writer13 = {{hlist|Knowles|[[The-Dream|Terius Nash]]}}
+| extra13 = {{hlist|Knowles|Longstreth}}
+| length13 = 5:13
+| title14 = Borderline (An Ode to Self Care)
+| note14 = featuring [[Q-Tip (musician)|Q-Tip]]
+| writer14 = Knowles
+| extra14 = {{hlist|Knowles|Q-Tip}}
+| length14 = 3:02
+| title15 = Interlude: I Got So Much Magic, You Can Have It
+| writer15 = Knowles
+| note15 = featuring [[Kelly Rowland]] and Nia Andrews
+| extra15 = <!-- The album booklet lists no producers -->
+| length15 = 0:26
+| title16 = Junie
+| writer16 = Knowles
+| extra16 = {{hlist|Knowles|Kirby|Saadiq}}
+| length16 = 3:06
+| title17 = Interlude: No Limits
+| writer17 = Knowles
+| extra17 = {{hlist|Knowles|Kirby}}
+| length17 = 0:39
+| title18 = Don't Wish Me Well
+| writer18 = Knowles
+| extra18 = {{hlist|Knowles|Kwes|Longstreth|Sampha|Bainbridge}}
+| length18 = 4:15
+| title19 = Interlude: Pedestals
+| writer19 = Knowles
+| extra19 = Knowles
+| length19 = 0:57
+| title20 = Scales
+| writer20 = Knowles
+| note20 = featuring [[Kelela]]
+| extra20 = {{hlist|Knowles|Kwes|Longstreth|Wimberly}}
+| length20 = 3:39
+| title21 = Closing: The Chosen Ones
+| writer21 = Knowles
+| extra21 = {{hlist|Knowles|Johnson}}
+| length21 = 0:42
+}}
+
+'''Notes'''
+* "Interlude: The Glory Is in You", "Interlude: For Us by Us", "Interlude: No Limits", "Interlude: Pedestals" and "Closing: The Chosen Ones" are performed by [[Master P]].
+* "Interlude: Dad Was Mad" is performed by [[Mathew Knowles]].
+* "Interlude: Tina Taught Me" is performed by [[Tina Knowles]].
+* "Interlude: This Moment" is performed by Master P, Kelsey Lu, [[Sampha]] and [[Devonte Hynes]].
+* "Rise" features additional vocals by [[Raphael Saadiq]].
+* "Weary" features additional vocals by [[Tweet (singer)|Tweet]].
+* "Mad" features additional vocals by [[The-Dream|The Dream]], [[Moses Sumney]] and Tweet.
+* "Don't You Wait" features additional vocals by [[Olugbenga Adelekan|Olugbenga]].
+* "Where Do We Go" features additional vocals by [[Sean Nicholas Savage]].
+* "F.U.B.U." features additional vocals by Tweet.
+* "Junie" features uncredited vocals by [[André 3000]].
+* "Borderline (An Ode To Self Care)" contains a portion of the composition "[[More Than a Woman (Aaliyah song)|More Than a Woman]]", written by [[Static Major|Stephen Garrett]] and [[Timbaland|Tim Mosley]].<ref>{{cite web|url=https://www.essence.com/culture/solange-a-seat-at-the-table-black-liberation-review|date=October 4, 2016|access-date=June 29, 2018|work=[[Essence (magazine)|Essence]]|title=This Is How Solange Knowles Beautifully Captures The Black Liberation Struggle In 'A Seat At The Table'}}</ref>
+
+
+
+==Personnel==
+{{Div col|colwidth=30em}} 
+* Nia Andrews &ndash; featured artist <small>(track 15)</small>, interlude performance <small>(track 15)</small>
+* [[Raymond Angry|Ray Angry]] &ndash; production <small>(track 1)</small>
+* Jake Aron &ndash; additional recording engineer
+* Thayod Ayusar &ndash; additional recording engineer
+* [[Kindness (musician)|Adam Bainbridge]] &ndash; production <small>(tracks 7, 10, 18)</small>, guitar <small>(track 7)</small>, additional synth editing <small>(track 4)</small>, additional vocal editing <small>(track 20)</small>
+* [[Rostam Batmanglij]] &ndash; piano <small>(track 13)</small>, organ <small>(track 13)</small>, shaker <small>(track 13)</small>, additional horn production <small>(track 13)</small>
+* [[Casey Benjamin]] &ndash; keyboards <small>(track 14)</small>
+* [[Mikaelin Bluespruce|Mikaelin 'Blue' BlueSpruce]] &ndash; recording engineer, mixing
+* Bobby Campbell &ndash; additional recording engineer
+* [[BJ the Chicago Kid]] &ndash; featured artist <small>(track 13)</small>
+* [[Rogét Chahayed]] &ndash; synths <small>(track 4)</small>
+* [[Bryndon Cook]] &ndash; production <small>(tracks 8, 9)</small>, additional bass <small>(track 9)</small>, additional cowbell <small>(track 9)</small> 
+* Josh David &ndash; bass <small>(track 14)</small>
+* [[The-Dream|The Dream]] &ndash; featured artist <small>(track 13)</small>, additional vocals <small>(track 6)</small>
+* "J Sounds" Holt &ndash; additional recording engineer
+* [[Devonte Hynes]] &ndash; interlude performance <small>(track 10)</small>
+* Hotae Alexander Jang &ndash; additional recording engineer
+* [[Troy Johnson (producer)|Troy "R8dio" Johnson]] &ndash; associate producer, production <small>(tracks 7, 21)</small>, bass <small>(track 7)</small>, recording engineer
+* Gloria Kaba &ndash; additional recording engineer
+* [[Kelela]] &ndash; featured artist <small>(track 20)</small>
+* [[John Carroll Kirby|John Kirby]] &ndash; production <small>(tracks 12, 16, 17)</small>, synths <small>(tracks 4, 16)</small>, piano <small>(track 14)</small>
+* [[Mathew Knowles]] &ndash; interlude performance <small>(track 5)</small>
+* [[Solange Knowles]] &ndash; lead artist, executive producer, production <small>(tracks 1–14, 16–21)</small>, piano <small>(track 19)</small>, interlude performance <small>(track 15)</small>
+* [[Tina Knowles]] &ndash; interlude performance <small>(track 8)</small>
+* Dave Kutch &ndash; mastering
+* [[Kwes]] &ndash; production <small>(tracks 7, 11, 18, 20)</small>
+* [[Lil Wayne]] &ndash; featured artist <small>(track 6)</small>
+* [[David Longstreth|Dave Longstreth]] &ndash; production <small>(tracks 5–7, 13, 18, 20)</small>, guitar <small>(track 7)</small>
+* [[Kelsey Lu]] &ndash; interlude performance <small>(track 10)</small>
+* [[Majical Cloudz]] &ndash; production <small>(track 1)</small>
+* [[Master P]] &ndash; interlude performance <small>(tracks 3, 10, 12, 17, 19, 21)</small>
+* [[Olugbenga Adelekan|Olugbenga]] &ndash; production <small>(track 7)</small>, bass <small>(track 7)</small>, additional vocals <small>(track 7)</small>
+* Ken Oriole &ndash; additional recording engineer
+* Kevin Peterson &ndash; mastering assistance
+* [[Q-Tip (musician)|Q-Tip]] &ndash; featured artist <small>(track 14)</small>, production <small>(track 14)</small>, keyboards <small>(track 14)</small>, drums <small>(track 14)</small>
+* [[Questlove]] &ndash; production <small>(track 1)</small>
+* Sam Robles &ndash; saxophone <small>(track 9)</small>
+* [[Kelly Rowland]] &ndash; featured artist <small>(track 15)</small>, interlude performance <small>(track 15)</small>
+* Steve Rusch &ndash; additional recording engineer
+* [[Raphael Saadiq]] &ndash; executive producer, production <small>(tracks 1–6, 11, 16)</small>, additional bass <small>(tracks 1, 9, 14)</small>, additional vocals <small>(track 1)</small>
+* [[Sampha]] &ndash; featured artist <small>(track 9)</small>, production <small>(tracks 7–9, 18)</small>, interlude performance <small>(track 10)</small>
+* [[Sean Nicholas Savage]] &ndash; production <small>(track 11)</small>, additional vocals <small>(track 11)</small>
+* Chris Sholar &ndash; guitar <small>(track 14)</small>
+* Leon Silva &ndash; horns <small>(track 21)</small>
+* Todd Simon &ndash; trumpet <small>(track 9)</small>, flugelhorn <small>(track 9)</small>
+* [[Dylan Wiggins|Sir Dylan]] &ndash; production <small>(tracks 2, 3, 5, 6, 11)</small>, additional synth <small>(track 1)</small>
+* [[Dave Sitek|Dave Andrew Sitek]] &ndash; production <small>(tracks 8, 9)</small>
+* Moses Sumney &ndash; additional vocals <small>(track 6)</small>
+* [[Tweet (singer)|Tweet]] &ndash; additional vocals <small>(tracks 2, 6, 13)</small>
+* Vic Wainstein &ndash; additional recording engineer
+* Blair Wells &ndash; additional recording engineer
+* Dontae Williams &ndash; horns <small>(track 21)</small>
+* Kevin Williams &ndash; horns <small>(track 21)</small>
+* [[Patrick Wimberly]] &ndash; production <small>(tracks 8, 9, 11, 20)</small>, bass <small>(track 7)</small>, additional synth <small>(track 1)</small>
+* Nino Villanueva &ndash; recording engineer
+{{Div col end}}
+
+

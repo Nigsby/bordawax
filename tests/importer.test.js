@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 import { GENRE_STYLES, normKey } from "../js/config.js";
 import { thumbUrl, titleOk } from "../src/importer/covers.js";
 import { imageInfo } from "../src/importer/image.js";
-import { validatePlan } from "../src/importer/validate.js";
+import { fieldDefects, validatePlan } from "../src/importer/validate.js";
 import * as w from "../src/importer/wikipedia.js";
 import { png } from "./helpers/d1.mjs";
 
@@ -116,6 +116,148 @@ for (const file of fs.readdirSync(path.join(root, "tests/fixtures/wikipedia"))) 
     assert.ok(w.releaseYear(text) >= 1900);
   });
 }
+
+// --- pages the importer once got wrong (tests/fixtures/wikipedia-excerpts) ---
+
+const excerpt = (slug) => w.parsePage(fs.readFileSync(path.join(root, "tests/fixtures/wikipedia-excerpts", `${slug}.wikitext`), "utf8"));
+const track = (slug, n) => excerpt(slug).tracks[n - 1];
+const pick = (t) => ({ title: t.title, duration: t.duration, writer: t.writer, credit: t.credit });
+
+test('"Band (A, B, and C)" credits the members, without stray brackets or full stops', () => {
+  assert.deepEqual(pick(track("fun-house-the-stooges", 1)), {
+    title: "Down on the Street",
+    duration: "3:42",
+    writer: "The Stooges (Dave Alexander, Ron Asheton, Scott Asheton, and Iggy Pop)",
+    credit: "Alexander, Asheton, Asheton, Pop",
+  });
+  assert.equal(track("daydream-nation-sonic-youth", 1).credit, "Moore, Gordon, Ranaldo, Shelley");
+  assert.equal(w.surnameCredit("Can (Holger Czukay, Michael Karoli, Jaki Liebezeit, Irmin Schmidt, Damo Suzuki)."), "Czukay, Karoli, Liebezeit, Schmidt, Suzuki");
+});
+
+test("per-part credits name the people, not the parts", () => {
+  assert.deepEqual(pick(track("horses-patti-smith", 1)), {
+    title: "Gloria",
+    duration: "5:54",
+    writer: "Patti Smith (part one), Van Morrison (part two)",
+    credit: "Smith, Morrison",
+  });
+  const land = track("horses-patti-smith", 7);
+  assert.equal(land.writer, "Patti Smith (parts one and three), Chris Kenner (part two), Antoine Domino (part two)");
+  assert.equal(land.credit, "Smith, Kenner, Domino");
+});
+
+test("credit qualifiers are dropped; a Lyrics column is a writing credit", () => {
+  assert.deepEqual(pick(track("the-holy-bible-manic-street-preachers", 1)), {
+    title: "Yes",
+    duration: "4:59",
+    writer: "Richey Edwards (credited as Richey James)",
+    credit: "Edwards",
+  });
+  // Expanded from the personnel.
+  assert.equal(track("the-holy-bible-manic-street-preachers", 2).writer, "Nicky Wire");
+});
+
+test("production notes never become writers", () => {
+  assert.equal(track("homogenic-bjork", 1).writer, "Björk");
+  assert.equal(track("homogenic-bjork", 2).writer, "Björk, Sjón");
+  assert.equal(track("pure-heroine-lorde", 1).writer, "Ella Yelich-O'Connor, Joel Little");
+  assert.equal(track("3-feet-high-and-rising-de-la-soul", 4).writer, "Kelvin Mercer, David Jolicoeur, Vincent Mason, Paul Huston");
+  assert.equal(track("highway-61-revisited-bob-dylan", 1).writer, "Bob Dylan");
+  assert.equal(w.writerText("Angus Young, Malcolm Young, and Brian Johnson."), "Angus Young, Malcolm Young, and Brian Johnson");
+  assert.equal(w.writerText("Kendrick Duckworth, Ro. Isley, Ronald Bruner Jr."), "Kendrick Duckworth, Ro. Isley, Ronald Bruner Jr.");
+  assert.equal(w.writerText("Hidden track"), "");
+  for (const slug of ["homogenic-bjork", "pure-heroine-lorde", "3-feet-high-and-rising-de-la-soul", "enter-the-wu-tang-36-chambers-wu-tang-clan"]) {
+    assert.deepEqual(fieldDefects(excerpt(slug).tracks, null), [], slug);
+  }
+});
+
+test("a group writer is credited whole; a solo artist by surname", () => {
+  assert.deepEqual(pick(track("enter-the-wu-tang-36-chambers-wu-tang-clan", 1)), {
+    title: "Bring da Ruckus",
+    duration: "4:11",
+    writer: "Wu-Tang Clan",
+    credit: "Wu-Tang Clan",
+  });
+  assert.equal(w.surnameCredit("Wu-Tang Clan"), "Clan");
+  assert.equal(w.surnameCredit("Michael Jackson", ["Wu-Tang Clan"]), "Jackson");
+});
+
+test("hlist titles, apostrophe templates and nested lists", () => {
+  assert.equal(track("enter-the-wu-tang-36-chambers-wu-tang-clan", 5).title, "Can It Be All So Simple / Intermission");
+  assert.equal(track("enter-the-wu-tang-36-chambers-wu-tang-clan", 6).title, "Da Mystery of Chessboxin'");
+  assert.equal(track("enter-the-wu-tang-36-chambers-wu-tang-clan", 12).title, "Wu-Tang: 7th Chamber – Part II / Conclusion");
+  assert.equal(w.clean("Chessboxin{{' \"}} and {{\"'}}x{{'}}s"), "Chessboxin'\" and \"'x's");
+  const roles = excerpt("enter-the-wu-tang-36-chambers-wu-tang-clan").personnel.production.find((p) => p.name === "Ol' Dirty Bastard");
+  assert.equal(roles.roles, 'Co-production ("Da Mystery of Chessboxin\'")');
+  assert.equal(w.titleText('Trilogy"\n* a) "The Wonder" – 4:16\n* b) "Hyperstation"'), "Trilogy");
+  assert.equal(w.durationText("* 4:16\n* 7:00"), "4:16");
+  assert.equal(track("american-idiot-green-day", 2).title, "Jesus of Suburbia");
+  assert.equal(track("talking-book-stevie-wonder", 5).writer, "Stevie Wonder, Yvonne Wright");
+});
+
+test("only the original edition's track listing is kept", () => {
+  const tracks = excerpt("pure-heroine-lorde").tracks;
+  assert.equal(tracks.length, 10);
+  assert.equal(tracks[9].title, "A World Alone");
+});
+
+test("notes and hidden tracks stay out of titles and writers", () => {
+  assert.equal(track("ready-to-die-the-notorious-b-i-g", 8).title, "Fuck Me (Interlude)");
+  assert.equal(track("ready-to-die-the-notorious-b-i-g", 14).duration, "5:21");
+  assert.deepEqual(pick(track("the-libertines-the-libertines", 14)), {
+    title: "What Became of the Likely Lads / France",
+    duration: "5:54",
+    writer: "Peter Doherty, Carl Barât",
+    credit: "Doherty–Barât",
+  });
+  assert.equal(track("jagged-little-pill-alanis-morissette", 13).title, "You Oughta Know (Jimmy the Saint Blend) / Your House (a cappella)");
+});
+
+test("personnel: dashes, entities, typos and role lists", () => {
+  const find = (slug, name) => {
+    const p = excerpt(slug).personnel;
+    return [...p.musicians, ...p.production].find((x) => x.name === name);
+  };
+  assert.equal(find("the-fame-monster-lady-gaga", "Jack Joseph Puig").roles, "Mixing (track 4)");
+  assert.equal(find("graceland-paul-simon", "Rob Mounsey").roles, "Synthesizers (1, 6), horn arrangements (6) (uncredited)");
+  assert.match(find("a-seat-at-the-table-solange", "Adam Bainbridge").roles, /^Production \(tracks 7, 10, 18\), guitar/);
+  assert.match(find("sos-sza", "Travis Scott").roles, /^Additional vocals \(4\); lead vocals \(20\)$/);
+  assert.equal(find("baduizm-erykah-badu", "Sharon Kearney").roles, "Assistant engineer (11)");
+  for (const slug of ["a-seat-at-the-table-solange", "sos-sza", "baduizm-erykah-badu", "enter-the-wu-tang-36-chambers-wu-tang-clan"]) {
+    assert.deepEqual(fieldDefects([], excerpt(slug).personnel), [], slug);
+  }
+});
+
+test("field defects: what the live scan found is flagged", () => {
+  const paths = (tracks, personnel = null) => fieldDefects(tracks, personnel).filter((d) => d.level === "error").map((d) => d.path);
+  const t = (o) => ({ number: 1, title: "Song", duration: "3:00", writer: "A Person", credit: "Person", ...o });
+  assert.deepEqual(paths([t({ credit: "Moore, Gordon, Ranaldo, Shelley)" })]), ["tracks.1.credit"]);
+  assert.deepEqual(paths([t({ credit: "one)–two)" })]), ["tracks.1.credit"]);
+  assert.deepEqual(paths([t({ writer: "produced by Björk, Mark Bell" })]), ["tracks.1.writer"]);
+  assert.deepEqual(paths([t({ writer: "Bob Dylan." })]), ["tracks.1.writer"]);
+  assert.deepEqual(paths([t({ writer: "*Wonder *Yvonne Wright" })]), ["tracks.1.writer"]);
+  assert.deepEqual(paths([t({ writer: "Hidden track", credit: "track" })]), ["tracks.1.writer", "tracks.1.credit"]);
+  assert.deepEqual(paths([t({ title: 'Can It Be All So Simple", "Intermission' })]), ["tracks.1.title"]);
+  assert.deepEqual(paths([t({ title: "Trilogy\" * a) x" })]), ["tracks.1.title"]);
+  assert.deepEqual(paths([t({ duration: "5:21 (4:33 censored)" })]), ["tracks.1.duration"]);
+  assert.deepEqual(paths([t({ writer: "Martin L. Gore. All lead vocals by Dave Gahan" })]), ["tracks.1.writer"]);
+  assert.deepEqual(paths([t({ credit: "(Lyrics), (Lyrics), (Music)" })]), ["tracks.1.credit"]);
+  assert.deepEqual(paths([], { musicians: [], production: [{ name: "X", roles: "Co-production {{' \"}}" }] }), ["personnel.production.1.roles"]);
+  assert.deepEqual(paths([], { musicians: [], production: [{ name: "X", roles: "Mixing {track 4)" }] }), ["personnel.production.1.roles"]);
+  // Real data that looks odd but is right.
+  assert.deepEqual(fieldDefects([t({ title: "[untitled]" }), t({ writer: "Calvin Broadus Jr.", credit: "Broadus" })], { musicians: [{ name: "P*Nut", roles: "Bass" }], production: [] }), []);
+  const long = fieldDefects([t({ title: "x".repeat(121) })], null);
+  assert.deepEqual(long.map((d) => d.level), ["warning"]);
+});
+
+test("validatePlan blocks the new defects", () => {
+  const plan = makePlan("bad-credits");
+  plan.tracks.tracks[0].credit = "Moore, Gordon)";
+  plan.tracks.tracks[1].writer = "produced by Someone";
+  assert.equal(validatePlan(plan, catalog), false);
+  assert.ok(plan.errors.some((e) => e.includes("unbalanced brackets or quotes in track 1 credit")));
+  assert.ok(plan.errors.some((e) => e.includes("track 2 writer has production notes")));
+});
 
 // --- test_catalog.py (validation), against the catalogue in albums.json ---
 

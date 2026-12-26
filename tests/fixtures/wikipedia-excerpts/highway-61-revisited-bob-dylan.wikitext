@@ -1,0 +1,73 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[Bob Dylan]]
+}}
+
+==Track listing==
+{{Track listing
+| headline      = Side one
+| extra_column  = Recorded
+| title1        = [[Like a Rolling Stone]]
+| length1       = 6:13
+| extra1        = June 16, 1965
+| title2        = [[Tombstone Blues]]
+| length2       = 5:56
+| extra2        = July 29, 1965
+| title3        = [[It Takes a Lot to Laugh, It Takes a Train to Cry]]
+| length3       = 4:09
+| extra3        = July 29, 1965
+| title4        = [[From a Buick 6]]
+| length4       = 3:19
+| extra4        = July 30, 1965
+| title5        = [[Ballad of a Thin Man]]
+| length5       = 5:58
+| extra5        = August 2, 1965
+| total_length  = 25:35
+| all_writing   = [[Bob Dylan]]. The timings are for the stereo mix – the mono mix totals nearly 3 minutes less, with most of the difference accounted for by songs 3, 6, and 8.
+}}
+{{Track listing
+| headline      = Side two
+| extra_column  = Recorded
+| title1        = [[Queen Jane Approximately]]
+| length1       = 5:31
+| extra1        = August 2, 1965
+| title2        = [[Highway 61 Revisited (song)|Highway 61 Revisited]]
+| length2       = 3:30
+| extra2        = August 2, 1965
+| title3        = [[Just Like Tom Thumb's Blues]]
+| length3       = 5:32
+| extra3        = August 2, 1965
+| title4        = [[Desolation Row]]
+| length4       = 11:21
+| extra4        = August 4, 1965
+| total_length  = 25:54
+}}
+
+
+
+==Personnel==
+Adapted from the liner notes.<ref name = "H61R Discover"/><ref name=heylin39/><ref group=a>{{harvnb|Highway 61 Revisited—Discover: Liner Notes}} do not list Sam Lay among the personnel, but {{harvnb|Heylin|1995|p=39}} does.</ref><ref>{{Cite AV media notes |title=The Bootleg Series, Vol. 12: Bob Dylan 1965–1966, The Best of the Cutting Edge |title-link=The Bootleg Series Vol. 12: The Cutting Edge 1965–1966 |others=[[Bob Dylan]] |year=2015 |page=56 |type=booklet |publisher=[[Columbia Records|Columbia]] / [[Legacy Recordings|Legacy]] |id=88875124422 }}</ref>
+
+{{div col}}
+*[[Bob Dylan]] – vocals, guitars, harmonica; piano (track 5), [[Acme siren]] (track 7)
+*[[Mike Bloomfield]] – electric guitar
+*[[Charlie McCoy]] – guitar (track 9)
+*[[Al Kooper]] – organ, piano
+*[[Paul Griffin (musician)|Paul Griffin]] – piano, organ
+*[[Frank Owens (musician)|Frank Owens]] – piano
+*[[Harvey Brooks (bassist)|Harvey Brooks]] – bass guitar 
+*[[Russ Savakus]] – bass guitar; upright bass (track 9)
+* Joe Macho Jr. – bass guitar 
+*[[Bobby Gregg]] – drums
+*[[Sam Lay]] – drums (track 6)
+*[[Bruce Langhorne]] – tambourine (track 1)
+{{div col end}}
+
+;Production
+*[[Bob Johnston]] – producer
+*[[Tom Wilson (music producer)|Tom Wilson]] – producer ("Like a Rolling Stone")
+*[[Daniel Kramer (photographer)|Daniel Kramer]], [[Don Hunstein]] – photography
+*Steve Berkowitz – [[Hybrid SACD]] reissue production
+*Greg Calbi – Hybrid SACD reissue remastering
+
+

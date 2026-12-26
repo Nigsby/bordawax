@@ -1,0 +1,253 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[Manic Street Preachers]]
+}}
+
+== Track listing ==
+
+{{track listing
+| extra_column  = Lyrics
+| all_lyrics    = [[Richey Edwards]] (credited as Richey James), except where noted
+| all_music     = [[James Dean Bradfield]] and [[Sean Moore (musician)|Sean Moore]]
+| title1        = Yes
+| length1       = 4:59
+| extra1        = 
+| title2        = Ifwhiteamericatoldthetruthforonedayit'sworldwouldfallapart
+| length2       = 3:39
+| extra2        = Wire
+| title3        = Of Walking Abortion
+| length3       = 4:00
+| extra3        = Edwards, Wire
+| title4        = [[She Is Suffering]]
+| length4       = 4:43
+| extra4        = 
+| title5        = Archives of Pain
+| length5       = 5:28
+| extra5        = 
+| title6        = [[Revol (song)|Revol]]
+| length6       = 3:04
+| extra6        = 
+| title7        = [[4st 7lb]]
+| length7       = 5:04
+| extra7        = 
+| title8        = Mausoleum
+| length8       = 4:12
+| extra8        = Edwards, Wire
+| title9        = [[Faster (Manic Street Preachers song)|Faster]]
+| length9       = 3:53
+| extra9        = Edwards, Wire
+| title10       = This Is Yesterday
+| length10      = 3:56
+| extra10       = Wire
+| title11       = Die in the Summertime
+| length11      = 3:05
+| title12       = The Intense Humming of Evil
+| length12      = 6:11
+| title13       = P.C.P.
+| length13      = 3:55
+}}
+{{track listing
+| headline = Japanese bonus tracks
+| title14 = Drug, Drug, Druggy
+| note14 = live at Glastonbury Festival, June 24, 1994; 1994 edition
+| length14 = 3:27
+| title15 = Roses in the Hospital
+| note15 = live at Glastonbury Festival, June 24, 1994; 1994 edition
+| length15 = 4:46
+| title16 = You Love Us
+| note16 = live at Glastonbury Festival, June 24, 1994; 1994 edition
+| length16 = 3:05
+| title17 = New Art Riot
+| note17 = live at Clapham Grand, March 2, 1994; 1998 edition
+| length17 = 3:00
+}}
+{{track listing
+| headline = 10th Anniversary Edition bonus tracks
+| title14 = The Intense Humming of Evil
+| note14 = live
+| length14 = 4:58
+| title15 = 4st 7lb
+| note15 = live
+| length15 = 4:44
+| title16 = Yes
+| note16 = live
+| length16 = 4:30
+| title17 = Of Walking Abortion
+| note17 = live
+| length17 = 3:47
+}}
+{{track listing
+| headline = 10th Anniversary Edition bonus disc: US album mix plus demos and radio sessions
+| title1 = Yes
+| length1 = 5:19
+| title2 = Ifwhiteamericatoldthetruthforonedayit'sworldwouldfallapart
+| length2 = 3:43
+| title3 = Of Walking Abortion
+| length3 = 4:07
+| title4 = She Is Suffering
+| length4 = 4:57
+| title5 = Archives of Pain
+| length5 = 5:30
+| title6 = Revol
+| length6 = 3:05
+| title7 = 4st 7lb
+| length7 = 5:10
+| title8 = Mausoleum
+| length8 = 4:13
+| title9 = Faster
+| length9 = 3:53
+| title10 = This Is Yesterday
+| length10 = 3:58
+| title11 = Die in the Summertime
+| length11 = 3:07
+| title12 = The Intense Humming of Evil
+| length12 = 6:14
+| title13 = P.C.P
+| length13 = 3:57
+| title14 = Die in the Summertime
+| note14 = demo
+| length14 = 2:26
+| title15 = Mausoleum
+| note15 = demo
+| length15 = 3:29
+| title16 = Of Walking Abortion
+| note16 = Radio 1 Evening Session
+| length16 = 3:39
+| title17 = She Is Suffering
+| note17 = Radio 1 Evening Session
+| length17 = 4:25
+| title18 = Yes
+| note18 = Radio 1 Evening Session
+| length18 = 4:40
+}}
+{{track listing
+| headline = 20th Anniversary Limited Edition bonus disc: ''B Sides and Remixes''
+| title1 = Sculpture of Man 
+| length1 = 1:54
+| title2 = New Art Riot 
+| note2 = in E minor live from Clapham Grand
+| length2 = 3:01
+| title3 = Too Cold Here
+| length3 = 3:36
+| title4 = You Love Us 
+| note4 = Heavenly version
+| length4 = 4:28
+| title5 = Love's Sweet Exile
+| note5 = live from Bangkok
+| length5 = 3:06
+| title6 = Drug Drug Druggy
+| note6 = live at the Glastonbury Festival
+| length6 = 3:28
+| title7 = Roses in the Hospital
+| note7 = live at the Glastonbury Festival
+| length7 = 4:47
+| title8 = You Love Us
+| note8 = live at the Glastonbury Festival
+| length8 = 3:05
+| title9 = Love Torn Us Under
+| length9 = 3:43
+| title10 = The Drowners
+| note10 = live from Clapham Grand
+| length10 = 3:18
+| title11 = Stay with Me
+| note11 = live from Clapham Grand
+| length11 = 3:38
+| title12 = La Tristesse Durera (Scream to a Sigh)
+| note12 = vocal mix
+| length12 = 6:05
+| title13 =  La Tristesse Durera (Scream to a Sigh)
+| note13 = dub mix
+| length13 = 5:50
+| title14 = Faster
+| note14 = dub mix
+| length14 = 6:42
+| title15 = Faster
+| note15 = vocal mix
+| length15 = 5:47
+| title16 = Revol
+| note16 = previously unreleased
+| length16 = 3:14
+}}
+{{track listing
+| headline = 20th Anniversary Limited Edition bonus disc: ''BBC: In Concert and Live from Astoria in 1994''
+| title1 = P.C.P
+| length1 = 3:48
+| title2 = From Despair to Where
+| length2 = 3:22
+| title3 = Yes
+| length3 = 4:37
+| title4 = Faster
+| length4 = 3:36
+| title5 = She Is Suffering
+| length5 = 4:21
+| title6 = La Tristesse Durera (Scream to a Sigh)
+| length6 = 3:56
+| title7 = Slash 'n' Burn
+| length7 = 3:32
+| title8 = Motorcycle Emptiness
+| length8 = 5:59
+| title9 = New Art Riot
+| length9 = 2:59
+| title10 = Life Becoming a Landslide
+| length10 = 3:54
+| title11 = Revol 
+| length11 = 2:36
+| title12 = 4st 7lb
+| length12 = 4:53
+| title13 = This Is Yesterday
+| length13 = 2:59
+| title14 = 4st 7lb 
+| note14 = Radio 4 Mastertapes; excerpt
+| length14 = 1:51
+| title15 = Faster
+| note15 = Radio 4 Mastertapes
+| length15 = 3:39
+| title16 = P.C.P
+| note16 = Radio 4 Mastertapes
+| length16 = 4:09
+| title17 = This Is Yesterday
+| note17 = Radio 4 Mastertapes
+| length17 = 4:12
+}}
+
+'''10th Anniversary Edition DVD'''
+
+* "Faster" (performed on ''[[Top of the Pops]]'')
+* "Faster" (performed on ''Butt Naked'')
+* "P.C.P." (performed on ''Butt Naked'')
+* "She Is Suffering" (performed on ''Butt Naked'')
+* "4st 7lb" (performed on ''MTV Most Wanted'')
+* "She Is Suffering" (performed on ''MTV Most Wanted'')
+* "Faster" (performed at [[Glastonbury Festival|Glastonbury '94]])
+* "P.C.P." (performed at Glastonbury '94)
+* "Yes" (performed at Glastonbury '94)
+* "Revol" (performed at [[Reading and Leeds Festivals|Reading '94]])
+* "Faster" (US video)
+* "Judge Yr'self" (video)
+* ''Yes (New Film Made by Patrick Jones)''
+* Band interview
+
+
+
+== Personnel ==
+
+'''Manic Street Preachers'''
+
+* [[James Dean Bradfield]] – lead vocals, [[lead guitar|lead]] and [[rhythm guitar|rhythm]] guitar, [[record producer|production]]
+* [[Richey Edwards]] (credited as Richey James) – rhythm guitar (credited but does not perform), sleeve design, production
+* [[Sean Moore (musician)|Sean Moore]] – drums, production
+* [[Nicky Wire]] – bass guitar, production
+
+'''Technical personnel'''
+
+* Alex Silva – [[Audio engineering|engineering]]
+* Mark Freegard – [[Audio mixing (recorded music)|mixing]]
+* [[Tom Lord-Alge]] – mixing (US mix)
+* Steve Brown – production ("She Is Suffering")
+* [[Dave Eringa]] – keyboard ("She Is Suffering")
+* [[Jenny Saville]] – front cover painting
+* [[Barry Kamen]] – back cover painting
+* [[Neil Cooper (drummer)|Neil Cooper]] – sleeve photography
+* [[Octave Mirbeau]] – author of back cover text (from ''[[The Torture Garden|The Torture Garden]]'')
+
+

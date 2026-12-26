@@ -1,0 +1,107 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[Alanis Morissette]]
+}}
+
+==Track listing==
+{{Track listing
+| all_music     = Alanis Morissette and [[Glen Ballard]]
+
+| headline = ''Jagged Little Pill'' {{nobold|– Standard edition}}
+| all_lyrics   = Alanis Morissette
+| total_length = 57:23
+| title1       = [[All I Really Want (Alanis Morissette song)|All I Really Want]]
+| length1      = 4:45
+| title2       = [[You Oughta Know]]
+| length2      = 4:09
+| title3       = Perfect
+| length3      = 3:08
+| title4       = [[Hand in My Pocket]]
+| length4      = 3:42
+| title5       = Right through You
+| length5      = 2:56
+| title6       = Forgiven
+| length6      = 5:00
+| title7       = [[You Learn]]
+| length7      = 4:00
+| title8       = [[Head over Feet]]
+| length8      = 4:27
+| title9       = Mary Jane
+| length9      = 4:41
+| title10      = [[Ironic (song)|Ironic]]
+| length10     = 3:50
+| title11      = Not the Doctor
+| length11     = 3:48
+| title12      = Wake Up
+| length12     = 4:54
+| title13      = [[You Oughta Know]]" (Jimmy the Saint Blend) / "Your House (a cappella)
+| length13     = 8:13
+}}
+'''Note:''' "You Oughta Know" (Jimmy the Saint Blend) / "Your House (a cappella)" only appears as a [[hidden track]] on the CD release and does not appear on the original 1995 vinyl release.
+
+{{Track listing
+| all_music     = Alanis Morissette and [[Glen Ballard]]
+| headline      = ''Jagged Little Pill'' {{nobold|– 20th Anniversary Collector's edition}}
+| all_lyrics    = Alanis Morissette
+| total_length  = 39:09
+| title1        = The Bottom Line
+| length1       = 4:12
+| title2        = Superstar Wonderful Weirdos
+| length2       = 4:24
+| title3        = Closer than You Might Believe
+| length3       = 3:36
+| title4        = No Avalon
+| length4       = 4:22
+| title5        = Comfort
+| length5       = 4:06
+| title6        = Gorgeous
+| length6       = 4:03
+| title7        = King of Intimidation
+| length7       = 3:20
+| title8        = Death of Cinderella
+| length8       = 3:16
+| title9        = London
+| length9       = 4:33
+| title10       = These Are the Thoughts
+| length10      = 3:17
+}}
+
+
+
+==Personnel==
+The following people contributed to ''Jagged Little Pill'':<ref>{{cite AV media notes |title=Jagged Little Pill |others=[[Alanis Morissette]] |date=1995 |type=CD liner notes}}</ref>
+
+'''Musicians'''
+{{col-begin}}
+{{col-2}}
+*[[Alanis Morissette]]&nbsp;– vocals (all tracks), [[harmonica]] (tracks 1, 4, 8)
+*[[Glen Ballard]]&nbsp;– guitar (tracks 1, 3, 4, 7–12), keyboards (tracks 1, 4, 6–8, 11, 12), [[Programming (music)|programming]] (tracks 1, 2, 7, 12)
+*[[Dave Navarro]]&nbsp;– guitar on "You Oughta Know"
+*Basil Fung&nbsp;– guitar (tracks 3, 10)
+*[[Michael Landau]]&nbsp;– guitar on "Forgiven"
+*[[Pedestrian (band)|Joel Shearer]]&nbsp;– guitar on "Right Through You"
+*Lance Morrison&nbsp;– bass guitar (3, 5, 6, 9, 10, 12)
+*[[Flea (musician)|Flea]]&nbsp;– bass guitar on "You Oughta Know"
+*Michael Thompson&nbsp;– [[Organ (music)|organ]] (tracks 3, 10)
+*[[Benmont Tench]]&nbsp;– organ (tracks 2, 5–7, 9, 12)
+*Rob Ladd&nbsp;– drums (tracks 3, 10), [[Percussion instrument|percussion]] on "Ironic"
+*[[Matt Laug]]&nbsp;– drums (tracks 2, 5, 6, 9, 12)
+*[[Gota Yashiki]]&nbsp;– [[Groovebox|groove activator]] on "All I Really Want"
+{{col-2}}
+
+'''Production'''
+*Glen Ballard&nbsp;– producer, engineering, mixing 
+*Scott Campbell&nbsp;– mixing 
+*Ted Blaisdell&nbsp;– additional engineering
+*David Schiffman&nbsp;– additional engineering
+*Victor McCoy&nbsp;– assistant engineer
+*Rich Weingart&nbsp;– assistant engineer
+*[[Chris Fogel]]&nbsp;– engineering and mixing
+*Francis Buckley&nbsp;– additional mixing
+*Jolie Levine&nbsp;– production coordination
+*Chris Bellman&nbsp;– mastering
+*Tom Recchion&nbsp;– art direction, design
+*John Patrick Salisbury&nbsp;– photography
+{{col-end}}
+
+

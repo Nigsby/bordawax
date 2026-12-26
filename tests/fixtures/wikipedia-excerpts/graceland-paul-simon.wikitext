@@ -1,0 +1,138 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[Paul Simon]]
+}}
+
+==Track listing==
+All tracks written by [[Paul Simon]], except where noted.
+{{Track listing
+| headline      = Side one
+| total_length  = 20:29
+| title1        = [[The Boy in the Bubble]]
+| writer1       = Forere Motloheloa, Simon
+| length1       = 3:59
+| title2        = [[Graceland (song)|Graceland]]
+| writer2       = 
+| length2       = 4:48
+| title3        = I Know What I Know
+| note3         = with General MD Shirinda and the Gaza Sisters
+| writer3       = General MD Shirinda, Simon
+| length3       = 3:13
+| title4        = Gumboots
+| note4         = with the Boyoyo Boys
+| writer4       = Lulu Masilela, Jonhjon Mkhalali, Simon
+| length4       = 2:44
+| title5        = [[Diamonds on the Soles of Her Shoes]]
+| note5         = with [[Ladysmith Black Mambazo]]
+| writer5       = [[Joseph Shabalala]], Simon
+| length5       = 5:45
+}}
+{{Track listing
+| headline      = Side two
+| total_length  = 22:29
+42:58
+| title6        = [[You Can Call Me Al]]
+| writer6       = 
+| length6       = 4:39
+| title7        = [[Under African Skies]]
+| writer7       = 
+| length7       = 3:37
+| title8        = [[Homeless (Paul Simon and Ladysmith Black Mambazo song)|Homeless]]
+| note8         = with Ladysmith Black Mambazo
+| writer8       = Shabalala, Simon
+| length8       = 3:48
+| title9        = Crazy Love, Vol. II
+| note9         = with [[Stimela (music band)|Stimela]]
+| writer9       = 
+| length9       = 4:18
+| title10       = That Was Your Mother
+| note10        = with Good Rockin' Dopsie and the Twisters
+| writer10      = 
+| length10      = 2:52
+| title11       = All Around the World or the Myth of Fingerprints
+| note11        = with [[Los Lobos]]
+| writer11      = 
+| length11      = 3:15
+}}
+
+
+
+== Personnel ==
+Track numbering refers to CD and digital releases of this album.
+
+* [[Paul Simon]] – lead vocals; backing vocals (1, 2, 4, 6, 9), acoustic guitar (1, 2, 11), [[Synclavier]] (3, 4), guitars (3, 5, 7), [[six-string bass]] (6)
+
+{{div col|colwidth=25em}}
+;Additional musicians
+* [[Bakithi Kumalo]] – bass (1, 2, 5, 6, 7)
+* [[Adrian Belew]] – [[guitar synthesizer]] (1, 6, 9), guitars (7)
+* [[Rob Mounsey]] – synthesizers (1, 6), horn arrangements (6) [uncredited on album]<ref name="sos"/>
+* Vusi Khumalo – drums (1, 2)
+* Makhaya Mahlangu – percussion (1, 2)
+* Forere Motloheloa – [[accordion]] (1)
+* [[Ray Phiri]] – guitars (2, 5, 6, 7, 9)
+* Demola Adepoju – [[pedal steel guitar]] (2)
+* [[The Everly Brothers]] – vocals (2)
+* The Gaza Sisters – vocals (3)
+* [[Ralph MacDonald]] – percussion (4, 6, 7, 11)
+* The Boyoyo Boys
+** Jonhjon Mkhalali – accordion (4)
+** Daniel Xilakazi – lead and rhythm guitar (4)
+** Petrus Manile – drums (4)
+** Lulu Masilela – [[tambourine]] (4)
+** Barney Rachabane – saxophone (4)
+** [[Ratau Mike Makhalemele|Mike Makhalemele]] – saxophone (4)
+** Teaspoon Ndelu – saxophone (4)
+* Michelle Cobbs – vocals (4)
+* Diane Garisto – vocals (4)
+* Isaac Mtshali – drums (5, 6, 7, 9)
+* [[Ladysmith Black Mambazo]] – vocals (5, 6, 8)
+* [[Youssou N'Dour]] – percussion (5)
+* Babacar Faye – percussion (5)
+* Assane Thiam – percussion (5)
+* [[Alex Foster (musician)|Alex Foster]] – alto saxophone (5)
+* [[Lenny Pickett]] – tenor saxophone (5)
+* [[Earl Gardner (musician)|Earl Gardner]] – trumpet (5)
+* [[Ronnie Cuber]] – baritone and [[bass saxophone]]s (6)
+* [[Morris Goldberg]] – [[penny whistle]] (6), soprano saxophone (9)
+* [[Dave Bargeron]] – trombone (6)
+* Kim Allan Cissel – trombone (6)
+* [[Randy Brecker]] – trumpet (6)
+* [[Jon Faddis]] – trumpet (6)
+* [[Alan Rubin]] – trumpet (6)
+* [[Lew Soloff]] – trumpet (6)
+* [[Linda Ronstadt]] – lead vocals (7)
+* [[Joseph Shabalala]] – lead vocals (8)
+* Lloyd Lelosa – bass (9)
+* Good Rockin' Dopsie and the Twisters
+** [[Rockin' Dopsie|Alton Rubin Sr.]] – accordion (10)
+** [[Sherman Robertson]] – guitars (10)
+** Alonzo Johnson – bass (10)
+** Alton Rubin Jr. – drums (10)
+** Johnny Hoyt – saxophone (10)
+** David Rubin – [[washboard (musical instrument)|washboard]] (10)
+* [[Los Lobos]]
+** [[David Hidalgo]] – accordion, guitars, vocals (11)
+** [[Cesar Rosas|César Rosas]]– guitars, vocals (11)
+** [[Conrad Lozano]] – bass (11)
+** [[Louie Pérez]] – drums (11)
+** [[Steve Berlin]] – saxophone (11)
+* [[Steve Gadd]] – additional drums (11)
+{{div col end}}
+
+;Technical
+* Paul Simon – producer, arrangements, liner notes
+* Ray Phiri – co-arrangements
+* [[Roy Halee]] – engineer
+* Mark Cobrin – assistant engineer (1–7, 9, 11)
+* Peter Thwaites – assistant engineer (1–4, 9)
+* Steven Strassman – assistant engineer (2, 7, 11)
+* Andrew Fraser – assistant engineer (8)
+* [[Greg Calbi]] – mastering at Sterling Sound (New York City, New York)
+* Jeffrey Kent Ayeroff – art direction
+* Jeri McManus – art direction
+* Kim Champagne – design
+* Mark Sexton – front cover photography
+* Gary Heery – back cover photography
+
+

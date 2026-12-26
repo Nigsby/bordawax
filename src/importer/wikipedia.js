@@ -125,14 +125,18 @@ export function stripBalanced(s, keep = null, o = "{{", c = "}}") {
   return out.join("");
 }
 
-const KEEP_LAST = ["nowrap", "small", "nobr", "lang", "transl", "noitalic", "sic"];
+const KEEP_LAST = ["nowrap", "small", "nobr", "lang", "transl", "noitalic", "sic", "nobold"];
+const DASHES = ["ndash", "snd", "spaced ndash", "spaced en dash", "en dash", "spnd", "–"];
+// {{'}}, {{'-}}, {{' "}} etc. stand for the punctuation in their name (spacing aside).
+const PUNCT = { "'": "'", "'s": "'s", "'-": "'", "-'": "'", "' \"": "'\"", "\" '": "\"'", "'\"": "'\"", "\"'": "\"'" };
 const LISTS = ["flatlist", "hlist", "plainlist", "unbulleted list", "ubl"];
 
 function tmplKeep(inner) {
   const [name, ...args] = splitTop(inner);
   const n = name.trim().toLowerCase();
   const pos = args.filter((a) => !a.split("|")[0].includes("="));
-  if (KEEP_LAST.includes(n) && pos.length) return pos[pos.length - 1];
+  // Nested templates ({{small|("Chessboxin{{' "}})}}) are rendered too.
+  if (KEEP_LAST.includes(n) && pos.length) return stripBalanced(pos[pos.length - 1], tmplKeep);
   if (n === "abbr" && pos.length) return pos[0];
   if (n === "duration") {
     const kv = Object.fromEntries(args.filter((a) => a.includes("=")).map((a) => splitOnce(a, "=")));
@@ -140,13 +144,14 @@ function tmplKeep(inner) {
     const s = (kv.s ?? "0").trim();
     return `${pyInt(m || 0)}:${String(pyInt(s || 0)).padStart(2, "0")}`;
   }
-  if (["ndash", "snd", "spaced ndash", "–"].includes(n)) return " – ";
-  if (["'", "'s", "'-", "-'", "' \"", "\" '"].includes(n)) return "'";
+  if (DASHES.includes(n)) return " – ";
+  if (Object.hasOwn(PUNCT, name.trim())) return PUNCT[name.trim()];
   if (LISTS.includes(n)) {
     // Items are either |-separated args or "* item" bullet lines inside one arg.
     const items = [];
     for (const a of pos) {
-      for (let part of `\n${a}`.split(/\n\s*\*+/)) {
+      // Bullets may also sit on one line: {{flatlist|*Wonder *Yvonne Wright}}.
+      for (let part of `\n${a}`.split(/\s\s*\*+/)) {
         part = clean(part);
         if (part) items.push(part);
       }
@@ -199,7 +204,7 @@ export function clean(s) {
   s = s.replace(/\[https?:\/\/\S+\s([^\]]*)\]/gu, (_, label) => label);
   s = s.replace(/<br\s*\/?>/g, ", ");
   s = s.replace(/<[^>]+>/g, "");
-  s = s.replaceAll("'''", "").replaceAll("''", "").replaceAll("&nbsp;", " ");
+  s = s.replaceAll("'''", "").replaceAll("''", "").replaceAll("&nbsp;", " ").replaceAll("&ndash;", "–").replaceAll("&mdash;", "—");
   return strip(s.replace(/\s+/g, " "), " ,;");
 }
 
@@ -245,11 +250,82 @@ export function surname(name) {
 
 const SPLIT = re(",|\\band\\b|&|/", "g");
 
-export function surnameCredit(writers) {
-  const names = writers.split(SPLIT).map((w) => w.trim()).filter(Boolean);
+/** "Band (A, B, and C)": the band name and the member list. */
+const BAND = /^([^(),]+?)\s*\(([^()]+)\)$/u;
+const PARENS = /\s*\([^()]*\)/gu;
+
+/**
+ * The short credit for a writer field: surnames, "–"-joined for two writers.
+ * "Sonic Youth (Thurston Moore, Kim Gordon, …)" credits the members; qualifiers such
+ * as "(part one)" or "(credited as Richey James)" are dropped, and per-part credits
+ * ("Patti Smith (part one), Van Morrison (part two)") are always ", "-joined since the
+ * people didn't write together. Names in `groups` (the album artist) are kept whole.
+ */
+export function surnameCredit(writers, groups = []) {
+  let w = strip(writers.trim(), " ,").replace(SENTENCE_END, "");
+  const band = BAND.exec(w);
+  if (band && re(",|\\band\\b|&").test(band[2])) w = band[2];
+  const perPart = /\(parts?\b/iu.test(w);
+  w = w.replace(PARENS, "");
+  const names = w.split(SPLIT).map((x) => strip(x.trim(), ' "')).filter(Boolean);
   if (!names.length) return "";
-  const sur = names.map(surname);
-  return sur.length <= 2 ? sur.join("–") : sur.join(", ");
+  const keep = new Set(groups.filter(Boolean).map(norm));
+  const sur = names.map((n) => (keep.has(norm(n)) ? n : surname(n)));
+  return sur.length <= 2 && !perPart ? sur.join("–") : sur.join(", ");
+}
+
+const PRODUCTION = re(
+  "[,;.]?\\s*(?:\\(\\s*)?(?:\\b(?:and\\s+|all\\s+(?:tracks|songs)\\s+(?:are\\s+|were\\s+)?|additionally\\s+)?(?:co-)?produced\\s+by\\b|\\bwith\\s+additional\\s+writers\\s+noted\\b).*$",
+  "is"
+);
+// A full stop ending the credit, or starting a new sentence ("… Dylan. The timings are"),
+// but not an abbreviation ("Jr.", "B.B.") or a short name ("Ro. Isley, …").
+const SENTENCE_END = re("(?<!\\b(?:Jr|Sr|St|Dr|Mr|Mrs|Ms|Jnr|Snr|[A-Z]))\\.(?:\\s+\\p{Lu}\\p{Ll}*\\s+\\p{Ll}.*)?$", "s");
+const HIDDEN = re("^(?:untitled\\s+)?hidden\\s+track$", "i");
+
+/**
+ * A writer credit without the production notes, sentences and stray full stops that
+ * credit lines carry: "Bob Dylan. The timings are …" -> "Bob Dylan",
+ * "Wu-Tang Clan and produced by RZA" -> "Wu-Tang Clan". Not a credit at all
+ * ("Hidden track") -> "".
+ */
+export function writerText(s) {
+  s = s.replace(PRODUCTION, "").replace(SENTENCE_END, "");
+  s = strip(s.trim(), " ,;");
+  return HIDDEN.test(s) ? "" : s;
+}
+
+const SPACED_HYPHEN = / - /g;
+
+/**
+ * A track title from a raw template value: nested bullet lists and <br> suite parts
+ * are dropped (the main title stays), one-line hlists ({{hlist|class=…|A"|"B}})
+ * become "A / B", <small> notes are removed, and quotes are trimmed.
+ */
+export function titleText(raw) {
+  let s = String(raw ?? "");
+  s = s.split(/<br\s*\/?>|\n\s*\*/u)[0];
+  s = s.replace(/<small>.*?<\/small>/gsu, "");
+  s = stripBalanced(s, (inner) => {
+    const n = splitTop(inner)[0].trim().toLowerCase();
+    if (n === "small") return "";
+    if (LISTS.includes(n)) {
+      const items = splitTop(inner).slice(1).filter((a) => !a.split("|")[0].includes("="));
+      return items.map((a) => strip(clean(a), ' "')).filter(Boolean).join(" / ");
+    }
+    return `{{${inner}}}`;
+  });
+  s = strip(clean(s), ' "');
+  // Two songs in one entry ('A" (Blend) / "B'): the template's own quotes are inside.
+  if (/"\s*[(/]|[)\s]\/\s*"/u.test(s)) s = s.replaceAll('"', "");
+  return s.replace(SPACED_HYPHEN, " – ");
+}
+
+/** The first m:ss in a length value ("* 4:16 * 3:02" -> "4:16"). */
+export function durationText(raw) {
+  const s = clean(String(raw ?? ""));
+  const m = /\d{1,3}:\d{2}(?::\d{2})?/u.exec(s);
+  return m ? m[0] : s;
 }
 
 const EXTRA = re(
@@ -299,16 +375,25 @@ export function parseTracklists(text, defaultWriter) {
     hadSide = hadSide || SIDE_WORDS.test(head);
     if (tracks.length && nums[0] === 1 && !SIDE_WORDS.test(head)) break;
     if (tracks.length && nums[0] === 1 && re("side\\s*(?:one|a|1)\\b", "i").test(head)) break;
-    const allWriting = Object.hasOwn(kv, "all_writing") ? kv.all_writing : get("all_lyrics");
-    const aw = clean(allWriting).replace(re(",?\\s*(?:except|unless)\\b.*$", "gi"), "");
-    carried = aw || carried;
+    const cut = (v) => writerText(clean(v).replace(re(",?\\s*(?:except|unless)\\b.*$|;.*$", "gis"), ""));
+    const aw = cut(get("all_writing"));
+    const al = cut(get("all_lyrics"));
+    const am = cut(get("all_music"));
+    carried = aw || al || carried;
+    // An extra column of lyricists/composers is a writing credit; producers or performers are not.
+    const extraCol = clean(get("extra_column"));
+    const extraLyrics = /lyric/i.test(extraCol);
+    const extraMusic = !extraLyrics && /music|compos|writ/i.test(extraCol);
     for (const n of nums) {
-      const title = strip(clean(kv[`title${n}`]), '"');
-      const lyrics = clean(get(`lyrics${n}`));
-      let lm = joinUnique([lyrics, clean(get(`music${n}`))].filter(Boolean));
+      const title = titleText(kv[`title${n}`]);
+      const extra = clean(get(`extra${n}`));
+      const lyrics = clean(get(`lyrics${n}`)) || (extraLyrics ? extra : "");
+      const music = clean(get(`music${n}`)) || (extraMusic ? extra : "");
+      let lm = joinUnique([lyrics, music].filter(Boolean));
       if (lm && !lyrics && defaultLyrics) lm = joinUnique([defaultLyrics, lm]);
-      const writer = clean(get(`writer${n}`)) || lm || carried || defaultWriter;
-      tracks.push({ number: tracks.length + 1, title, duration: clean(get(`length${n}`)), writer, credit: surnameCredit(writer) });
+      // all_music alone is only a fallback: with a lyricist it credits the band as a writer ("Bono, U2").
+      const writer = writerText(clean(get(`writer${n}`))) || lm || carried || defaultWriter || am;
+      tracks.push({ number: tracks.length + 1, title, duration: durationText(get(`length${n}`)), writer, credit: surnameCredit(writer) });
     }
   }
   return expandWriters(tracks);
@@ -316,13 +401,20 @@ export function parseTracklists(text, defaultWriter) {
 
 const INITIAL = /^[A-Z]\.\s/u;
 
-export function expandWriters(tracks, people = []) {
+/**
+ * Cleans writer fields and expands surname-only writers ("Wire") to a full name seen
+ * elsewhere on the page ("Nicky Wire"), then rebuilds each credit. "Band (A, B and C)"
+ * writers are kept as written; `groups` (the album artist) are credited whole.
+ */
+export function expandWriters(tracks, people = [], groups = []) {
   const full = [];
+  const names = (w) => w.replace(PARENS, "").split(SPLIT).map((x) => strip(x.trim(), ' "')).filter((x) => words(x).length > 1);
   for (const t of tracks) {
-    t.writer = strip(t.writer.split(re(";|\\boriginally\\b|\\bincluding\\b|\\bincorporat"))[0], " ,");
-    full.push(...t.writer.split(SPLIT).map((w) => w.trim()).filter((w) => words(w).length > 1));
+    t.writer = writerText(strip(t.writer.split(re(";|\\boriginally\\b|\\bincluding\\b|\\bincorporat"))[0], " ,"));
+    const band = BAND.exec(t.writer);
+    full.push(...names(band ? band[2] : t.writer));
   }
-  full.push(...people.filter((p) => words(p).length > 1));
+  full.push(...people.filter((p) => words(p).length > 1 && !re("\\bproduc", "i").test(p)));
   const fix = (p) => {
     if (words(p).length > 1 && !INITIAL.test(p)) return p;
     const sur = surname(p);
@@ -332,9 +424,19 @@ export function expandWriters(tracks, people = []) {
   };
   for (const t of tracks) {
     const parts = t.writer.split(SPLIT).map((p) => p.trim()).filter(Boolean);
-    if (parts.length) {
+    if (BAND.test(t.writer)) {
+      t.credit = surnameCredit(t.writer, groups);
+    } else if (/\(parts?\b/iu.test(t.writer)) {
+      // "Smith (parts one and three), Chris Kenner (part two)": expand the names, keep the parts.
+      t.writer = splitTopCommas(t.writer)
+        .map((x) => x.trim().replace(/^[^(]+?(?=\s*\(|$)/u, (who) => fix(who.trim())))
+        .join(", ");
+      t.credit = surnameCredit(t.writer, groups);
+    } else if (parts.length) {
       t.writer = joinUnique(parts.map(fix));
-      t.credit = surnameCredit(t.writer);
+      t.credit = surnameCredit(t.writer, groups);
+    } else {
+      t.credit = "";
     }
   }
   return tracks;
@@ -359,7 +461,15 @@ export function parseNumbered(text, defaultWriter) {
       continue;
     }
     if (skipping || !s.startsWith("#") || s.startsWith("##") || s.startsWith("#:") || s.startsWith("#*")) continue;
-    const body = clean(lstrip(s, "#").trim());
+    const raw = lstrip(s, "#").trim().replace(/<small>.*?<\/small>/gsu, "");
+    const body = clean(raw).replace(re("\\s*\\((?:untitled\\s+)?hidden track\\)", "i"), "");
+    // A hidden track sharing its index with another song: '"A" (w1) / "B" (w2) – 5:54'.
+    const pair = re('^"(.+?)"\\s*\\(([^()]*)\\)\\s*/\\s*"(.+?)"\\s*\\(([^()]*)\\)\\s*[–—-]\\s*(\\d{1,2}:\\d{2})$').exec(body);
+    if (pair) {
+      const w = joinUnique([pair[2], pair[4]].flatMap((x) => x.split(SPLIT)).map((x) => x.trim()).filter(Boolean));
+      tracks.push({ number: tracks.length + 1, title: `${pair[1]} / ${pair[3]}`, duration: pair[5], writer: w, credit: surnameCredit(w) });
+      continue;
+    }
     let m = re('^"(.+?)"\\s*\\((\\d{1,2}:\\d{2})\\)\\s*(?:\\(([^()]*)\\))?').exec(body);
     const m2 = m ? [m[1], m[3], m[2]] : null;
     m = m2 ? null : re('^"?(.+?)"?\\s*(?:\\(([^()]*(?:\\([^()]*\\)[^()]*)*)\\))?\\s*[–—-]\\s*(\\d{1,2}:\\d{2})').exec(body);
@@ -377,8 +487,8 @@ export function parseNumbered(text, defaultWriter) {
       [title, writer, dur] = [m[1], (m[2] || "").trim(), ""];
     }
     if (writer && /\d:\d\d|feat|featuring|instrumental|reprise|version|live|remix|edit/i.test(writer)) writer = "";
-    writer = writer || defaultWriter;
-    tracks.push({ number: tracks.length + 1, title: title.trim(), duration: dur, writer, credit: surnameCredit(writer) });
+    writer = writerText(writer) || defaultWriter;
+    tracks.push({ number: tracks.length + 1, title: title.trim().replace(SPACED_HYPHEN, " – "), duration: dur, writer, credit: surnameCredit(writer) });
   }
   return expandWriters(tracks);
 }
@@ -435,6 +545,35 @@ const ROLEY = re(
 const PLAYS =
   /vocal|sing|guitar|bass|drum|piano|keyboard|synth|percussion|organ|sax|trumpet|trombone|violin|viola|cello|string|horn|flute|harmonica|rap|verse|clap|tambourine|mellotron|clavinet|turntable|scratch|harp|banjo|mandolin|sitar|vibraphone|marimba|programming|sampl|beatbox|whistl|choir|chorus|instrument|bells|conga|bongo|fiddle|clarinet|oboe|accordion|ukulele|dulcimer|moog|rhodes|wurlitzer|voice|spoken|lead|backing/i;
 
+/** Typos and notes in a roles text: "mixing {track 4)" -> "mixing (track 4)", "[uncredited on album]" -> "(uncredited)". */
+function tidyRoles(roles) {
+  roles = roles.replace(/\{(?=[^{}()]*\))/gu, "(").replace(/\((?=[^{}()]*\})/gu, "(").replace(/\(([^{}()]*)\}/gu, "($1)");
+  return roles.replace(/\s*\[uncredited[^\]]*\]/giu, " (uncredited)");
+}
+
+/** "A (track 13), B (11), C" -> [["A", "(track 13)"], ["B", "(11)"], ["C", ""]], or null if it isn't a list of names. */
+function peopleList(s) {
+  const items = splitTopCommas(s).map((x) => /^(.+?)\s*(\([^()]*\))?$/u.exec(x.trim()));
+  if (items.length < 2 || items.some((m) => !m || !/\p{L}/u.test(m[1]) || words(m[1]).length > 5 || pyLen(m[1]) > 60)) return null;
+  return items.map((m) => [m[1].replace(/^and\s+/u, ""), m[2] || ""]);
+}
+
+function splitTopCommas(s) {
+  const out = [];
+  let depth = 0;
+  let cur = "";
+  for (const ch of s) {
+    if (ch === "(") depth += 1;
+    if (ch === ")") depth -= 1;
+    if (ch === "," && depth === 0) {
+      out.push(cur);
+      cur = "";
+    } else cur += ch;
+  }
+  out.push(cur);
+  return out.filter((x) => x.trim());
+}
+
 export function parsePersonnel(text) {
   const sec = section(text, ["Personnel", "Personnel and credits", "Credits and personnel", "Credits"]);
   if (!sec) return null;
@@ -455,7 +594,8 @@ export function parsePersonnel(text) {
     if (!s.startsWith("*")) continue;
     const body = clean(lstrip(s, "*").trim());
     if (!body) continue;
-    const parts = reSplitOnce(re("\\s+[–—-]\\s+|\\s*[–—]\\s*"), body);
+    // A dash between digits is a track range ("tracks 1–3"), not the name/roles separator.
+    const parts = reSplitOnce(re("\\s+[–—-]\\s+|(?<!\\d)\\s*[–—]\\s*(?!\\d)"), body);
     let name;
     let roles;
     if (parts.length === 2) {
@@ -471,7 +611,16 @@ export function parsePersonnel(text) {
       }
     }
     name = strip(name, " ,");
-    roles = strip(roles, " ,;");
+    roles = tidyRoles(strip(roles, " ,;"));
+    // "Assistant engineers: A (track 13), B (11)" lists people under a role.
+    const listed = ROLEY.test(name) && !ROLEY.test(roles) && pyLen(roles) > 60 ? peopleList(roles) : null;
+    if (listed) {
+      const role = name.replace(re("(?<=\\p{L}(?:er|ant|ist|or))s$"), "");
+      for (const [who, tracks] of listed) {
+        production.push({ name: who, roles: `${role.charAt(0).toUpperCase()}${role.slice(1)}${tracks ? ` ${tracks}` : ""}` });
+      }
+      continue;
+    }
     if (ROLEY.test(name) && !ROLEY.test(roles)) [name, roles] = [roles, name];
     if (re("^(?:co-)?(?:produced|mastered|mixed|recorded|engineered) by\\s", "i").test(name)) continue;
     if (!name || pyLen(name) > 60 || !roles) continue;
@@ -554,6 +703,27 @@ export async function coverUrl(text) {
 }
 
 /**
+ * Tracks and personnel from an album page's wikitext. A group artist (`artist` or the
+ * infobox artist) credited as the only writer throughout is credited whole ("Wu-Tang Clan").
+ * @param {string} text
+ * @param {string} [artist]
+ */
+export function parsePage(text, artist = "") {
+  const dw = writerText(allWritingLine(text) || joinUnique([lyricsLine(text), musicLine(text)].filter(Boolean)));
+  let tracks = parseTracklists(text, dw);
+  if (!tracks.length) tracks = parseNumbered(text, dw);
+  const personnel = parsePersonnel(text) || { musicians: [], production: [] };
+  const people = ["musicians", "production"].flatMap((k) => (personnel[k] || []).map((p) => p.name));
+  // The artist credited as sole writer of every track, and not a person in the personnel,
+  // is a group with no per-song credits ("Wu-Tang Clan"): credit it whole.
+  const groups = [artist, clean(field(infobox(text), "artist"))].filter(
+    (g) => g && tracks.length && tracks.every((t) => norm(t.writer) === norm(g)) && !people.some((p) => norm(p) === norm(g))
+  );
+  tracks = expandWriters(tracks, people, groups);
+  return { tracks, personnel };
+}
+
+/**
  * Resolves an album's Wikipedia page and extracts everything the import needs:
  * { page, tracks, personnel: { musicians, production }, year, cover_url, title, artist }.
  * Missing pieces are null/empty; validation decides what is fatal.
@@ -565,19 +735,14 @@ export async function albumDetails(title, artist) {
   if (!text) {
     return { page: null, tracks: [], personnel: { musicians: [], production: [] }, year: null, cover_url: null, title: null, artist: null };
   }
-  const dw = allWritingLine(text) || joinUnique([lyricsLine(text), musicLine(text)].filter(Boolean));
-  let tracks = parseTracklists(text, dw);
-  if (!tracks.length) tracks = parseNumbered(text, dw);
-  const pers = parsePersonnel(text) || { musicians: [], production: [] };
-  const people = ["musicians", "production"].flatMap((k) => (pers[k] || []).map((p) => p.name));
-  tracks = expandWriters(tracks, people);
+  const { tracks, personnel: pers } = parsePage(text, artist);
+  const box = infobox(text);
   let cover = null;
   try {
     cover = await coverUrl(text);
   } catch (_) {
     cover = null;
   }
-  const box = infobox(text);
   return {
     page,
     tracks,

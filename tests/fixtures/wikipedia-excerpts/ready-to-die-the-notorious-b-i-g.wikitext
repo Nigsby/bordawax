@@ -1,0 +1,233 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[The Notorious B.I.G.]]
+}}
+
+==Track listing==
+{{Track listing
+| all_writing  = [[The Notorious B.I.G.|Christopher Wallace]], except "The What", written by Christopher Wallace and [[Method Man|Clifford Smith]].<ref name="liner">{{cite AV media notes|author=The Notorious B.I.G.|title=Ready to Die|year=1994|publisher=[[Bad Boy Records]]}}</ref>
+| extra_column = Producer(s)
+| title1       = Intro
+| writer1      = {{hlist|[[The Notorious B.I.G.|Christopher Wallace]]|[[Diddy|Sean Combs]]|[[Easy Mo Bee|Osten Harvey]]|[[Curtis Mayfield]]|[[Bernard Edwards]]|[[Nile Rodgers]]|[[Sylvia Robinson]]|[[Audio Two|Nat Robinson]]|[[Big Bank Hank|Henry Jackson]]|[[Wonder Mike|Michael Wright]]|[[Grandmaster Caz|Curtis Brown]]|[[Audio Two|Kirk Robinson]]|[[Master Gee (musician)|Guy O’Brien]]|[[Chic (band)|Raymond Jones]]|[[Daddy-O (rapper)|Glenn Bolton]]|[[Roy Hammond]]}}
+| extra1       = [[Sean Combs|Sean "Puffy" Combs]]
+| length1      = 3:24
+| title2       = Things Done Changed
+| writer2      = {{hlist|Wallace|Dominic Owen|Kevin Scott|Darnell Scott}}
+| extra2       = Darnell Scott
+| length2      = 3:58
+| title3       = Gimme the Loot
+| writer3      = {{hlist|Wallace|Harvey|[[Leaders of the New School|Bryan Higgins]]| [[Busta Rhymes|Trevor Smith]]|[[Sonny Seeza|Tyrone Taylor]]|[[Chyskillz|Chylow Parker]]|[[Leaders of the New School|James Jackson]]|[[Q-Tip (musician)|Kamaal Fareed]]|[[Phife Dawg|Malik Taylor]]|[[Fredro Starr|Fred Scruggs]]|[[Guru|Keith Elam]]|[[DJ Premier|Christopher Martin]]|[[Sticky Fingaz|Kirk Jones]]|[[Ali Shaheed Muhammad|Ali Muhammad]]}}
+| extra3       = [[Easy Mo Bee]]
+| length3      = 5:04
+| title4       = Machine Gun Funk
+| writer4      = {{hlist|Wallace|Harvey|Elam|Martin|[[K-Def|Kevin Hansford]]|Charles Williams|[[Lords of the Underground|Dupre Kelly]]|[[Marley Marl|Marlon Williams]]|[[Lords of the Underground|Al-Teril Wardrick]]}}
+| extra4       = Easy Mo Bee
+| length4      = 4:17
+| title5       = Warning
+| writer5      = {{hlist|Wallace|Harvey|[[Hal David]]|[[Burt Bacharach]]}}
+| extra5       = Easy Mo Bee
+| length5      = 3:40
+| title6       = Ready to Die
+| writer6      = {{hlist|Wallace|Harvey|Combs|[[Marshall Eugene Jones|Marshall Jones]]|[[Leroy Bonner]]|[[Ohio Players|Clarence Satchell]]|[[Walter “Junie” Morrison|Walter Morrison]]|[[Ohio Players|Ralph Middlebrooks]]|[[Barbara Mason]]|[[Ohio Players|Gregory Webster]]}}
+| extra6       = Easy Mo Bee
+| length6      = 4:24
+| title7       = [[One More Chance (The Notorious B.I.G. song)|One More Chance]]
+| writer7      = {{hlist|Wallace|Combs|Norman Glover|[[Chucky Thompson|Carl Thompson]]|Reginald Ellis|[[Bunny Debarge]]|[[Mark DeBarge|Mark Debarge]]}}
+| extra7       = {{hlist|Bluez Brothers|[[Chucky Thompson]]|Combs}}
+| length7      = 4:43
+| title8       = Fuck Me (Interlude) <small>(censored ''#!*@ Me (Interlude)'' on the back cover)</small>
+| writer8      = {{hlist|Wallace|Combs}}
+| extra8       = Combs
+| length8      = 1:31
+| title9       = The What
+| note9        = featuring [[Method Man]]
+| writer9      = {{hlist|Wallace|Harvey|[[Method Man|Clifford Smith]]}}
+| extra9       = Easy Mo Bee
+| length9      = 3:57
+| title10      = [[Juicy (The Notorious B.I.G. song)|Juicy]]
+| writer10     = {{hlist|Wallace|Combs|[[Trackmasters|Jean Olivier]]|[[James Mtume]]}}
+| extra10      = {{hlist|[[Trackmasters|Poke]]|Combs{{ref|a|[a]}}{{ref|b|[b]}}}}
+| length10     = 5:02
+| title11      = Everyday Struggle
+| writer11     = {{hlist|Wallace|Glover|Ellis|[[Dave Grusin]]|[[Harvey Mason]]}}
+| extra11      = Bluez Brothers
+| length11     = 5:19
+| title12      = Me & My Bitch
+| writer12     = {{hlist|Wallace|Combs|Thompson|Glover|Ellis|Gary Morgan|Frank Donalds|[[Zapp (band)|Larry Troutman]]|[[Roger Troutman]]|[[Shirley Murdock]]}}
+| extra12      = {{hlist|Bluez Brothers|Chucky Thompson|Combs}}
+| length12     = 4:00
+| title13      = [[Big Poppa]]
+| writer13     = {{hlist|Wallace|Combs|Thompson|[[Ronald Isley]]|[[Chris Jasper]]|[[O'Kelly Isley|O’Kelly Isley]]|[[Marvin Isley]]|[[Rudolph Isley]]|[[Ernie Isley|Ernest Isley]]}}
+| extra13      = {{hlist|Chucky Thompson|Combs{{ref|a|[a]}}}}
+| length13     = 4:13
+| title14      = Respect<!--Please refrain from adding Diana King, as she was an additional performer on this track – NOT a FEATURED performer. -->
+| writer14     = {{hlist|Wallace|Combs|Olivier|[[Harry Wayne Casey|Harry Casey]]|[[Richard Finch (producer)|Richard Finch]]|[[Diana King]]}}
+| extra14      = {{hlist|Poke|Combs}}
+| length14     = 5:21 <small>(4:33 in the censored version)</small>{{ref|c|[c]}}
+| title15      = Friend of Mine
+| writer15     = {{hlist|Wallace|Harvey|[[Khalis Bayyan|Ronald Bell]]|[[Kool & The Gang|Richard Westfield]]|[[Kool & The Gang|Donald Boyce]]|[[George Brown (musician)|George Brown]]|[[Robert “Kool” Bell|Robert Bell]]|[[Dennis "Dee Tee" Thomas|Dennis Thomas]]|[[Claydes Smith]]|Taylor Dean|Black Mamba|Michael Debenedictus|[[Kool & The Gang|Robert Mickens]]|[[Kool & The Gang|Otha Nash]]|Meekaaeel Muhammed|[[Kool & The Gang|Earl Toon]]|Brodie Williams}}
+| extra15      = Easy Mo Bee
+| length15     = 3:28
+| title16      = Unbelievable
+| writer16     = {{hlist|Wallace|Martin|[[R. Kelly|Robert Kelly]]}}
+| extra16      = [[DJ Premier]]
+| length16     = 3:43
+| title17      = Suicidal Thoughts
+| writer17     = {{hlist|Wallace|[[Lord Finesse|Robert Hall]]}}
+| extra17      = [[Lord Finesse]]
+| length17     = 2:50
+| total_length = 69:05 <small>(68:17 in the censored version)</small>{{ref|c|[c]}}
+}}
+{{Tracklist
+| extra_column = Producer(s)
+| headline     = Remaster bonus tracks
+| title18      = [[Who Shot Ya?]]
+| writer18     = {{hlist|Wallace|Combs|Nashiem Myrick|[[Allie Wrubel]]|[[Herb Magidson|Herbert Magidson]]}}
+| extra18      = {{hlist|Nashiem Myrick|Combs{{ref|a|[a]}}}}
+| length18     = 5:19
+| title19      = [[Just Playing (Dreams)]]
+| writer19     = {{hlist|Wallace|[[Rashad Smith (producer)|Rashad Smith]]|[[James Brown]]|[[Fred Wesley]]}}
+| extra19      = [[Rashad Smith (producer)|Rashad Smith]]
+| length19     = 2:43
+| total_length = 77:03 <small>(76:15 in the censored version)</small>{{ref|c|[c]}}
+}}
+
+;Notes
+*{{sup|{{note|a|[a]}}}} signifies a co-producer.
+*{{sup|{{note|b|[b]}}}} Pete Rock claims to have created the beat for "Juicy" without receiving credit.<ref name="HHDX">{{cite web |last1=Eustice |first1=Kyle |title=Pete Rock Has Long Moved On From Biggie's 'Juicy' Controversy — But Maintains Idea Stemmed From Him |url=https://hiphopdx.com/news/id.59528/title.pete-rock-has-long-moved-on-from-biggies-juicy-controversy-but-maintains-idea-stemmed-from-him |website=[[HipHopDX]] |access-date=9 January 2025 |date=14 December 2020}}</ref>
+*{{sup|{{note|c|[c]}}}} The sex skit at the ending of "Respect" includes [[Faith Evans]] giving [[fellatio]] to Wallace. It is completely removed in the censored edition, taking out 48 seconds.
+*"Intro", "Fuck Me (Interlude)", and "Friend of Mine" contain additional vocals from [[Lil' Kim]].
+*"One More Chance" and "Juicy" contain additional vocals from [[Total (band)|Total]]. 
+*"Respect" contains backing vocals from [[Diana King]].
+*"Me & My Bitch" contains additional vocals from Sybil Pennix.
+*"Who Shot Ya?" was originally included as a bonus track on the original double vinyl issue in 1994.
+* A single-disc condensed LP edition was originally available at the time of release, and has been sometimes repressed. Side A features "Juicy," "Gimme the Loot," "Machine Gun Funk" and "Warning"; Side B features "Unbelievable," "The What," "Respect," "One More Chance" and "Big Poppa."
+
+===Sample credits===
+{{col-begin}}
+{{col-2}}
+;"Intro"
+*"[[Superfly (song)|Superfly]]" by [[Curtis Mayfield]]
+*"[[Rapper's Delight]]" by [[Sugarhill Gang]]
+*"[[Top Billin']] by [[Audio Two]]
+*"[[Doggystyle|Tha Shiznit]]" by [[Snoop Dogg]]
+
+;"Things Done Changed"
+*"California My Way" by [[The Main Ingredient (band)|the Main Ingredient]]
+*"Summer Breeze" by the Main Ingredient
+*"Vapors" by [[Biz Markie]]
+*"Lil Ghetto Boy" by [[Dr. Dre]]
+
+;"Gimme the Loot"
+*"Smokin' Cheeba-Cheeba" by Harlem Underground Band 
+*"Don’t Change Your Love" by the [[Five Stairsteps]] 
+*"Coldblooded" by [[James Brown]]
+*"Singing in the Morning" by the [[Ohio Players]] (Later removed following a lawsuit)<ref name=bryantimes />
+*"Throw Ya Gunz" by [[Onyx (group)|Onyx]]
+*"What They Hittin' Foe?" by [[Ice Cube]]
+*"Just to Get a Rep" by [[Gang Starr]]
+*"[[Scenario (song)|Scenario]] (Remix)" by [[A Tribe Called Quest]]
+
+;"Machine Gun Funk"
+*"Something Extra" by [[Black Heat]]
+*"Up for the Down Stroke" by [[the Horny Horns]] (Later removed following a lawsuit)<ref name=bryantimes />
+*"Chief Rocka" by [[Lords of the Underground]]
+
+;"Warning"
+*"[[Walk On By (song)|Walk on By]]" by [[Isaac Hayes]]
+*"Thinking" by [[the Meters]]
+*"[[Uncle Jam Wants You|Freak of the Week]]" by [[Funkadelic]]
+
+;"Ready to Die"
+*"Hospital Prelude of Love Theme" by [[Willie Hutch]]
+*"[[Sing a Simple Song]]" by [[Sly and the Family Stone]]
+*"[[Yes, I'm Ready]]" by [[Barbara Mason]]
+*"Ain't No Half Steppin{{' "}} by [[Big Daddy Kane]]
+*"Two to the Head" by [[Kool G Rap]] & DJ Polo
+*"Check It Out" by [[Grand Puba]]
+*"Singing in the Morning" by Ohio Players (Later removed following a lawsuit)<ref name=bryantimes />
+
+;"One More Chance"
+*"Hydra" by [[Grover Washington, Jr.]]
+*"[[All This Love (DeBarge song)|All This Love]]" by [[DeBarge ]]
+
+{{col-2}}
+
+;"#!*@ Me (Interlude)"
+*"[[Feenin']]{{-"}} by [[Jodeci]]
+
+;"The What"
+*"Can't Say Enough About Mom" by [[Leroy Hutson]]
+*"Overnight Sensation" by Avalanche
+
+;"Juicy"
+*"[[Juicy Fruit (song)|Juicy Fruit]] ('Fruity' Instrumental Mix)" by [[Mtume]]
+
+;"Everyday Struggle"
+*"Either Way" by [[Dave Grusin]] 
+*"Don't Change Your Love" by the [[Five Stairsteps]]
+
+;"Big Poppa"
+*"[[Between the Sheets (song)|Between the Sheets]]" by [[the Isley Brothers]]
+*"[[Dolly My Baby]] (Bad Boy Extended Remix)" by [[Super Cat]]
+
+;"Respect"
+*"I Get Lifted" by [[KC & the Sunshine Band]]
+
+;"Friend of Mine"
+*"The Jam" by [[Graham Central Station]]
+*"Seventh Heaven" by [[Gwen Guthrie]]
+*"Vicious" by Black Mamba
+
+;"Unbelievable"
+*"[[Impeach the President]]" by [[The Honey Drippers (soul band)|the Honey Drippers]]
+*"Snow Creatures" by [[Quincy Jones]]
+*"Your Body's Callin{{' "}} by [[R. Kelly]]
+
+;"Suicidal Thoughts"
+*"Lonely Fire" by [[Miles Davis]]
+*"Outside Love" by Brethren
+
+;"Who Shot Ya?"
+*"I'm Afraid the Masquerade is Over" by [[David Porter (musician)|David Porter]]
+
+;"Just Playing (Dreams)"
+*"Blues and Pants" by James Brown
+*"Spinning Wheel" by [[Lonnie Smith (organist)|Lonnie Smith]]
+{{col-end}}
+
+
+
+==Personnel==
+{{div col|colwidth=35em}}
+* [[Notorious B.I.G.]] – writer, performer 
+* [[Sean "Puffy" Combs]] – executive producer, additional vocals, producer 
+* [[Mister Cee]] – associate executive producer
+* [[Method Man]] – featured performer 
+* [[Lil' Kim]] – additional vocals
+* [[Total (band)|Total]] – additional vocals 
+* [[Chucky Thompson]] – instruments, producer 
+* Nashiem Myrick – additional programming, producer 
+* [[Diana King]] – additional vocals 
+* Sybil Pennix – additional voice 
+* [[Easy Mo Bee]] – producer 
+* The Bluez Brothers – producer 
+* Jean "Poke" Oliver – producer 
+* [[DJ Premier]] – producer 
+* [[Lord Finesse]] – producer 
+* Darnell Scott – producer 
+* Rashad Smith – producer 
+* [[Bob "Bassy" Brockmann]] – recording, mixing
+* Greg Pinto – recording, mixing
+* Rich Travali – recording, mixing
+* Mario Rodriquez – recording, mixing
+* Charles "Prince" Alexander – recording, mixing
+* Bill Esses –  recording, mixing
+* John Wydrycs – recording
+* Norty Cotto – recording
+* Eddie Sancho – mixing
+* Butch Bel Air – photography
+* [[Gwendolyn Watts]] – A&R coordination
+{{div col end}}
+
+

@@ -1,0 +1,237 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[SZA]]
+}}
+
+==Track listing==
+{{See also|SOS Deluxe: Lana}}{{Track listing
+| headline      = ''SOS'' track listing
+| extra_column  = Producer(s)
+| title1        = SOS
+| writer1       = {{hlist|[[SZA|Solána Rowe]]|[[Jay Versace|Jahlil Gunter]]|[[Rob Bisel]]|[[Gabriel Hardeman]]}}
+| extra1        = [[Jay Versace]]
+| length1       = 1:57
+| title2        = [[Kill Bill (song)|Kill Bill]]
+| writer2       = {{hlist|Rowe|Bisel|[[Carter Lang]]}}
+| extra2        = {{hlist|Bisel|Lang}}
+| length2       = 2:33
+| title3        = Seek & Destroy
+| writer3       = {{hlist|Rowe|Bisel|Lang|[[Tyran Donaldson]]|[[ThankGod4Cody|Cody Fayne]]}}
+| extra3        = {{hlist|Bisel|Lang|[[Tyran Donaldson|Scum]]|[[ThankGod4Cody]]}}
+| length3       = 3:23
+| title4        = [[Low (SZA song)|Low]]
+| writer4       = {{hlist|Rowe|[[Jozzy|Jocelyn Donald]]|Bisel|Alessandro Buccellati|Joseph Pincus|Rashad Johnson}}
+| extra4        = {{hlist|Bisel|Buccellati|Aire Atlantica}}
+| length4       = 3:01
+| title5        = Love Language
+| writer5       = {{hlist|Rowe|Lang|Fayne|Jakob Rabitsch|Bisel|[[Ty Dolla Sign|Tyrone Griffin, Jr.]]|[[Ant Clemons|Anthony Clemons, Jr.]]|[[Pharrell Williams]]|[[Chad Hugo]]|Jazzaé De Waal}}
+| extra5        = {{hlist|Lang|ThankGod4Cody|Yakob|Bisel{{ref|v|[v]}}}}
+| length5       = 3:03
+| title6        = [[Blind (SZA song)|Blind]]
+| writer6       = {{hlist|Rowe|Bisel|Lang|Will Miller|Margaux Whitney}}
+| extra6        = {{hlist|Bisel|Lang|Miller|Yuli}}
+| length6       = 2:30
+| title7        = Used
+| note7         = featuring [[Don Toliver]]
+| writer7       = {{hlist|Rowe|[[Don Toliver|Caleb Toliver]]|[[John Hill (record producer)|John Hill]]|[[DJ Dahi|Dacoury Natche]]|Danny McKinnon|John Key|Ely Rise}}
+| extra7        = {{hlist|[[DJ Dahi]]|McKinnon{{ref|a|[a]}}|Key{{ref|a|[a]}}|Rise{{ref|a|[a]}}|Bisel{{ref|v|[v]}}}}
+| length7       = 2:26
+| title8        = [[Snooze (SZA song)|Snooze]]
+| writer8       = {{hlist|Rowe|[[Babyface (musician)|Kenneth Edmonds]]|[[Khristopher Riddick-Tynes]]|[[Leon Thomas|Leon Thomas III]]|Blair Ferguson}}
+| extra8        = {{hlist|[[Babyface (musician)|Babyface]]|[[The Rascals (producers)|The Rascals]]|BLK{{ref|v|[v]}}}}
+| length8       = 3:21
+| title9        = Notice Me
+| writer9       = {{hlist|Rowe|Bisel|Lang|Fayne|[[Teo Halm]]|[[Michael Uzowuru]]}}
+| extra9        = {{hlist|Bisel|Lang|ThankGod4Cody|Halm|Uzowuru}}
+| length9       = 2:40
+| title10       = Gone Girl
+| writer10      = {{hlist|Rowe|Bisel|Lang|Fayne|[[Jeff Bhasker]]|[[Emile Haynie]]}}
+| extra10       = {{hlist|Bisel|Lang|ThankGod4Cody|Bhasker|Haynie}}
+| length10      = 4:04
+| title11       = [[Smoking on My Ex Pack]]
+| writer11      = {{hlist|Rowe|Gunter|[[Skip Scarborough|Clarence Scarborough]]|Raina Taylor}}
+| extra11       = Jay Versace
+| length11      = 1:23
+| title12       = [[Ghost in the Machine (song)|Ghost in the Machine]]
+| note12        = featuring [[Phoebe Bridgers]]
+| writer12      = {{hlist|Rowe|[[Phoebe Bridgers]]|Bisel|Lang|Matt Cohn|Marshall Vore}}
+| extra12       = {{hlist|Bisel|Lang|Cohn{{ref|a|[a]}}|Ethan Gruska{{ref|v|[v]}}|Tony Berg{{ref|v|[v]}}}}
+| length12      = 3:38
+| title13       = [[F2F (song)|F2F]]
+| writer13      = {{hlist|Rowe|Bisel|Lang|[[Lizzo|Melissa Jefferson]]}}
+| extra13       = {{hlist|Bisel|Lang}}
+| length13      = 3:05
+| title14       = [[Nobody Gets Me]]
+| writer14      = {{hlist|Rowe|Bisel|Lang|[[Benny Blanco|Benjamin Levin]]}}
+| extra14       = {{hlist|Bisel|Lang|[[Benny Blanco]]}}
+| length14      = 3:00
+| title15       = Conceited
+| writer15      = {{hlist|Rowe|Fayne|Bisel}}
+| extra15       = ThankGod4Cody
+| length15      = 2:31
+| title16       = [[Special (SZA song)|Special]]
+| writer16      = {{hlist|Rowe|Bisel|Levin|[[Shellback (record producer)|Johan Schuster]]|[[Blake Slatkin]]|[[Omer Fedi]]}}
+| extra16       = {{hlist|Benny Blanco|[[Shellback (record producer)|Shellback]]|Slatkin|Fedi}}
+| length16      = 2:38
+| title17       = Too Late
+| writer17      = {{hlist|Rowe|Bisel|Lang|Fayne|[[Still Woozy|Sven Gamsky]]|Samuel Witte}}
+| extra17       = {{hlist|Bisel|Lang|ThankGod4Cody|[[Still Woozy]]|Witte}}
+| length17      = 2:44
+| title18       = Far
+| writer18      = {{hlist|Rowe|Bisel|Lang|Donaldson|[[Beat Butcha|Eliot Dubock]]|[[Los Hendrix|Carlos Muñoz]]}}
+| extra18       = {{hlist|Bisel|Lang|Scum|[[Beat Butcha]]|[[Los Hendrix]]}}
+| length18      = 3:00
+| title19       = [[Shirt (song)|Shirt]]
+| writer19      = {{hlist|Rowe|[[Rodney Jerkins]]|[[Freaky Rob|Robert Gueringer]]}}
+| extra19       = {{hlist|[[Rodney Jerkins|Darkchild]]|[[Freaky Rob]]}}
+| length19      = 3:01
+| title20       = [[Open Arms (SZA song)|Open Arms]]
+| note20        = featuring [[Travis Scott]]
+| writer20      = {{hlist|Rowe|[[Travis Scott|Jacques Webster II]]|Bisel|Halm|Uzowuru|Douglas Ford}}
+| extra20       = {{hlist|Bisel|Halm|Uzowuru}}
+| length20      = 3:59
+| title21       = [[I Hate U (SZA song)|I Hate U]]
+| writer21      = {{hlist|Rowe|Bisel|Lang|Fayne|Dylan Patrice}}
+| extra21       = {{hlist|Bisel|Lang|ThankGod4Cody|Sir Dylan}}
+| length21      = 2:54
+| title22       = [[Good Days]]
+| writer22      = {{hlist|Rowe|[[Jacob Collier]]|Lang|Muñoz|[[Nascent (record producer)|Christopher Ruelas]]}}
+| extra22       = {{hlist|Lang|Los Hendrix|[[Nascent (record producer)|Nascent]]|Bisel{{ref|v|[v]}}}}
+| length22      = 4:39
+| title23       = Forgiveless
+| note23        = featuring [[Ol' Dirty Bastard]]
+| writer23      = {{hlist|Rowe|[[Ol' Dirty Bastard|Russell Jones]]|[[Guy Sigsworth]]|[[Björk|Björk Guðmundsdóttir]]|Jerkins}}
+| extra23       = Darkchild
+| length23      = 2:21
+| total_length  = 67:51
+}}
+{{Track listing
+| headline      = Digital webstore and Japanese CD edition bonus tracks
+| extra_column  = Producer(s)
+| title24       = [[PSA (song)|PSA]]
+| writer24      = {{hlist|Rowe|Lang|Miller}}
+| extra24       = {{hlist|Lang|Miller}}
+| length24      = 1:38
+| title25       = Open Arms
+| note25        = solo version
+| writer25      = {{hlist|Rowe|Bisel|Halm|Uzowuru|Ford}}
+| extra25       = {{hlist|Bisel|Halm|Uzowuru}}
+| length25      = 3:34
+| total_length  = 73:03
+}}
+
+'''Notes'''
+* {{sup|{{note|a|[a]}}}} signifies an additional producer.
+* {{sup|{{note|v|[v]}}}} signifies a vocal producer.
+* "Ghost in the Machine" and "Far" feature additional vocals from [[Sadhguru]].
+* "Low" features additional vocals from [[Travis Scott]].
+
+'''Sample credits'''
+* "SOS" contains an interpolation of "[[Listen (Beyoncé song)|Listen]]", performed by [[Beyoncé]], and written by Beyoncé Knowles, [[Scott Cutler]], [[Henry Krieger]] and [[Anne Preven]]; and a sample of "Until I Found the Lord (My Soul Couldn't Rest)", performed by the Gabriel Hardeman Delegation, and written by [[Gabriel Hardeman]].
+* "Love Language" contains an interpolation of "[[I Don't Wanna (Aaliyah song)|I Don't Wanna]]", and performed by [[Aaliyah]], and written by [[Johntá Austin]], [[Jazze Pha]], Donnie Scantz and Kevin Hicks; and a sample of "[[Hit Different]]", performed by SZA featuring [[Ty Dolla Sign]], and written by Solána Rowe, [[Ty Dolla Sign|Tyrone Griffin Jr.]], [[Pharrell Williams]], [[Chad Hugo]], and Rob Bisel.
+* "Smoking on My Ex Pack" contains a sample of "Open Up Your Eyes", performed by [[Webster Lewis]] and written by [[Skip Scarborough|Clarence Scarborough]].
+* "Good Days" contains an interpolation of "In Too Deep", performed by [[Jacob Collier]] featuring [[Kiana Ledé]] and written by Collier.
+* "Forgiveless" contains a sample of "[[Hidden Place]]", written and performed by [[Björk]]; and "The Stomp", written and performed by [[Ol' Dirty Bastard]].
+
+
+
+==Personnel==
+
+'''Instruments'''
+
+{{div col}}
+
+* [[SZA]]{{spaced en dash}} lead vocals (all tracks); background vocals (tracks 14, 16, 20)
+* [[Travis Scott]]{{spaced en dash}} additional vocals (4); lead vocals (20)
+* [[Don Toliver]]{{spaced en dash}} lead vocals (7)
+* [[Phoebe Bridgers]]{{spaced en dash}} lead vocals (12)
+* [[Lizzo]]{{spaced en dash}} background vocals (13)
+* Granny{{spaced en dash}} [[Hip-hop skit|skit]] (7, 20)
+* [[Sadhguru]]{{spaced en dash}} skit (12, 18)
+* Alexandria Arowora{{spaced en dash}} choir (10)
+* Aire Atlantica{{spaced en dash}} [[Drum Programming|programmed drums]] (4)
+* [[Rob Bisel]]{{spaced en dash}} guitars (2, 13); [[Bassline|bass]] (2, 13, 17); [[Mellotron]] (2); choir (2, 12); keyboards (3, 4, 6, 12, 13, 17); additional vocals (4); acoustic guitar (6); drums, piano (12); background vocals (14, 16, 20)
+* [[Benny Blanco]]{{spaced en dash}} keyboards, background vocals (16)
+* Erik Brooks{{spaced en dash}} choir (10)
+* Jewchelle Brown{{spaced en dash}} choir (10)
+* [[Alessandro Buccellati]]{{spaced en dash}} keyboards, [[accordion]] (4)
+* Imani Carolyn{{spaced en dash}} choir (10)
+* Storm Chapman{{spaced en dash}} choir (10)
+* Matt Cohn{{spaced en dash}} drums (12)
+* [[Jacob Collier]]{{spaced en dash}}background vocals (22)
+* Roman Collins{{spaced en dash}} choir (10)
+* [[Omer Fedi]]{{spaced en dash}} keyboards (16)
+* [[Teo Halm]]{{spaced en dash}} guitar, drums, keyboards (20)
+* Charles Harmon{{spaced en dash}} choir (10)
+* Joslynn James{{spaced en dash}} choir (10)
+* Anthony Johnson{{spaced en dash}} choir (10)
+* [[Carter Lang]]{{spaced en dash}} guitars (2, 13); bass (2, 13, 17); drums (2, 12, 13); choir (2, 12); keyboards (3, 6, 12, 13, 17); piano (12)
+* Chelsea Miller{{spaced en dash}} choir (10)
+* Will Miller{{spaced en dash}} keyboards (6)
+* Dylan Neustadter{{spaced en dash}} choir (10)
+* [[Tyran Donaldson|Scum]]{{spaced en dash}} keyboards (3)
+* [[Blake Slatkin]]{{spaced en dash}} keyboards, guitar (16)
+* [[Still Woozy]]{{spaced en dash}} guitars (17)
+* [[Stix Hooper|Stix]]{{spaced en dash}} drums (10)
+* Syd Tagle{{spaced en dash}} choir (10)
+* [[ThankGod4Cody]]{{spaced en dash}} keyboards, programmed drums (3); choir (10); drums (17)
+* Sammy Witte{{spaced en dash}} guitars (17)
+* Yuli{{spaced en dash}} [[viola]] (6)
+
+{{div col end}}
+
+'''Technical'''
+
+{{div col}}
+
+* Derek "206derek" Anderson{{spaced en dash}} [[Audio engineer|vocal engineering]], [[Audio mixing (recorded music)|vocal mixing]] (4, 7, 20)
+* Dale Becker{{spaced en dash}} [[Mastering (audio)|mastering]] (all tracks)
+* Rob Bisel{{spaced en dash}} engineering (all tracks); sound effects engineering (1); mixing (2, 6, 8, 12, 19–21); vocal mixing (1, 3, 17)
+* Benny Blanco{{spaced en dash}} [[Programming (music)|programming]] (14, 16); engineering (16)
+* Rachel Blum{{spaced en dash}} assistant mixing (3, 17, 23)
+* Bryce Bordone{{spaced en dash}} engineering for mix (14, 16)
+* Jon Castelli{{spaced en dash}} mixing (4, 7, 11, 15)
+* Hector Castro{{spaced en dash}} engineering (9, 15, 19, 21)
+* Austin Christy{{spaced en dash}} assistant engineering (15)
+* Josh Deguzman{{spaced en dash}} engineering for mix (4, 7, 11, 15)
+* Jeremy Dilli{{spaced en dash}} assistant engineering (16, 18)
+* DJ Riggins{{spaced en dash}} assistant mixing (3, 17, 23)
+* Hayden Duncan{{spaced en dash}} assistant engineering (3, 10, 12, 15, 16)
+* Shelby Epstine{{spaced en dash}} assistant engineering (20)
+* [[Shawn Everett]]{{spaced en dash}} mixing (1, 22); mastering (22)
+* Omer Fedi{{spaced en dash}} programming (16)
+* Patrick Gardner{{spaced en dash}} assistant engineering (14)
+* [[Serban Ghenea]]{{spaced en dash}} mixing (14, 16)
+* Carson Graham{{spaced en dash}} sound effects engineering (1, 5, 6, 9, 10, 17, 18)
+* Katie Harvey{{spaced en dash}} assistant mastering (all tracks)
+* Noah Hashimoto{{spaced en dash}} assistant engineering (7, 13)
+* Robert N. Johnson{{spaced en dash}} assistant engineering (2, 4–6, 9, 12–15, 17–21)
+* [[Jaycen Joshua]]{{spaced en dash}} mixing (3, 17, 23)
+* Derek Keota{{spaced en dash}} engineering (19, 23)
+* Carter Lang{{spaced en dash}} programming (14)
+* Jonathan Lopez{{spaced en dash}} assistant engineering (8, 14)
+* Will Maclellan{{spaced en dash}} vocal engineering (12)
+* [[Manny Marroquin]]{{spaced en dash}} mixing (5, 18)
+* Noah McCorkle{{spaced en dash}} assistant mastering (all tracks)
+* Dylan Neustadter{{spaced en dash}} engineering (10, 11)
+* [[Dana Nielsen]]{{spaced en dash}} mixing (9, 10, 13)
+* Trey Pearce{{spaced en dash}} assistant engineering (2, 9, 17)
+* Zach Pereyra{{spaced en dash}} assistant mixing (5, 18)
+* Micah Pettit{{spaced en dash}} engineering (19, 23)
+* Kaushlesh "Garry" Purohit{{spaced en dash}} assistant engineering (7)
+* Jacob Richards{{spaced en dash}} assistant mixing (3, 17, 23)
+* Dave "Spanks" Schwerkolt{{spaced en dash}} engineering (16)
+* Mike Seaberg{{spaced en dash}} assistant mixing (3, 17, 23)
+* Ben Sedano{{spaced en dash}} assistant engineering (5, 7, 19)
+* Shellback{{spaced en dash}} programming (16)
+* Jon Sher{{spaced en dash}} assistant engineering (5)
+* Blake Slatkin{{spaced en dash}} programming (16)
+* Trey Station{{spaced en dash}} assistant mixing (5, 18)
+* Syd Tagle{{spaced en dash}} assistant engineering (2, 8, 10–12, 15–17)
+* Ryan "Mellow" Venable{{spaced en dash}} vocal engineering (7)
+* Anthony Vilchis{{spaced en dash}} assistant mixing (5, 18)
+* [[Joe Visciano]]{{spaced en dash}} vocal mixing (22)
+
+{{div col end}}
+
+

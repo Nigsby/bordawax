@@ -1,0 +1,195 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[Sonic Youth]]
+}}
+
+==Track listing==
+{{track listing
+| all_writing   = Sonic Youth ([[Thurston Moore]], [[Kim Gordon]], [[Lee Ranaldo]], and [[Steve Shelley]])
+| extra_column  = Vocals
+| headline      = Side one
+| title1        = [[Teen Age Riot]]
+| extra1        = Gordon, Moore
+| length1       = 6:57
+| title2        = [[Silver Rocket]]
+| extra2        = Moore
+| length2       = 3:47
+| title3        = The Sprawl
+| extra3        = Gordon
+| length3       = 7:42
+| total_length  = 18:26
+}}
+{{track listing
+| extra_column = Vocals
+| headline = Side two
+| title4 = {{-'}}Cross the Breeze
+| extra4 = Gordon
+| length4 = 7:00
+| title5 = Eric's Trip
+| extra5 = Ranaldo
+| length5 = 3:48
+| title6 = Total Trash
+| extra6 = Moore
+| length6 = 7:33
+| total_length = 18:21
+}}
+{{track listing
+| extra_column = Vocals
+| headline = Side three
+| title7 = Hey Joni
+| extra7 = Ranaldo
+| length7 = 4:23
+| title8 = Providence
+| extra8 = [[Mike Watt]]
+| length8 = 2:41
+| title9 = Candle
+| extra9 = Moore
+| length9 = 4:58
+| title10 = Rain King
+| extra10 = Ranaldo
+| length10 = 4:39
+| total_length = 16:41
+}}
+{{track listing
+| extra_column = Vocals
+| headline = Side four
+| title11 = Kissability
+| extra11 = Gordon
+| length11 = 3:08
+| title12 = Trilogy"
+* a) "The Wonder"
+* b) "Hyperstation"
+* z) "Eliminator Jr.
+| extra12 = Moore, Gordon
+*Moore
+*Moore
+*Gordon
+| length12 = 14:07
+* 4:16
+* 7:13
+* 2:38
+| total_length = 17:15
+}}
+
+* On some editions of the album, including all digital releases, all parts of “Trilogy” are separated as their own tracks.
+
+===Deluxe Edition===
+A deluxe edition of ''Daydream Nation'' was released in 2007, containing live versions of every track on the album, plus studio recordings of some cover songs. A 4-LP vinyl version was released on July 17, 2007.<ref>{{cite web |url=http://www.pitchforkmedia.com/article/news/42303-sonic-youth-reveal-deluxe-idaydream-nationi-details |title=Pitchfork: Sonic Youth Reveal Deluxe ''Daydream Nation'' Details |first=Matthew |last=Solarski  |date=December 4, 2007 |website=[[Pitchfork (website)|Pitchfork]] |archive-url=https://web.archive.org/web/20070416145205/http://www.pitchforkmedia.com/article/news/42303-sonic-youth-reveal-deluxe-idaydream-nationi-details |archive-date=April 16, 2007 |access-date=September 29, 2012}}</ref>
+
+The four-LP vinyl release of the deluxe edition has a slightly different track listing than the CD release. The first two LPs have the same track listing as the original double-LP release. However, the home demo of "Eric's Trip" is at the end of the fourth LP, rather than falling immediately after the original album.
+
+{{track listing
+| headline = Deluxe Edition track listing
+| title1 = Teen Age Riot
+| length1 = 6:57
+| title2 = Silver Rocket
+| length2 = 3:47
+| title3 = The Sprawl
+| length3 = 7:42
+| title4 = {{-'}}Cross the Breeze
+| length4 = 7:00
+| title5 = Eric's Trip
+| length5 = 3:48
+| title6 = Total Trash
+| length6 = 7:33
+| title7 = Hey Joni
+| length7 = 4:23
+| title8 = Providence
+| length8 = 2:41
+| title9 = Candle
+| length9 = 4:58
+| title10 = Rain King
+| length10 = 4:39
+| title11 = Kissability
+| length11 = 3:08
+| title12 = Trilogy: The Wonder
+| length12 = 4:15
+| title13 = Trilogy: Hyperstation
+| length13 = 7:13
+| title14 = Trilogy: Eliminator Jr.
+| length14 = 2:37
+| title15 = Eric's Trip (Home Demo)
+| length15 = 2:27
+}}
+{{track listing
+| headline = Deluxe Edition bonus disc
+| title1 = The Sprawl
+| note1 = Noise Now Festival, [[Mitsubishi Electric Halle|Philipshalle]], Düsseldorf on March 27, 1989
+| length1 = 8:27
+| title2 = {{-'}}Cross the Breeze
+| note2 = Noise Now Festival, Philipshalle, Düsseldorf on March 27, 1989
+| length2 = 5:54
+| title3 = Hey Joni
+| note3 = [[Paradiso (Amsterdam)|Paradiso]], Amsterdam on March 26, 1989
+| length3 = 3:38
+| title4 = Silver Rocket
+| note4 = Noise Now Festival, Philipshalle, Düsseldorf on March 27, 1989
+| length4 = 4:19
+| title5 = Kissability
+| note5 = Recorded for the documentary ''Put Blood in the Music'' in Brooklyn, New York in August 1988
+| length5 = 2:19
+| title6 = Eric's Trip
+| note6 = Noise Now Festival, Philipshalle, Düsseldorf on March 27, 1989
+| length6 = 3:05
+| title7 = Candle
+| note7 = [[Metro Chicago|Cabaret Metro]], Chicago on November 5, 1988
+| length7 = 5:04
+| title8 = The Wonder
+| note8 = Recorded at [[CBGB]] on December 13, 1988
+| length8 = 4:02
+| title9 = Hyperstation
+| note9 = Recorded at CBGB on December 13, 1988
+| length9 = 6:14
+| title10 = Eliminator Jr.
+| note10 = Paradiso, Amsterdam on March 26, 1989
+| length10 = 2:38
+| title11 = Providence
+| note11 = Paradiso, Amsterdam on March 26, 1989
+| length11 = 1:47
+| title12 = Teen Age Riot
+| note12 = Paradiso, Amsterdam on March 26, 1989
+| length12 = 4:37
+| title13 = Rain King
+| note13 = Recorded for the documentary ''Put Blood in the Music'' in Brooklyn, New York in August 1988
+| length13 = 4:06
+| title14 = Totally Trashed
+| note14 = [[Maxwell's]], Hoboken, New Jersey on June 9, 1988
+| length14 = 1:57
+| title15 = Total Trash
+| note15 = Maxwell's, Hoboken, New Jersey on June 9, 1988
+| length15 = 5:18
+| title16 = [[Within You Without You]]
+| note16 = [[The Beatles]] cover, ''[[Sgt. Pepper Knew My Father]]'' compilation, 1988
+| writer16 = [[George Harrison]]
+| length16 = 4:58
+| title17 = [[Touch Me I'm Sick#Sonic Youth cover|Touch Me I'm Sick]]
+| note17 = [[Mudhoney]] cover, [[Touch Me I'm Sick / Halloween|split 7-inch]] with Mudhoney, [[Sub Pop Singles Club]], December 1988
+| writer17 = Mudhoney
+| length17 = 2:33
+| title18 = [[Trans (album)|Computer Age]]
+| note18 = [[Neil Young]] cover, ''[[The Bridge: A Tribute to Neil Young]]'' compilation, 1989
+| writer18 = Young
+| length18 = 5:12
+| title19 = [[Electricity (Captain Beefheart song)|Electricity]]
+| note19 = [[Captain Beefheart]] cover, ''[[Fast 'n' Bulbous – A Tribute to Captain Beefheart]]'' compilation, 1988
+| writer19 = [[Captain Beefheart|Don Van Vliet]], [[Herb Bermann]]
+| length19 = 2:46
+}}
+
+
+
+==Personnel==
+===Sonic Youth===
+*[[Thurston Moore]] – guitar, vocals, piano, [[record producer|production]]
+*[[Kim Gordon]] – bass guitar, guitar, vocals, production
+*[[Lee Ranaldo]] – guitar, vocals, production
+*[[Steve Shelley]] – drums, production
+
+===Production===
+*[[Nick Sansano]] – production, [[audio engineer|engineering]]
+*[[Howie Weinberg]] – [[mastering (audio)|mastering]]
+*Dave Swanson – engineering assistance
+*[[Michael Lavine]] – photography
+*Matt Tritto – engineering assistance
+
+

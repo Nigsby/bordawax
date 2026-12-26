@@ -10,34 +10,26 @@
  *   node scripts/importer_parity.mjs --only <slug>…  # just these
  *   node scripts/importer_parity.mjs --json out.json # also write the full report
  *
- * Results: "match" (JS = file), "port bug" (JS ≠ Python on the same wikitext) or
- * "page changed" (JS = Python ≠ file: Wikipedia was edited since the import).
+ * Results: "match" (JS = file), "port bug" (JS ≠ Python on the same wikitext),
+ * "improved" (JS ≠ Python, but the JS output has fewer field defects or missing writers, per
+ * fieldDefects in src/importer/validate.js: the JS parser has since been fixed where
+ * the Python one was wrong, e.g. stray brackets in credits or "produced by" writers,
+ * or it drops bonus tracks Python kept)
+ * or "page changed" (JS = Python ≠ file: Wikipedia was edited since the import).
  * Responses are cached in $TMPDIR/bordawax-wiki-cache so re-runs don't hit Wikipedia.
  * Needs network; runs 2 albums at a time.
  */
 import { spawnSync } from "node:child_process";
-import { createHash } from "node:crypto";
 import fs from "node:fs";
-import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { isDeepStrictEqual } from "node:util";
-import {
-  allWritingLine,
-  expandWriters,
-  io,
-  lyricsLine,
-  musicLine,
-  parseNumbered,
-  parsePersonnel,
-  parseTracklists,
-  resolve,
-} from "../src/importer/wikipedia.js";
+import { fieldDefects } from "../src/importer/validate.js";
+import { parsePage, resolve } from "../src/importer/wikipedia.js";
+import { installWikiCache } from "./wiki_cache.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const CACHE = path.join(os.tmpdir(), "bordawax-wiki-cache");
 const CONCURRENCY = 2;
-fs.mkdirSync(CACHE, { recursive: true });
 
 const args = process.argv.slice(2);
 const onlyAt = args.indexOf("--only");
@@ -45,34 +37,16 @@ const only = onlyAt === -1 ? null : args.slice(onlyAt + 1).filter((a) => !a.star
 const jsonAt = args.indexOf("--json");
 const jsonOut = jsonAt === -1 ? null : args[jsonAt + 1];
 
-// Cache every HTTP response on disk (keyed by URL); only uncached requests are polite-delayed.
-const realFetch = globalThis.fetch;
-let lastWasCached = false;
-io.fetch = async (url, init) => {
-  const file = path.join(CACHE, `${createHash("sha256").update(String(url)).digest("hex").slice(0, 32)}.json`);
-  if (fs.existsSync(file)) {
-    lastWasCached = true;
-    const { status, body } = JSON.parse(fs.readFileSync(file, "utf8"));
-    return new Response(body, { status });
-  }
-  lastWasCached = false;
-  const res = await realFetch(url, init);
-  const body = await res.text();
-  if (res.ok) fs.writeFileSync(file, JSON.stringify({ url: String(url), status: res.status, body }));
-  return new Response(body, { status: res.status });
-};
-const realSleep = io.sleep;
-io.sleep = (ms) => (lastWasCached && ms <= 1000 ? Promise.resolve() : realSleep(ms));
+installWikiCache();
 
-/** JS port of album_details' parsing (no cover lookup), shaped like a track file. */
-function parseJs(text) {
-  const dw = allWritingLine(text) || [...new Set([lyricsLine(text), musicLine(text)].filter(Boolean))].join(", ");
-  let tracks = parseTracklists(text, dw);
-  if (!tracks.length) tracks = parseNumbered(text, dw);
-  const personnel = parsePersonnel(text) || { musicians: [], production: [] };
-  tracks = expandWriters(tracks, ["musicians", "production"].flatMap((k) => personnel[k].map((p) => p.name)));
+/** The JS importer's parsing (no cover lookup), shaped like a track file. */
+function parseJs(text, artist) {
+  const { tracks, personnel } = parsePage(text, artist);
   return { tracks: shapeTracks(tracks), personnel };
 }
+
+// Field errors and warnings, plus tracks with no writer at all.
+const defectCount = (r) => fieldDefects(r.tracks || [], r.personnel).length + (r.tracks || []).filter((t) => !t.writer).length;
 
 // As in plan_album: renumber, and the credit falls back to the writer.
 const shapeTracks = (tracks) =>
@@ -140,7 +114,7 @@ await Promise.all(
         if (!text) result.status = "no page";
         else {
           texts[slug] = text;
-          result.js = parseJs(text);
+          result.js = parseJs(text, meta.artist);
           result.fileDiff = firstDifference(result.js, file);
         }
       } catch (err) {
@@ -161,17 +135,24 @@ for (const r of results) {
   if (r.status) continue;
   const p = pyOut[r.slug];
   r.pyDiff = p.error ? `python error ${p.error}` : firstDifference(r.js, p);
-  r.status = !r.fileDiff ? "match" : r.pyDiff ? "port bug" : "page changed";
+  // Fewer tracks with the same start: bonus tracks Python kept are dropped.
+  const dropsBonus = !p.error && r.js.tracks.length < p.tracks.length && r.js.tracks.every((t, i) => t.title === p.tracks[i].title);
+  const improved = r.pyDiff && !p.error && (defectCount(r.js) < defectCount(p) || dropsBonus);
+  if (improved) r.defects = dropsBonus ? `Python kept ${p.tracks.length - r.js.tracks.length} bonus tracks` : `${defectCount(p)} field defects in Python's output, ${defectCount(r.js)} in JS`;
+  r.status = !r.fileDiff ? "match" : !r.pyDiff ? "page changed" : improved ? "improved" : "port bug";
 }
 
 results.sort((a, b) => a.slug.localeCompare(b.slug));
 const by = (s) => results.filter((r) => r.status === s);
-console.log(`\nmatch: ${by("match").length}, page changed: ${by("page changed").length}, port bug: ${by("port bug").length}, no page: ${by("no page").length}, error: ${by("error").length}`);
+console.log(
+  `\nmatch: ${by("match").length}, improved: ${by("improved").length}, page changed: ${by("page changed").length}, port bug: ${by("port bug").length}, no page: ${by("no page").length}, error: ${by("error").length}`
+);
 for (const r of results.filter((x) => x.status !== "match")) {
   console.log(`\n${r.status.toUpperCase()}  ${r.slug}  (${r.page || "no page"})`);
   if (r.error) console.log(`  ${r.error}`);
   if (r.fileDiff) console.log(`  vs file:   ${r.fileDiff}`);
   if (r.pyDiff) console.log(`  vs python: ${r.pyDiff}`);
+  if (r.defects) console.log(`  ${r.defects}`);
 }
 if (jsonOut) fs.writeFileSync(jsonOut, JSON.stringify(results.map(({ js, ...r }) => r), null, 2));
 process.exit(by("port bug").length || by("error").length ? 1 : 0);

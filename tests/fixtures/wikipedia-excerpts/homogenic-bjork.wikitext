@@ -1,0 +1,151 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[Björk]]
+}}
+
+== Track listing ==
+{{Track listing
+| headline = ''Homogenic''
+| extra_column    = Producer(s)
+| all_writing     = Björk, and produced by Björk and [[Mark Bell (British musician)|Mark Bell]], except where noted
+| total_length    = 43:32
+| title1          = [[Hunter (Björk song)|Hunter]]
+| writer1         = 
+| extra1          =
+| length1         = 4:13
+| title2          = [[Jóga]]
+| writer2         = {{hlist|Björk|[[Sjón]]}}
+| extra2          = 
+| length2         = 5:05
+| title3          = [[Unravel (Björk song)|Unravel]]
+| writer3         = {{hlist|Björk|[[Guy Sigsworth]]}}
+| extra3          = {{hlist|Björk|Sigsworth}}
+| length3         = 3:17
+| title4          = [[Bachelorette (song)|Bachelorette]]
+| writer4         = {{hlist|Björk|Sjón}}
+| extra4          = Björk
+| length4         = 5:16
+| title5          = [[All Neon Like]]
+| length5         = 5:52
+| extra5          = 
+| writer5         =
+| title6          = 5 Years
+| writer6         =
+| extra6          = 
+| length6         = 4:29
+| title7          = Immature
+| writer7         =
+| extra7          = Bell
+| length7         = 3:06
+| title8          = [[Alarm Call]]
+| writer8         =
+| extra8          =
+| length8         = 4:19
+| title9          = [[Pluto (song)|Pluto]]
+| writer9         = {{hlist|Björk|Bell}}
+| extra9          =
+| length9         = 3:19
+| title10         = [[All Is Full of Love]]
+| writer10        =
+| extra10         = [[Howie B]]
+| length10        = 4:32
+}}
+{{Track listing
+| headline         = Japanese limited edition<ref>{{cite AV media notes|title=Homogenic|type=limited edition) (CD|year=1997|others=[[Björk]]|publisher=[[Polydor Records]]|id=POCP-7245}}</ref>
+| total_length     = 73:09
+| extra_column     = Producer(s)
+| title11          = Jóga
+| note11           = Howie B Main Mix
+| writer11         = {{hlist|Björk|Sjón}}
+| extra11          = {{hlist|Björk|Bell|Howie B{{ref|a|[a]}}}}
+| length11         = 5:03
+| title12          = Sod Off
+| writer12         =
+| extra12          = 
+| length12         = 2:56
+| title13          = Immature
+| note13           = Björk's version
+| writer13         =
+| extra13          = Björk
+| length13         = 2:50
+| title14          = So Broken
+| writer14         =
+| extra14          = Björk
+| length14         = 6:01
+| title15          = Nature Is Ancient
+| writer15         = {{hlist|Björk|Bell}}
+| extra15          = 
+| length15         = 3:39
+| title16          = Jóga
+| note16           = Alec Empire Remix
+| writer16         = {{hlist|Björk|Sjón}}
+| extra16          = {{hlist|Björk|Bell|[[Alec Empire]]{{ref|a|[a]}}}}
+| length16         = 8:46
+}}
+
+===Notes===
+* {{small|{{note|a|a}}}} signifies an additional producer
+* Spanish limited edition pressings include a bonus disc containing "So Broken".<ref>{{cite AV media notes|title=Homogenic|year=1997|others=[[Björk]]|type=double CD|publisher=[[Mother Records]]|id=MUMCD9706}}</ref>
+* ''[[Surrounded (Björk album)|Surrounded]]'' [[DualDisc]] pressings include a bonus DVD containing music videos for "Jóga", "Bachelorette", "Hunter", "Alarm Call", and "All Is Full of Love".<ref>{{cite AV media notes|title=Homogenic|year=2006|others=[[Björk]]|type=DualDisc|publisher=[[Rhino Entertainment]]|id=R2 73324}}</ref>
+
+
+
+==Personnel==
+Credits adapted from the liner notes of ''Homogenic''.<ref>{{cite AV media notes|title=Homogenic|others=[[Björk]]|publisher=[[One Little Indian Records]]|year=1997|type=CD liner notes|id=TPLP71CD}}</ref>
+;Musicians
+{{Div col}}
+* Alasdair Alloy – [[glass harmonica]]
+* [[Mark Bell (British musician)|Mark Bell]] – keyboards
+* [[Björk]] – keyboards, vocals
+* Mike Brittain – [[double bass|bass]]
+* Jeffrey Bryant – [[French horn|horn]]
+* Paul Gardhaim – bass
+* Isobel Griffiths – orchestra contractor
+* Steve Henderson – [[timbales]], [[timpani]]
+* [[Yasuhiro Kobayashi]] – [[accordion]]
+* [[Chris Laurence]] – bass
+* [[Trevor Morais]] – drums, electronic drums
+* Paul Pritchard – bass
+* [[Frank Ricotti]] – [[snare drums]]
+* [[Guy Sigsworth]] – [[clavichord]], [[Keyboard instrument|keyboards]], [[pipe organ]]
+* [[Michael Thompson (horn player)|Mike Thompson]] – horn
+* Helen Tunstall – harp
+* Strings
+** Vaughan Armon, Sigurbjorn Bernhardsson, Mark Berrow, Ben Cruft, Sigrun Edvaldsdottir, Roger Garland, [[Wilfred Gibson]], Perry Mason, Jim McLeod, Perry Montague-Mason, Peter Oxer, Maciej Rakowski, Una Sveinbjarnardottir, Sif Tulinius, [[Gavyn Wright]] – violins
+** [[Roger Chase]], Hrund Hardardottir, Bill Hawkes, Peter Lale, George Robertson, Moeidur Anna Sigurdardottir – violas
+** Sigurdur Bjarki Gunnarsson, Paul Kegg, [[Helen Liebmann]], Martin Loveday, Jon R. Ornolfsson, John Tunnell – cellos
+{{div col end}}
+
+;Technical personnel
+{{Div col}}
+* Björk – arrangements, programming, production
+* [[Howie B]] – programming, production, [[Audio mixing (recorded music)|mixing]]
+* [[Mark Bell (British musician)|Mark Bell]] – programming, production, drum programming, crew
+* Danny Joe Brown Band – programming, mixing assistance
+* Richard Brown – programming
+* Kirsten Cowie – mixing assistance, assistance
+* [[Eumir Deodato]] – arrangements, orchestration, transcription
+* [[Marius de Vries]] – programming
+* [[Markus Dravs]] – programming, production, engineering, drum programming, crew
+* Jason Groucott – mixing assistance, assistance
+* James Loughrey – mixing assistance, assistance
+* Sie Medway-Smith – mixing assistance, assistance
+* Rob Murphy – mixing assistance, assistance
+* Nilesh Patel – mastering<ref>{{cite magazine |last1=Peoples |first1=Glenn |title=Nilesh Patel, Highly-Regarded Mastering Engineer at The Exchange, Passes |url=https://www.billboard.com/articles/business/1155857/nilesh-patel-highly-regarded-mastering-engineer-at-the-exchange-passes |access-date=10 November 2020 |magazine=[[Billboard (magazine)|Billboard]] |date=21 December 2011}}</ref>
+* Russel Polden – mixing assistance, assistance
+* Steve Price – engineering
+* [[Guy Sigsworth]] – production
+* Tony Stanton – copying
+* [[Mark "Spike" Stent]] – mixing, crew
+* Rebecca Storey – mixing assistance, assistance
+* Paul Walton – mixing assistance
+* Jason Westbrook – mixing assistance, assistance
+{{div col end}}
+
+;Artwork
+* [[Alexander McQueen]] – art direction
+* [[Nick Knight (photographer)|Nick Knight]] – photography
+* Katy England – styling
+* Me Company – sleeve design
+
+

@@ -1,0 +1,316 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[Green Day]]
+}}
+
+== Track listing ==
+All lyrics written by [[Billie Joe Armstrong]], except where noted; all music composed by Green Day.<ref name="liner notes" />
+
+{{track listing
+| total_length  = 57:12
+| title1        = [[American Idiot (song)|American Idiot]]
+| length1       = 2:54
+| title2        = [[Jesus of Suburbia]]"<br />I. "Jesus of Suburbia" (1:51)<br />II. "City of the Damned" (1:51)<br />III. "I Don't Care" (1:43)<br />IV. "Dearly Beloved" (1:05)<br />V. "Tales of Another Broken Home
+| note2         = 2:38
+| length2       = 9:08
+| title3        = [[Holiday (Green Day song)|Holiday]]
+| length3       = 3:52
+| title4        = [[Boulevard of Broken Dreams (Green Day song)|Boulevard of Broken Dreams]]
+| length4       = 4:22
+| title5        = Are We the Waiting
+| length5       = 2:42
+| title6        = St. Jimmy
+| length6       = 2:56
+| title7        = Give Me Novacaine
+| length7       = 3:25
+| title8        = She's a Rebel
+| length8       = 2:00
+| title9        = Extraordinary Girl
+| length9       = 3:33
+| title10       = Letterbomb
+| length10      = 4:05
+| title11       = [[Wake Me Up When September Ends]]
+| length11      = 4:45
+| title12       = Homecoming"<br />I. "The Death of St. Jimmy" (2:24)<br />II. "East 12th St." (1:38)<br />III. "Nobody Likes You" ([[Mike Dirnt]]) (1:21)<br />IV. "Rock and Roll Girlfriend" ([[Tré Cool]]) (0:44)<br />V. "We're Coming Home Again
+| note12        = 3:11
+| length12      = 9:18
+| title13       = [[Whatsername (Green Day song)|Whatsername]]
+| length13      = 4:14
+}}
+{{track listing
+| total_length  = 59:18
+| headline      = Bonus track on Japanese release<ref name="Japan liner notes">{{cite AV media notes|title=American Idiot|author=Green Day|publisher=Reprise Records|year=2004|type=booklet|id=WPCR-12106-7}}</ref>
+| title14       = Favorite Son
+| length14      = 2:06
+}}
+
+{{track listing
+| headline      = Japanese bonus disc (live in Tokyo)<ref name="Japan liner notes"/>
+| title1        = American Idiot
+| length1       = 4:17
+| title2        = Jesus of Suburbia"<br />I. "Jesus of Suburbia"<br />II. "City of the Damned"<br />III. "I Don't Care"<br />IV. "Dearly Beloved"<br />V. "Tales of Another Broken Home
+| length2       = 9:22
+| title3        = Holiday
+| length3       = 4:33
+| title4        = Are We the Waiting
+| length4       = 3:18
+| title5        = St. Jimmy
+| length5       = 2:57
+| title6        = Boulevard of Broken Dreams
+| length6       = 4:41
+| total_length  = 29:08
+}}
+
+{{track listing
+| headline      = Special edition bonus DVD<ref>{{cite AV media notes|title=American Idiot|author=Green Day|publisher=Reprise Records|year=2005|type=booklet|id=9362-49391-2}}</ref>
+| title1        = The Making of 'Boulevard of Broken Dreams' & 'Holiday{{'-}}
+| title2        = Boulevard of Broken Dreams
+| note2         = music video
+| title3        = Holiday
+| note3         = music video
+}}
+
+{{track listing
+| headline      = Digital edition<ref name=itunes>{{cite web|url=https://itunes.apple.com/us/album/american-idiot/id341535895 |title=iTunes – Music – American Idiot |publisher=[[iTunes Store]] |access-date=October 18, 2015 |url-status = dead|archive-url=https://web.archive.org/web/20151113195920/https://itunes.apple.com/us/album/american-idiot/id341535895 |archive-date=November 13, 2015 }}</ref><ref name=amazon>{{cite web|url=https://www.amazon.com/American-Idiot-Regular-Explicit-Green/dp/B0011Z10PC/ref=sr_1_1?s=dmusic&ie=UTF8&qid=1445279460&sr=1-1&keywords=american+idiot&refinements=p_n_feature_browse-bin%3A625150011|title=Amazon.com: American Idiot (Regular Edition) [Explicit]: Green Day: MP3 Downloads|publisher=[[Amazon (company)|Amazon]]|access-date=October 19, 2015|archive-date=March 8, 2021|archive-url=https://web.archive.org/web/20210308180539/https://www.amazon.com/American-Idiot-Regular-Explicit-Green/dp/B0011Z10PC/ref=sr_1_1?s=dmusic&ie=UTF8&qid=1445279460&sr=1-1&keywords=american+idiot&refinements=p_n_feature_browse-bin%3A625150011|url-status=live}}</ref>
+| title1        = [[American Idiot (song)|American Idiot]]
+| length1       = 2:54
+| title2        = [[Jesus of Suburbia]]"<br />I. "Jesus of Suburbia" (1:51)<br />II. "City of the Damned" (1:51)<br />III. "I Don't Care" (1:43)<br />IV. "Dearly Beloved" (1:05)<br />V. "Tales of Another Broken Home
+| note2         = 2:38
+| length2       = 9:08
+| title3        = [[Holiday (Green Day song)|Holiday]] / [[Boulevard of Broken Dreams (Green Day song)|Boulevard of Broken Dreams]]
+| length3       = 8:13
+| title4        = Are We the Waiting / St. Jimmy
+| length4       = 5:38
+| title5        = Give Me Novacaine / She's a Rebel
+| length5       = 5:26
+| title6        = Extraordinary Girl / Letterbomb
+| length6       = 7:39
+| title7        = [[Wake Me Up When September Ends]]
+| length7       = 4:45
+| title8        = Homecoming"<br />I. "The Death of St. Jimmy" (2:24)<br />II. "East 12th St." (1:38)<br />III. "Nobody Likes You" ([[Mike Dirnt]]) (1:21)<br />IV. "Rock and Roll Girlfriend" ([[Tré Cool]]) (0:44)<br />V. "We're Coming Home Again
+| note8         = 3:11
+| length8       = 9:18
+| title9        = Whatsername
+| length9       = 4:14
+| title10       = Too Much Too Soon
+| note10        = deluxe bonus track<ref name=itunesHOLIDAY>{{cite web|url=https://itunes.apple.com/us/album/american-idiot-holiday-edition/id111169188|title=iTunes – Music – American Idiot (Holiday Edition Deluxe)|publisher=iTunes Store |access-date=October 18, 2015|url-status = dead|archive-url=https://web.archive.org/web/20151118130012/https://itunes.apple.com/us/album/american-idiot-holiday-edition/id111169188|archive-date=November 18, 2015}}</ref><ref name=AMZNdeluxe>{{cite web|url=https://www.amazon.com/American-Idiot-Deluxe-Explicit-Green/dp/B0011Z51TI/ref=sr_1_2?s=dmusic&ie=UTF8&qid=1445279460&sr=1-2&keywords=american+idiot&refinements=p_n_feature_browse-bin%3A625150011|title=Amazon.com: American Idiot (Deluxe) [Explicit]: Green Day: MP3 Downloads|publisher=Amazon|access-date=October 19, 2015|archive-date=March 8, 2021|archive-url=https://web.archive.org/web/20210308175745/https://www.amazon.com/American-Idiot-Deluxe-Explicit-Green/dp/B0011Z51TI/ref=sr_1_2?s=dmusic&ie=UTF8&qid=1445279460&sr=1-2&keywords=american+idiot&refinements=p_n_feature_browse-bin%3A625150011|url-status=live}}</ref>
+| length10      = 3:30
+| title11       = Shoplifter
+| note11        = deluxe bonus track<ref name=itunesHOLIDAY /><ref name=AMZNdeluxe />
+| length11      = 1:50
+| title12       = Governator
+| note12        = deluxe bonus track<ref name=itunesHOLIDAY /><ref name=AMZNdeluxe />
+| length12      = 2:31
+| title13       = Jesus of Suburbia
+| note13        = music video) (iTunes deluxe edition bonus track<ref name=itunesdeluxe>{{cite web|url=https://music.apple.com/gb/album/american-idiot-deluxe-edition/207192731|title=iTunes – Music – American Idiot (Deluxe Version)|publisher=iTunes Store|date=September 21, 2004 |access-date=November 7, 2011|url-status = live|archive-url=https://web.archive.org/web/20120818102843/http://itunes.apple.com/gb/album/american-idiot-deluxe-version/id207192731|archive-date=August 18, 2012}}</ref>
+| length13      = 9:05
+}}
+
+In 2015, ''[[Kerrang!]]'' Magazine released a cover album of ''American Idiot'', covered by various artists.
+{{track listing
+| headline      = ''Kerrang!'' Does Green Day's American Idiot
+| total_length  = 62:50
+| title1        = American Idiot
+| length1       = 3:02
+| note1         = [[5 Seconds of Summer]]
+| title2        = Jesus of Suburbia
+| note2         = [[Rise to Remain]]
+| length2       = 9:12
+| title3        = Holiday
+| length3       = 3:24
+| note3         = [[The Blackout (band)|The Blackout]]
+| title4        = [[Boulevard of Broken Dreams (Green Day song)|Boulevard of Broken Dreams]]
+| length4       = 3:54
+| note4         = [[Neck Deep]]
+| title5        = Are We the Waiting
+| length5       = 2:41
+| note5         = [[You Me at Six]]
+| title6        = St. Jimmy
+| length6       = 3:03
+| note6         = [[Bowling for Soup]]
+| title7        = Give Me Novacaine
+| length7       = 3:32
+| note7         = [[Escape the Fate]]
+| title8        = She's a Rebel
+| length8       = 2:20
+| note8         = [[Falling in Reverse]]
+| title9        = Extraordinary Girl
+| length9       = 4:35
+| note9         = [[Frank Iero]]
+| title10       = Letterbomb
+| length10      = 3:55
+| note10        = [[LostAlone]]
+| title11       = Wake Me Up When September Ends
+| length11      = 4:25
+| note11        = [[The Defiled]]
+| title12       = Homecoming
+| length12      = 8:58
+| note12        = [[Lonely the Brave]]
+| title13       = Whatsername
+| length13      = 3:14
+| note13        = [[New Politics (band)|New Politics]]
+| title14       = Welcome to Paradise
+| length14      = 3:37
+| note14        = [[State Champs (band)|State Champs]], ''bonus track''
+| title15       = Basket Case
+| length15      = 2:58
+| note15        = [[The Swellers]], ''bonus track''
+}}
+
+=== 20th anniversary deluxe edition ===
+On October 25, 2024, they released the deluxe edition box set of "American Idiot" as they celebrate the album, the same year. All tracks in disc 3 are subtitled "Demo", and all tracks in disc 4 are subtitled "Live at Irving Plaza, New York, NY, 9/21/04".<ref>{{Citation |title=American Idiot (20th Anniversary Deluxe Edition) by Green Day on Apple Music |date=2024-08-09 |url=https://music.apple.com/gb/album/american-idiot-20th-anniversary-deluxe-edition/1761687864 |access-date=2024-08-10 |language=en-GB |archive-date=August 10, 2024 |archive-url=https://web.archive.org/web/20240810134318/https://music.apple.com/gb/album/american-idiot-20th-anniversary-deluxe-edition/1761687864 |url-status=live }}</ref><ref>{{Cite web |title=American Idiot (20th Anniversary) Deluxe Edition CD |url=https://store.greenday.com/products/american-idiot-20th-anniversary-deluxe-edition-cd |access-date=2024-08-10 |website=Green Day |language=en |archive-date=August 10, 2024 |archive-url=https://web.archive.org/web/20240810134318/https://store.greenday.com/products/american-idiot-20th-anniversary-deluxe-edition-cd |url-status=live }}</ref>
+{{track listing
+| headline      = Disc 2: B-Sides & Bonus Tracks
+| title1        = American Idiot
+| note1         = Live at Makuhari Messe, Tokyo, Japan, 3/19/05
+| length1       = 4:18
+| title2        = Jesus of Suburbia
+| note2         = Live at Makuhari Messe, Tokyo, Japan, 3/19/05
+| length2       = 9:22
+| title3        = Holiday
+| note3         = Live at Makuhari Messe, Tokyo, Japan, 3/19/05
+| length3       = 4:33
+| title4        = Are We the Waiting
+| note4         = Live at Makuhari Messe, Tokyo, Japan, 3/19/05
+| length4       = 3:18
+| title5        = St. Jimmy
+| note5         = Live at Makuhari Messe, Tokyo, Japan, 3/19/05
+| length5       = 2:57
+| title6        = Boulevard of Broken Dreams
+| note6         = Live at Makuhari Messe, Tokyo, Japan, 3/19/05
+| length6       = 4:41
+| title7        = Favorite Son
+| length7       = 2:06
+| title8        = Shoplifter
+| length8       = 1:50
+| title9        = Governator
+| length9       = 2:31
+| title10       = Too Much Too Soon
+| length10      = 3:30
+| title11       = Are We the Waiting
+| note11        = Live from VH1 Storytellers
+| length11      = 2:58
+| title12       = St. Jimmy
+| note12        = Live from VH1 Storytellers
+| length12      = 3:06
+| title13       = Give Me Novacaine
+| note13        = Live from VH1 Storytellers
+| length13      = 3:36
+| title14       = Homecoming
+| note14        = Live from VH1 Storytellers
+| length14      = 9:25
+}}
+
+{{track listing
+| headline      = Disc 3: Demos
+| title1        = American Idiot
+| length1       = 2:53
+| title2        = American Idiot
+| note2         = Alt. Version
+| length2       = 2:35
+| title3        = Jesus of Suburbia
+| length3       = 2:22
+| note3         = {{Efn|Demo of the first part "Jesus of Suburbia", movement of "Jesus of Suburbia"}}
+| title4        = Holiday/Blvd. of Broken Dreams
+| length4       = 8:23
+| title5        = Are We We Are/St. Jimmy Opera
+| note5         = {{Efn|Demos of "Are We the Waiting" and "St. Jimmy"}}
+| length5       = 5:38
+| title6        = Novacaine
+| note6         = {{Efn|Demo of "Give Me Novacaine"}}
+| length6       = 3:34
+| title7        = She's a Rebel
+| length7       = 2:15
+| title8        = Radio Baghdad
+| note8         = {{Efn|Demo of "Extraordinary Girl"}}
+| length8       = 3:35
+| title9        = Cluster Bomb
+| note9         = {{Efn|Demo of "Letterbomb"}}
+| length9       = 2:48
+| title10       = Wake Me Up When September Ends
+| length10      = 5:00
+| title11       = Homecoming (Nobody Likes You)
+| note11        = {{Efn|Demo of "Homecoming" with a different first movement}}
+| length11      = 10:19
+| title12       = Everyone's Breaking Down
+| note12        = {{Efn|Demo of the "We're Coming Home Again" movement of "Homecoming"}}
+| length12      = 3:51
+| title13       = Just Another Year
+| note13        = {{Efn|Demo of "The Death of St. Jimmy" movement of "Homecoming"}}
+| length13      = 1:55
+| title14       = Lowlife
+| note14        = {{Efn|Demo of the "Dearly Beloved" movement of "Jesus of Suburbia".}}
+| length14      = 3:44
+| title15       = Whatsername
+| length15      = 4:05
+}}
+
+{{track listing
+| headline      = Disc 4: Live at Irving Plaza, New York, NY, Sept 21 '04
+| title1        = American Idiot
+| length1       = 4:32
+| title2        = Jesus of Suburbia
+| length2       = 9:37
+| title3        = Holiday
+| length3       = 4:10
+| title4        = Boulevard of Broken Dreams
+| length4       = 4:34
+| title5        = Are We the Waiting
+| length5       = 2:40
+| title6        = St. Jimmy
+| length6       = 3:14
+| title7        = Give Me Novacaine
+| length7       = 3:44
+| title8        = She's a Rebel
+| length8       = 1:55
+| title9        = Extraordinary Girl
+| length9       = 3:31
+| title10       = Letterbomb
+| length10      = 4:20
+| title11       = Wake Me Up When September Ends
+| length11      = 4:56
+| title12       = Homecoming
+| length12      = 9:58
+| title13       = Whatsername
+| length13      = 5:02
+| title14       = [[Minority (Green Day song)|Minority]]
+| length14      = 6:44
+| title15       = [[We Are the Champions]]
+| note15        = [[Queen (band)|Queen]] cover
+| length15      = 5:16
+}}
+
+
+
+== Personnel ==
+
+Credits adapted from the liner notes of ''American Idiot''.<ref name="liner notes">{{cite AV media notes|title=American Idiot|author=Green Day|publisher=[[Reprise Records]]|year=2004|type=booklet|id=9362-48777-2}}</ref>
+
+'''Green Day'''
+* [[Billie Joe Armstrong]] – guitar, lead vocals
+* [[Mike Dirnt]] – bass, backing vocals; lead vocals on "Nobody Likes You" (section in "Homecoming") and "Governator" (deluxe bonus track)
+* [[Tré Cool]] – drums, percussion;{{sfn|Zulaica|2004|p=66}} lead vocals on "Rock and Roll Girlfriend" (section in "Homecoming")
+
+'''Additional musicians'''
+* [[Rob Cavallo]] – piano
+* [[Jason Freese]] – saxophone
+* [[Kathleen Hanna]] – guest vocals on "Letterbomb"
+
+'''Production'''
+* Rob Cavallo – producer
+*Green Day – producers
+* Doug McKean – [[Audio engineer|engineer]]
+* Brian "Dr. Vibb" Vibberts – assistant engineer ([[Ocean Way Recording]])
+* Greg "Stimie" Burns – assistant engineer (Ocean Way Recording)
+*Jimmy Hoyson – assistant engineer ([[Capitol Studios|Capitol]])
+*Joe Brown – assistant engineer (Capitol)
+* [[Chris Dugan]] – additional engineering (880)
+* Reto Peter – additional engineering (880)
+* [[Chris Lord-Alge]] – [[Audio mixing (recorded music)|mixing]]
+*Dmitar "Dim-e" Krnjaic – assistant mix engineer
+* [[Ted Jensen]] – [[Audio mastering|mastering]]
+
+'''Artwork'''
+* Chris Bilheimer – art direction and design
+
+

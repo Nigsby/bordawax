@@ -1,0 +1,135 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[Erykah Badu]]
+}}
+
+==Track listing==
+{{Track listing
+| extra_column = Producer(s)
+| title1 = Rimshot (Intro)
+| writer1 = Erykah Badu, Madukwu Chinwah
+| extra1 = Chinwah
+| length1 = 1:56
+| title2 = [[On & On (Erykah Badu song)|On & On]]
+| writer2 = Badu, Jahmal "JaBorn" Cantero
+| extra2 = Bob Power, JaBorn
+| length2 = 3:45
+| title3 = [[Appletree (song)|Appletree]]
+| writer3 = Badu, [[Bobby Bradford|Robert Bradford]]
+| extra3 = Ike Lee III, Badu
+| length3 = 4:25
+| title4 = [[Otherside of the Game]]
+| writer4 = Badu, [[Questlove]], Richard Nichols, [[James Poyser]]
+| extra4 = The Roots, Nichols
+| length4 = 6:33
+| title5 = Sometimes (Mix #9)
+| writer5 = Badu, The Roots, Nichols, Poyser
+| extra5 = The Roots, Nichols, Poyser
+| length5 = 0:44
+| title6 = [[Next Lifetime]]
+| writer6 = Badu, Anthony Scott
+| extra6 = Tone the Backbone
+| length6 = 6:26
+| title7 = Afro (Freestyle Skit)
+| writer7 = Badu, Poyser, Jafar Barron
+| extra7 = Badu, Poyser, Barron
+| length7 = 2:04
+| title8 = Certainly
+| writer8 = Badu, Chinwah
+| extra8 = Chinwah
+| length8 = 4:43
+| title9 = [[Touch a Four Leaf Clover|4 Leaf Clover]]
+| writer9 = [[David Lewis (singer)|David Lewis]], [[Atlantic Starr|Wayne Lewis]]
+| extra9 = Ike Lee III, Badu
+| length9 = 4:34
+| title10 = No Love
+| writer10 = Badu, Bradford
+| extra10 = Bradford
+| length10 = 5:08
+| title11 = Drama
+| writer11 = Badu, Tyallen Macklin
+| extra11 = Bob Power
+| length11 = 6:02
+| title12 = Sometimes...
+| writer12 = Badu, The Roots, Nichols, Poyser
+| extra12 = The Roots, Nichols, Poyser
+| length12 = 4:10
+| title13 = Certainly (Flipped It)
+| writer13 = Badu, Chinwah
+| extra13 = Chinwah
+| length13 = 5:26
+| title14 = Rimshot (Outro)
+| writer14 = Badu, Chinwah
+| extra14 = Chinwah
+| length14 = 2:19
+| total_length = 58:15
+}}
+{{Track listing
+| headline        = Special edition bonus tracks
+| extra_column    = Producer(s)
+| title15         = On & On
+| note15          = Jazz Mix
+| writer15        = Erykah Badu, JaBorn Jamal, Bob Powers
+| extra15         = Bill Esses, Sir Charles
+| length15        = 6:46
+| title16         = On & On
+| note16          = Da Boom Squad Remix
+| writer16        = Erykah Badu, JaBorn Jamal, Bob Powers
+| extra16         = Da Boom Squad
+| length16        = 4:23
+| title17         = Appletree
+| note17          = 2B3 Summer Vibes Mix
+| writer17        = Erykah Badu, Robert Bradford, Ike Lee III
+| extra17         = Neville Thomas, Pule Pheto, Robert Malcolm
+| length17        = 4:35
+| title18         = Appletree
+| note18          = Live @ The Jazz Café
+| writer18        = Erykah Badu, Robert Bradford, Ike Lee III
+| extra18         = Ike Lee III, Erykah Badu
+| length18        = 3:03
+| title19         = Next Lifetime
+| note19          = Linslee Remix
+| writer19        = Erykah Badu, A. Scott, Tone the Backbone
+| extra19         = Linslee Campbell
+| length19        = 5:55
+| title20         = A Child with the Blues
+| note20          = featuring Terrance Blanchard
+| writer20        =
+| extra20         = [[Curtis Mayfield]]
+| length20        = 5:13
+}}'''Sample credits'''
+
+* "Appletree" interpolates "On & On".
+* “4 Leaf Clover” covers “[[Touch A Four Leaf Clover]]” by [[Atlantic Starr]].
+* "No Love" samples "Lucky Fellow" by [[Leroy Hutson]] & interpolates "I Love You Too Much" by [[Stevie Wonder]].
+* "Drama" interpolates "[[Pastime Paradise]]" by Stevie Wonder.
+* "Sometimes" samples "I Feel Like Loving You Today" by [[Donald Byrd]] and 125th St, NYC.
+* "Certainly (Flipped It)" samples "[[Summer Madness (instrumental)|Summer Madness]]" by [[Kool & the Gang|Kool & The Gang]]"
+
+
+
+==Personnel==
+'''Musicians'''
+* [[Erykah Badu]] – keyboards (track 3), lead vocals (all tracks), [[Backing vocalist|background vocals]] (tracks 2–6, 8–9, 11)
+* [[Ron Carter]] – bass (track 11)
+* Madukwu Chinwah – additional voices (track 13)
+* Ike Lee III – keyboards (track 3, track 9; additional on track 10)
+* [[N'dambi|N'Dambi]] – additional voices (track 13)
+* [[Bob Power]] – guitar (track 11), keyboards (11), multiple instruments (2)
+* Tone The Backbone – multiple instruments (track 6)
+
+'''Production'''
+* Producers: Erykah Badu (tracks 3, 7, 9), Jaifar Barron (7), Robert Bradford (10), Madukwu Chinwah (1, 8, 13–14), Jamal "Jaborn Jamal" Cantero (2), Ike Lee III (3,9), Richard Nichols (4–5, 12), Bob Power (2, 11), [[James Poyser]] (5, 7, 12), [[The Roots]] (4–5, 12), Tone The Backbone (6)
+* Executive producer: Kedar Massenburg
+* Recording engineers: Lee Anthony (track 11), Tim Donovan (Additional on 2), Michael Gilbert (1, 3, 6–7, 9–10, 13–14), David Ivory (4–5, 7, 12), Anthony Lee, Bob Power (2, 11), Frank Salazar (8, 10), Chris Trevett (1, 6, 8, 14)
+* Assistant engineers: Paul Shatraw (track 13), Sharon Kearney (11), Charles McCrorey (1–2, 6–9, 11, 14), John Meredith (1, 3, 10, 14)
+* Mixing: Ken "Duro" Ifill (tracks 1, 7, 10, 13–14), Tim Latham (3–6, 8–9, 12), Bob Powers (2, 11)
+* Mixing assistants: Martin Czembor (tracks 1, 3, 5–7, 9–10, 12–14), Tim Donovan (2, 11), Paul Shatraw (4–6, 8, 12)
+* Music Programming: Erykah Badu (track 3), Ike Lee III (3,9), Bob Power (2), Tone The Backbone (6)
+* Additional Drum Machines: Erykah Badu (track 10), John Meredith (10)
+* Art direction: Sandie Lee Drake
+* Design: Susan Bibeau
+* Photography: Marc Baptiste
+* Stylist: Andrew Dosunmu
+
+

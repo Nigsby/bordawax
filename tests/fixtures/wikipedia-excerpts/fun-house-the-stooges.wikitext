@@ -1,0 +1,93 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[the Stooges]]
+}}
+
+== Track listing ==
+
+===Original release===
+{{Track listing
+| headline = Side one
+| all_writing = The Stooges ([[Dave Alexander (musician)|Dave Alexander]], [[Ron Asheton]], [[Scott Asheton]], and [[Iggy Pop]]).
+| title1 = Down on the Street
+| length1 = 3:42
+| title2 = Loose
+| length2 = 3:34
+| title3 = T.V. Eye
+| length3 = 4:16
+| title4 = Dirt
+| length4 = 7:00
+}}
+{{Track listing
+| headline = Side two
+| title1 = 1970
+| length1 = 5:14
+| title2 = Fun House
+| length2 = 7:45
+| title3 = L.A. Blues
+| length3 = 4:52
+}}
+
+===2005 reissue===
+{{Track listing
+| headline = Disc two
+| title8 = T.V. Eye 
+| note8=[[Take]]s 7 & 8
+| length8 = 6:01
+| title9 = Loose 
+| note9=[[Demo (music)|Demo]]
+| length9 = 1:16
+| title10 = Loose 
+| note10=Take 2
+| length10 = 3:42
+| title11 = Loose 
+| note11=Take 22
+| length11 = 3:42
+| title12 = Lost in the Future 
+| note12=Take 1
+| length12 = 5:50
+| title13 = Down on the Street 
+| note13=Take 1
+| length13 = 2:22
+| title14 = Down on the Street 
+| note14=Take 8
+| length14 = 4:10
+| title15 = Dirt 
+| note15=Take 10
+| length15 = 7:09
+| title16 = Slide (Slidin' the Blues) 
+| note16=Take 1
+| length16 = 4:38
+| title17 = 1970 
+| note17=Take 3
+| length17 = 7:29
+| title18 = Fun House 
+| note18=Take 2
+| length18 = 9:30
+| title19 = Fun House 
+| note19=Take 3
+| length19 = 11:29
+| title20 = Down on the Street 
+| note20=Single [[Audio mixing (recorded music)|mix]]
+| length20 = 2:43
+| title21 = 1970 
+| note21=Single mix
+| length21 = 3:21
+}}
+
+
+
+== Personnel ==
+;The Stooges
+* [[Iggy Pop]] – vocals
+* [[Ron Asheton]] – guitar
+* [[Dave Alexander (musician)|Dave Alexander]] – bass
+* [[Scott Asheton]] – drums
+* [[Steve Mackay]] – tenor saxophone <small>(5–7)</small>
+
+'''Technical'''
+* Don Gallucci – production, organ on single version of "Down on the Street"
+* Brian Ross-Myring – remastering, engineer
+* Tom Hummer – assistant engineer
+
+

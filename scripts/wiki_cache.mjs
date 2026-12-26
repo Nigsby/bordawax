@@ -1,0 +1,35 @@
+/**
+ * @fileoverview Disk cache for the importer's Wikipedia requests, shared by
+ * scripts/importer_parity.mjs and scripts/fix_album_data.mjs. Every HTTP response is
+ * cached in $TMPDIR/bordawax-wiki-cache (keyed by URL) so re-runs don't hit
+ * Wikipedia; only uncached requests are polite-delayed.
+ */
+import { createHash } from "node:crypto";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { io } from "../src/importer/wikipedia.js";
+
+export const CACHE = path.join(os.tmpdir(), "bordawax-wiki-cache");
+
+/** Routes the importer's io.fetch / io.sleep through the disk cache. */
+export function installWikiCache() {
+  fs.mkdirSync(CACHE, { recursive: true });
+  const realFetch = globalThis.fetch;
+  let lastWasCached = false;
+  io.fetch = async (url, init) => {
+    const file = path.join(CACHE, `${createHash("sha256").update(String(url)).digest("hex").slice(0, 32)}.json`);
+    if (fs.existsSync(file)) {
+      lastWasCached = true;
+      const { status, body } = JSON.parse(fs.readFileSync(file, "utf8"));
+      return new Response(body, { status });
+    }
+    lastWasCached = false;
+    const res = await realFetch(url, init);
+    const body = await res.text();
+    if (res.ok) fs.writeFileSync(file, JSON.stringify({ url: String(url), status: res.status, body }));
+    return new Response(body, { status: res.status });
+  };
+  const realSleep = io.sleep;
+  io.sleep = (ms) => (lastWasCached && ms <= 1000 ? Promise.resolve() : realSleep(ms));
+}

@@ -1,0 +1,112 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[De La Soul]]
+}}
+
+==Track listing==
+{{Track listing
+| headline      = ''3 Feet High and Rising'' track listing
+| all_writing   = [[Kelvin Mercer]], [[David Jolicoeur]], [[Vincent Mason (rapper)|Vincent Mason]], and [[Prince Paul (producer)|Paul Huston]], with additional writers noted. All tracks are produced by [[Prince Paul (producer)|Prince Paul]] and [[De La Soul]], except "Jenifa Taught Me (Derwin's Revenge)", additionally produced by Michael Fossenkemper, and "Description", additionally produced by [[Q-Tip (musician)|Q-Tip]].
+| title_width   = 35%
+| writing_width = 65%
+| title1        = Intro
+| writer1       = {{hlist|[[Al Watts]]}}
+| length1       = 1:41
+| title2        = [[The Magic Number]]
+| writer2       = {{hlist|[[Bob Dorough|Robert Dorough]]|[[James Brown]]|[[Johnny Cash]]}}
+| length2       = 3:16
+| title3        = Change in Speak
+| writer3       = {{hlist|[[Cymande|Patrick Patterson]]|[[Cymande|Steve Scipio]]|[[Estelle Axton]]|Randle Catron|Linda Andrews|Willia Parker}}
+| length3       = 2:33
+| title4        = Cool Breeze on the Rocks
+| writer4       = 
+| length4       = 0:48
+| title5        = Can U Keep a Secret
+| writer5       = {{hlist||[[New Birth (band)|Tony Churchill]]|[[New Birth (band)|James Baker]]|[[New Birth (band)|Robin Russell]]|[[New Birth (band)|Austin Lander]]|[[New Birth (band)|Robert Jackson]]|[[New Birth (band)|Leroy Taylor]]|[[New Birth (band)|Charlie Hearndon]]|Leslie Wilson|Melvin Wilson|Londee Wiggins|Allen Frey}}
+| length5       = 1:41
+| title6        = Jenifa Taught Me (Derwin's Revenge)
+| writer6       = {{hlist|[[Bob Crewe]]|[[Sandy Linzer]]|[[Denny Randell]]|Brown}}
+| length6       = 3:25
+| title7        = Ghetto Thang
+| writer7       = {{hlist|[[Kevin Toney]]|[[The Blackbyrds|Keith Killgo]]|[[The Blackbyrds|Joe Hall]]|[[The Blackbyrds|Orville Saunders]]|[[The Blackbyrds|Stephen Johnson]]}}
+| length7       = 3:36
+| title8        = Transmitting Live from Mars
+| writer8       = 
+| length8       = 1:12
+| title9        = [[Eye Know]]
+| writer9       = {{hlist|[[Otis Redding]]|[[Steve Cropper]]|[[Walter Becker]]|[[Donald Fagen]]|[[Booker T. Jones]]|[[The Mad Lads|John Gary Williams]]}}
+| length9       = 4:13
+| title10       = Take It Off
+| writer10      = 
+| length10      = 1:53
+| title11       = [[A Little Bit of Soap]]
+| writer11      = {{hlist|[[Ahmet Ertegun]]|Betty Nelson|[[Bert Berns]]}}
+| length11      = 0:57
+| title12       = Tread Water
+| writer12      = {{hlist|[[People's Choice (band)|Frank Brunson]]}}
+| length12      = 3:46
+| title13       = [[Potholes in My Lawn]]
+| writer13      = {{hlist|[[War (band)|Sylvester Allen]]|[[Harold Ray Brown]]|[[War (band)|B.B. Dickerson]]|[[Lonnie Jordan]]|[[Charles Miller (musician)|Charles Miller]]|[[Lee Oskar]]|[[Howard E. Scott]]|[[Jerry Goldstein (producer)|Jerry Goldstein]]|[[Ruth Copeland]]}}
+| length13      = 3:50
+| title14       = [[Say No Go]]
+| writer14      = {{hlist|[[Daryl Hall]]|[[John Oates]]|[[Sara Allen]]|[[The Detroit Emeralds|Abrim Tilmon]]|Scipio}}
+| length14      = 4:20
+| title15       = Do as De La Does
+| writer15      = 
+| length15      = 2:12
+| title16       = [[Plug Tunin'|Plug Tunin' (Last Chance to Comprehend)]]
+| writer16      = {{hlist|Linzer|Randell|Crewe|[[Manzel (band)|Manzel Bush]]}}
+| length16      = 4:07
+| title17       = De La Orgee
+| writer17      = 
+| length17      = 1:14
+| title18       = [[Buddy (De La Soul song)|Buddy]]
+| note18        = featuring [[Jungle Brothers]] and [[Q-Tip (rapper)|Q-Tip]]
+| writer18      = {{hlist|[[Afrika Baby Bam|Nathaniel Hall]]|[[Jungle Brothers|Michael Hall]]|[[Q-Tip (rapper)|Jonathan Davis]]|[[Lionel Richie]]|[[Thomas McClary (musician)|Thomas McClary]]|[[Odetta|Odetta Gordon]]|Tyrone Armstrong|Ray Smith|[[Phife Dawg|Malik Taylor]]|[[Monie Love|Simone Johnson]]|[[Eddie Harris]]|Yvonne Harris|Lolita Harris}}
+| extra18       = 
+| length18      = 4:55
+| title19       = Description
+| writer19      = {{hlist|[[Sly Stone|Sylvester Stewart]]|Bush}}
+| note19        = 
+| length19      = 1:32
+| title20       = [[Me Myself and I (De La Soul song)|Me Myself and I]]
+| writer20      = {{hlist|[[George Clinton (funk musician)|George Clinton]]|[[Philippé Wynne]]|[[Edwin Birdsong]]}}
+| length20      = 3:50
+| title21       = This Is a Recording 4 Living in a Fulltime Era (L.I.F.E.)
+| writer21      = {{hlist|George Godfrey|[[Juicy (band)|Jerry Barnes]]|[[Juicy (band)|Katreese Barnes]]|Sal Abbatiello|[[Grandmaster Flash|Joseph Saddler]]}}
+| length21      = 3:10
+| title22       = I Can Do Anything (Delacratic)
+| writer22      = 
+| length22      = 0:41
+| title23       = D.A.I.S.Y. Age
+| writer23      = {{hlist|[[Felix Cavaliere]]|[[Eddie Brigati]]}}
+| length23      = 4:43
+| title24       = Plug Tunin{{'-}}
+| note24        = Original 12" version<ref>[https://archive.org/details/cd_3-feet-high-and-rising_de-la-soul-jungle-brothers-qtip 3 Feet High and Rising] Internet Archive</ref>
+| length24      = 3:43
+}}
+
+'''Track listing notes:'''
+* On the original issues, "Plug Tunin' (Original 12" version)" is exclusive to CD releases; UK releases move "Potholes in My Lawn" to the final track.
+* Some copies of the bonus disc reissue contain "The Magic Number (Chad Jackson Hip Hop Version)" as track 15 on disc two.
+* Otis Redding is only credited as a featured artist on "Eye Know" on 2023 digital releases.
+* Songwriting credits sourced from 2023 digital release; original release only officially credited sampled artists as songwriters for "Change in Speak" (Patterson & Scipio), "Eye Know" (Becker & Fagen), "Say No Go" (Hall, Oates, & Allen), and "Me Myself & I" (Clinton & Wynne)
+* The 2023 reissue replaces "Cool Breeze on the Rocks" with "Cool Breeze on the Rocks (The Melted Version)", which substitutes the sample collage with a tape winding sound, reducing it to a run time of 0:17.
+
+
+
+==Personnel==
+Information taken from [[AllMusic]].<ref>{{cite web|url=https://www.allmusic.com/album/r27752/credits|title=allmusic ((( 3 Feet High and Rising > Credits )))|website=Allmusic|access-date=2009-10-28|archive-date=2024-05-20|archive-url=https://web.archive.org/web/20240520101142/https://mb.moatads.com/yi/v2?ol=0&qn=%604%7BZEYwoqI%24%5BK%2BdLLU)%2CMm~t7Re.%5BMhS%3A15.snxNz3%2B1bmlLntoDUj%7B!%3CFeid%5BOV%7C%2B2x%3D(%3Ce7%25%7DSlx%3Am4%2C..8WLdA1%3BxTiWio8bYLaXBjA%3AmQ)%3CF!tAbjrzJ%3BgoVYGVxc%40lQQV%23tc3%2Fh%7C%3FVKV%3BaBgS%3F%2BWx%3Ba5%2F%5BGI%3F4YNmD%3Dn%3Cy)%23*R%23tw98YCC2J.bq!CASw%5EXm0okt%24b_o%3FtVD%5D%5BpN%7CQF%40Sy7%7B%2CNr1U*%26ujMUU8fvb%26%22B&tf=1_nMzjG---CSa7H-1SJH-bW7qhB-LRwqH-nMzjG-&vi=111111&rc=0%2C0%2C0%2C0%2C0%2C1%2C0%2C0%2Cprobably%2Cprobably&rb=1-aHRASXsclVCQ5ev8VFriEAhKBRM3uwndnCs78ABRGBCPEpDfmAqnEVFZ&rs=1-BtcrX%2FU2oUtvHw%3D%3D&sc=1&os=1-Sw%3D%3D&qp=00000&is=BBBBB2BBEYBvGl2BBCBBtUTE1RmsqbKW8BsrBu0rCFE48CRBeeBS2hWTMBBQeQBBn2soYggyUig0CBlWZ0uBBCCCCCCOgRBBiOfnE6Bkg7OxCb8MxOtJYHCBdm5kBhBBC9Y8oBXckXBR76iUUsJBCBBBBBBBBBWBBBj3BBBZeGV2BBBCMciUBBBjgEBBBBBB94UMgTdJMtEcpMBBBQBBBniOccBBBBBB47kNBBBBBBBBBBBBBhcjG6BBJM2L4Bk8BwCBQmIoRBBCzBz1BBCTClBBrbGBC4ehueB57NG9aJeRzBqEKiuwBBBB&iv=8&qt=0&gz=0&hh=0&hn=0&tw=&qc=0&qd=0&qf=1400&qe=900&qh=1400&qg=900&qm=0&qa=1400&qb=900&qi=1400&qj=900&to=000&vy=ot%24b%5Bh%40%22oDgO%3DLlE6%3AYnIBMwqCf%5D)4%5Dz%2C%5B%26u9L%2F%2F%24b4%5DIAIbzbld%7Dt00%7Ca_BB%3FVxyEO%22zf4%5D%24cr16Zh5YigBghs%7ClTr1W*d%5B4kf%2FLyUoRdByZ%3C99Ks(I%7DY(T0c%7BDQ3MY.NjDby7p%26C&qr=0&url=https%3A%2F%2Fwww.allmusic.com%2Falbum%2F3-feet-high-and-rising-mw0000199727%23credits&pcode=playwireprebidheader597261727146&rx=900708298866&callback=MoatNadoAllJsonpRequest_7621133#credits|url-status=live}}</ref>
+*[[De La Soul]] – arrangers, production assistance
+*[[Prince Paul (producer)|Prince Paul]] – arranger, mixing, production
+*[[Trugoy the Dove]] – arranger
+*[[Al Watts]] – mixing, engineer, game show host
+*[[Sue Fisher]] – engineer
+*Bob Coulter – engineer
+*[[Dan Miller (guitarist)|Dan Miller]] – engineer
+*[[Greg Arnold]] – assistant engineer
+*[[Steven Miglio]] – layout design
+*[[Jungle Brothers]] – performer
+*[[Q-Tip (musician)|Q-Tip]] – performer
+
+

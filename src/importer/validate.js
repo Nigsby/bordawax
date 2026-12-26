@@ -12,6 +12,80 @@ export const MIN_COVER_PX = 300;
 export const MIN_COVER_BYTES = 10_000;
 const MAX_TRACKS_BEFORE_WARNING = 40;
 const WIKI_MARKUP = /\[\[|\]\]|\{\{|\}\}|(?:^|\s)\*\s|\|/;
+export const MAX_TITLE_CHARS = 120;
+// Leftover template braces, bullets ("* a) …", "*Wonder"), HTML entities.
+const MARKUP = /\{\{|\}\}|[{}]|(?:^|\s)\*|&[a-z]+;|\|/u;
+const PRODUCTION_NOTE = /\bproduced by\b|\bwith additional writers\b|\bthe timings\b/iu;
+const NOT_A_WRITER = /^(?:untitled\s+)?(?:hidden\s+)?track$|^hidden track$/iu;
+// A full stop ending a writer, other than an abbreviation ("Jr.", "B.B.").
+const TRAILING_STOP = /(?<!\b(?:Jr|Sr|St|Dr|Jnr|Snr|[A-Z]))\.$/u;
+
+/** True when (), [] or (unless `quotes` is false) "" don't pair up. */
+export function unbalanced(s, quotes = true) {
+  for (const [o, c] of [["(", ")"], ["[", "]"]]) {
+    let depth = 0;
+    for (const ch of s) {
+      if (ch === o) depth += 1;
+      if (ch === c && --depth < 0) return true;
+    }
+    if (depth) return true;
+  }
+  return quotes && (s.match(/"/g) || []).length % 2 === 1;
+}
+
+/**
+ * Field-level problems in tracks and personnel, the kind a bad parse leaves behind
+ * (stray brackets in credits, production notes as writers, template leftovers).
+ * Each is { path: "tracks.3.credit" | "personnel.production.2.roles", level: "error" | "warning", message }.
+ * Used by validatePlan and by scripts/fix_album_data.mjs.
+ * @param {{ number?: number, title?: string, duration?: string, writer?: string, credit?: string }[]} tracks
+ * @param {{ musicians?: { name: string, roles: string }[], production?: { name: string, roles: string }[] } | null} personnel
+ */
+export function fieldDefects(tracks, personnel) {
+  const out = [];
+  const add = (path, level, message) => out.push({ path, level, message });
+  (tracks || []).forEach((t, i) => {
+    const n = i + 1;
+    for (const f of ["title", "duration", "writer", "credit"]) {
+      const v = String(t[f] ?? "");
+      if (!v) continue;
+      if (MARKUP.test(v) || WIKI_MARKUP.test(v)) add(`tracks.${n}.${f}`, "error", `leftover wiki markup in track ${n} ${f}`);
+      // Titles may carry real brackets ("[untitled]") or a lone quote mark, so only credits are strict.
+      if (f !== "title" && unbalanced(v)) add(`tracks.${n}.${f}`, "error", `unbalanced brackets or quotes in track ${n} ${f}`);
+    }
+    const title = String(t.title ?? "");
+    if (title.length > MAX_TITLE_CHARS) add(`tracks.${n}.title`, "warning", `track ${n} title is over ${MAX_TITLE_CHARS} characters`);
+    if (/"\s*\(|\)\s*\/\s*"/u.test(title)) add(`tracks.${n}.title`, "error", `track ${n} title has writer credits in it`);
+    if (/",\s*"/u.test(title)) add(`tracks.${n}.title`, "error", `track ${n} title runs several quoted titles together`);
+    if (/\bcensored\b|\bback cover\b/iu.test(title)) add(`tracks.${n}.title`, "error", `track ${n} title has a note in it`);
+    const duration = String(t.duration ?? "");
+    if (duration && !/^\d{1,3}:\d{2}(?::\d{2})?$/u.test(duration)) add(`tracks.${n}.duration`, "error", `track ${n} duration is not m:ss`);
+    for (const f of ["writer", "credit"]) {
+      const v = String(t[f] ?? "");
+      if (PRODUCTION_NOTE.test(v)) add(`tracks.${n}.${f}`, "error", `track ${n} ${f} has production notes in it`);
+      if (NOT_A_WRITER.test(v.trim())) add(`tracks.${n}.${f}`, "error", `track ${n} ${f} is not a writer`);
+      if (TRAILING_STOP.test(v.trim())) add(`tracks.${n}.${f}`, "error", `track ${n} ${f} ends with a full stop`);
+      if (/\.\s+\p{Lu}\p{Ll}*\s+\p{Ll}/u.test(v)) add(`tracks.${n}.${f}`, "error", `track ${n} ${f} has a sentence in it`);
+      if (/(?:^|,\s*)\([^()]*\)(?=,|$)/u.test(v)) add(`tracks.${n}.${f}`, "error", `track ${n} ${f} has a note where a name should be`);
+    }
+  });
+  for (const group of ["musicians", "production"]) {
+    (personnel?.[group] || []).forEach((p, i) => {
+      for (const f of ["name", "roles"]) {
+        const v = String(p[f] ?? "");
+        const path = `personnel.${group}.${i + 1}.${f}`;
+        if (MARKUP.test(v) || WIKI_MARKUP.test(v)) add(path, "error", `leftover wiki markup in personnel ${p.name} ${f}`);
+        // Roles quote song titles, which may contain an inch mark ("6′1"").
+        else if (unbalanced(v, false)) add(path, "error", `unbalanced brackets or quotes in personnel ${p.name} ${f}`);
+        else if (/[[\]]/u.test(v)) add(path, "warning", `square brackets in personnel ${p.name} ${f}`);
+      }
+      if (/\s(?:at|for)\s+\p{Lu}.*(?:Studios?|Records)\b/u.test(String(p.name ?? ""))) {
+        add(`personnel.${group}.${i + 1}.name`, "warning", `personnel name ${p.name} has a place in it`);
+      }
+    });
+  }
+  return out;
+}
 
 /**
  * Fills plan.errors / plan.warnings. Returns true when importable.
@@ -68,6 +142,12 @@ export function validatePlan(plan, catalog) {
       ),
     ].sort();
     if (markup.length) errors.push(`leftover wiki markup in ${markup.slice(0, 5).join(", ")}`);
+    const seen = new Set(markup.map((m) => `leftover wiki markup in ${m}`));
+    for (const d of fieldDefects(tracks, null)) {
+      if (seen.has(d.message)) continue;
+      seen.add(d.message);
+      (d.level === "error" ? errors : warnings).push(d.message);
+    }
     if (tracks.length > MAX_TRACKS_BEFORE_WARNING) warnings.push(`${tracks.length} tracks: check no deluxe/bonus discs were included`);
     const missingWriter = tracks.filter((t) => !t.writer).map((t) => t.number);
     const missingDuration = tracks.filter((t) => !t.duration).map((t) => t.number);
@@ -79,6 +159,10 @@ export function validatePlan(plan, catalog) {
     personnel[group].filter((p) => WIKI_MARKUP.test(`${p.name || ""} ${p.roles || ""}`)).map((p) => p.name)
   );
   if (badPeople.length) errors.push(`leftover wiki markup in personnel: ${badPeople.slice(0, 5).join(", ")}`);
+  for (const d of fieldDefects([], personnel)) {
+    if (d.message.startsWith("leftover wiki markup") && badPeople.length) continue;
+    (d.level === "error" ? errors : warnings).push(d.message);
+  }
   if (!personnel.musicians.length && !personnel.production.length) warnings.push("no personnel found");
   if (plan.wikipedia_year && entry.year && Math.abs(plan.wikipedia_year - entry.year) > 1) {
     warnings.push(`submitted year ${entry.year} differs from Wikipedia's ${plan.wikipedia_year}`);

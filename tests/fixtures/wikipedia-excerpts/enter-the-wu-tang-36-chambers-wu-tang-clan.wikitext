@@ -1,0 +1,144 @@
+<!-- Excerpt of the English Wikipedia article (CC BY-SA 4.0), fetched Dec 2026: infobox artist, track listing and personnel. -->
+{{Infobox album
+| artist = [[Wu-Tang Clan]]
+}}
+
+== Track listing ==
+All tracks written by [[Wu-Tang Clan]] and produced by [[RZA|Prince Rakeem "The RZA"]], except where noted.
+{{Track listing
+| headline     = ''Enter the Wu-Tang (36 Chambers)'' {{nobold|– CD and streaming version}}
+| extra_column = Performer(s)
+| title1       = Bring da Ruckus
+| extra1       = {{hlist|[[Ghostface Killah]]|[[GZA]]|[[Inspectah Deck]]|[[Raekwon]]|[[RZA]]}}
+| length1      = 4:11
+| title2       = Shame on a Nigga
+| extra2       = {{hlist|[[Method Man]]|[[Ol' Dirty Bastard]]|Raekwon}}
+| length2      = 2:57
+| title3       = Clan in da Front
+| extra3       = {{hlist|GZA|RZA}}
+| length3      = 4:33
+| title4       = Wu-Tang: 7th Chamber
+| extra4       = {{hlist|Ghostface Killah|GZA|Inspectah Deck|Method Man|Ol' Dirty Bastard|Raekwon|RZA}}
+| length4      = 6:05
+| title5       = {{hlist|class=inline|[[Can It Be All So Simple]]"|"Intermission}}
+| extra5       = {{hlist|Ghostface Killah|Raekwon}}
+| length5      = 6:54
+| title6       = [[Da Mystery of Chessboxin'|Da Mystery of Chessboxin{{'-}}]]
+| note6        = co-produced by [[Ol' Dirty Bastard]]
+| extra6       = {{hlist|Ghostface Killah|Inspectah Deck|[[Masta Killa]]|Method Man|Ol' Dirty Bastard|Raekwon|[[U-God]]}}
+| length6      = 4:47
+| title7       = Wu-Tang Clan Ain't Nuthing ta F' Wit
+| note7        = co-produced by [[Method Man|The Method Man]]
+| extra7       = {{hlist|Inspectah Deck|Method Man|RZA}}
+| length7      = 3:36
+| title8       = [[C.R.E.A.M.]]
+| extra8       = {{hlist|Inspectah Deck|Method Man|Raekwon}}
+| length8      = 4:12
+| title9       = [[Method Man (song)|Method Man]]
+| extra9       = {{hlist|Ghostface Killah|GZA|Method Man|RZA}}
+| length9      = 5:50
+| title10      = [[Protect Ya Neck]]
+| extra10      = {{hlist|Ghostface Killah|GZA|Inspectah Deck|Method Man|Ol' Dirty Bastard|Raekwon|RZA|U-God}}
+| length10     = 4:51
+| title11      = Tearz
+| extra11      = {{hlist|Ghostface Killah|RZA}}
+| length11     = 4:17
+| title12      = {{hlist|class=inline|Wu-Tang: 7th Chamber - Part II"|"Conclusion}}
+| extra12      = {{hlist|Ghostface Killah|GZA|Inspectah Deck|Method Man|Ol' Dirty Bastard|Raekwon|RZA}}
+| length12     = 6:10
+| total_length = 58:23
+}}
+
+{{Track listing
+| headline     = International release
+| extra_column = Performer(s)
+| title12      = Wu-Tang: 7th Chamber - Part II
+| extra12      = {{hlist|Ghostface Killah|GZA|Inspectah Deck|Method Man|Ol' Dirty Bastard|Raekwon|RZA}}
+| length12     = 5:08
+| title13      = {{hlist|class=inline|Method Man (Remix) Skunk Mix"|"Conclusion}}
+| extra13      = {{hlist|Method Man}}
+| length13     = 3:12
+| total_length = 60:33
+}}
+
+=== Vinyl and cassette ===
+The vinyl and cassette track listing is slightly different from the CD and streaming version. The international cassette release also has the same tracks at the end of side two as the international CD.
+
+{{Track listing
+| headline     = Shaolin Sword
+| title1       = Bring da Ruckus
+| length1      = 4:10
+| title2       = Shame on a Nigga
+| length2      = 2:57
+| title3       = Clan in da Front
+| length3      = 4:33
+| title4       = Wu-Tang: 7th Chamber
+| length4      = 6:05
+| title5       = Can It Be All So Simple
+| length5      = 4:46
+| title6       = {{hlist|class=inline|Protect Ya Neck"|"Intermission}}
+| length6      = 6:48
+| total_length = 29:19
+}}
+
+{{Track listing
+| headline     = Wu-Tang Sword
+| title7       = Da Mystery of Chessboxin{{'-}}
+| length7      = 4:48
+| title8       = Wu-Tang Clan Ain't Nuthing ta F' Wit
+| length8      = 3:36
+| title9       = C.R.E.A.M.
+| length9      = 4:12
+| title10      = Method Man
+| length10     = 5:50
+| title11      = Tearz
+| length11     = 4:17
+| title12      = {{hlist|class=inline|Wu-Tang: 7th Chamber - Part II"|"Conclusion}}
+| length12     = 6:10
+| total_length = 28:53
+}}
+
+
+
+== Personnel ==
+Credits are adapted from the album's liner notes.<ref name="linernotes">{{Cite AV media notes |title=Enter the Wu-Tang (36 Chambers) |year=1993 |others=Wu-Tang Clan |publisher=[[Loud Records]] |id=07863 66336-1 |type=liner notes |location=New York, New York}}</ref>
+
+{{col-begin}}
+{{col-2}}
+
+=== Wu-Tang Clan ===
+Clan members are credited on the back of the album under the original spellings/incarnations of their stage names. Notably missing is [[Masta Killa]], who did not join the group until the album was already in production.
+* [[RZA|Prince Rakeem "The RZA"]]&nbsp;– production, mixing, arranging, programming
+* [[Method Man|The Method Man]]&nbsp;– co-production {{small|("Wu-Tang Clan Ain't Nuthing ta F' Wit")}}
+* [[U-God]]
+* [[Inspectah Deck|Rebel INS]]
+* [[Raekwon|Shallah Raekwon]]
+* [[Ghostface Killah|Ghost Face Killer]]
+* [[Ol' Dirty Bastard]]&nbsp;– co-production {{small|("Da Mystery of Chessboxin{{' "}})}}
+* [[GZA|The Genius "The GZA"]]
+{{col-2}}
+
+=== Additional personnel ===
+* Ethan Ryman&nbsp;– engineering {{small|(all tracks except "Da Mystery of Chessboxin{{' "}})}}
+* Carlos Bess&nbsp;– engineering {{small|("Da Mystery of Chessboxin{{' "}})}}
+* [[4th Disciple|The 4th Disciple]]&nbsp;– scratches
+* GLC, NYC&nbsp;– editing
+* [[Chris Gehringer]]&nbsp;– mastering
+* [[RZA|Robert Diggs]]&nbsp;– executive production
+* [[Oliver "Power" Grant|Oli Grant]]&nbsp;– executive production, production supervising
+* Mitchell Diggs&nbsp;– executive production, production supervising, Wu-Tang management
+* [[Ghostface Killah|Dennis Coles]]&nbsp;– executive production
+* John Gibbons&nbsp;– production supervising, Wu-Tang management
+* Theodore Michael&nbsp;– production supervising
+* Mike McDonald&nbsp;– production supervising, Wu-Tang management
+* John Hamilton&nbsp;– Wu-Tang management
+* Jonathan Lugo&nbsp;– Wu-Tang management
+* Vince Hamlin&nbsp;– Wu-Tang management
+* Trevor William&nbsp;– A&R management
+* Jacqueline Murphy&nbsp;– art direction
+* Dan Hastings/Cartel&nbsp;– photography
+* Amy Wenzler&nbsp;– design
+* Richard Bravo/Cartel&nbsp;– set design
+{{col-end}}
+
+
