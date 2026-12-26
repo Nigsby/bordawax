@@ -117,7 +117,11 @@ export const LIST_PAGES = {
   "rolling-stone": { key: "rs" },
   consequence: { key: "cos" },
   nme: { key: "nme" },
-  "bbc-radio-2": { key: "bbc" },
+  "bbc-radio-2": {
+    key: "bbc",
+    about:
+      "BBC Radio 2 listeners voted for their favourite albums in 2013, and the top 100 was counted down on 1 April 2013. The vote allowed one album per artist and studio albums only.",
+  },
   community: { key: "community", name: "The Bordawax Community Top 100 Albums", short: "Community" },
 };
 
@@ -177,6 +181,7 @@ export async function getListView(env, slug) {
     key,
     name: listName(key),
     year: LIST_YEARS[key] || null,
+    about: page.about || null,
     published,
     albums,
     consensusRank: (a) => site.rankBySlug.get(a.slug) || null,

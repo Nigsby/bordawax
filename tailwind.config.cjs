@@ -2,7 +2,7 @@
  * Tailwind build for the archive, the Worker-rendered pages and privacy.html
  * (npm run build:css -> styles/tailwind.css). Default theme, as the CDN script used.
  */
-const hues = ["rose", "amber", "cyan", "violet", "sky", "fuchsia", "emerald"];
+const hues = ["rose", "amber", "cyan", "violet", "lime", "fuchsia", "emerald"];
 
 module.exports = {
   content: ["./index.html", "./privacy.html", "./js/**/*.js", "./src/**/*.js"],

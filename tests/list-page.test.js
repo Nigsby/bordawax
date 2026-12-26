@@ -77,9 +77,26 @@ test("an unpublished Community page explains itself and is noindex; unknown list
 
 test("source pages state facts unique to the list", async () => {
   const view = await getListView(fakeEnv(), "nme");
-  const others = ["bordawax-top-100", "rolling-stone", "consequence-of-sound"].flatMap((k) => lists[k].ranks);
+  const others = Object.keys(lists).filter((k) => k !== "nme").flatMap((k) => lists[k].ranks);
   const expectedOnly = lists.nme.ranks.filter((s) => !others.includes(s));
   assert.deepEqual(view.stats.onlyHere.map((a) => a.slug), expectedOnly);
   const html = await (await get("nme")).text();
   assert.match(html, new RegExp(`${expectedOnly.length} appear on no other list`));
+});
+
+test("the BBC Radio 2 page: its own heading, the vote's rules, and only albums in the catalogue, in BBC order", async () => {
+  const res = await get("bbc-radio-2");
+  assert.equal(res.status, 200);
+  const html = await res.text();
+  assert.match(html, /BBC Radio 2 Top 100 Favourite Albums \(2013\)/);
+  assert.doesNotMatch(html, /Favourite Albums Top 100/);
+  assert.match(html, /counted down on 1 April 2013/);
+  assert.match(html, /one album per artist and studio albums only/);
+  // The static albums.json predates the 71 BBC imports: those are left out, not shown blank.
+  const known = new Set(Object.keys(JSON.parse(fs.readFileSync(path.join(root, "data/albums.json"), "utf8")).albums));
+  const expected = lists["bbc-radio-2"].ranks.filter((s) => known.has(s));
+  assert.ok(expected.length > 0 && expected.length < 100);
+  assert.deepEqual(albumLinks(html), expected);
+  const view = await getListView(fakeEnv(), "bbc-radio-2");
+  assert.deepEqual(view.albums.map((a) => a.rank), expected.map((s) => lists["bbc-radio-2"].ranks.indexOf(s) + 1));
 });

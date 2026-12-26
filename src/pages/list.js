@@ -57,7 +57,8 @@ function intro(view) {
     return `The Community Top 100 is built from the album lists Bordawax readers choose to count. Each counted list is scored like a Borda count, so a reader's #1 earns the most points.`;
   }
   const n = albums.length;
-  return `${escapeHtml(view.name)}${view.year ? `, published in ${escapeHtml(view.year)},` : ""} ranks ${n} albums. ${stats.inTop} of them also made the Bordawax Consensus Top 100, and ${stats.onlyHere.length} ${stats.onlyHere.length === 1 ? "appears" : "appear"} on no other list.`;
+  const about = view.about ? `${escapeHtml(view.about)} ` : "";
+  return `${about}${escapeHtml(view.name)}${view.year ? `, published in ${escapeHtml(view.year)},` : ""} ranks ${n} albums. ${stats.inTop} of them also made the Bordawax Consensus Top 100, and ${stats.onlyHere.length} ${stats.onlyHere.length === 1 ? "appears" : "appear"} on no other list.`;
 }
 
 /** schema.org ItemList (each item links to its album page) and breadcrumb. */

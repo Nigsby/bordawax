@@ -14,7 +14,7 @@ globalThis.fetch = async (p) => ({
 });
 
 const data = await import("../js/data.js");
-const { WEIGHT_PRESETS } = await import("../js/config.js");
+const { LIST_KEYS, WEIGHT_PRESETS } = await import("../js/config.js");
 const baseline = JSON.parse(fs.readFileSync(path.join(root, "tests/fixtures/consensus-baseline.json"), "utf8"));
 await data.loadCatalog();
 
@@ -37,7 +37,7 @@ for (const [name, weights] of Object.entries(presets)) {
   });
 }
 
-for (const key of ["apple", "rs", "cos", "nme"]) {
+for (const key of LIST_KEYS) {
   test(`list "${key}" contents match baseline`, () => {
     assert.deepEqual(
       data.getActiveListAlbums(key).map((a) => a.slug),
@@ -45,3 +45,37 @@ for (const key of ["apple", "rs", "cos", "nme"]) {
     );
   });
 }
+
+// Adding a list must not change the maths: with BBC Radio 2 weighted 0, every album's
+// score is its four-list score (consensus-baseline-4lists.json, captured before the fifth
+// list) scaled by 5/4, as scores are a weighted mean times the number of lists.
+const fourLists = JSON.parse(fs.readFileSync(path.join(root, "tests/fixtures/consensus-baseline-4lists.json"), "utf8"));
+test("a zero-weighted fifth list leaves the four-list consensus order and scores intact", () => {
+  for (const [name, weights] of Object.entries({ ...WEIGHT_PRESETS, ...fourLists._weights })) {
+    data.recomputeConsensus({ ...weights, bbc: 0 });
+    const bySlug = new Map(data.ALL_CATALOG.map((a) => [a.slug, a]));
+    for (const [slug, [score, , avg]] of Object.entries(fourLists[name].scores)) {
+      assert.ok(Math.abs(bySlug.get(slug).consensusScore - (score * 5) / 4) <= 0.15, `${name} ${slug}`);
+      if (!bySlug.get(slug).ranks.bbc) assert.equal(bySlug.get(slug).avgRank, avg, `${name} ${slug}`);
+    }
+    const top = data.getActiveListAlbums("consensus").map((a) => a.slug);
+    if (name !== "equal") assert.deepEqual(top, fourLists[name].top, name);
+  }
+});
+
+test("every preset weights all five source lists, and the equal preset weights them 1.0", () => {
+  for (const [name, weights] of Object.entries(WEIGHT_PRESETS)) {
+    assert.deepEqual(Object.keys(weights).sort(), LIST_KEYS.filter((k) => k !== "community").sort(), name);
+  }
+  assert.ok(Object.values(WEIGHT_PRESETS.equal).every((v) => v === 1.0));
+});
+
+test("buildCatalog skips ranked slugs missing from the albums payload, keeping the others' ranks", () => {
+  const albums = { albums: { "a-x": { title: "A", artist: "X", year: 1990 }, "c-z": { title: "C", artist: "Z", year: 1991 } } };
+  const lists = { lists: { "bbc-radio-2": { name: "BBC", year: 2013, ranks: ["a-x", "b-y", "c-z"] } } };
+  const built = data.buildCatalog(albums, lists);
+  assert.deepEqual(built.map((a) => a.slug).sort(), ["a-x", "c-z"]);
+  assert.equal(built.find((a) => a.slug === "c-z").ranks.bbc, 3);
+  data.recomputeConsensus(WEIGHT_PRESETS.equal);
+  assert.ok(built.every((a) => Number.isFinite(a.consensusScore)));
+});

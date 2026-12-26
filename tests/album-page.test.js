@@ -129,9 +129,11 @@ test("sitemap lists the homepage, privacy and every album page", async () => {
   assert.match(res.headers.get("Content-Type"), /application\/xml/);
   const xml = await res.text();
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  // Homepage, privacy, 5 list pages (Community is left out until published) and every album.
-  assert.equal(locs.length, Object.keys(albums).length + 2 + 5);
+  // Homepage, privacy, 6 list pages (consensus + five sources; Community is left out until
+  // published) and every album.
+  assert.equal(locs.length, Object.keys(albums).length + 2 + 6);
   assert.ok(locs.includes("https://bordawax.com/list/rolling-stone"));
+  assert.ok(locs.includes("https://bordawax.com/list/bbc-radio-2"));
   assert.ok(!locs.includes("https://bordawax.com/list/community"));
   assert.ok(locs.every((l) => l.startsWith("https://bordawax.com/")));
   assert.ok(locs.includes("https://bordawax.com/album/abbey-road-the-beatles"));

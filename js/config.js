@@ -70,11 +70,11 @@ export const LIST_META = {
     badge: "BBC Radio 2",
     short: "BBC R2",
     column: "BBC Radio 2",
-    hue: "sky",
-    color: "bg-sky-500/15 text-sky-300",
-    pill: "bg-sky-500/15 text-sky-300 border border-sky-500/25",
-    tabActive: "border-sky-500/60 bg-sky-500/20 text-sky-100 shadow-lg shadow-sky-950/40",
-    tabIdle: "border-transparent text-sky-300/80 hover:bg-sky-500/10 hover:text-sky-200",
+    hue: "lime",
+    color: "bg-lime-500/15 text-lime-300",
+    pill: "bg-lime-500/15 text-lime-300 border border-lime-500/25",
+    tabActive: "border-lime-500/60 bg-lime-500/20 text-lime-100 shadow-lg shadow-lime-950/40",
+    tabIdle: "border-transparent text-lime-300/80 hover:bg-lime-500/10 hover:text-lime-200",
   },
   // Bordawax users' counted lists (added to LIST_KEYS at load time once published).
   community: {
