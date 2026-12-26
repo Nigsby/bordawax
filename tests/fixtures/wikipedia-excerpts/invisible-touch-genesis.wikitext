@@ -1,0 +1,57 @@
+==Track listing==
+All music written and arranged by [[Tony Banks (musician)|Tony Banks]], [[Phil Collins]] and [[Mike Rutherford]].<ref name=1986presskit/> Lyricists as noted.<ref>Giammetti, Mario (2021). Genesis 1975 to 2021 - The Phil Collins Years. Kingmaker. {{ISBN|978-1-83884918-0-2}}.</ref>
+
+{{Track listing
+| headline         = Side one
+| total_length = 22:05
+| title1           = [[Invisible Touch (song)|Invisible Touch]]
+| length1          = 3:29
+| lyrics1          = Collins
+| title2           = [[Tonight, Tonight, Tonight]]
+| length2          = 8:53
+| lyrics2          = Collins
+| title3           = [[Land of Confusion]]
+| length3          = 4:45
+| lyrics3          = Rutherford
+| title4           = [[In Too Deep (Genesis song)|In Too Deep]]
+| length4          = 4:58
+| lyrics4          = Collins
+}}
+{{Track listing
+| headline         = Side two
+| total_length     = 23:36
+| title1           = [[Anything She Does]]
+| length1          = 4:21
+| lyrics1          = Banks
+| title2           = [[Domino (Genesis song)|Domino]]"
+*I. "In the Glow of the Night"
+*II. "The Last Domino
+|length2           = 10:44<br/>4:27<br/>6:18
+| lyrics2          = Banks
+| title3           = [[Throwing It All Away]]
+| length3          = 3:53{{efn|The original album sleeve lists "Throwing It All Away" with an incorrect running time of 4:41.<ref name=sleeve/>}}
+| lyrics3         = Rutherford
+| title4          = [[The Brazilian]]
+| length4         = 4:50
+| lyrics4         = (instrumental)
+}}
+
+
+== Personnel ==
+Credits are adapted from the album's sleeve notes.<ref name=sleeve/>
+
+'''Genesis'''
+* [[Tony Banks (musician)|Tony Banks]] – keyboards, synth bass
+* [[Phil Collins]] – drums, percussion, vocals 
+* [[Mike Rutherford]] – guitars, bass
+
+'''Production'''
+* Genesis – producers
+* [[Hugh Padgham]] – producer, engineer
+* Paul Gomersall – assistant engineer
+* [[Bob Ludwig]] – mastering at [[Masterdisk]] (New York City, New York, USA)
+* Geoff Callingham – technical assistant
+* Assorted Images – CD artwork production
+* Baker Dave – CD artwork production
+* John Swannell – photography
+

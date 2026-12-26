@@ -374,3 +374,43 @@ test("thumbUrl: iTunes artwork size, Wikimedia thumbnails, nothing for other hos
   assert.equal(thumbUrl("https://upload.wikimedia.org/wikipedia/en/thumb/4/42/A.jpg/300px-A.jpg"), null);
   assert.equal(thumbUrl("https://example.com/cover.jpg"), null);
 });
+
+// --- BBC Radio 2 list imports ---
+
+test("a page whose only listings are named editions or formats still yields the album's listing", () => {
+  assert.equal(excerpt("brothers-in-arms-dire-straits").tracks.length, 9);
+  assert.equal(track("falling-into-you-celine-dion", 1).title, "It's All Coming Back to Me Now");
+  assert.equal(excerpt("come-on-over-shania-twain").tracks.length, 16);
+  assert.equal(track("come-on-over-shania-twain", 1).credit, "Twain–Lange");
+});
+
+test('a prose exception ("except \\"Money for Nothing\\", written by Knopfler and Sting") credits that track', () => {
+  assert.equal(track("brothers-in-arms-dire-straits", 1).writer, "Mark Knopfler");
+  assert.equal(track("brothers-in-arms-dire-straits", 2).writer, "Mark Knopfler, Sting");
+});
+
+test('empty "titleN =" placeholders are skipped and "All songs by X" is a writing credit', () => {
+  const { tracks } = excerpt("an-innocent-man-billy-joel");
+  assert.equal(tracks.length, 10);
+  assert.ok(tracks.every((t) => t.title && t.writer === "Billy Joel"));
+});
+
+test('"(instrumental)" lyrics are not a writer, and the all-music line credits the composers', () => {
+  assert.equal(track("invisible-touch-genesis", 8).writer, "Tony Banks, Phil Collins, Mike Rutherford");
+  assert.equal(track("invisible-touch-genesis", 1).writer, "Phil Collins, Tony Banks, Mike Rutherford");
+});
+
+test("footnote <sup> markers are dropped from titles", () => {
+  assert.equal(track("double-fantasy-john-lennon-and-yoko-ono", 9).title, "Yes, I'm Your Angel");
+});
+
+test("a roles parenthesis the page never closes is closed at the end of the line", () => {
+  const { musicians } = excerpt("the-chirping-crickets-the-crickets").personnel;
+  const niki = musicians.find((m) => m.name === "Niki Sullivan");
+  assert.match(niki.roles, /^Rhythm guitar \(except on .*Love”\)$/u);
+});
+
+test("an untitled track with a length is kept; only empty placeholders are dropped", () => {
+  const page = "==Track listing==\n{{Track listing\n| all_writing = Noel Gallagher\n| title1 = Hello\n| length1 = 3:21\n| title2 = \n| length2 = 0:44\n| title3 = \n| length3 = \n}}\n";
+  assert.deepEqual(w.parsePage(page).tracks.map((t) => [t.title, t.duration]), [["Hello", "3:21"], ["", "0:44"]]);
+});

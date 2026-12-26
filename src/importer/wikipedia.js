@@ -308,6 +308,8 @@ export function titleText(raw) {
   let s = String(raw ?? "");
   s = s.split(/<br\s*\/?>|\n\s*\*/u)[0];
   s = s.replace(/<small>.*?<\/small>/gsu, "");
+  // Footnote markers: <sup>{{anchor|ref_A}}[[#endnote A|'''[A]''']]</sup>
+  s = s.replace(/<sup\b[^>]*>.*?<\/sup>/gsu, "");
   s = stripBalanced(s, (inner) => {
     const n = splitTop(inner)[0].trim().toLowerCase();
     if (n === "small") return "";
@@ -334,11 +336,15 @@ const EXTRA = re(
   "outtake|elektra|rhino|unreleased|alternate|single|instrumental|appendix|session|bonus|deluxe|reissue|edition|japan|mexic|expanded|anniversary|demo|\\blive\\b|outtake|cassette|remaster|digital|download|vinyl|dvd|b-sides|rare|disc (?:2|3|two|three)|cd ?2|cd ?3|international|us release|uk release|legacy|collector",
   "i"
 );
+// Extras that are never the album's own listing, even when nothing else is found.
+const BONUS = /bonus|deluxe|expanded|anniversary|reissue|remaster|outtake|demo|\blive\b|b-sides|session|unreleased|single|disc (?:2|3|two|three)/i;
 const SIDE_WORDS = /side|disc|cd|lp/i;
 
-export function parseTracklists(text, defaultWriter) {
+export function parseTracklists(text, defaultWriter, { keepExtra = false } = {}) {
   const defaultLyrics = lyricsLine(text);
+  const defaultMusic = musicLine(text);
   const sec = section(text, ["Track listing", "Track listings", "Tracklist"]) || text;
+  const exceptions = proseExceptions(sec);
   // pair each template with the latest subheading above it
   const items = [];
   let pos = 0;
@@ -364,12 +370,15 @@ export function parseTracklists(text, defaultWriter) {
     const get = (k) => (Object.hasOwn(kv, k) ? kv[k] : "");
     const head = clean(get("headline"));
     const std = /standard|original/i.test(head) && !/bonus|deluxe|disc 2|japan/i.test(head);
-    if (!std && (EXTRA.test(sub) || EXTRA.test(head))) {
+    const fallback = keepExtra && !tracks.length && !BONUS.test(sub) && !BONUS.test(head);
+    if (!std && !fallback && (EXTRA.test(sub) || EXTRA.test(head))) {
       if (tracks.length) break;
       continue;
     }
     const nums = Object.keys(kv)
-      .filter((k) => /^title\d+$/.test(k))
+      // Skip empty placeholders ("| title11 = " with no length) left for later editions;
+      // an untitled track still has a length.
+      .filter((k) => /^title\d+$/.test(k) && (clean(kv[k]) || clean(get(`length${k.slice(5)}`))))
       .map((k) => pyInt(k.slice(5)))
       .sort((a, b) => a - b);
     if (!nums.length) continue;
@@ -389,16 +398,39 @@ export function parseTracklists(text, defaultWriter) {
     for (const n of nums) {
       const title = titleText(kv[`title${n}`]);
       const extra = clean(get(`extra${n}`));
-      const lyrics = clean(get(`lyrics${n}`)) || (extraLyrics ? extra : "");
+      // "(instrumental)" in a lyrics column means no lyricist, not a writer.
+      const lyrics = (clean(get(`lyrics${n}`)) || (extraLyrics ? extra : "")).replace(/^\(?instrumental\)?$/i, "");
+      const instrumental = lyrics !== (clean(get(`lyrics${n}`)) || (extraLyrics ? extra : ""));
       const music = clean(get(`music${n}`)) || (extraMusic ? extra : "");
       let lm = joinUnique([lyrics, music].filter(Boolean));
       if (lm && !lyrics && defaultLyrics) lm = joinUnique([defaultLyrics, lm]);
+      if ((lyrics || instrumental) && !music && defaultMusic) lm = joinUnique([lm, defaultMusic].filter(Boolean));
       // all_music alone is only a fallback: with a lyricist it credits the band as a writer ("Bono, U2").
-      const writer = writerText(clean(get(`writer${n}`))) || lm || carried || defaultWriter || am;
+      const own = writerText(clean(get(`writer${n}`))) || lm;
+      const writer = own || (!aw && exceptions.get(norm(title))) || carried || defaultWriter || am;
       tracks.push({ number: tracks.length + 1, title, duration: durationText(get(`length${n}`)), writer, credit: surnameCredit(writer) });
     }
   }
+  // Every listing looked like an extra ("North American edition", "CD and cassette track
+  // listing"): the first one is then the album's own listing.
+  if (!tracks.length && !keepExtra && items.length) return parseTracklists(text, defaultWriter, { keepExtra: true });
   return expandWriters(tracks);
+}
+
+/**
+ * Writers named in a prose exception to the all-songs line, keyed by norm(title):
+ * 'All songs written by Mark Knopfler, except "Money for Nothing", written by Knopfler
+ * and Sting.' Surname-only writers are expanded later by expandWriters.
+ */
+export function proseExceptions(sec) {
+  const found = new Map();
+  const prose = sec.split(/\{\{\s*track ?list/i)[0];
+  const pat = re(`except(?: for)? ((?:"[^"]+"(?:,? and |, )?)+),? (?:which (?:is|was|are|were) )?(?:co-)?(?:written|composed) by ([^.;]+)`, "gi");
+  for (const m of clean(prose).matchAll(pat)) {
+    const writer = writerText(m[2].trim());
+    for (const [, t] of m[1].matchAll(/"([^"]+)"/g)) found.set(norm(t.replace(/,$/, "")), writer);
+  }
+  return found;
 }
 
 const INITIAL = /^[A-Z]\.\s/u;
@@ -513,7 +545,7 @@ function creditLine(text, pattern) {
   return "";
 }
 
-const MUSIC_LINE = re("[Aa]ll music (?:is |was )?(?:composed|written) by (.+?)(?:,? (?:except|unless)|[.;]|$)");
+const MUSIC_LINE = re("[Aa]ll music (?:is |was )?(?:composed|written)(?: and arranged)? by (.+?)(?:,? (?:except|unless)|[.;]|$)");
 const LYRICS_LINE = re("[Aa]ll lyrics (?:are )?written by (.+?)(?:,? (?:except|unless)|[.;]|$)");
 const WRITING_LINE = re(
   "[Aa]ll (?:songs|tracks|music and lyrics|lyrics and music)(?: are)?(?: written| composed)(?: and (?:composed|written|produced))? by (.+?)(?:,? (?:except|unless)|[.;]| \\(|$)"
@@ -521,10 +553,12 @@ const WRITING_LINE = re(
 const WRITING_LINE_LOOSE = re(
   "[Aa]ll (?:songs|tracks|music and lyrics|lyrics and music)[^.]*?(?:written|composed)(?: and (?:composed|written|produced))? by (.+?)(?:,? (?:except|unless)|\\.|$)"
 );
+// "All songs by Billy Joel, except …": the bare form, tried last.
+const WRITING_LINE_BARE = re("[Aa]ll (?:songs|tracks) by (.+?)(?:,? (?:except|unless)|[.;]| \\(|$)");
 
 export const musicLine = (text) => creditLine(text, MUSIC_LINE);
 export const lyricsLine = (text) => creditLine(text, LYRICS_LINE);
-export const allWritingLine = (text) => creditLine(text, WRITING_LINE) || creditLine(text, WRITING_LINE_LOOSE);
+export const allWritingLine = (text) => creditLine(text, WRITING_LINE) || creditLine(text, WRITING_LINE_LOOSE) || creditLine(text, WRITING_LINE_BARE);
 
 export function section(text, names) {
   for (const nm of names) {
@@ -550,6 +584,14 @@ const PLAYS =
 /** Typos and notes in a roles text: "mixing {track 4)" -> "mixing (track 4)", "[uncredited on album]" -> "(uncredited)". */
 function tidyRoles(roles) {
   roles = roles.replace(/\{(?=[^{}()]*\))/gu, "(").replace(/\((?=[^{}()]*\})/gu, "(").replace(/\(([^{}()]*)\}/gu, "($1)");
+  // A last parenthesis the page never closes ("rhythm guitar (except on …") ends at the line end.
+  let depth = 0;
+  let stray = false;
+  for (const ch of roles) {
+    if (ch === "(") depth += 1;
+    else if (ch === ")") depth ? (depth -= 1) : (stray = true);
+  }
+  if (depth === 1 && !stray) roles = `${roles.trimEnd()})`;
   return roles.replace(/\s*\[uncredited[^\]]*\]/giu, " (uncredited)");
 }
 

@@ -1,0 +1,168 @@
+==Track listings==
+All songs written by [[Mark Knopfler]], except "Money for Nothing", written by Knopfler and [[Sting (musician)|Sting]]. The CD and cassette versions feature full versions of "So Far Away", "Money for Nothing", "Your Latest Trick" and "Why Worry". Because of this, side two of the cassette version has about 10 minutes of blank tape. CDs 2 and 3 of the 40th Anniversary Edition were recorded on 16 August 1985 at the [[Municipal Auditorium, San Antonio|Municipal Auditorium]], [[San Antonio]], [[Texas]].
+
+=== Original edition (1985) ===
+{{Track listing
+| total_length = 55:15
+| headline = ''Brothers in Arms'' CD and cassette track listing
+| extra_column = Cassette No.
+| title1 = [[So Far Away (Dire Straits song)|So Far Away]]
+| length1 = 5:12
+| extra1 = A1
+| title2 = [[Money for Nothing (song)|Money for Nothing]]
+| length2 = 8:25
+| extra2 = A2
+| title3 = [[Walk of Life]]
+| length3 = 4:12
+| extra3 = A3
+| title4 = [[Your Latest Trick]]
+| length4 = 6:33
+| extra4 = A4
+| title5 = Why Worry
+| length5 = 8:31
+| extra5 = A5
+| title6 = Ride Across the River
+| length6 = 6:58
+| extra6 = B1
+| title7 = The Man's Too Strong
+| length7 = 4:40
+| extra7 = B2
+| title8 = One World
+| length8 = 3:40
+| extra8 = B3
+| title9 = [[Brothers in Arms (song)|Brothers in Arms]]
+| length9 = 7:00
+| extra9 = B4
+}}
+'''Single LP track listing'''
+
+{{Track listing
+| headline      = Side one
+| title1        = So Far Away
+| length1       = 3:59
+| title2        = Money for Nothing
+| length2       = 7:04
+| title3        = Walk of Life
+| length3       = 4:12
+| title4        = Your Latest Trick
+| length4       = 4:46
+| title5        = Why Worry
+| length5       = 5:22
+| total_length  = 25:23
+}}
+
+{{Track listing
+| headline      = Side two
+| title1        = Ride Across the River
+| length1       = 6:58
+| title2        = The Man's Too Strong
+| length2       = 4:40
+| title3        = One World
+| length3       = 3:40
+| title4        = Brothers in Arms
+| length4       = 7:00
+| total_length  = 22:19 47:42
+}}
+
+=== 40th Anniversary Edition (2025) ===
+{{Track listing
+| total_length  = 55:15
+| headline      = CD 1 track listing • ''Brothers in Arms''
+| title1        = So Far Away
+| length1       = 5:12
+| title2        = Money for Nothing
+| length2       = 8:25
+| title3        = Walk of Life
+| length3       = 4:12
+| title4        = Your Latest Trick
+| length4       = 6:33
+| title5        = Why Worry
+| length5       = 8:31
+| title6        = Ride Across the River
+| length6       = 6:58
+| title7        = The Man's Too Strong
+| length7       = 4:40
+| title8        = One World
+| length8       = 3:40
+| title9        = Brothers in Arms
+| length9       = 7:00
+}}
+{{Track listing
+| total_length  = 59:38
+| headline      = CD 2 track listing • ''San Antonio – Live In 1985''
+| title1        = Ride Across the River
+| length1       = 10:32
+| title2        = [[Expresso Love]]
+| length2       = 6:43
+| title3        = One World
+| length3       = 5:06
+| title4        = [[Romeo and Juliet (Dire Straits song)|Romeo and Juliet]]
+| length4       = 10:30
+| title5        = [[Private Investigations (song)|Private Investigations]]
+| length5       = 8:12
+| title6        = [[Sultans of Swing]]
+| length6       = 13:18
+| title7        = Why Worry
+| length7       = 5:17
+}}
+{{Track listing
+| total_length  = 1:04:40
+| headline      = CD 3 track listing • ''San Antonio – Live In 1985''
+| title8        = Walk of Life
+| length8       = 4:31
+| title9        = Two Young Lovers
+| length9       = 5:00
+| title10       = Money for Nothing
+| length10      = 8:02
+| title11       = [[Wild West End]]
+| length11      = 9:16
+| title12       = [[Tunnel of Love (Dire Straits song)|Tunnel of Love]]
+| length12      = 19:26
+| title13       = Brothers in Arms
+| length13      = 8:37
+| title14       = Solid Rock
+| length14      = 4:36
+| title15       = Going Home
+| length15      = 5:12
+}}
+
+
+==Personnel==
+
+Credits adapted from album liner notes.<ref>{{Cite AV media notes |title=Brothers in Arms |others=[[Dire Straits]] |year=1985 |type=liner notes |publisher=[[Vertigo Records|Vertigo]] |id=824 499-2}}</ref>
+{{col-begin}}
+{{col-2}}
+'''Dire Straits'''
+* [[Mark Knopfler]] – guitars, vocals
+* [[John Illsley]] – bass, vocals
+* [[Alan Clark (keyboardist)|Alan Clark]] – piano, [[Hammond organ]]<ref name="sos"/>
+* [[Guy Fletcher]] – [[Yamaha DX1]] synthesizer, [[Synclavier]], [[Roland Corporation|Roland]] synthesizers,<ref name="sos" /> vocals
+* [[Terry Williams (drummer)|Terry Williams]] – drums intro on "Money for Nothing"
+* [[Jack Sonni]] – [[guitar synth]] on "The Man's Too Strong"<ref>{{Cite web|url=https://www.amarkintime.org/forum/index.php?topic=1574.msg33437#msg33437|title=AMIT :: ROCK N ROLLED A Memoir by Jack Sonni|website=Amarkintime.org|access-date=18 June 2026}}</ref>{{better source needed|date=January 2026|reason=The current source is insufficiently reliable ([[WP:NOTRS]]).}}
+
+{{col-2}}
+'''Additional musicians'''
+* [[Michael Brecker]] – saxophone on "Your Latest Trick"<ref name="web.archive.org"/>
+* [[Randy Brecker]] – trumpet on "Your Latest Trick"
+* [[Malcolm Duncan (musician)|Malcolm Duncan]] – saxophone
+* [[Omar Hakim]] – drums, tambourine and cowbell
+* [[Neil Jason]] – bass on "One World"<ref name="jason" /><ref>{{cite book|url=https://books.google.com/books?id=N7QbEAAAQBAJ|author=Illsley, John|title=My Life in Dire Straits|publisher=Random House|year=2021|isbn=978-1-473587-94-6 | quote=We brought in a number of other top session musicians (...), including (...) Neil Jason, who helped out on the song 'One World'. This needed a funk bass sound, which I don't do but Neil does very well.}}</ref>
+* [[Tony Levin]] – [[Chapman Stick]] on "Why Worry"<ref>{{cite book|url=https://books.google.com/books?id=N7QbEAAAQBAJ|author=Illsley, John|title=My Life in Dire Straits|publisher=Random House|year=2021|isbn=978-1-473587-94-6 | quote=We brought in a number of other top session musicians (...), including bassist Tony Levin, who played on 'Why Worry' (...). Tony played a bass instrument called a Chapman Stick (...).}}</ref>
+* [[Jimmy Maelen]] – [[shaker (musical instrument)|shaker]] and tambourine<ref>{{Cite web|url=https://books.google.com/books?id=CqAJAQAAMAAJ&q=Polymoog|title=Musician|date=18 June 1986|publisher=Amordian Press|access-date=18 June 2026|via=Google Books}}</ref>
+* [[Mike Mainieri]] – [[vibraphone|vibes]] on "Why Worry"
+* Dave Plews – trumpet on "Ride Across the River"
+* [[Sting (musician)|Sting]] – vocals on "Money for Nothing"
+{{col-end}}
+
+'''Production'''
+* Mark Knopfler – producer
+* [[Neil Dorfsman]] – producer, engineer, mixing
+* Dave Greenberg – assistant engineer
+* Steve Jackson – assistant engineer
+* Bruce Lampcov – assistant engineer
+* [[Bob Ludwig]] – mastering at [[Masterdisk]] (New York City, New York, USA)
+* John Dent – mastering at The Sound Clinic (London, UK)
+* Thomas Steyer – cover painting
+* Sutton Cooper – sleeve design
+* Deborah Feingold – photography
+
