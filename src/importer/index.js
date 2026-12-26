@@ -19,7 +19,7 @@ export { validatePlan };
  */
 export async function planAlbum(sub) {
   const slug = sub.album_slug;
-  const details = await albumDetails(sub.title, sub.artist);
+  const details = await albumDetails(sub.title, sub.artist, sub.year || null);
   const year = sub.year || details.year;
   // Prefer Wikipedia's capitalisation when it names the same album (submissions are often typed in lower case).
   let title = sub.title.trim();

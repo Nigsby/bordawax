@@ -164,8 +164,9 @@ export function validatePlan(plan, catalog) {
     (d.level === "error" ? errors : warnings).push(d.message);
   }
   if (!personnel.musicians.length && !personnel.production.length) warnings.push("no personnel found");
+  // A different year usually means a different album with the same name (self-titled albums).
   if (plan.wikipedia_year && entry.year && Math.abs(plan.wikipedia_year - entry.year) > 1) {
-    warnings.push(`submitted year ${entry.year} differs from Wikipedia's ${plan.wikipedia_year}`);
+    errors.push(`submitted year ${entry.year} differs from Wikipedia's ${plan.wikipedia_year} (${plan.page}): check the year, or that it's the right album`);
   }
   return !errors.length;
 }
