@@ -53,7 +53,7 @@ export function albumDescription(view) {
   const lead = rank
     ? `${album.title} by ${album.artist} is #${rank} in the Bordawax Consensus Top 100 Albums of All Time`
     : `${album.title} by ${album.artist}${album.year ? ` (${album.year})` : ""} on Bordawax`;
-  const lists = listCount ? `, appearing on ${listCount} of ${totalLists} all-time lists.` : ".";
+  const lists = listCount ? `, appearing on ${listCount} of ${totalLists} source lists.` : ".";
   return truncate(`${lead}${lists} ${album.note || "Tracklist, credits and rankings."}`, 160);
 }
 

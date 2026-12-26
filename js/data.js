@@ -26,6 +26,8 @@ const LIST_SLOT_MAP = {
   "consequence-of-sound": "cos",
   cos: "cos",
   nme: "nme",
+  "bbc-radio-2": "bbc",
+  bbc: "bbc",
 };
 
 /**
@@ -139,13 +141,11 @@ export function buildCatalog(albumsPayload, listsPayload, extraLists = {}) {
     if (listObj.year) LIST_YEARS[slot] = listObj.year;
     if (listObj.name) LIST_NAMES[slot] = listObj.name;
 
+    // A ranked album missing from the albums payload (e.g. the static albums.json,
+    // which predates later imports) is left out rather than shown as a blank entry.
     listObj.ranks.forEach((slug, idx) => {
-      let entry = CATALOG.get(slug);
-      if (!entry) {
-        entry = createEntry(slug);
-        CATALOG.set(slug, entry);
-      }
-      entry.ranks[slot] = idx + 1;
+      const entry = CATALOG.get(slug);
+      if (entry) entry.ranks[slot] = idx + 1;
     });
   }
 

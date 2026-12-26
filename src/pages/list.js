@@ -4,6 +4,7 @@
  * links to every album page.
  */
 
+import { LIST_KEYS, LIST_META } from "../../js/config.js";
 import { coverPath, getListView, LIST_PAGES, thumbPath } from "./catalog.js";
 import { SITE_ORIGIN, escapeHtml, pageShell, truncate } from "./html.js";
 
@@ -11,9 +12,22 @@ const PAGE_CACHE = "public, max-age=300";
 const listUrl = (slug) => `${SITE_ORIGIN}/list/${slug}`;
 const albumPath = (slug) => `/album/${encodeURIComponent(slug)}`;
 
-/** Heading text, e.g. "Rolling Stone Top 100 Albums of All Time (2023)". */
+const NUMBER_WORDS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+
+/** The source lists in the consensus as "Apple Music, Rolling Stone, … and BBC Radio 2", and how many there are. */
+function sourceLists() {
+  const names = LIST_KEYS.filter((k) => k !== "community").map((k) => LIST_META[k].column);
+  return { names: `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`, count: NUMBER_WORDS[names.length] || String(names.length) };
+}
+
+/**
+ * Heading text, e.g. "Rolling Stone Top 100 Albums of All Time (2023)". A list whose
+ * name doesn't end in "Top 100" (a listener vote, not an all-time ranking) keeps its own
+ * name: "BBC Radio 2 Top 100 Favourite Albums (2013)".
+ */
 export function listHeading(view) {
   if (view.key === "consensus" || view.key === "community") return view.name;
+  if (!/\sTop 100$/.test(view.name)) return `${view.name}${view.year ? ` (${view.year})` : ""}`;
   const base = view.name.replace(/\s+Top 100$/, "");
   return `${base} Top 100 Albums of All Time${view.year ? ` (${view.year})` : ""}`;
 }
@@ -29,7 +43,7 @@ export function listDescription(view) {
   const top = view.albums.slice(0, 3).map(({ album }) => album.title).join(", ");
   const lead =
     view.key === "consensus"
-      ? "The 100 greatest albums of all time, combining four all-time lists with a Borda count."
+      ? `The 100 greatest albums of all time, combining ${sourceLists().count} album lists with a Borda count.`
       : `The full ${listHeading(view)}, ranked 1 to ${view.albums.length}.`;
   return truncate(`${lead} Led by ${top}. See how each album ranks across every list.`, 160);
 }
@@ -37,7 +51,7 @@ export function listDescription(view) {
 function intro(view) {
   const { stats, albums } = view;
   if (view.key === "consensus") {
-    return `The Bordawax Consensus Top 100 combines the Apple Music, Rolling Stone, Consequence and NME all-time lists with a Borda count: #1 on a list earns 100 points and #100 earns 1, and each album's points are averaged across the lists. Albums that appear high on several lists rise to the top.`;
+    return `The Bordawax Consensus Top 100 combines the ${sourceLists().names} album lists with a Borda count: #1 on a list earns 100 points and #100 earns 1, and each album's points are averaged across the lists. Albums that appear high on several lists rise to the top.`;
   }
   if (view.key === "community") {
     return `The Community Top 100 is built from the album lists Bordawax readers choose to count. Each counted list is scored like a Borda count, so a reader's #1 earns the most points.`;

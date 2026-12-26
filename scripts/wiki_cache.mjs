@@ -21,11 +21,18 @@ export function installWikiCache() {
     const file = path.join(CACHE, `${createHash("sha256").update(String(url)).digest("hex").slice(0, 32)}.json`);
     if (fs.existsSync(file)) {
       lastWasCached = true;
-      const { status, body } = JSON.parse(fs.readFileSync(file, "utf8"));
-      return new Response(body, { status });
+      const { status, body, base64 } = JSON.parse(fs.readFileSync(file, "utf8"));
+      return new Response(base64 ? Buffer.from(base64, "base64") : body, { status });
     }
     lastWasCached = false;
     const res = await realFetch(url, init);
+    // Images (covers) are kept as bytes: reading them as text would corrupt them.
+    const type = res.headers.get("Content-Type") || "";
+    if (/^(?:image|application\/octet-stream)/.test(type)) {
+      const data = Buffer.from(await res.arrayBuffer());
+      if (res.ok) fs.writeFileSync(file, JSON.stringify({ url: String(url), status: res.status, base64: data.toString("base64") }));
+      return new Response(data, { status: res.status });
+    }
     const body = await res.text();
     if (res.ok) fs.writeFileSync(file, JSON.stringify({ url: String(url), status: res.status, body }));
     return new Response(body, { status: res.status });

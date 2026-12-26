@@ -732,10 +732,11 @@ export function parsePage(text, artist = "") {
  * @param {string} title
  * @param {string} artist
  */
-export async function albumDetails(title, artist) {
-  const [page, text] = await resolve({ title, artist });
+export async function albumDetails(title, artist, pageTitle = null) {
+  // An explicit page (an import override) is used as it is, without the infobox artist check.
+  const [page, text] = pageTitle ? await wikitext(pageTitle) : await resolve({ title, artist });
   if (!text) {
-    return { page: null, tracks: [], personnel: { musicians: [], production: [] }, year: null, cover_url: null, title: null, artist: null };
+    return { page: null, tracks: [], personnel: { musicians: [], production: [] }, year: null, cover_url: null, title: null, artist: null, label: null };
   }
   const { tracks, personnel: pers } = parsePage(text, artist);
   const box = infobox(text);
@@ -753,5 +754,26 @@ export async function albumDetails(title, artist) {
     cover_url: cover,
     title: clean(field(box, "name")) || null,
     artist: clean(field(box, "artist")) || null,
+    label: labelText(field(box, "label")),
   };
+}
+
+/**
+ * The infobox label field as "Island" or "Tamla / Motown" (at most three labels,
+ * "Records" dropped, regional notes removed), or null.
+ * @param {string} raw uncleaned infobox value
+ * @returns {string | null}
+ */
+export function labelText(raw) {
+  if (!raw) return null;
+  const text = clean(String(raw).replace(/\n\s*\*+\s*/g, ", ").replace(/^\s*\*+\s*/, ""));
+  const names = [];
+  for (let part of text.split(/\s*[,;/]\s*/)) {
+    part = part
+      .replace(/\s*\([^)]*\)/g, "")
+      .replace(/\s+(?:Records|Recordings|Record Company)$/i, "")
+      .trim();
+    if (part && !names.some((n) => n.toLowerCase() === part.toLowerCase())) names.push(part);
+  }
+  return names.length ? names.slice(0, 3).join(" / ") : null;
 }

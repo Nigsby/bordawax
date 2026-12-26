@@ -14,12 +14,13 @@ export { validatePlan };
 
 /**
  * Fetches and assembles everything for one submission (nothing is stored).
- * @param {{ id: string, title: string, artist: string, year?: number | null, album_slug: string, genre: string, label: string, note: string }} sub
+ * @param {{ id: string, title: string, artist: string, year?: number | null, album_slug: string, genre: string, label: string, note: string, page?: string | null }} sub
+ *   `page` names the Wikipedia page to use instead of searching for one
  * @returns {Promise<object>} plan: { submission_id, slug, entry, page, wikipedia_year, cover, tracks, errors, warnings }
  */
 export async function planAlbum(sub) {
   const slug = sub.album_slug;
-  const details = await albumDetails(sub.title, sub.artist);
+  const details = await albumDetails(sub.title, sub.artist, sub.page || null);
   const year = sub.year || details.year;
   // Prefer Wikipedia's capitalisation when it names the same album (submissions are often typed in lower case).
   let title = sub.title.trim();
@@ -29,7 +30,8 @@ export async function planAlbum(sub) {
   const entry = {
     artist,
     genre: sub.genre,
-    label: (sub.label || "").trim(),
+    // A blank label is filled from the Wikipedia infobox.
+    label: (sub.label || "").trim() || details.label || "",
     note: (sub.note || "").trim(),
     title,
     year: year ? Number.parseInt(year, 10) : null,

@@ -117,10 +117,11 @@ export const LIST_PAGES = {
   "rolling-stone": { key: "rs" },
   consequence: { key: "cos" },
   nme: { key: "nme" },
+  "bbc-radio-2": { key: "bbc" },
   community: { key: "community", name: "The Bordawax Community Top 100 Albums", short: "Community" },
 };
 
-const SOURCE_LIST_SLUGS = ["apple-music", "rolling-stone", "consequence", "nme"];
+const SOURCE_LIST_SLUGS = ["apple-music", "rolling-stone", "consequence", "nme", "bbc-radio-2"];
 
 /** URL slug for an internal list key ("rs" -> "rolling-stone"). */
 export function listSlug(key) {
