@@ -85,6 +85,10 @@ console.log(`${existing.length} albums in the ${target.slice(2)} D1; ${items.len
 
 installWikiCache();
 
+// Polite gap between albums (on top of the importer's per-request delays and retries).
+const ALBUM_DELAY_MS = 1500;
+let planned = 0;
+
 const results = [];
 for (const [i, item] of items.entries()) {
   const slug = slugify(`${item.title} ${item.artist}`);
@@ -102,6 +106,7 @@ for (const [i, item] of items.entries()) {
     catalog.titleKeys.add(normKey(`${state[slug].title} ${state[slug].artist}`));
     continue;
   }
+  if (planned++) await new Promise((r) => setTimeout(r, ALBUM_DELAY_MS));
   process.stdout.write(`[${i + 1}/${items.length}] ${slug} … `);
   try {
     const plan = await planAlbum({ id: slug, album_slug: slug, ...item, label: item.label || "" });
