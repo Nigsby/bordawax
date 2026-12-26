@@ -506,3 +506,26 @@ test("'with additional writers noted' adds a track's own writers to the main one
     ["Peter Gabriel, Martin Hall", "Gabriel–Hall"],
   ]);
 });
+
+test("planAlbum capitalises a leading 'the' that Wikipedia writes in lower case", async () => {
+  const realFetch = w.io.fetch;
+  const realSleep = w.io.sleep;
+  w.io.sleep = async () => {};
+  w.io.fetch = async (url) => {
+    const u = new URL(String(url));
+    const p = u.searchParams;
+    if (u.host.endsWith("wikipedia.org") && p.get("action") === "parse") {
+      const text = "{{Infobox album\n| name = Synchronicity\n| artist = [[the Police]]\n| released = 1983\n}}";
+      return new Response(JSON.stringify({ parse: { title: "Synchronicity (album)", wikitext: { "*": text } } }));
+    }
+    return new Response(JSON.stringify({ results: [], query: { search: [], pages: {} } }));
+  };
+  try {
+    const { planAlbum } = await import("../src/importer/index.js");
+    const plan = await planAlbum({ id: "s", title: "Synchronicity", artist: "The Police", album_slug: "synchronicity-the-police", genre: "Rock", label: "A&M", note: "n" });
+    assert.equal(plan.entry.artist, "The Police");
+  } finally {
+    w.io.fetch = realFetch;
+    w.io.sleep = realSleep;
+  }
+});

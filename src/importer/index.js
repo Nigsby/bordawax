@@ -27,6 +27,8 @@ export async function planAlbum(sub) {
   let artist = sub.artist.trim();
   if (details.title && norm(details.title) === norm(title)) title = details.title;
   if (details.artist && norm(details.artist) === norm(artist)) artist = details.artist;
+  // Wikipedia writes band names mid-sentence style ("the Rolling Stones"); a name starts capitalised.
+  artist = artist.replace(/^the\s/, "The ");
   const entry = {
     artist,
     genre: sub.genre,
