@@ -223,7 +223,7 @@ All 195 albums in `albums.json` have a track file in `data/tracks/`. 17 are hand
 
 ### Fix known data errors
 
-- [ ] Blue (Joni Mitchell): track 9 is a placeholder ("California (alt / Side B opener check)"); "Carey" is missing and the running order needs correcting.
+- [x] Blue (Joni Mitchell): running order, "Carey", lengths and personnel corrected from the liner notes (fixed in Admin → Albums).
 - [ ] Daydream Nation (Sonic Youth): the "Trilogy" medley title contains its sub-parts as bulleted wiki markup.
 - [ ] Paul's Boutique (Beastie Boys): the "B-Boy Bouillabaisse" title contains its sections as bulleted wiki markup.
 - [ ] Enter the Wu-Tang (36 Chambers) (Wu-Tang Clan): production roles for "Da Mystery of Chessboxin'" contain a leftover `{{' "}}` template.
