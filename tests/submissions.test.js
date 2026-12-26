@@ -71,8 +71,11 @@ test("another reader can keep a shared pending suggestion on their own list", as
   const { alice, bob, suggest, call } = await setup();
   const { submission } = await (await suggest(alice, "Hounds of Love", "Kate Bush")).json();
   const { list } = await (await call(bob, "POST", "/api/lists", { title: "Bob's list" })).json();
-  const res = await call(bob, "PATCH", `/api/lists/${list.id}`, { items: [{ submission: submission.id }] });
+  const res = await call(bob, "PUT", `/api/lists/${list.id}/items`, { items: [{ submission: submission.id }] });
   assert.equal(res.status, 200, await res.clone().text());
+  const { list: saved } = await (await call(bob, "GET", `/api/lists/${list.id}`)).json();
+  assert.equal(saved.items.length, 1);
+  assert.equal(saved.items[0].submission?.id ?? saved.items[0].submission, submission.id);
 });
 
 test("importing an album closes every open suggestion of it and moves their list entries", async () => {

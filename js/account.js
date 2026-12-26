@@ -797,8 +797,11 @@ function renderEditorItems() {
   ol.innerHTML = items
     .map((item, idx) => {
       const { title, artist, album, status } = itemLabel(item);
-      return `<li draggable="true" data-idx="${idx}" class="editor-item flex items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-zinc-800/40">
-        <span class="w-7 shrink-0 text-right font-mono text-xs text-zinc-500">${idx + 1}</span>
+      return `<li data-idx="${idx}" class="editor-item flex items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-zinc-800/40">
+        <button type="button" data-drag-handle class="drag-handle shrink-0 cursor-grab touch-none rounded-md px-1 py-1 text-zinc-500 transition hover:bg-zinc-800 hover:text-white active:cursor-grabbing" aria-label="Drag to reorder ${escapeHtml(title)} (or use the arrow keys)" title="Drag to reorder">
+          <svg viewBox="0 0 10 16" width="10" height="16" fill="currentColor" aria-hidden="true"><circle cx="2" cy="2" r="1.5"/><circle cx="8" cy="2" r="1.5"/><circle cx="2" cy="8" r="1.5"/><circle cx="8" cy="8" r="1.5"/><circle cx="2" cy="14" r="1.5"/><circle cx="8" cy="14" r="1.5"/></svg>
+        </button>
+        <span data-position class="w-7 shrink-0 text-right font-mono text-xs text-zinc-500">${idx + 1}</span>
         ${albumThumb(album, "h-9 w-9")}
         <div class="min-w-0 flex-1">
           <div class="truncate text-sm font-semibold text-white">${escapeHtml(title)}</div>
@@ -814,6 +817,96 @@ function renderEditorItems() {
       </li>`;
     })
     .join("");
+}
+
+/**
+ * Drag-to-reorder for the list editor with pointer events, so it works with a mouse,
+ * a finger or a pen (the HTML drag-and-drop API does nothing on touch screens). The
+ * row follows the pointer through the list, the numbers update as it goes, and the
+ * page scrolls when the pointer nears the top or bottom edge. Arrow keys on the
+ * handle move one place.
+ * @param {HTMLOListElement} ol
+ */
+function enableDragReorder(ol) {
+  let drag = null;
+  const EDGE = 60; // px from the viewport edge where auto-scroll starts
+
+  const renumber = () => ol.querySelectorAll(".editor-item [data-position]").forEach((el, i) => (el.textContent = String(i + 1)));
+
+  // Moves the dragged row to wherever the pointer is among the other rows.
+  const place = (y) => {
+    const rows = [...ol.querySelectorAll(".editor-item")].filter((r) => r !== drag.li);
+    const before = rows.find((r) => {
+      const box = r.getBoundingClientRect();
+      return y < box.top + box.height / 2;
+    });
+    if (before) {
+      if (before !== drag.li.nextElementSibling) ol.insertBefore(drag.li, before);
+    } else if (drag.li !== ol.lastElementChild) {
+      ol.appendChild(drag.li);
+    }
+    renumber();
+  };
+
+  const scrollStep = () => {
+    if (!drag) return;
+    const y = drag.y;
+    const speed = y < EDGE ? -(EDGE - y) / 3 : y > innerHeight - EDGE ? (y - (innerHeight - EDGE)) / 3 : 0;
+    if (speed) {
+      window.scrollBy(0, speed);
+      place(y);
+    }
+    drag.raf = requestAnimationFrame(scrollStep);
+  };
+
+  const finish = (commit) => {
+    if (!drag) return;
+    cancelAnimationFrame(drag.raf);
+    const { li, from } = drag;
+    const to = [...ol.querySelectorAll(".editor-item")].indexOf(li);
+    li.classList.remove("dragging", "bg-zinc-800", "ring-1", "ring-[#fa2d48]/60", "shadow-lg");
+    document.body.classList.remove("select-none");
+    drag = null;
+    if (commit && to !== -1 && to !== from) moveItem(from, to);
+    else renderEditorItems(); // put the rows back exactly as the data has them
+  };
+
+  ol.addEventListener("pointerdown", (e) => {
+    const handle = e.target.closest("[data-drag-handle]");
+    if (!handle || e.button > 0 || drag) return;
+    const li = handle.closest(".editor-item");
+    e.preventDefault();
+    // Capture on the list, not the handle: moving the row detaches the handle for a moment,
+    // and an element that leaves the document loses pointer capture (ending the drag).
+    ol.setPointerCapture(e.pointerId);
+    drag = { li, handle, from: Number(li.dataset.idx), y: e.clientY, pointerId: e.pointerId, raf: 0 };
+    li.classList.add("dragging", "bg-zinc-800", "ring-1", "ring-[#fa2d48]/60", "shadow-lg");
+    document.body.classList.add("select-none");
+    drag.raf = requestAnimationFrame(scrollStep);
+  });
+  ol.addEventListener("pointermove", (e) => {
+    if (!drag || e.pointerId !== drag.pointerId) return;
+    drag.y = e.clientY;
+    place(e.clientY);
+  });
+  ol.addEventListener("pointerup", (e) => drag && e.pointerId === drag.pointerId && finish(true));
+  ol.addEventListener("pointercancel", () => finish(false));
+  ol.addEventListener("lostpointercapture", (e) => e.target === ol && finish(true));
+  ol.addEventListener("keydown", (e) => {
+    const handle = e.target.closest("[data-drag-handle]");
+    if (!handle || drag) return;
+    if (e.key === "Escape") return;
+    const idx = Number(handle.closest(".editor-item").dataset.idx);
+    const to = { ArrowUp: idx - 1, ArrowDown: idx + 1, Home: 0, End: editor.list.items.length - 1 }[e.key];
+    if (to === undefined) return;
+    e.preventDefault();
+    moveItem(idx, to);
+    ol.querySelectorAll("[data-drag-handle]")[Math.max(0, Math.min(to, editor.list.items.length - 1))]?.focus();
+  });
+  // Escape while dragging puts the row back.
+  document.addEventListener("keydown", (e) => {
+    if (drag && e.key === "Escape") finish(false);
+  });
 }
 
 function moveItem(from, to) {
@@ -974,27 +1067,7 @@ async function renderEditor(id) {
       scheduleSave();
     }
   });
-  let dragFrom = null;
-  ol.addEventListener("dragstart", (e) => {
-    const li = e.target.closest(".editor-item");
-    if (!li) return;
-    dragFrom = Number(li.dataset.idx);
-    e.dataTransfer.effectAllowed = "move";
-    li.classList.add("opacity-50");
-  });
-  ol.addEventListener("dragover", (e) => {
-    if (dragFrom !== null) e.preventDefault();
-  });
-  ol.addEventListener("drop", (e) => {
-    e.preventDefault();
-    const li = e.target.closest(".editor-item");
-    if (li && dragFrom !== null) moveItem(dragFrom, Number(li.dataset.idx));
-    dragFrom = null;
-  });
-  ol.addEventListener("dragend", () => {
-    dragFrom = null;
-    ol.querySelectorAll(".opacity-50").forEach((n) => n.classList.remove("opacity-50"));
-  });
+  enableDragReorder(ol);
 
   const search = document.getElementById("albumSearch");
   search.addEventListener("input", () => renderSearchResults(search.value));
