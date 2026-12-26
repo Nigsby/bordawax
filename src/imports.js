@@ -33,6 +33,14 @@ const RECENT_DONE_MS = 24 * 60 * 60_000;
  * @returns {Promise<number>} IndexNow status (0 when the submission failed)
  */
 export async function completeImport(env, sub, first = []) {
+  // Other open suggestions of the same album (made before duplicates were merged) close too.
+  const full = sub.title ? sub : await env.DB.prepare("SELECT id, title, artist, album_slug FROM album_submissions WHERE id = ?").bind(sub.id).first();
+  const key = full?.title ? submissionKey(full.title, full.artist) : null;
+  const { results: open } = key
+    ? await env.DB.prepare("SELECT id, title, artist FROM album_submissions WHERE status IN ('pending', 'approved') AND id != ?").bind(sub.id).all()
+    : { results: [] };
+  const twins = (open || []).filter((s) => submissionKey(s.title, s.artist) === key).map((s) => s.id);
+  const now = Date.now();
   await env.DB.batch([
     ...first,
     // If a list already has the catalogue album, drop the duplicate pending entry.
@@ -41,10 +49,23 @@ export async function completeImport(env, sub, first = []) {
          (SELECT list_id FROM list_items WHERE album_slug = ?)`
     ).bind(sub.id, sub.album_slug),
     env.DB.prepare("UPDATE list_items SET album_slug = ?, submission_id = NULL WHERE submission_id = ?").bind(sub.album_slug, sub.id),
-    env.DB.prepare("UPDATE album_submissions SET status = 'imported', imported_at = ? WHERE id = ?").bind(Date.now(), sub.id),
+    env.DB.prepare("UPDATE album_submissions SET status = 'imported', imported_at = ? WHERE id = ?").bind(now, sub.id),
+    ...twins.flatMap((id) => [
+      env.DB.prepare(
+        `DELETE FROM list_items WHERE submission_id = ? AND list_id IN
+           (SELECT list_id FROM list_items WHERE album_slug = ?)`
+      ).bind(id, sub.album_slug),
+      env.DB.prepare("UPDATE list_items SET album_slug = ?, submission_id = NULL WHERE submission_id = ?").bind(sub.album_slug, id),
+      env.DB.prepare("UPDATE album_submissions SET status = 'imported', imported_at = ? WHERE id = ?").bind(now, id),
+    ]),
   ]);
   invalidateCatalog();
   return submitToIndexNow([`https://bordawax.com/album/${sub.album_slug}`]);
+}
+
+/** Title + artist match key for suggestions ("The Kinks", "the kinks!" and "The  Kinks" match). */
+export function submissionKey(title, artist) {
+  return `${normKey(title)}|${normKey(artist)}`;
 }
 
 async function activeJob(env, submissionId) {

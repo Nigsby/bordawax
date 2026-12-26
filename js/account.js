@@ -1009,6 +1009,8 @@ async function renderEditor(id) {
   document.getElementById("suggestForm").addEventListener("submit", async (e) => {
     e.preventDefault();
     const form = e.target;
+    const submit = form.querySelector('[type="submit"]');
+    if (submit?.disabled) return; // a send is already in flight (double click / double Enter)
     if (editor.list.items.length >= MAX_LIST_LENGTH) return showToast(`Lists hold up to ${MAX_LIST_LENGTH} albums`);
     const body = {
       title: form.title.value,
@@ -1017,18 +1019,28 @@ async function renderEditor(id) {
       notes: form.notes.value,
       turnstileToken: editor.turnstileToken,
     };
+    if (submit) submit.disabled = true;
     try {
-      const { submission } = await api("/api/submissions", { method: "POST", body });
-      editor.list.items.push({ submission });
+      const { submission, existing } = await api("/api/submissions", { method: "POST", body });
+      const listed = editor.list.items.some((it) => (it.submission?.id || it.submission) === submission.id);
+      if (!listed) editor.list.items.push({ submission });
       form.reset();
       editor.turnstileToken = null;
       if (window.turnstile) window.turnstile.reset();
       renderEditorItems();
       renderEditorMeta();
-      scheduleSave();
-      showToast("Thanks! Your suggestion is awaiting review");
+      if (!listed) scheduleSave();
+      showToast(
+        listed
+          ? "That suggestion is already on this list"
+          : existing
+            ? "Someone has already suggested that album: it's on your list and awaiting review"
+            : "Thanks! Your suggestion is awaiting review"
+      );
     } catch (err) {
       showToast(err.message);
+    } finally {
+      if (submit) submit.disabled = false;
     }
   });
 }
