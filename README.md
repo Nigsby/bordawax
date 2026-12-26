@@ -70,12 +70,14 @@ Readers suggest albums from their lists; an admin approves them on **Admin → S
 
 1. finds the cover (iTunes, then the Wikipedia infobox) and stores it in R2 under a content-hashed key;
 2. extracts the original-edition tracklist, writers and personnel from Wikipedia (`src/importer/`, a JavaScript port of the old Python importer);
-3. validates the result (errors fail the job, warnings are shown but don't block);
+3. validates the result (errors fail the job, warnings are shown but don't block). Besides the album details and cover, `fieldDefects` in `src/importer/validate.js` checks every track and personnel field for what bad parses used to leave behind: unbalanced brackets or quotes in writers and credits (`Moore, Gordon, Ranaldo, Shelley)`), production notes or sentences in writers (`produced by …`, `with additional writers noted`, a trailing full stop), leftover markup (`{{…}}`, braces, bullets, `&ndash;`), writer credits or notes inside titles, and non-`m:ss` lengths are errors; titles over 120 characters and square brackets in personnel are warnings;
 4. writes the `albums` row, turns readers' pending list entries into the catalogue album, marks the submission imported and submits the new album page to IndexNow.
 
 The album is live within a minute (catalogue caches last 60 s); no commit or deploy is needed. **Admin → Imports** shows each approved album's status (Waiting, Queued, Importing, Imported, Failed) with the error and warnings, and an **Import** / **Retry** button.
 
-`scripts/import_albums.py` is retired (it only supports `--dry-run`); its parser in `scripts/bordawax_import/` stays as the reference for `node scripts/importer_parity.mjs`, which checks the JavaScript port against it and against the stored tracklists.
+`scripts/import_albums.py` is retired (it only supports `--dry-run`); its parser in `scripts/bordawax_import/` stays as the reference for `node scripts/importer_parity.mjs`, which checks the JavaScript port against it and against the stored tracklists. The JavaScript parser has since been fixed where the Python one was wrong (band and per-part credits, production notes as writers, `{{hlist}}` and apostrophe-template titles, bonus editions behind `{{nobold}}` headlines, hidden tracks, personnel dashes and role lists); the parity script reports those albums as "improved" rather than "port bug". Pages it got wrong are kept as offline test fixtures in `tests/fixtures/wikipedia-excerpts/`.
+
+To repair albums imported before a parser fix, dump the live table and run `node scripts/fix_album_data.mjs dump.json`: it re-parses only albums with field defects (never `canonical` ones or defect-free rows), changes only the defective fields, and writes `fixes.sql` (each `UPDATE` guarded by the row's `updated_at`, with an `album_edits` audit row) and `fixes-report.md` next to the dump for review. Try it locally first: `npx wrangler d1 migrations apply bordawax --local`, `node scripts/load_albums_dump.mjs dump.json`, then `npx wrangler d1 execute bordawax --local --file fixes.sql`.
 
 ## Album and list pages (SEO)
 
@@ -224,9 +226,12 @@ All 195 albums in `albums.json` have a track file in `data/tracks/`. 17 are hand
 ### Fix known data errors
 
 - [x] Blue (Joni Mitchell): running order, "Carey", lengths and personnel corrected from the liner notes (fixed in Admin → Albums).
-- [ ] Daydream Nation (Sonic Youth): the "Trilogy" medley title contains its sub-parts as bulleted wiki markup.
-- [ ] Paul's Boutique (Beastie Boys): the "B-Boy Bouillabaisse" title contains its sections as bulleted wiki markup.
-- [ ] Enter the Wu-Tang (36 Chambers) (Wu-Tang Clan): production roles for "Da Mystery of Chessboxin'" contain a leftover `{{' "}}` template.
+- [x] Daydream Nation (Sonic Youth): the "Trilogy" medley title contains its sub-parts as bulleted wiki markup (fixed in Admin → Albums; track 1's stray-bracket credit is in the `fix_album_data.mjs` fixes).
+- [x] Paul's Boutique (Beastie Boys): the "B-Boy Bouillabaisse" title contains its sections as bulleted wiki markup (fixed in Admin → Albums).
+- [x] Enter the Wu-Tang (36 Chambers) (Wu-Tang Clan): production roles for "Da Mystery of Chessboxin'" contain a leftover `{{' "}}` template (importer fixed; titles, writers and roles are in the `fix_album_data.mjs` fixes).
+- [ ] Apply the reviewed `fix_album_data.mjs` fixes to production (32 albums: stray brackets in credits, "produced by" writers, Pure Heroine's bonus tracks, template leftovers, personnel typos).
+- [ ] Live at the Apollo (James Brown): track 7's medley title is over 120 characters, and the importer's page lookup finds a different album for it (Revolution of the Mind: Live at the Apollo, Volume III); check the page lookup before re-importing.
+- [ ] Exile in Guyville (Liz Phair): Brad Wood's personnel roles are over the 300-character limit of the album editor; shorten them before editing the album in Admin → Albums.
 
 ### Check writer exceptions
 
