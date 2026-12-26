@@ -42,7 +42,7 @@ const TRACK_FIELDS = ["title", "duration", "writer", "credit"];
 
 const args = process.argv.slice(2);
 const outAt = args.indexOf("--out-dir");
-const dumpPath = args.find((a, i) => !a.startsWith("--") && i !== outAt + 1) || "/tmp/bwf/albums-live.json";
+const dumpPath = args.find((a, i) => !a.startsWith("--") && (outAt === -1 || i !== outAt + 1)) || "/tmp/bwf/albums-live.json";
 const outDir = outAt === -1 ? path.dirname(dumpPath) : args[outAt + 1];
 
 /**
@@ -85,9 +85,31 @@ const MANUAL = {
     }),
   "the-libertines-the-libertines": ({ tracks }) => {
     const t = tracks[13];
-    if (!t || t.writer !== "Hidden track") return [];
-    Object.assign(t, { title: "What Became of the Likely Lads / France", writer: "Peter Doherty, Carl Barât", credit: "Doherty–Barât" });
-    return ["tracks.14.title", "tracks.14.writer", "tracks.14.credit"];
+    if (!t || !/France/.test(t.title)) return [];
+    // Two songs on one track: "France" is Barât's alone.
+    const fixed = {
+      title: "What Became of the Likely Lads / France",
+      writer: "Peter Doherty, Carl Barât (\"What Became of the Likely Lads\"); Carl Barât (\"France\")",
+      credit: "Doherty–Barât",
+    };
+    const out = Object.keys(fixed).filter((k) => t[k] !== fixed[k]).map((k) => `tracks.14.${k}`);
+    Object.assign(t, fixed);
+    return out;
+  },
+  // Lyrics by Edwards (credited as Richey James) except where Wikipedia's Lyrics column
+  // says otherwise; all music by Bradfield and Moore.
+  "the-holy-bible-manic-street-preachers": ({ tracks }) => {
+    const lyrics = { 2: ["Nicky Wire"], 3: ["Richey Edwards", "Nicky Wire"], 8: ["Richey Edwards", "Nicky Wire"], 9: ["Richey Edwards", "Nicky Wire"], 10: ["Nicky Wire"] };
+    return tracks.flatMap((t) => {
+      const words = lyrics[t.number] || ["Richey Edwards"];
+      const writer = `${words.join(", ")} (lyrics); James Dean Bradfield, Sean Moore (music)`;
+      const credit = [...words, "James Dean Bradfield", "Sean Moore"].map((n) => n.split(" ").pop()).join(", ");
+      const out = [];
+      if (t.writer !== writer) out.push(`tracks.${t.number}.writer`);
+      if (t.credit !== credit) out.push(`tracks.${t.number}.credit`);
+      Object.assign(t, { writer, credit });
+      return out;
+    });
   },
   "ready-to-die-the-notorious-b-i-g": ({ tracks }) => {
     const t = tracks[7];
