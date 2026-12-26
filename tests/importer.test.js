@@ -438,3 +438,71 @@ test("iTunes matching ignores accents and reads + as and", () => {
   assert.ok(artistOk("Céline Dion", "Celine Dion"));
   assert.ok(!titleOk("Flesh", "Flesh and Blood"));
 });
+
+test("resolve uses the submitted year to pick between same-named albums", async () => {
+  // Peter Gabriel's first four albums are all called "Peter Gabriel".
+  const pages = {
+    "Peter Gabriel (1977 album)": "{{Infobox album\n| name = Peter Gabriel\n| artist = [[Peter Gabriel]]\n| released = 25 February 1977\n}}",
+    "Peter Gabriel (Peter Gabriel album)": "{{Infobox album\n| name = Peter Gabriel\n| artist = [[Peter Gabriel]]\n| released = 30 May 1980\n}}",
+  };
+  const realFetch = w.io.fetch;
+  const realSleep = w.io.sleep;
+  const asked = [];
+  w.io.sleep = async () => {};
+  w.io.fetch = async (url) => {
+    const p = new URL(String(url)).searchParams;
+    if (p.get("action") === "parse") {
+      asked.push(p.get("page"));
+      const text = pages[p.get("page")];
+      return new Response(JSON.stringify(text ? { parse: { title: p.get("page"), wikitext: { "*": text } } } : { error: { code: "missingtitle" } }));
+    }
+    return new Response(JSON.stringify({ query: { search: [] } }));
+  };
+  try {
+    const [title1977] = await w.resolve({ title: "Peter Gabriel", artist: "Peter Gabriel", year: 1977 });
+    assert.equal(title1977, "Peter Gabriel (1977 album)");
+    assert.equal(asked[0], "Peter Gabriel (1977 album)");
+    // With 1977 asked for, the 1980 page is never accepted even when it's the only one found.
+    delete pages["Peter Gabriel (1977 album)"];
+    assert.deepEqual(await w.resolve({ title: "Peter Gabriel", artist: "Peter Gabriel", year: 1977 }), [null, null]);
+    // Without a year the old order still applies.
+    const [any] = await w.resolve({ title: "Peter Gabriel", artist: "Peter Gabriel" });
+    assert.equal(any, "Peter Gabriel (Peter Gabriel album)");
+  } finally {
+    w.io.fetch = realFetch;
+    w.io.sleep = realSleep;
+  }
+});
+
+test("a submitted year far from Wikipedia's fails validation", () => {
+  const plan = {
+    slug: "x-y",
+    entry: { title: "X", artist: "Y", year: 1977, genre: Object.keys(GENRE_STYLES)[0], label: "", note: "" },
+    page: "X (1980 album)",
+    wikipedia_year: 1980,
+    cover: { data: png(640, 640), ext: ".png", width: 640, height: 640, source: "test" },
+    tracks: { slug: "x-y", source: "wikipedia", tracks: [{ number: 1, title: "Song", duration: "3:00", writer: "A B", credit: "B" }], personnel: { musicians: [{ name: "A B", roles: "Vocals" }], production: [] } },
+    errors: [],
+    warnings: [],
+  };
+  validatePlan(plan, { slugs: new Set(), titleKeys: new Set(), genres: new Set(Object.keys(GENRE_STYLES)) });
+  assert.ok(plan.errors.some((e) => e.includes("differs from Wikipedia's 1980")), plan.errors.join("; "));
+});
+
+test("'with additional writers noted' adds a track's own writers to the main ones", () => {
+  const text = `==Track listing==
+{{track listing
+| headline = Side one
+| all_writing = [[Peter Gabriel]], with additional writers noted.
+| title1 = Solsbury Hill
+| length1 = 4:21
+| title2 = Excuse Me
+| length2 = 3:20
+| writer2 = Martin Hall
+}}`;
+  const tracks = w.parseTracklists(text, "");
+  assert.deepEqual(tracks.map((t) => [t.writer, t.credit]), [
+    ["Peter Gabriel", "Gabriel"],
+    ["Peter Gabriel, Martin Hall", "Gabriel–Hall"],
+  ]);
+});

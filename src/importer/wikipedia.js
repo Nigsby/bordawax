@@ -365,6 +365,7 @@ export function parseTracklists(text, defaultWriter, { keepExtra = false } = {})
   }
   const tracks = [];
   let carried = "";
+  let additive = false;
   let hadSide = false;
   for (const [sub, t] of items) {
     const kv = {};
@@ -398,6 +399,8 @@ export function parseTracklists(text, defaultWriter, { keepExtra = false } = {})
     const al = cut(get("all_lyrics"));
     const am = cut(get("all_music"));
     carried = aw || al || carried;
+    // "X, with additional writers noted": a track's writerN adds to X instead of replacing it.
+    if (aw) additive = /\badditional\s+(?:writers|writing|songwriters)\b/i.test(clean(get("all_writing")));
     // An extra column of lyricists/composers is a writing credit; producers or performers are not.
     const extraCol = clean(get("extra_column"));
     const extraLyrics = /lyric/i.test(extraCol);
@@ -413,8 +416,8 @@ export function parseTracklists(text, defaultWriter, { keepExtra = false } = {})
       if (lm && !lyrics && defaultLyrics) lm = joinUnique([defaultLyrics, lm]);
       if ((lyrics || instrumental) && !music && defaultMusic) lm = joinUnique([lm, defaultMusic].filter(Boolean));
       // all_music alone is only a fallback: with a lyricist it credits the band as a writer ("Bono, U2").
-      const own = writerText(clean(get(`writer${n}`))) || lm;
-      const writer = own || (!aw && exceptions.get(norm(title))) || carried || defaultWriter || am;
+      const own = writerText(clean(get(`writer${n}`)));
+      const writer = (own && additive && carried ? joinUnique([carried, own]) : own) || lm || (!aw && exceptions.get(norm(title))) || carried || defaultWriter || am;
       tracks.push({ number: tracks.length + 1, title, duration: durationText(get(`length${n}`)), writer, credit: surnameCredit(writer) });
     }
   }
@@ -707,18 +710,38 @@ function infoboxOk(text, album) {
   return Boolean(art) && (want.includes(art) || art.includes(want) || art.includes(want2) || want2.includes(art));
 }
 
+/**
+ * True unless the album has a known year and the page's release year is more than a
+ * year away from it (an artist's self-titled albums share a name: "Peter Gabriel"
+ * 1977, 1978, 1980, 1982).
+ */
+function yearOk(text, album) {
+  const want = Number.parseInt(album.year, 10);
+  const got = releaseYear(text);
+  return !want || !got || Math.abs(got - want) <= 1;
+}
+
+/**
+ * The album's Wikipedia page as [title, wikitext], or [null, null]. With a year, the
+ * "<title> (<year> album)" names Wikipedia uses for same-named albums are tried first,
+ * and pages released in another year are skipped.
+ * @param {{ title: string, artist: string, year?: number | string | null }} album
+ */
 export async function resolve(album) {
   const { title: t, artist: a } = album;
-  for (const c of [`${t} (${a} album)`, `${t} (album)`, t]) {
+  const year = Number.parseInt(album.year, 10) || null;
+  const named = [...(year ? [`${t} (${year} album)`, `${t} (${year} ${a} album)`] : []), `${t} (${a} album)`, `${t} (album)`, t];
+  const ok = (text) => text && infoboxOk(text, album) && yearOk(text, album);
+  for (const c of named) {
     const [title, text] = await wikitext(c);
     await io.sleep(400);
-    if (text && infoboxOk(text, album)) return [title, text];
+    if (ok(text)) return [title, text];
   }
-  const q = await api({ action: "query", list: "search", srsearch: `"${t}" ${a} album`, srlimit: 5 });
+  const q = await api({ action: "query", list: "search", srsearch: `"${t}" ${a} ${year || ""} album`.replace(/\s+/g, " "), srlimit: 5 });
   for (const r of q?.query?.search || []) {
     const [title, text] = await wikitext(r.title);
     await io.sleep(400);
-    if (text && infoboxOk(text, album)) return [title, text];
+    if (ok(text)) return [title, text];
   }
   return [null, null];
 }
@@ -786,10 +809,12 @@ export function parsePage(text, artist = "") {
  * Missing pieces are null/empty; validation decides what is fatal.
  * @param {string} title
  * @param {string} artist
+ * @param {number | null} [year] the submitted year, used to pick between same-named albums
+ * @param {string | null} [pageTitle] an explicit Wikipedia page to use instead of searching
  */
-export async function albumDetails(title, artist, pageTitle = null) {
+export async function albumDetails(title, artist, year = null, pageTitle = null) {
   // An explicit page (an import override) is used as it is, without the infobox artist check.
-  const [page, text] = pageTitle ? await wikitext(pageTitle) : await resolve({ title, artist });
+  const [page, text] = pageTitle ? await wikitext(pageTitle) : await resolve({ title, artist, year });
   if (!text) {
     return { page: null, tracks: [], personnel: { musicians: [], production: [] }, year: null, cover_url: null, title: null, artist: null, label: null };
   }

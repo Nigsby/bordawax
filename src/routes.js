@@ -27,7 +27,7 @@ import { commentRoutes } from "./comments.js";
 import { buildCommunityRanking, COMMUNITY_DEFAULTS } from "./community.js";
 import { HttpError, autoCapitalize, cleanText, error, isSameOrigin, json, randomId, readJson, safeEqual, sha256, slugify } from "./http.js";
 import { albumAdminRoutes } from "./album-admin.js";
-import { completeImport, importRoutes, startImport } from "./imports.js";
+import { completeImport, importRoutes, startImport, submissionKey } from "./imports.js";
 import { authKeys, rateLimit } from "./ratelimit.js";
 
 const MAX_LISTS_PER_USER = 50;
@@ -343,7 +343,8 @@ async function replaceItems(request, env, { id }) {
       const sub = await env.DB.prepare("SELECT id, submitted_by, status, album_slug FROM album_submissions WHERE id = ?")
         .bind(item.submission)
         .first();
-      if (!sub || sub.status === "rejected" || (sub.submitted_by !== user.id && sub.status === "pending")) {
+      // Anyone may list a pending suggestion: a second reader suggesting the same album shares it.
+      if (!sub || sub.status === "rejected") {
         throw new HttpError(400, "Unknown or unavailable album submission");
       }
       if (sub.status === "imported" && sub.album_slug && catalog.has(sub.album_slug)) {
@@ -444,9 +445,14 @@ async function createSubmission(request, env) {
     throw new HttpError(400, "Year looks wrong");
   }
 
-  const catalog = await getCatalog(env);
-  const guess = slugify(`${title} ${artist}`);
-  if (catalog.has(guess)) throw new HttpError(409, "That album is already in the catalogue");
+  const key = submissionKey(title, artist);
+  const { albums } = await loadCatalogPayload(env);
+  if (Object.hasOwn(albums, slugify(`${title} ${artist}`)) || Object.values(albums).some((a) => submissionKey(a.title, a.artist) === key)) {
+    throw new HttpError(409, "That album is already in the catalogue: search for it above");
+  }
+  // Someone has already suggested it: share their submission instead of adding another.
+  const existing = await openSubmissionFor(env, key);
+  if (existing) return json({ submission: publicSubmission(existing), existing: true }, 200);
 
   const pending = await env.DB.prepare(
     "SELECT COUNT(*) AS n FROM album_submissions WHERE submitted_by = ? AND status = 'pending'"
@@ -463,8 +469,24 @@ async function createSubmission(request, env) {
   )
     .bind(id, user.id, title, artist, Number.isInteger(year) ? year : null, notes, Date.now())
     .run();
+  // Two requests at once (a double click) can both get here: keep the earliest, drop ours.
+  const first = await openSubmissionFor(env, key);
+  if (first && first.id !== id) {
+    await env.DB.prepare("DELETE FROM album_submissions WHERE id = ? AND status = 'pending'").bind(id).run();
+    return json({ submission: publicSubmission(first), existing: true }, 200);
+  }
   return json({ submission: { id, title, artist, year: Number.isInteger(year) ? year : null, status: "pending" } }, 201);
 }
+
+/** The earliest pending or approved submission of an album, or null. */
+export async function openSubmissionFor(env, key) {
+  const { results } = await env.DB.prepare(
+    "SELECT id, title, artist, year, status, created_at FROM album_submissions WHERE status IN ('pending', 'approved') ORDER BY created_at, id"
+  ).all();
+  return (results || []).find((s) => submissionKey(s.title, s.artist) === key) || null;
+}
+
+const publicSubmission = (s) => ({ id: s.id, title: s.title, artist: s.artist, year: s.year ?? null, status: s.status });
 
 async function getMySubmissions(request, env) {
   const user = await requireUser(request, env);
