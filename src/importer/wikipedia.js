@@ -290,6 +290,8 @@ const HIDDEN = re("^(?:untitled\\s+)?hidden\\s+track$", "i");
  * ("Hidden track") -> "".
  */
 export function writerText(s) {
+  // "(All songs written) and produced by A and B": A and B are the writers.
+  s = s.replace(re("^\\s*(?:written\\s+)?and\\s+(?:co-)?produced\\s+by\\s+", "i"), "");
   s = s.replace(PRODUCTION, "").replace(SENTENCE_END, "");
   s = strip(s.trim(), " ,;");
   return HIDDEN.test(s) ? "" : s;

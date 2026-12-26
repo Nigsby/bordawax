@@ -166,6 +166,7 @@ test("production notes never become writers", () => {
   assert.equal(w.writerText("Angus Young, Malcolm Young, and Brian Johnson."), "Angus Young, Malcolm Young, and Brian Johnson");
   assert.equal(w.writerText("Kendrick Duckworth, Ro. Isley, Ronald Bruner Jr."), "Kendrick Duckworth, Ro. Isley, Ronald Bruner Jr.");
   assert.equal(w.writerText("Hidden track"), "");
+  assert.equal(w.writerText("and produced by Madonna and Patrick Leonard"), "Madonna and Patrick Leonard");
   for (const slug of ["homogenic-bjork", "pure-heroine-lorde", "3-feet-high-and-rising-de-la-soul", "enter-the-wu-tang-36-chambers-wu-tang-clan"]) {
     assert.deepEqual(fieldDefects(excerpt(slug).tracks, null), [], slug);
   }
