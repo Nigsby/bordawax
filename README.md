@@ -4,7 +4,7 @@ A personal Top 100 Albums archive and listening log published at **[bordawax.com
 
 ## Overview
 
-`bordawax` ranks the 100 greatest albums of all time by combining four all-time lists (Apple Music, Rolling Stone, Consequence, NME) with a weighted Borda count, plus a Community ranking built from signed-in readers' own lists.
+`bordawax` ranks the 100 greatest albums of all time by combining five all-time lists (Apple Music, Rolling Stone, Consequence, NME, and the BBC Radio 2 listeners' vote) with a weighted Borda count, plus a Community ranking built from signed-in readers' own lists.
 
 It runs on Cloudflare: the archive is static files served by Workers Static Assets, and a Worker in `src/` provides the API (accounts, lists, comments, admin), server-rendered album and list pages for search engines, and the generated sitemap. Data lives in a D1 database (`bordawax`). Changes pushed to `main` on `origin` deploy automatically.
 
@@ -79,12 +79,26 @@ The album is live within a minute (catalogue caches last 60 s); no commit or dep
 
 To repair albums imported before a parser fix, dump the live table and run `node scripts/fix_album_data.mjs dump.json`: it re-parses only albums with field defects (never `canonical` ones or defect-free rows), changes only the defective fields, and writes `fixes.sql` (each `UPDATE` guarded by the row's `updated_at`, with an `album_edits` audit row) and `fixes-report.md` next to the dump for review. Try it locally first: `npx wrangler d1 migrations apply bordawax --local`, `node scripts/load_albums_dump.mjs dump.json`, then `npx wrangler d1 execute bordawax --local --file fixes.sql`.
 
+### Adding a source list
+
+Source lists live in `data/lists.json` (each `{ name, year, ranks: [slug, …] }`, ranked 1–100) with display settings in `LIST_META`, `LIST_KEYS` and `WEIGHT_PRESETS` in `js/config.js`. Every slug a list ranks must already be in the catalogue, so import a new list's missing albums first:
+
+```sh
+node scripts/import_list_albums.mjs to-import.json --dry-run          # plan and report only
+node scripts/import_list_albums.mjs to-import.json                    # local D1 + R2
+node scripts/import_list_albums.mjs to-import.json --remote           # production
+```
+
+`to-import.json` is `[{ title, artist, genre, label?, note, page? }]` (`page` forces a Wikipedia page when the search picks the wrong one). It runs the same importer and checks as Admin → Imports, retries when Wikipedia throttles, and never overwrites an album that is already there. Then deploy the `lists.json` change.
+
+The BBC Radio 2 Top 100 Favourite Albums (a 2013 listeners' vote from Radio 2's most-played albums, one per artist, studio albums only; https://www.bbc.co.uk/radio2/vote/top-albums/) was added this way: 29 of its albums were already in the catalogue and 71 were imported. It counts at equal weight in the default consensus.
+
 ## Album and list pages (SEO)
 
 The Worker renders plain-HTML pages that search engines and link previews can read without JavaScript, using the archive's own ranking code (`js/data.js`) so ranks always match:
 
 - `/album/<slug>`: cover, ranks on every list, consensus score, tracklist, personnel, latest comments, neighbours and more by the artist, with `MusicAlbum` structured data. Unknown slugs return a `noindex` 404.
-- `/list/consensus`, `/list/apple-music`, `/list/rolling-stone`, `/list/consequence`, `/list/nme`: the full ranked list plus facts unique to it. `/list/community` is `noindex` until the Community ranking is published.
+- `/list/consensus`, `/list/apple-music`, `/list/rolling-stone`, `/list/consequence`, `/list/nme`, `/list/bbc-radio-2`: the full ranked list plus facts unique to it. `/list/community` is `noindex` until the Community ranking is published.
 - `/sitemap.xml` is generated from the catalogue (homepage, privacy, list pages, every album).
 - **IndexNow**: `node scripts/indexnow_submit.mjs` submits every sitemap URL (via Bing's endpoint) after bulk changes; new albums are submitted automatically when their import finishes. The key file is `1d6de466fc5876b0e6cc6c8efad89df8.txt` in the repo root.
 - The archive links every album title to its page (a plain click still opens the pop-up), and `/#/album/<slug>` opens the archive with that album's pop-up.
