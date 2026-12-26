@@ -17,13 +17,16 @@ const EDITION_SUFFIX = re(
   "i"
 );
 
+// iTunes and Wikipedia differ on accents ("Céline"/"Celine") and "+" for "and" ("Flesh + Blood").
+const fold = (s) => norm(String(s).normalize("NFD").replace(/\p{M}/gu, "").replace(/\s\+\s/g, " and "));
+
 export function titleOk(collection, title) {
-  return norm(collection.replace(EDITION_SUFFIX, "")) === norm(title);
+  return fold(collection.replace(EDITION_SUFFIX, "")) === fold(title);
 }
 
-function artistOk(name, artist) {
-  const a = norm(name);
-  const b = norm(artist);
+export function artistOk(name, artist) {
+  const a = fold(name);
+  const b = fold(artist);
   return Boolean(a) && (a === b || b.includes(a) || a.includes(b));
 }
 

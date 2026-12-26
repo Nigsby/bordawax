@@ -129,7 +129,7 @@ const KEEP_LAST = ["nowrap", "small", "nobr", "lang", "transl", "noitalic", "sic
 const DASHES = ["ndash", "snd", "spaced ndash", "spaced en dash", "en dash", "spnd", "–"];
 // {{'}}, {{'-}}, {{' "}} etc. stand for the punctuation in their name (spacing aside).
 const PUNCT = { "'": "'", "'s": "'s", "'-": "'", "-'": "'", "' \"": "'\"", "\" '": "\"'", "'\"": "'\"", "\"'": "\"'" };
-const LISTS = ["flatlist", "hlist", "plainlist", "unbulleted list", "ubl"];
+const LISTS = ["flatlist", "flat list", "hlist", "plainlist", "plain list", "unbulleted list", "ubl"];
 
 function tmplKeep(inner) {
   const [name, ...args] = splitTop(inner);
@@ -245,8 +245,13 @@ const NAME_SUFFIXES = new Set(["jr", "jr.", "sr", "sr.", "ii", "iii", "iv", "jnr
 export function surname(name) {
   const w = words(name);
   while (w.length > 1 && NAME_SUFFIXES.has(w[w.length - 1].toLowerCase())) w.pop();
-  return w.length ? w[w.length - 1] : "";
+  if (!w.length) return "";
+  // A capitalised particle belongs to the surname: "Simon Le Bon" -> "Le Bon", "Lana Del Rey".
+  if (w.length > 2 && SURNAME_PARTICLES.has(w[w.length - 2])) return w.slice(-2).join(" ");
+  return w[w.length - 1];
 }
+
+const SURNAME_PARTICLES = new Set(["Le", "La", "De", "Del", "Della", "Du", "Van", "Von", "Da", "Di", "Dos"]);
 
 const SPLIT = re(",|\\band\\b|&|/", "g");
 
@@ -293,6 +298,8 @@ export function writerText(s) {
   // "(All songs written) and produced by A and B": A and B are the writers.
   s = s.replace(re("^\\s*(?:written\\s+)?and\\s+(?:co-)?produced\\s+by\\s+", "i"), "");
   s = s.replace(PRODUCTION, "").replace(SENTENCE_END, "");
+  // A role note after a name: "Madonna (additional lyrics)".
+  s = s.replace(/\s*\((?:additional|co-?written|lyrics|music|uncredited)[^()]*\)/giu, "");
   s = strip(s.trim(), " ,;");
   return HIDDEN.test(s) ? "" : s;
 }
@@ -333,11 +340,11 @@ export function durationText(raw) {
 }
 
 const EXTRA = re(
-  "outtake|elektra|rhino|unreleased|alternate|single|instrumental|appendix|session|bonus|deluxe|reissue|edition|japan|mexic|expanded|anniversary|demo|\\blive\\b|outtake|cassette|remaster|digital|download|vinyl|dvd|b-sides|rare|disc (?:2|3|two|three)|cd ?2|cd ?3|international|us release|uk release|legacy|collector",
+  "outtake|elektra|rhino|unreleased|alternate|single|instrumental|appendix|session|bonus|deluxe|re-?issue|edition|japan|mexic|expanded|anniversary|demo|\\blive\\b|outtake|cassette|remaster|digital|download|vinyl|dvd|b-sides|rare|disc (?:2|3|two|three)|cd ?2|cd ?3|international|us release|uk release|legacy|collector",
   "i"
 );
 // Extras that are never the album's own listing, even when nothing else is found.
-const BONUS = /bonus|deluxe|expanded|anniversary|reissue|remaster|outtake|demo|\blive\b|b-sides|session|unreleased|single|disc (?:2|3|two|three)/i;
+const BONUS = /bonus|deluxe|expanded|anniversary|re-?issue|remaster|outtake|demo|\blive\b|b-sides|session|unreleased|single|disc (?:2|3|two|three)/i;
 const SIDE_WORDS = /side|disc|cd|lp/i;
 
 export function parseTracklists(text, defaultWriter, { keepExtra = false } = {}) {
@@ -477,7 +484,7 @@ export function expandWriters(tracks, people = [], groups = []) {
 }
 
 const SKIP_HEAD = re(
-  "outtake|unreleased|alternate|session|bonus|deluxe|reissue|edition|disc (?:2|two|3)|japan|expanded|anniversary|demo|live|outtake|cassette|remaster|digital|international|cd2|personnel",
+  "outtake|unreleased|alternate|session|bonus|deluxe|re-?issue|edition|disc (?:2|two|3)|japan|expanded|anniversary|demo|live|outtake|cassette|remaster|digital|international|cd2|personnel",
   "i"
 );
 
@@ -486,12 +493,18 @@ export function parseNumbered(text, defaultWriter) {
   if (!sec) return [];
   const tracks = [];
   let skipping = false;
+  // Level of the "===Edition===" subheading the tracks came under: a second subheading at
+  // that level ("===Très Chic===") is another edition's listing.
+  let editionLevel = 0;
   for (const line of splitlines(sec)) {
     const s = line.trim();
     if (!s) continue;
     if (s.startsWith("=") || s.startsWith(";") || (s.startsWith("'''") && s.endsWith("'''"))) {
       const h = clean(strip(s, "=;"));
+      const level = s.startsWith("=") ? /^=+/.exec(s)[0].length : 0;
       if (tracks.length && SKIP_HEAD.test(h)) skipping = true;
+      if (level && !tracks.length) editionLevel = level;
+      else if (level && level === editionLevel && !SIDE_WORDS.test(h)) skipping = true;
       continue;
     }
     if (skipping || !s.startsWith("#") || s.startsWith("##") || s.startsWith("#:") || s.startsWith("#*")) continue;
@@ -548,7 +561,7 @@ function creditLine(text, pattern) {
 const MUSIC_LINE = re("[Aa]ll music (?:is |was )?(?:composed|written)(?: and arranged)? by (.+?)(?:,? (?:except|unless)|[.;]|$)");
 const LYRICS_LINE = re("[Aa]ll lyrics (?:are )?written by (.+?)(?:,? (?:except|unless)|[.;]|$)");
 const WRITING_LINE = re(
-  "[Aa]ll (?:songs|tracks|music and lyrics|lyrics and music)(?: are)?(?: written| composed)(?: and (?:composed|written|produced))? by (.+?)(?:,? (?:except|unless)|[.;]| \\(|$)"
+  "[Aa]ll (?:songs|tracks|music and lyrics|lyrics and music)(?: are)?(?: written| composed)(?: and (?:composed|written|produced|arranged))? by (.+?)(?:,? (?:except|unless)|[.;]| \\(|$)"
 );
 const WRITING_LINE_LOOSE = re(
   "[Aa]ll (?:songs|tracks|music and lyrics|lyrics and music)[^.]*?(?:written|composed)(?: and (?:composed|written|produced))? by (.+?)(?:,? (?:except|unless)|\\.|$)"

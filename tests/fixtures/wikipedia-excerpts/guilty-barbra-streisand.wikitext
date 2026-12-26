@@ -1,0 +1,63 @@
+==Track listing==
+{{track listing
+| headline = Side one
+| title1 = [[Guilty (Barbra Streisand and Barry Gibb song)|Guilty]]
+| note1 = with [[Barry Gibb]]
+| writer1 = {{Flat list|
+*Barry Gibb
+*[[Maurice Gibb]]
+*[[Robin Gibb]]
+}}
+| length1         = 4:23
+| title2          = [[Woman in Love]]
+| writer2         = {{Flat list|
+*B. Gibb
+*R. Gibb
+}}
+| length2         = 3:49
+| title3          = Run Wild
+| writer3         = {{Flat list|
+*B. Gibb
+*R. Gibb
+}}
+| length3         = 4:06
+| title4          = [[Promises (Barbra Streisand song)|Promises]]
+| writer4         = {{Flat list|
+*B. Gibb
+*R. Gibb
+}}
+| length4         = 4:20
+| title5          = The Love Inside
+| writer5         = B. Gibb
+| length5         = 5:08
+}}
+{{track listing
+| headline        = Side two
+| total_length    = 41:41
+| title6          = [[What Kind of Fool]]
+| note6           = with Barry Gibb
+| writer6         = {{Flat list|
+*B. Gibb
+*[[Albhy Galuten]]
+}}
+| length6         = 4:06
+| title7          = Life Story
+| writer7         = {{Flat list|
+*B. Gibb
+*R. Gibb
+}}
+| length7         = 4:38
+| title8          = Never Give Up
+| writer8         = {{Flat list|
+*B. Gibb
+*Galuten
+}}
+| length8         = 3:44
+| title9          = Make It Like a Memory
+| writer9         = {{Flat list|
+*B. Gibb
+*Galuten
+}}
+| length9         = 7:28
+}}
+

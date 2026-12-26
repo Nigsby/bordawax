@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { GENRE_STYLES, normKey } from "../js/config.js";
-import { thumbUrl, titleOk } from "../src/importer/covers.js";
+import { artistOk, thumbUrl, titleOk } from "../src/importer/covers.js";
 import { imageInfo } from "../src/importer/image.js";
 import { fieldDefects, validatePlan } from "../src/importer/validate.js";
 import * as w from "../src/importer/wikipedia.js";
@@ -413,4 +413,28 @@ test("a roles parenthesis the page never closes is closed at the end of the line
 test("an untitled track with a length is kept; only empty placeholders are dropped", () => {
   const page = "==Track listing==\n{{Track listing\n| all_writing = Noel Gallagher\n| title1 = Hello\n| length1 = 3:21\n| title2 = \n| length2 = 0:44\n| title3 = \n| length3 = \n}}\n";
   assert.deepEqual(w.parsePage(page).tracks.map((t) => [t.title, t.duration]), [["Hello", "3:21"], ["", "0:44"]]);
+});
+
+test('a second edition subheading ("===Très Chic===") or a "re-issue" ends the listing', () => {
+  assert.equal(excerpt("cest-chic-chic").tracks.length, 8);
+  assert.equal(excerpt("moody-blue-elvis-presley").tracks.length, 10);
+});
+
+test('"written and arranged by", spaced "flat list" writers and role notes', () => {
+  assert.equal(track("rio-duran-duran", 1).writer, "Simon Le Bon, Andy Taylor, John Taylor, Roger Taylor, Nick Rhodes");
+  assert.equal(track("rio-duran-duran", 1).credit, "Le Bon, Taylor, Taylor, Taylor, Rhodes");
+  assert.equal(track("guilty-barbra-streisand", 1).writer, "Barry Gibb, Maurice Gibb, Robin Gibb");
+  assert.equal(track("true-blue-madonna", 1).writer, "Brian Elliot, Madonna");
+});
+
+test("surname keeps a capitalised particle", () => {
+  assert.equal(w.surname("Simon Le Bon"), "Le Bon");
+  assert.equal(w.surname("Lana Del Rey"), "Del Rey");
+  assert.equal(w.surname("Ludwig van Beethoven"), "Beethoven");
+});
+
+test("iTunes matching ignores accents and reads + as and", () => {
+  assert.ok(titleOk("Flesh + Blood", "Flesh and Blood"));
+  assert.ok(artistOk("Céline Dion", "Celine Dion"));
+  assert.ok(!titleOk("Flesh", "Flesh and Blood"));
 });

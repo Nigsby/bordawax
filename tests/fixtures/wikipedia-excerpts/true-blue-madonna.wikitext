@@ -1,0 +1,179 @@
+== Track listing ==
+{{Track listing
+| total_length = 40:20
+| extra_column = Producer(s)
+| headline = ''True Blue'' track listing<ref name="TBliner">{{cite AV media notes|title=True Blue|year=1986|type=Liner notes|publisher=Sire. Warner Bros. Records|id=925442-2}}</ref>
+
+| title1 = [[Papa Don't Preach]]
+| writer1 = {{flat list|
+*Brian Elliot
+*[[Madonna]] (additional lyrics)
+}}
+| extra1 = {{flat list|
+*Madonna
+*[[Stephen Bray]]
+}}
+| length1 = 4:29
+
+| title2 = [[Open Your Heart (Madonna song)|Open Your Heart]]
+| writer2 = {{flat list|
+*Madonna
+*[[Gardner Cole]]
+*Peter Rafelson
+}}
+| extra2 = {{flat list|
+*Madonna
+*[[Patrick Leonard]]
+}}
+| length2 = 4:13
+
+| title3 = White Heat
+| writer3 = {{flat list|
+*Madonna
+*Leonard
+}}
+| extra3 = {{flat list|
+*Madonna
+*Leonard
+}}
+| length3 = 4:40
+
+| title4 = [[Live to Tell]]
+| writer4 = {{flat list|
+*Madonna
+*Leonard
+}}
+| extra4 = {{flat list|
+*Madonna
+*Leonard
+}}
+| length4 = 5:51
+
+| title5 = Where's the Party
+| writer5 = {{flat list|
+*Madonna
+*Bray
+*Leonard
+}}
+| extra5 = {{flat list|
+*Madonna
+*Leonard
+*Bray
+}}
+| length5 = 4:21
+
+| title6 = [[True Blue (Madonna song)|True Blue]]
+| writer6 = {{flat list|
+*Madonna
+*Bray
+}}
+| extra6 = {{flat list|
+*Madonna
+*Bray
+}}
+| length6 = 4:18
+
+| title7 = [[La Isla Bonita]]
+| writer7 = {{flat list|
+*Madonna
+*Leonard
+*[[Bruce Gaitsch]]
+}}
+| extra7 = {{flat list|
+*Madonna
+*Leonard
+}}
+| length7 = 4:02
+
+| title8 = Jimmy Jimmy
+| writer8 = {{flat list|
+*Madonna
+*Bray
+}}
+| extra8 = {{flat list|
+*Madonna
+*Bray
+}}
+| length8 = 3:55
+
+| title9 = Love Makes the World Go Round
+| writer9 = {{flat list|
+*Madonna
+*Leonard
+}}
+| extra9 = {{flat list|
+*Madonna
+*Leonard
+}}
+| length9 = 4:31
+}}
+{{Track listing
+| total_length = 52:42
+| headline = 2001 remastered edition bonus tracks<ref name="liner2001">{{cite AV media notes|title=True Blue (Remastered Edition)|year=2001|type=CD |publisher=Warner Bros. |id=PROP05216}}</ref>
+| extra_column = Remixer(s)
+
+| title10 = True Blue
+| note10 = The Color Mix
+| extra10 = [[Shep Pettibone]]
+| length10 = 6:40
+
+| title11 = La Isla Bonita
+| note11 = extended remix
+| extra11 = [[Chris Lord-Alge]]
+| length11 = 5:27
+}}
+{{Track listing
+| total_length = 97:52
+| headline = 35th anniversary edition bonus tracks<ref name=35th>{{cite web |title=''True Blue'' 35th Anniversary Edition |url=https://www.madonna.com/news/title/true-blue-35th-anniversary-edition |publisher=Icon: Official Madonna website |access-date=December 29, 2023 |archive-url=https://web.archive.org/web/20210817024120/https://www.madonna.com/news/title/true-blue-35th-anniversary-edition |archive-date=August 17, 2021 |date=July 30, 2021}}</ref>
+| extra_column = Remixer(s)
+
+| title10 = Papa Don't Preach
+| note10 = extended remix
+| extra10 = Bray
+| length10 = 5:42
+
+| title11 = True Blue
+| note11 = The Color Mix
+| extra11 = Pettibone
+| length11 = 6:40
+
+| title12 = Open Your Heart
+| note12 = extended version
+| extra12 = {{flat list|
+*[[Michael Barbiero]]
+*[[Steve Thompson (musician)|Steve Thompson]]
+}}
+| length12 = 10:34
+
+| title13 = La Isla Bonita
+| note13 = extended remix
+| extra13 = Lord-Alge
+| length13 = 5:27
+
+| title14 = True Blue
+| note14 = remix/edit
+| extra14 = Pettibone
+| length14 = 4:26
+
+| title15 = Open Your Heart
+| note15 = dub
+| extra15 = {{flat list|
+*Barbiero
+*Thompson
+}}
+| length15 = 6:40
+
+| title16 = Live to Tell
+| note16 = instrumental
+| length16 = 5:50
+
+| title17 = True Blue
+| note17 = instrumental
+| length17 = 6:51
+
+| title18 = La Isla Bonita
+| note18 = instrumental extended remix
+| extra18 = Lord-Alge
+| length18 = 5:18
+}}
+
