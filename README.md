@@ -103,6 +103,14 @@ The Worker renders plain-HTML pages that search engines and link previews can re
 - **IndexNow**: `node scripts/indexnow_submit.mjs` submits every sitemap URL (via Bing's endpoint) after bulk changes; new albums are submitted automatically when their import finishes. The key file is `1d6de466fc5876b0e6cc6c8efad89df8.txt` in the repo root.
 - The archive links every album title to its page (a plain click still opens the pop-up), and `/#/album/<slug>` opens the archive with that album's pop-up.
 
+### Track previews
+
+Album pages and the pop-up show a ▶ button on each track that plays Apple's 30-second preview, plus "Listen on Apple Music / Spotify" links. Spotify's API no longer returns previews for new apps, so all audio comes from Apple.
+
+- `GET /api/albums/:slug/previews` looks the album up with the iTunes lookup API (GB store, then US; cached for 24 hours) and matches previews to the tracklist by title, falling back to position. It returns `{appleUrl, spotifyUrl, previews}`, where `previews` has one URL or `null` per track.
+- The Apple album is stored in `albums.apple_id` (migration `0007_apple_music.sql`). New imports record it from the matched cover; `node scripts/backfill_apple_ids.mjs [--remote] [--limit N] [--dry-run]` fills in existing albums and writes a report to `/tmp/bwp/apple-report.md`. Admins can correct it in Admin → Albums ("Apple Music album ID").
+- Albums without an `apple_id` get no ▶ buttons, and their Apple link is a search.
+
 ## Deployment
 
 Pushing to `main` on `origin` deploys automatically via Cloudflare Workers Static Assets. Because `wrangler.jsonc` serves the repository root (`"directory": "."`), anything not listed in `.assetsignore` is publicly served. Add new non-site files (notes, scripts, OS files) there.
@@ -171,6 +179,8 @@ npm run db:migrate:remote   # production: note a Time Travel bookmark first (wra
 `0002_identities_passwords.sql` rebuilds `users` and its child tables without triggering `ON DELETE CASCADE` (see the comments in the file). The new Worker code needs it applied, and the old code does not work against the new schema, so apply it immediately before the deploy that ships it.
 
 `0004_catalog.sql` only adds the `albums` and `import_jobs` tables, so it is safe to apply before the deploy; then run `node scripts/migrate_catalog.mjs --remote` to fill them.
+
+`0007_apple_music.sql` adds the nullable `albums.apple_id` column for track previews; apply it, then run `node scripts/backfill_apple_ids.mjs --remote`.
 
 ### Catalogue backups
 

@@ -5,7 +5,7 @@ import { createD1, createR2, png, repoAssets } from "./helpers/d1.mjs";
 // The catalogue in D1 + R2: /api/catalog, album details, /media covers, the
 // server-rendered pages reading D1, and the static fallback while the table is empty.
 const { default: worker } = await import("../src/worker.js");
-const { invalidateCatalog } = await import("../src/catalog-db.js");
+const { invalidateCatalog, upsertAlbumStatement } = await import("../src/catalog-db.js");
 
 const TRACKS = [{ number: 1, title: "Only Song", duration: "3:33", writer: "Jo Writer", credit: "Writer" }];
 const PERSONNEL = { musicians: [{ name: "Jo Writer", roles: "Vocals" }], production: [] };
@@ -123,4 +123,16 @@ test("the front end prefers catalogue covers and falls back to static ones", asy
   const { getCoverUrl, getVerifiedCoverUrl } = await import("../js/art.js");
   assert.equal(getVerifiedCoverUrl({ title: "Abbey Road", artist: "The Beatles", cover: "/media/covers/x.png" }), "/media/covers/x.png");
   assert.equal(getCoverUrl({ title: "Abbey Road", artist: "The Beatles", cover: null }), "./assets/covers/abbey-road-the-beatles.jpg");
+});
+
+test("upsertAlbumStatement stores apple_id and a null one keeps the existing match", async () => {
+  const env = await seededEnv();
+  const album = { slug: "abbey-road-the-beatles", title: "Abbey Road", artist: "The Beatles", details: { source: "wikipedia", tracks: TRACKS } };
+  await upsertAlbumStatement(env, { ...album, appleId: "1441164426" }).run();
+  const row = () => env.DB.prepare("SELECT apple_id FROM albums WHERE slug = ?").bind(album.slug).first();
+  assert.equal((await row()).apple_id, "1441164426");
+  await upsertAlbumStatement(env, album).run();
+  assert.equal((await row()).apple_id, "1441164426");
+  await upsertAlbumStatement(env, { ...album, slug: "new-one-someone", appleId: "12345" }).run();
+  assert.equal((await env.DB.prepare("SELECT apple_id FROM albums WHERE slug = 'new-one-someone'").first()).apple_id, "12345");
 });

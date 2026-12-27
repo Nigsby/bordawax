@@ -27,6 +27,7 @@ import { commentRoutes } from "./comments.js";
 import { buildCommunityRanking, COMMUNITY_DEFAULTS } from "./community.js";
 import { HttpError, autoCapitalize, cleanText, error, isSameOrigin, json, randomId, readJson, safeEqual, sha256, slugify } from "./http.js";
 import { albumAdminRoutes } from "./album-admin.js";
+import { getAlbumPreviews } from "./previews.js";
 import { completeImport, importRoutes, startImport, submissionKey } from "./imports.js";
 import { authKeys, rateLimit } from "./ratelimit.js";
 
@@ -709,6 +710,7 @@ const ROUTES = [
   ["GET", "/api/community", getCommunity],
   ["GET", "/api/catalog", getCatalogJson],
   ["GET", "/api/albums/:slug/details", getAlbumDetailsJson],
+  ["GET", "/api/albums/:slug/previews", getAlbumPreviews],
   ...importRoutes({ requireAdmin }),
   ...albumAdminRoutes({ requireAdmin }),
   ...commentRoutes({ currentUser, requireUser, requireAdmin, getCatalog }),

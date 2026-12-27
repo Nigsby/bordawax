@@ -289,3 +289,11 @@ test("delete is refused while referenced, allowed otherwise, and keeps the row i
   assert.equal((await (await call("GET", "/api/catalog")).json()).albums["lonely-album-zed"], undefined);
   assert.equal((await call("GET", "/api/admin/albums/lonely-album-zed")).status, 404);
 });
+
+test("validateAlbumEdit checks and clears apple_id", async () => {
+  const { validateAlbumEdit } = await import("../src/album-admin.js");
+  assert.deepEqual(validateAlbumEdit({ apple_id: " 1441164426 " }).changes, { apple_id: "1441164426" });
+  assert.deepEqual(validateAlbumEdit({ apple_id: "" }).changes, { apple_id: null });
+  assert.deepEqual(validateAlbumEdit({ apple_id: null }).changes, { apple_id: null });
+  assert.ok(validateAlbumEdit({ apple_id: "https://music.apple.com/album/1" }).errors.apple_id);
+});

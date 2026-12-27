@@ -1698,6 +1698,9 @@ async function renderAdminAlbumEditor(slug) {
             <label class="block"><span class="${fieldLabel}">Genre</span><select name="genre" class="${fieldInput} mt-1">${genreOptions}</select></label>
             ${field("label", "Label", a.label, 'maxlength="200"')}
             <label class="flex items-center gap-2 self-end text-xs text-zinc-300"><input type="checkbox" name="canonical" ${a.track_source === "canonical" ? "checked" : ""} /> Hand-checked (canonical) tracks</label>
+            <label class="block"><span class="${fieldLabel}">Apple Music album ID (track previews)</span>
+              <span class="mt-1 flex items-center gap-2"><input name="apple_id" value="${escapeHtml(a.apple_id ?? "")}" inputmode="numeric" maxlength="15" placeholder="e.g. 1122775993" class="${fieldInput}" />
+              ${a.apple_id ? `<a href="https://music.apple.com/album/${encodeURIComponent(a.apple_id)}" target="_blank" rel="noopener" class="shrink-0 text-xs font-semibold text-zinc-400 underline hover:text-white">Test</a>` : ""}</span></label>
           </div>
           <label class="mt-3 block"><span class="${fieldLabel}">Archive note</span><textarea name="note" maxlength="500" rows="3" class="${fieldInput} mt-1">${escapeHtml(a.note ?? "")}</textarea></label>`)}
 
@@ -1794,6 +1797,7 @@ async function renderAdminAlbumEditor(slug) {
       label: f.label.value,
       note: f.note.value,
       track_source: f.canonical.checked ? "canonical" : "wikipedia",
+      apple_id: f.apple_id.value.trim() || null,
       tracks: [...tracks.querySelectorAll("[data-track]")].map(values),
       personnel: Object.fromEntries(["musicians", "production"].map((g) => [g, [...form.querySelectorAll(`[data-people="${g}"] [data-person]`)].map(values)])),
     };

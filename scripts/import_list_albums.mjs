@@ -159,6 +159,7 @@ for (const [i, item] of items.entries()) {
           tracks_json: JSON.stringify(plan.tracks.tracks),
           personnel_json: JSON.stringify(plan.tracks.personnel),
           track_source: "wikipedia",
+          apple_id: plan.apple_id ?? null,
           hidden: 0,
           created_at: now,
           updated_at: now,

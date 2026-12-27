@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { GENRE_STYLES, normKey } from "../js/config.js";
-import { artistOk, thumbUrl, titleOk } from "../src/importer/covers.js";
+import { artistOk, itunesCover, thumbUrl, titleOk } from "../src/importer/covers.js";
 import { imageInfo } from "../src/importer/image.js";
 import { fieldDefects, validatePlan } from "../src/importer/validate.js";
 import * as w from "../src/importer/wikipedia.js";
@@ -524,6 +524,32 @@ test("planAlbum capitalises a leading 'the' that Wikipedia writes in lower case"
     const { planAlbum } = await import("../src/importer/index.js");
     const plan = await planAlbum({ id: "s", title: "Synchronicity", artist: "The Police", album_slug: "synchronicity-the-police", genre: "Rock", label: "A&M", note: "n" });
     assert.equal(plan.entry.artist, "The Police");
+  } finally {
+    w.io.fetch = realFetch;
+    w.io.sleep = realSleep;
+  }
+});
+
+test("itunesCover also returns the matched album's collectionId", async () => {
+  const realFetch = w.io.fetch;
+  const realSleep = w.io.sleep;
+  w.io.sleep = async () => {};
+  w.io.fetch = async () =>
+    new Response(
+      JSON.stringify({
+        results: [
+          { wrapperType: "collection", collectionId: 1, collectionName: "A Rush of Blood to the Head (Live)", artistName: "Coldplay", artworkUrl100: "x/100x100bb.jpg" },
+          { wrapperType: "collection", collectionId: 1122775993, collectionName: "A Rush of Blood to the Head", artistName: "Coldplay", artworkUrl100: "https://a/100x100bb.jpg", releaseDate: "2002-08-26" },
+        ],
+      })
+    );
+  try {
+    const [url, desc, id] = await itunesCover("A Rush of Blood to the Head", "Coldplay", 2002);
+    assert.equal(url, "https://a/1000x1000bb.jpg");
+    assert.match(desc, /^iTunes: Coldplay/);
+    assert.equal(id, "1122775993");
+    w.io.fetch = async () => new Response(JSON.stringify({ results: [] }));
+    assert.deepEqual(await itunesCover("Nothing", "Nobody"), [null, null, null]);
   } finally {
     w.io.fetch = realFetch;
     w.io.sleep = realSleep;

@@ -13,6 +13,7 @@ import {
   LIST_YEARS,
 } from "./data.js";
 import { applyArtToDOM, getAlbumDetails, getCoverUrl, getThumbUrl, queueArtFetch } from "./art.js";
+import { attachPreviews, stopPreviews } from "./previews.js";
 
 /** Cached DOM element handles used across UI rendering and event binding. */
 export const el = {
@@ -709,7 +710,7 @@ export function openDetailModal(key, state) {
             const creditTitle = t.credit ? ` title="Publishing: ${escapeHtml(t.credit)}"` : "";
             return `
               <li class="flex items-baseline justify-between gap-3 rounded-lg px-2 py-1 hover:bg-zinc-800/50">
-                <span class="min-w-0 truncate"${creditTitle}>
+                <span data-preview-slot class="min-w-0 truncate"${creditTitle}>
                   <span class="mr-2 font-mono text-[11px] text-zinc-500">${num}</span>
                   <span class="text-zinc-100">${escapeHtml(t.title)}</span>
                   <span class="text-[11px] text-zinc-400">${writerPart}</span>
@@ -719,6 +720,11 @@ export function openDetailModal(key, state) {
             `;
           })
           .join("");
+        attachPreviews(el.modalTrackList, album.slug || album.key, {
+          isCurrent: () => state.selectedAlbum?.key === album.key,
+          titles: tracks.map((t) => t.title),
+          linksTarget: el.modalTrackList.closest("section"),
+        });
       }
     }
 
@@ -741,6 +747,8 @@ export function closeDetailModal(state) {
   // A pop-up opened from a #/album/<slug> link shouldn't reopen on reload.
   if (location.hash.startsWith("#/album/")) history.replaceState(null, "", `${location.pathname}${location.search}`);
   if (state) state.selectedAlbum = null;
+  stopPreviews();
+  el.detailModal.querySelector("[data-listen-links]")?.remove();
   el.detailModal.classList.add("hidden");
   el.detailModal.classList.remove("flex");
   document.body.style.overflow = "";

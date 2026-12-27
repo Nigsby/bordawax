@@ -107,6 +107,7 @@ function publicAlbum(row) {
     note: row.note,
     hidden: Boolean(row.hidden),
     track_source: row.track_source,
+    apple_id: row.apple_id ?? null,
     tracks: JSON.parse(row.tracks_json || "[]"),
     personnel: row.personnel_json ? JSON.parse(row.personnel_json) : null,
     cover: coverUrl(row.cover_key),
@@ -178,6 +179,12 @@ export function validateAlbumEdit(body) {
   if ("track_source" in body) {
     if (body.track_source !== "canonical" && body.track_source !== "wikipedia") errors.track_source = "Must be canonical or wikipedia";
     else changes.track_source = body.track_source;
+  }
+  // The Apple Music album (iTunes collectionId) used for track previews; empty clears it.
+  if ("apple_id" in body) {
+    const id = body.apple_id === null ? "" : String(body.apple_id).trim();
+    if (id && !/^\d{5,15}$/.test(id)) errors.apple_id = "Digits only (the number at the end of the Apple Music album link), or leave blank";
+    else changes.apple_id = id || null;
   }
   if ("tracks" in body) {
     const tracks = body.tracks;

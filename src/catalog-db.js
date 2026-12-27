@@ -115,20 +115,21 @@ export async function loadAlbumDetails(env, slug) {
  * Prepared statement inserting (or updating) one album row. `hidden` and
  * `created_at` are kept on existing rows.
  * @param {object} env
- * @param {object} album { slug, title, artist, year, genre, label, note, cover: { key, width, height, source, thumbKey } | null, details: { source, tracks, personnel } }
+ * @param {object} album { slug, title, artist, year, genre, label, note, cover: { key, width, height, source, thumbKey } | null, details: { source, tracks, personnel }, appleId?: string | null }
+ * A null appleId keeps an existing row's Apple Music match.
  * @returns {D1PreparedStatement}
  */
 export function upsertAlbumStatement(env, album) {
   const now = Date.now();
   return env.DB.prepare(
     `INSERT INTO albums (slug, title, artist, year, genre, label, note, cover_key, cover_width, cover_height, cover_source,
-                         thumb_key, tracks_json, personnel_json, track_source, created_at, updated_at)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                         thumb_key, tracks_json, personnel_json, track_source, apple_id, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
      ON CONFLICT(slug) DO UPDATE SET title = excluded.title, artist = excluded.artist, year = excluded.year,
        genre = excluded.genre, label = excluded.label, note = excluded.note, cover_key = excluded.cover_key,
        cover_width = excluded.cover_width, cover_height = excluded.cover_height, cover_source = excluded.cover_source,
        thumb_key = excluded.thumb_key, tracks_json = excluded.tracks_json, personnel_json = excluded.personnel_json, track_source = excluded.track_source,
-       updated_at = excluded.updated_at`
+       apple_id = COALESCE(excluded.apple_id, albums.apple_id), updated_at = excluded.updated_at`
   ).bind(
     album.slug,
     album.title,
@@ -145,6 +146,7 @@ export function upsertAlbumStatement(env, album) {
     JSON.stringify(album.details?.tracks || []),
     album.details?.personnel ? JSON.stringify(album.details.personnel) : null,
     album.details?.source ?? null,
+    album.appleId ?? null,
     now,
     now
   );

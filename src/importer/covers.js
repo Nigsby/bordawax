@@ -37,7 +37,8 @@ async function itunes(path, params) {
 }
 
 /**
- * Best strict iTunes match as [artworkUrl, description], or [null, null].
+ * Best strict iTunes match as [artworkUrl, description, collectionId], or [null, null, null].
+ * The collectionId (as a string) is stored as albums.apple_id for Apple Music previews.
  * @param {string} title
  * @param {string} artist
  * @param {number | null} [year]
@@ -71,10 +72,10 @@ export async function itunesCover(title, artist, year = null) {
       }
     }
     if (hit) {
-      return [hit.artworkUrl100.replaceAll("100x100bb", "1000x1000bb"), `iTunes: ${hit.artistName} - ${hit.collectionName}`];
+      return [hit.artworkUrl100.replaceAll("100x100bb", "1000x1000bb"), `iTunes: ${hit.artistName} - ${hit.collectionName}`, hit.collectionId ? String(hit.collectionId) : null];
     }
   }
-  return [null, null];
+  return [null, null, null];
 }
 
 /** Width of the cover thumbnails used in the archive grid, tables and list pages. */
@@ -110,12 +111,15 @@ async function fetchThumb(url, width) {
 /**
  * Downloads the best available cover, plus a THUMB_SIZE thumbnail when the source has one
  * (`thumb` is null when the cover is small enough to use as it is, or no thumbnail came back).
- * @returns {Promise<{ data: Uint8Array, ext: string, width: number, height: number, source: string, thumb: object | null } | null>}
+ * `appleId` is the strict iTunes album match, kept even when the cover itself came from Wikipedia.
+ * @returns {Promise<{ data: Uint8Array, ext: string, width: number, height: number, source: string, thumb: object | null, appleId: string | null } | null>}
  */
 export async function fetchCover(title, artist, year = null, wikipediaUrl = null) {
   const attempts = [];
+  let appleId = null;
   try {
-    const [url, desc] = await itunesCover(title, artist, year);
+    const [url, desc, id] = await itunesCover(title, artist, year);
+    appleId = id ?? null;
     if (url) attempts.push([url, desc]);
   } catch (err) {
     // network trouble shouldn't stop the Wikipedia fallback
@@ -132,7 +136,7 @@ export async function fetchCover(title, artist, year = null, wikipediaUrl = null
       continue;
     }
     const { ext, width, height } = imageInfo(data);
-    if (ext) return { data, ext, width, height, source: desc, thumb: await fetchThumb(url, width) };
+    if (ext) return { data, ext, width, height, source: desc, thumb: await fetchThumb(url, width), appleId };
   }
   return null;
 }

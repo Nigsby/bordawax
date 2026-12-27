@@ -145,8 +145,8 @@ export function albumBody(view, tracksDoc, comments) {
 
   const trackRows = tracks
     .map(
-      (t, i) => `<li class="flex items-baseline gap-3 border-b border-zinc-800/60 py-2 last:border-0">
-          <span class="w-6 shrink-0 text-right font-mono text-xs text-zinc-500">${i + 1}</span>
+      (t, i) => `<li data-track-index="${i}" data-track-title="${escapeHtml(t.title)}" class="flex items-baseline gap-3 border-b border-zinc-800/60 py-2 last:border-0">
+          <span data-preview-slot class="flex w-12 shrink-0 items-center justify-end font-mono text-xs text-zinc-500">${i + 1}</span>
           <span class="min-w-0 flex-1">
             <span class="block text-sm text-zinc-100">${escapeHtml(t.title)}</span>
             ${t.writer ? `<span class="block text-[11px] text-zinc-500">${escapeHtml(t.writer)}</span>` : ""}
@@ -214,7 +214,8 @@ export function albumBody(view, tracksDoc, comments) {
         tracks.length
           ? `<section class="${section}">
         <h2 class="${h2}">Tracklist</h2>
-        <ol class="mt-2">${trackRows}</ol>
+        <ol data-tracklist class="mt-2">${trackRows}</ol>
+        <script type="module" src="/js/previews.js" data-slug="${escapeHtml(album.slug)}"></script>
       </section>`
           : ""
       }
