@@ -68,7 +68,7 @@ export function submissionKey(title, artist) {
   return `${normKey(title)}|${normKey(artist)}`;
 }
 
-async function activeJob(env, submissionId) {
+export async function activeJob(env, submissionId) {
   return env.DB.prepare(
     "SELECT id, status FROM import_jobs WHERE submission_id = ? AND (status = 'queued' OR (status = 'running' AND updated_at > ?)) ORDER BY id DESC LIMIT 1"
   )

@@ -104,3 +104,39 @@ test("importing an album closes every open suggestion of it and moves their list
   const item = await DB.prepare("SELECT album_slug, submission_id FROM list_items WHERE list_id = 'l2'").first();
   assert.deepEqual(item, { album_slug: "hounds-of-love-kate-bush", submission_id: null });
 });
+
+test("an admin can fix a typo in a suggestion, and the approved slug follows it", async () => {
+  const { DB, alice, call, suggest } = await setup();
+  const admin = await signIn(DB, { id: "a1", handle: "admin", isAdmin: true });
+  const { submission } = await (await suggest(alice, "AM", "Artic Monkeys")).json();
+  const edit = (who, body) => call(who, "PATCH", `/api/admin/submissions/${submission.id}`, body);
+
+  assert.equal((await edit(alice, { artist: "Arctic Monkeys" })).status, 403);
+  await DB.prepare("UPDATE album_submissions SET status = 'approved', album_slug = 'am-artic-monkeys' WHERE id = ?").bind(submission.id).run();
+
+  const res = await edit(admin, { title: "AM", artist: "Arctic Monkeys", year: "2013" });
+  assert.equal(res.status, 200);
+  const row = await DB.prepare("SELECT title, artist, year, album_slug FROM album_submissions WHERE id = ?").bind(submission.id).first();
+  assert.deepEqual({ ...row }, { title: "AM", artist: "Arctic Monkeys", year: 2013, album_slug: "am-arctic-monkeys" });
+
+  assert.equal((await edit(admin, { year: "13" })).status, 400);
+  assert.equal((await edit(admin, { artist: "" })).status, 400);
+  // Renaming it to an album already in the catalogue is refused.
+  assert.equal((await edit(admin, { title: "The Kinks", artist: "The Kinks" })).status, 409);
+});
+
+test("a suggestion can't be edited while its import is running or after it is imported", async () => {
+  const { DB, alice, call, suggest } = await setup();
+  const admin = await signIn(DB, { id: "a1", handle: "admin", isAdmin: true });
+  const { submission } = await (await suggest(alice, "Blue Lines", "Massive Atack")).json();
+  await DB.prepare("UPDATE album_submissions SET status = 'approved', album_slug = 'blue-lines-massive-atack' WHERE id = ?").bind(submission.id).run();
+  await DB.prepare("INSERT INTO import_jobs (submission_id, slug, status, attempts, created_at, updated_at) VALUES (?, 'blue-lines-massive-atack', 'queued', 0, ?, ?)")
+    .bind(submission.id, Date.now(), Date.now())
+    .run();
+  const edit = () => call(admin, "PATCH", `/api/admin/submissions/${submission.id}`, { artist: "Massive Attack" });
+  assert.equal((await edit()).status, 409);
+  await DB.prepare("UPDATE import_jobs SET status = 'failed'").run();
+  assert.equal((await edit()).status, 200);
+  await DB.prepare("UPDATE album_submissions SET status = 'imported' WHERE id = ?").bind(submission.id).run();
+  assert.equal((await edit()).status, 409);
+});

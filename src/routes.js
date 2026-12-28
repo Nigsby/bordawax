@@ -28,7 +28,7 @@ import { buildCommunityRanking, COMMUNITY_DEFAULTS } from "./community.js";
 import { HttpError, autoCapitalize, cleanText, error, isSameOrigin, json, randomId, readJson, safeEqual, sha256, slugify } from "./http.js";
 import { albumAdminRoutes } from "./album-admin.js";
 import { getAlbumPreviews } from "./previews.js";
-import { completeImport, importRoutes, startImport, submissionKey } from "./imports.js";
+import { activeJob, completeImport, importRoutes, startImport, submissionKey } from "./imports.js";
 import { authKeys, rateLimit } from "./ratelimit.js";
 
 const MAX_LISTS_PER_USER = 50;
@@ -558,6 +558,49 @@ async function adminApprove(request, env, { id }) {
   return json({ ok: true, albumSlug, job });
 }
 
+/**
+ * Fix a suggestion's title, artist or year (a typo would otherwise fail every import).
+ * Body: { title, artist, year }. An approved submission's slug follows the new name
+ * unless it was set by hand; the next Import / Retry uses the corrected details.
+ */
+async function adminEditSubmission(request, env, { id }) {
+  await requireAdmin(request, env);
+  const sub = await env.DB.prepare("SELECT * FROM album_submissions WHERE id = ?").bind(id).first();
+  if (!sub) throw new HttpError(404, "Submission not found");
+  if (sub.status !== "pending" && sub.status !== "approved") throw new HttpError(409, `Submission is already ${sub.status}`);
+  if (await activeJob(env, id)) throw new HttpError(409, "An import is running: wait for it to finish, then edit");
+  const body = await readJson(request);
+  const title = "title" in body ? autoCapitalize(cleanText(body.title, 150)) : sub.title;
+  const artist = "artist" in body ? autoCapitalize(cleanText(body.artist, 150)) : sub.artist;
+  if (!title || !artist) throw new HttpError(400, "Title and artist are required");
+  let year = sub.year;
+  if ("year" in body) {
+    const raw = body.year === null ? "" : String(body.year).trim();
+    year = raw === "" ? null : Number.parseInt(raw, 10);
+    if (year !== null && (!/^\d{4}$/.test(raw) || year < 1900 || year > new Date().getUTCFullYear() + 1)) throw new HttpError(400, "Year looks wrong");
+  }
+
+  const key = submissionKey(title, artist);
+  const { albums } = await loadCatalogPayload(env);
+  if (Object.hasOwn(albums, slugify(`${title} ${artist}`)) || Object.values(albums).some((a) => submissionKey(a.title, a.artist) === key)) {
+    throw new HttpError(409, "That album is already in the catalogue: reject this suggestion instead");
+  }
+  const twin = await openSubmissionFor(env, key);
+  if (twin && twin.id !== id) throw new HttpError(409, "Another open suggestion already has these details: reject this one instead");
+
+  const autoSlug = !sub.album_slug || sub.album_slug === slugify(`${sub.title} ${sub.artist}`);
+  const albumSlug = sub.album_slug && autoSlug ? slugify(`${title} ${artist}`) : sub.album_slug;
+  try {
+    await env.DB.prepare("UPDATE album_submissions SET title = ?, artist = ?, year = ?, album_slug = ? WHERE id = ? AND status IN ('pending', 'approved')")
+      .bind(title, artist, year, albumSlug, id)
+      .run();
+  } catch (err) {
+    if (String(err).includes("UNIQUE")) throw new HttpError(409, `${albumSlug} is already used by another submission`);
+    throw err;
+  }
+  return json({ submission: { id, title, artist, year, albumSlug, status: sub.status } });
+}
+
 async function adminReject(request, env, { id }) {
   await requireAdmin(request, env);
   const body = await readJson(request);
@@ -704,6 +747,7 @@ const ROUTES = [
   ["GET", "/api/admin/submissions", adminListSubmissions],
   ["POST", "/api/admin/submissions/:id/approve", adminApprove],
   ["POST", "/api/admin/submissions/:id/reject", adminReject],
+  ["PATCH", "/api/admin/submissions/:id", adminEditSubmission],
   ["POST", "/api/admin/community/rebuild", adminRebuildCommunity],
   ["GET", "/api/admin/import-queue", importQueue],
   ["POST", "/api/admin/import-queue/:id/imported", markImported],

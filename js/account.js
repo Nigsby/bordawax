@@ -1195,6 +1195,42 @@ function renderAdmin(tab = "submissions", arg = "", arg2 = "") {
   return renderAdminSubmissions();
 }
 
+/**
+ * Swaps an Edit button's target for a small title / artist / year form, so an admin can
+ * fix a typo in a suggestion before importing (or retrying) it.
+ * @param {HTMLElement} target element to replace while editing
+ * @param {{ id: string, title: string, artist: string, year?: number | null }} s
+ * @param {() => void} onSaved re-render after a successful save
+ */
+function editSubmissionDetails(target, s, onSaved) {
+  const input =
+    "rounded-lg border border-zinc-800 bg-[#09090b] px-2.5 py-1.5 text-xs text-zinc-100 placeholder-zinc-500 outline-none focus:border-zinc-600";
+  const form = document.createElement("form");
+  form.className = "flex flex-wrap items-center gap-2";
+  form.innerHTML = `
+    <input name="title" required maxlength="150" value="${escapeHtml(s.title)}" aria-label="Title" class="${input} min-w-0 flex-1" />
+    <input name="artist" required maxlength="150" value="${escapeHtml(s.artist)}" aria-label="Artist" class="${input} min-w-0 flex-1" />
+    <input name="year" inputmode="numeric" maxlength="4" value="${escapeHtml(s.year ?? "")}" placeholder="Year" aria-label="Year" class="${input} w-16" />
+    <button type="button" data-cancel class="rounded-lg border border-zinc-700 px-3 py-1.5 text-xs font-semibold text-zinc-300 hover:text-white">Cancel</button>
+    <button class="rounded-lg bg-emerald-500/90 px-3 py-1.5 text-xs font-semibold text-black hover:bg-emerald-400">Save</button>`;
+  target.replaceWith(form);
+  form.title.focus();
+  form.querySelector("[data-cancel]").addEventListener("click", () => form.replaceWith(target));
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    try {
+      await api(`/api/admin/submissions/${encodeURIComponent(s.id)}`, {
+        method: "PATCH",
+        body: { title: form.title.value, artist: form.artist.value, year: form.year.value },
+      });
+      showToast("Details updated");
+      onSaved();
+    } catch (err) {
+      showToast(err.message);
+    }
+  });
+}
+
 async function renderAdminSubmissions(status = "pending") {
   showAdminView("submissions", panel(`<p class="text-sm text-zinc-400">Loading submissions&hellip;</p>`));
   let data;
@@ -1224,7 +1260,11 @@ async function renderAdminSubmissions(status = "pending") {
           (s) => `<article data-id="${escapeHtml(s.id)}" class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4">
           <div class="flex flex-wrap items-baseline justify-between gap-2">
             <h3 class="text-sm font-bold text-white">${escapeHtml(s.title)} <span class="font-normal text-zinc-400">&middot; ${escapeHtml(s.artist)}${s.year ? ` &middot; ${escapeHtml(s.year)}` : ""}</span></h3>
-            <span class="text-[11px] text-zinc-500">by @${escapeHtml(s.submitted_by_handle)} &middot; on ${s.list_count} list${s.list_count === 1 ? "" : "s"}</span>
+            <span class="flex items-center gap-2 text-[11px] text-zinc-500">by @${escapeHtml(s.submitted_by_handle)} &middot; on ${s.list_count} list${s.list_count === 1 ? "" : "s"}${
+              status === "pending" || status === "approved"
+                ? ` <button type="button" data-edit-details class="rounded-md border border-zinc-700 px-2 py-0.5 font-semibold text-zinc-300 hover:text-white">Edit</button>`
+                : ""
+            }</span>
           </div>
           ${s.notes ? `<p class="mt-1 text-xs text-zinc-400">“${escapeHtml(s.notes)}”</p>` : ""}
           ${
@@ -1271,6 +1311,11 @@ async function renderAdminSubmissions(status = "pending") {
     } catch (err) {
       showToast(err.message);
     }
+  });
+  view.account.querySelectorAll("[data-edit-details]").forEach((btn) => {
+    const article = btn.closest("article");
+    const s = data.submissions.find((x) => x.id === article.dataset.id);
+    btn.addEventListener("click", () => editSubmissionDetails(article.querySelector("h3"), s, () => renderAdminSubmissions(status)));
   });
   view.account.querySelectorAll(".approve-form").forEach((form) => {
     const id = form.closest("article").dataset.id;
@@ -1336,8 +1381,8 @@ function importRow(s) {
         ? `<button type="button" data-import="${escapeHtml(s.id)}" class="rounded-lg bg-emerald-500/90 px-3 py-1.5 text-xs font-semibold text-black hover:bg-emerald-400">${state === "failed" ? "Retry" : "Import"}</button>`
         : "";
   return `<tr class="border-b border-zinc-800/70 align-top last:border-0">
-      <td class="py-2.5 pr-3">
-        <div class="text-sm font-semibold text-white">${escapeHtml(s.title)} <span class="font-normal text-zinc-400">&middot; ${escapeHtml(s.artist)}</span></div>
+      <td class="py-2.5 pr-3" data-sub="${escapeHtml(s.id)}">
+        <div data-details class="text-sm font-semibold text-white">${escapeHtml(s.title)} <span class="font-normal text-zinc-400">&middot; ${escapeHtml(s.artist)}${s.year ? ` &middot; ${escapeHtml(s.year)}` : ""}</span></div>
         <div class="mt-0.5 text-[11px] text-zinc-500"><code class="text-zinc-300">${escapeHtml(s.albumSlug || "")}</code> &middot; ${escapeHtml(s.genre || "")}${
           s.job?.attempts > 1 ? ` &middot; attempt ${s.job.attempts}` : ""
         }</div>
@@ -1347,7 +1392,11 @@ function importRow(s) {
         ${s.job?.error ? `<p class="${state === "failed" ? "text-rose-300" : "text-zinc-400"}">${escapeHtml(s.job.error)}</p>` : ""}
         ${warnings.length ? `<ul class="mt-1 list-disc space-y-0.5 pl-4 text-amber-200/90">${warnings.map((x) => `<li>${escapeHtml(x)}</li>`).join("")}</ul>` : ""}
       </td>
-      <td class="py-2.5 text-right">${action}</td>
+      <td class="py-2.5 text-right"><div class="flex justify-end gap-2">${
+        state === "waiting" || state === "failed"
+          ? `<button type="button" data-edit-import="${escapeHtml(s.id)}" class="${smallBtn}">Edit</button>`
+          : ""
+      }${action}</div></td>
     </tr>`;
 }
 
@@ -1390,6 +1439,13 @@ async function renderAdminImports({ quiet = false } = {}) {
       ${recent ? panel(`<h3 class="text-base font-bold text-white">Recent import jobs</h3><ul class="mt-2">${recent}</ul>`) : ""}
     </div>`
   );
+  view.account.querySelectorAll("[data-edit-import]").forEach((btn) => {
+    const s = data.submissions.find((x) => x.id === btn.dataset.editImport);
+    btn.addEventListener("click", () => {
+      clearTimeout(importPollTimer); // a background refresh would wipe the form
+      editSubmissionDetails(btn.closest("tr").querySelector("[data-details]"), s, () => renderAdminImports({ quiet: true }));
+    });
+  });
   view.account.querySelectorAll("[data-import]").forEach((btn) =>
     btn.addEventListener("click", async () => {
       btn.disabled = true;
