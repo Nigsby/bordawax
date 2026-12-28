@@ -582,8 +582,17 @@ async function adminEditSubmission(request, env, { id }) {
 
   const key = submissionKey(title, artist);
   const { albums } = await loadCatalogPayload(env);
-  if (Object.hasOwn(albums, slugify(`${title} ${artist}`)) || Object.values(albums).some((a) => submissionKey(a.title, a.artist) === key)) {
-    throw new HttpError(409, "That album is already in the catalogue: reject this suggestion instead");
+  const inCatalogue = Object.hasOwn(albums, slugify(`${title} ${artist}`))
+    ? slugify(`${title} ${artist}`)
+    : Object.keys(albums).find((slug) => submissionKey(albums[slug].title, albums[slug].artist) === key);
+  if (inCatalogue) {
+    // The corrected album is already in the catalogue: link the suggestion to it, as an
+    // import would, so readers' list entries move to the real album.
+    await env.DB.prepare("UPDATE album_submissions SET title = ?, artist = ?, year = ?, album_slug = ? WHERE id = ?")
+      .bind(albums[inCatalogue].title, albums[inCatalogue].artist, albums[inCatalogue].year ?? year, inCatalogue, id)
+      .run();
+    await completeImport(env, { id, title, artist, album_slug: inCatalogue });
+    return json({ submission: { id, title, artist, year, albumSlug: inCatalogue, status: "imported" }, linked: true });
   }
   const twin = await openSubmissionFor(env, key);
   if (twin && twin.id !== id) throw new HttpError(409, "Another open suggestion already has these details: reject this one instead");

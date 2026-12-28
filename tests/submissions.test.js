@@ -121,8 +121,25 @@ test("an admin can fix a typo in a suggestion, and the approved slug follows it"
 
   assert.equal((await edit(admin, { year: "13" })).status, 400);
   assert.equal((await edit(admin, { artist: "" })).status, 400);
-  // Renaming it to an album already in the catalogue is refused.
-  assert.equal((await edit(admin, { title: "The Kinks", artist: "The Kinks" })).status, 409);
+});
+
+test("correcting a suggestion to an album already in the catalogue links it and moves list entries", async () => {
+  const { DB, alice, call, suggest } = await setup();
+  const admin = await signIn(DB, { id: "a1", handle: "admin", isAdmin: true });
+  const { submission } = await (await suggest(alice, "The Kinks", "The Kincks")).json();
+  await DB.prepare("UPDATE album_submissions SET status = 'approved', album_slug = 'the-kinks-the-kincks' WHERE id = ?").bind(submission.id).run();
+  await DB.prepare("INSERT INTO lists (id, user_id, title, slug, created_at, updated_at) VALUES ('l1', 'u1', 'Mine', 'mine', 0, 0)").run();
+  await DB.prepare("INSERT INTO list_items (list_id, position, submission_id) VALUES ('l1', 1, ?)").bind(submission.id).run();
+
+  const res = await call(admin, "PATCH", `/api/admin/submissions/${submission.id}`, { title: "The Kinks", artist: "The Kinks" });
+  assert.equal(res.status, 200);
+  const body = await res.json();
+  assert.equal(body.linked, true);
+  assert.equal(body.submission.albumSlug, "the-kinks-the-kinks");
+  const sub = await DB.prepare("SELECT status, album_slug FROM album_submissions WHERE id = ?").bind(submission.id).first();
+  assert.deepEqual({ ...sub }, { status: "imported", album_slug: "the-kinks-the-kinks" });
+  const item = await DB.prepare("SELECT album_slug, submission_id FROM list_items WHERE list_id = 'l1'").first();
+  assert.deepEqual({ ...item }, { album_slug: "the-kinks-the-kinks", submission_id: null });
 });
 
 test("a suggestion can't be edited while its import is running or after it is imported", async () => {

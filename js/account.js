@@ -1212,21 +1212,25 @@ function editSubmissionDetails(target, s, onSaved) {
     <input name="artist" required maxlength="150" value="${escapeHtml(s.artist)}" aria-label="Artist" class="${input} min-w-0 flex-1" />
     <input name="year" inputmode="numeric" maxlength="4" value="${escapeHtml(s.year ?? "")}" placeholder="Year" aria-label="Year" class="${input} w-16" />
     <button type="button" data-cancel class="rounded-lg border border-zinc-700 px-3 py-1.5 text-xs font-semibold text-zinc-300 hover:text-white">Cancel</button>
-    <button class="rounded-lg bg-emerald-500/90 px-3 py-1.5 text-xs font-semibold text-black hover:bg-emerald-400">Save</button>`;
+    <button class="rounded-lg bg-emerald-500/90 px-3 py-1.5 text-xs font-semibold text-black hover:bg-emerald-400">Save</button>
+    <p data-edit-error role="alert" class="hidden w-full text-xs text-rose-300"></p>`;
   target.replaceWith(form);
+  const errorEl = form.querySelector("[data-edit-error]");
   form.title.focus();
   form.querySelector("[data-cancel]").addEventListener("click", () => form.replaceWith(target));
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
     try {
-      await api(`/api/admin/submissions/${encodeURIComponent(s.id)}`, {
+      const r = await api(`/api/admin/submissions/${encodeURIComponent(s.id)}`, {
         method: "PATCH",
         body: { title: form.title.value, artist: form.artist.value, year: form.year.value },
       });
-      showToast("Details updated");
+      showToast(r.linked ? `Already in the catalogue: linked to ${r.submission.albumSlug}` : "Details updated");
       onSaved();
     } catch (err) {
-      showToast(err.message);
+      // Shown in the form: a toast is easy to miss, and the form would look unchanged.
+      errorEl.textContent = err.message;
+      errorEl.classList.remove("hidden");
     }
   });
 }
