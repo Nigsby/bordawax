@@ -118,8 +118,13 @@ export function isSameOrigin(request, siteOrigin) {
 }
 
 /** Lower-case, hyphenated slug (matches the albums.json convention). */
+// Letters that NFKD does not split into a base letter plus accent.
+const LIGATURES = { æ: "ae", ø: "o", ß: "ss", œ: "oe", ð: "d", þ: "th", ł: "l", đ: "d" };
+
 export function slugify(text) {
   return String(text)
+    .toLowerCase()
+    .replace(/[æøßœðþłđ]/g, (c) => LIGATURES[c])
     .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()

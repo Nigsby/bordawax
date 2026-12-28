@@ -85,13 +85,19 @@ export async function activeJob(env, submissionId) {
  */
 export async function startImport(env, sub, userId) {
   if (!env.IMPORT_QUEUE) throw new HttpError(503, "The import queue isn't configured");
-  if (await activeJob(env, sub.id)) throw new HttpError(409, "An import is already queued or running for this album");
   const now = Date.now();
+  // One statement, so two approvals at once (a double click, or Approve and Approve all)
+  // can't both queue a job: it inserts nothing if one is already queued or running, or
+  // the suggestion is no longer approved.
   const res = await env.DB.prepare(
-    "INSERT INTO import_jobs (submission_id, slug, status, attempts, created_by, created_at, updated_at) VALUES (?, ?, 'queued', 0, ?, ?, ?)"
+    `INSERT INTO import_jobs (submission_id, slug, status, attempts, created_by, created_at, updated_at)
+     SELECT ?, ?, 'queued', 0, ?, ?, ?
+      WHERE EXISTS (SELECT 1 FROM album_submissions WHERE id = ? AND status = 'approved')
+        AND NOT EXISTS (SELECT 1 FROM import_jobs WHERE submission_id = ? AND (status = 'queued' OR (status = 'running' AND updated_at > ?)))`
   )
-    .bind(sub.id, sub.album_slug, userId, now, now)
+    .bind(sub.id, sub.album_slug, userId, now, now, sub.id, sub.id, now - STALE_RUNNING_MS)
     .run();
+  if (!res.meta.changes) throw new HttpError(409, "An import is already queued or running for this album");
   const id = res.meta.last_row_id;
   try {
     await env.IMPORT_QUEUE.send({ jobId: id });
@@ -235,7 +241,10 @@ async function adminImports(request, env, deps) {
     `SELECT s.id, s.title, s.artist, s.year, s.album_slug, s.genre, s.label, s.status, s.reviewed_at, s.imported_at,
             ${JOB_COLUMNS.map((c) => `j.${c} AS job_${c}`).join(", ")}
        FROM album_submissions s
-       LEFT JOIN import_jobs j ON j.id = (SELECT MAX(id) FROM import_jobs WHERE submission_id = s.id)
+       -- The latest job; once imported, the one that did the import (none if the suggestion was
+       -- linked to an album already in the catalogue), not a failed earlier or duplicate run.
+       LEFT JOIN import_jobs j ON j.id = (SELECT MAX(id) FROM import_jobs
+                                           WHERE submission_id = s.id AND (s.status != 'imported' OR status = 'done'))
       WHERE s.status = 'approved' OR (s.status = 'imported' AND s.imported_at > ?)
       ORDER BY s.reviewed_at`
   )

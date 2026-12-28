@@ -1250,8 +1250,12 @@ async function renderAdminSubmissions(status = "pending") {
     "rounded-lg border border-zinc-800 bg-[#09090b] px-2.5 py-1.5 text-xs text-zinc-100 placeholder-zinc-500 outline-none focus:border-zinc-600";
   const tab = (s, label) =>
     `<button type="button" data-status="${s}" class="rounded-lg px-3 py-1.5 text-xs font-semibold transition ${s === status ? "bg-zinc-800 text-white" : "text-zinc-400 hover:text-white"}">${label}</button>`;
+  // Same as slugify() in src/http.js.
+  const LIGATURES = { æ: "ae", ø: "o", ß: "ss", œ: "oe", ð: "d", þ: "th", ł: "l", đ: "d" };
   const slugGuess = (s) =>
     `${s.title} ${s.artist}`
+      .toLowerCase()
+      .replace(/[æøßœðþłđ]/g, (c) => LIGATURES[c])
       .normalize("NFKD")
       .replace(/[\u0300-\u036f]/g, "")
       .toLowerCase()
@@ -1356,6 +1360,10 @@ async function renderAdminSubmissions(status = "pending") {
 
   /** Approves one card; returns true on success, otherwise shows the error in the card. */
   const approve = async (form) => {
+    // Already being approved (a double click, or Approve during Approve all): don't send twice.
+    if (form.dataset.busy) return null;
+    form.dataset.busy = "1";
+    form.querySelectorAll("button").forEach((b) => (b.disabled = true));
     const article = form.closest("article");
     const errorEl = form.querySelector("[data-approve-error]");
     errorEl.classList.add("hidden");
@@ -1369,6 +1377,8 @@ async function renderAdminSubmissions(status = "pending") {
     } catch (err) {
       errorEl.textContent = err.message;
       errorEl.classList.remove("hidden");
+      delete form.dataset.busy;
+      form.querySelectorAll("button").forEach((b) => (b.disabled = false));
       return null;
     }
   };
@@ -1396,7 +1406,7 @@ async function renderAdminSubmissions(status = "pending") {
 
   document.getElementById("approveAllBtn")?.addEventListener("click", async (e) => {
     const btn = e.currentTarget;
-    const forms = [...cardsEl.querySelectorAll(".approve-form")].filter(ready);
+    const forms = [...cardsEl.querySelectorAll(".approve-form")].filter((f) => ready(f) && !f.dataset.busy);
     const skipped = cardsEl.querySelectorAll(".approve-form").length - forms.length;
     if (!forms.length) return showToast("Fill in genre, label and note on at least one album first");
     btn.disabled = true;

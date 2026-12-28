@@ -32,6 +32,8 @@ test("slugify matches the albums.json convention", () => {
   assert.equal(slugify("What's Going On Marvin Gaye"), "whats-going-on-marvin-gaye");
   assert.equal(slugify("Homogenic Björk"), "homogenic-bjork");
   assert.equal(slugify("Beyoncé Beyoncé"), "beyonce-beyonce");
+  assert.equal(slugify("Ágætis byrjun Sigur Rós"), "agaetis-byrjun-sigur-ros");
+  assert.equal(slugify("Straße Øresund"), "strasse-oresund");
 });
 
 test("autoCapitalize title-cases all-lowercase input and leaves styled text alone", () => {

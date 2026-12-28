@@ -136,6 +136,21 @@ test("approving a submission creates a queued import job and sends it to the que
   assert.equal(list.recentJobs[0].slug, "test-album-test-artist");
 });
 
+test("an imported row shows the job that did the import, not a later failed duplicate", async () => {
+  const { DB, call } = await setup();
+  const now = Date.now();
+  await DB.prepare("UPDATE album_submissions SET status = 'imported', album_slug = 'test-album-test-artist', reviewed_at = ?, imported_at = ? WHERE id = 'sub1'").bind(now, now).run();
+  for (const [status, error] of [["done", null], ["failed", "Submission is imported, not approved"]]) {
+    await DB.prepare("INSERT INTO import_jobs (submission_id, slug, status, attempts, error, created_at, updated_at) VALUES ('sub1', 'test-album-test-artist', ?, 1, ?, ?, ?)")
+      .bind(status, error, now, now)
+      .run();
+  }
+  const list = await (await call("GET", "/api/admin/imports")).json();
+  const row = list.submissions.find((x) => x.id === "sub1");
+  assert.equal(row.job.status, "done");
+  assert.equal(row.job.error, null);
+});
+
 test("import admin routes are admin-only and same-origin", async () => {
   const { env, DB } = await setup();
   const fan = await signIn(DB, { id: "u3", handle: "other", isAdmin: false });
