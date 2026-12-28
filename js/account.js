@@ -1200,7 +1200,8 @@ function renderAdmin(tab = "submissions", arg = "", arg2 = "") {
  * fix a typo in a suggestion before importing (or retrying) it.
  * @param {HTMLElement} target element to replace while editing
  * @param {{ id: string, title: string, artist: string, year?: number | null }} s
- * @param {() => void} onSaved re-render after a successful save
+ * @param {(r: object, restore: () => void) => void} onSaved after a successful save, with the
+ *   API response and a function that puts the original element back (update it first)
  */
 function editSubmissionDetails(target, s, onSaved) {
   const input =
@@ -1226,7 +1227,8 @@ function editSubmissionDetails(target, s, onSaved) {
         body: { title: form.title.value, artist: form.artist.value, year: form.year.value },
       });
       showToast(r.linked ? `Already in the catalogue: linked to ${r.submission.albumSlug}` : "Details updated");
-      onSaved();
+      Object.assign(s, { title: r.submission.title, artist: r.submission.artist, year: r.submission.year });
+      onSaved(r, () => form.replaceWith(target));
     } catch (err) {
       // Shown in the form: a toast is easy to miss, and the form would look unchanged.
       errorEl.textContent = err.message;
@@ -1282,6 +1284,7 @@ async function renderAdminSubmissions(status = "pending") {
                     <button type="button" class="reject-btn rounded-lg border border-zinc-700 px-3 py-1.5 text-xs font-semibold text-zinc-300 hover:border-rose-500/50 hover:text-rose-300">Reject</button>
                     <button class="rounded-lg bg-emerald-500/90 px-3 py-1.5 text-xs font-semibold text-black hover:bg-emerald-400">Approve</button>
                   </div>
+                  <p data-approve-error role="alert" class="hidden text-xs text-rose-300 sm:col-span-2"></p>
                 </form>`
               : `<p class="mt-2 text-[11px] text-zinc-500">${
                   s.album_slug ? `Slug <code class="text-zinc-300">${escapeHtml(s.album_slug)}</code> &middot; ${escapeHtml(s.genre || "")} &middot; ${escapeHtml(s.label || "")}` : ""
@@ -1298,12 +1301,19 @@ async function renderAdminSubmissions(status = "pending") {
         <h3 class="text-base font-bold text-white">Review submissions</h3>
         <p class="mt-1 text-sm text-zinc-400">Approving an album starts its import (cover, tracks and credits, checked and published); follow it under <a href="#/admin/imports" class="text-zinc-200 underline hover:text-white">Imports</a>.</p>
       </div>
+      <div class="flex flex-wrap gap-2">
+      ${
+        status === "pending" && data.submissions.length > 1
+          ? `<button id="approveAllBtn" type="button" class="rounded-xl bg-emerald-500/90 px-3 py-2 text-xs font-semibold text-black hover:bg-emerald-400">Approve all ready</button>`
+          : ""
+      }
       <button id="rebuildCommunityBtn" type="button" class="rounded-xl border border-fuchsia-500/40 bg-fuchsia-500/10 px-3 py-2 text-xs font-semibold text-fuchsia-200 hover:bg-fuchsia-500/20">Rebuild Community now</button>
+      </div>
     </div>
     <div class="mb-3 inline-flex rounded-xl border border-zinc-800 bg-[#09090b] p-1">
       ${tab("pending", "Pending")}${tab("approved", "Approved")}${tab("rejected", "Rejected")}${tab("imported", "Imported")}
     </div>
-    <div class="space-y-3">${cards}</div>`);
+    <div id="submissionCards" class="space-y-3">${cards}</div>`);
 
   view.account.querySelectorAll("[data-status]").forEach((btn) =>
     btn.addEventListener("click", () => renderAdminSubmissions(btn.dataset.status))
@@ -1316,37 +1326,94 @@ async function renderAdminSubmissions(status = "pending") {
       showToast(err.message);
     }
   });
+  // Approving, rejecting or editing one card leaves the others (and anything typed into
+  // them) alone, rather than reloading the list.
+  const cardsEl = document.getElementById("submissionCards");
+  const removeCard = (article) => {
+    article.remove();
+    if (!cardsEl.querySelector("article")) cardsEl.innerHTML = `<p class="text-sm text-zinc-400">Nothing ${escapeHtml(status)}.</p>`;
+    if (cardsEl.querySelectorAll("article").length < 2) document.getElementById("approveAllBtn")?.remove();
+  };
+  const heading = (s) =>
+    `${escapeHtml(s.title)} <span class="font-normal text-zinc-400">&middot; ${escapeHtml(s.artist)}${s.year ? ` &middot; ${escapeHtml(s.year)}` : ""}</span>`;
+
   view.account.querySelectorAll("[data-edit-details]").forEach((btn) => {
     const article = btn.closest("article");
     const s = data.submissions.find((x) => x.id === article.dataset.id);
-    btn.addEventListener("click", () => editSubmissionDetails(article.querySelector("h3"), s, () => renderAdminSubmissions(status)));
+    btn.addEventListener("click", () => {
+      const h3 = article.querySelector("h3");
+      const oldGuess = slugGuess(s);
+      editSubmissionDetails(h3, s, (r, restore) => {
+        if (r.linked) return removeCard(article);
+        h3.innerHTML = heading(s);
+        restore();
+        // Keep the slug in step with the corrected name unless it was typed by hand.
+        const slugInput = article.querySelector(".approve-form")?.albumSlug;
+        if (slugInput && slugInput.value === oldGuess) slugInput.value = slugGuess(s);
+      });
+    });
   });
+
+  /** Approves one card; returns true on success, otherwise shows the error in the card. */
+  const approve = async (form) => {
+    const article = form.closest("article");
+    const errorEl = form.querySelector("[data-approve-error]");
+    errorEl.classList.add("hidden");
+    try {
+      const r = await api(`/api/admin/submissions/${encodeURIComponent(article.dataset.id)}/approve`, {
+        method: "POST",
+        body: { albumSlug: form.albumSlug.value, genre: form.genre.value, label: form.label.value, note: form.note.value },
+      });
+      removeCard(article);
+      return r;
+    } catch (err) {
+      errorEl.textContent = err.message;
+      errorEl.classList.remove("hidden");
+      return null;
+    }
+  };
+  const ready = (form) => form.genre.value && form.label.value.trim() && form.note.value.trim() && form.albumSlug.value.trim();
+
   view.account.querySelectorAll(".approve-form").forEach((form) => {
-    const id = form.closest("article").dataset.id;
+    const article = form.closest("article");
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
-      try {
-        const r = await api(`/api/admin/submissions/${encodeURIComponent(id)}/approve`, {
-          method: "POST",
-          body: { albumSlug: form.albumSlug.value, genre: form.genre.value, label: form.label.value, note: form.note.value },
-        });
-        showToast(r.job ? `Approved as ${r.albumSlug}, import queued` : `Approved as ${r.albumSlug}`);
-        renderAdminSubmissions(status);
-      } catch (err) {
-        showToast(err.message);
-      }
+      const r = await approve(form);
+      if (r) showToast(r.job ? `Approved as ${r.albumSlug}, import queued` : `Approved as ${r.albumSlug}`);
     });
     form.querySelector(".reject-btn").addEventListener("click", async () => {
       const reason = prompt("Reason for rejecting (shown to the submitter):", "");
       if (reason === null) return;
       try {
-        await api(`/api/admin/submissions/${encodeURIComponent(id)}/reject`, { method: "POST", body: { reason } });
+        await api(`/api/admin/submissions/${encodeURIComponent(article.dataset.id)}/reject`, { method: "POST", body: { reason } });
         showToast("Rejected");
-        renderAdminSubmissions(status);
+        removeCard(article);
       } catch (err) {
         showToast(err.message);
       }
     });
+  });
+
+  document.getElementById("approveAllBtn")?.addEventListener("click", async (e) => {
+    const btn = e.currentTarget;
+    const forms = [...cardsEl.querySelectorAll(".approve-form")].filter(ready);
+    const skipped = cardsEl.querySelectorAll(".approve-form").length - forms.length;
+    if (!forms.length) return showToast("Fill in genre, label and note on at least one album first");
+    btn.disabled = true;
+    btn.textContent = `Approving ${forms.length}…`;
+    let approved = 0;
+    // One at a time: each approval queues its own import, and errors stay on their card.
+    for (const form of forms) if (await approve(form)) approved++;
+    const failed = forms.length - approved;
+    showToast(
+      [`Approved ${approved}, imports queued`, failed ? `${failed} failed (see the cards)` : "", skipped ? `${skipped} not filled in` : ""]
+        .filter(Boolean)
+        .join(" · ")
+    );
+    if (btn.isConnected) {
+      btn.disabled = false;
+      btn.textContent = "Approve all ready";
+    }
   });
 }
 
