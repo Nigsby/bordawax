@@ -12,7 +12,7 @@ const LOOKUP_TTL = 24 * 60 * 60;
 
 /**
  * Title for matching: lowercase, accents folded, edition suffixes (" - Remastered 2011",
- * "(Single Version)", "(… Mix)", "[…]") and punctuation removed.
+ * "(Single Version)", "(… Mix)", "(Live 1962)", "[…]") and punctuation removed.
  * @param {string} title
  */
 export function normTitle(title) {
@@ -22,7 +22,7 @@ export function normTitle(title) {
     .toLowerCase()
     .replace(/\s+-\s+.*\b(remaster|remastered|version|mix|edit|mono|stereo|live|demo)\b.*$/, "")
     .replace(/\s*\[[^\]]*\]/g, "")
-    .replace(/\s*\([^)]*\b(remaster|remastered|version|mix|edit|mono|stereo)\b[^)]*\)/g, "")
+    .replace(/\s*\([^)]*\b(remaster|remastered|version|mix|edit|mono|stereo|live)\b[^)]*\)/g, "")
     .replace(/&/g, " and ")
     .replace(/[^\p{L}\p{N}]+/gu, " ")
     .trim();

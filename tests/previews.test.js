@@ -20,6 +20,7 @@ test("normTitle drops remaster and version suffixes", () => {
   assert.equal(normTitle("Hey Jude (Single Version)"), "hey jude");
   assert.equal(normTitle("Rock & Roll [Live]"), "rock and roll");
   assert.equal(normTitle("Café"), "cafe");
+  assert.equal(normTitle("I'll Go Crazy (Live At The Apollo Theater/1962)"), "i ll go crazy");
 });
 
 test("matchPreviews matches by title, then by similar title at the same position", () => {
