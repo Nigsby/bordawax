@@ -929,13 +929,15 @@ export async function getAlbumDetails(album) {
     const cached = localStorage.getItem(cacheKey);
     if (cached) {
       const parsed = JSON.parse(cached);
-      if (parsed && Array.isArray(parsed.tracks)) {
+      // Saved before the album was last edited (e.g. personnel added): fetch it again.
+      const stale = (parsed?.version || 0) !== (album.version || 0);
+      if (parsed && Array.isArray(parsed.tracks) && !stale) {
         const personnel = parsed.personnel || null;
         album.tracks = parsed.tracks;
         album.personnel = personnel;
         return { tracks: parsed.tracks, personnel };
       }
-      if (Array.isArray(parsed)) {
+      if (Array.isArray(parsed) && !album.version) {
         const personnel = album.personnel || null;
         album.tracks = parsed;
         return { tracks: parsed, personnel };
@@ -967,7 +969,7 @@ export async function getAlbumDetails(album) {
     album.personnel = details.personnel;
 
     try {
-      localStorage.setItem(cacheKey, JSON.stringify(details));
+      localStorage.setItem(cacheKey, JSON.stringify({ ...details, version: album.version || 0 }));
     } catch (_) {
       // Ignore quota errors
     }

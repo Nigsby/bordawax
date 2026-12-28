@@ -52,6 +52,7 @@ function createEntry(slug, album = {}) {
     note: album.note || "",
     cover: album.cover || null,
     thumb: album.thumb || null,
+    version: album.version || 0,
     tracks: Array.isArray(album.tracks) ? album.tracks : null,
     personnel: album.personnel || null,
     ranks: Object.fromEntries(LIST_KEYS.map((key) => [key, null])),

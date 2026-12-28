@@ -62,6 +62,7 @@ export async function loadCatalogPayload(env) {
         note: r.note,
         cover: coverUrl(r.cover_key),
         thumb: coverUrl(r.thumb_key),
+        version: r.updated_at || 0, // lets browsers drop cached details after an edit
       };
     }
     payload = { source: "d1", updated: latest ? isoDate(latest) : null, albums };

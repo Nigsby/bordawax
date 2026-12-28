@@ -48,6 +48,7 @@ test("/api/catalog lists visible D1 albums in the albums.json shape with cover U
     note: "A note.",
     cover: "/media/covers/0123456789abcdef.png",
     thumb: null,
+    version: Date.UTC(2026, 11, 20),
   });
 });
 
