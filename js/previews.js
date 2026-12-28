@@ -13,7 +13,6 @@ const PLAY = `<svg viewBox="0 0 16 16" width="10" height="10" fill="currentColor
 const PAUSE = `<svg viewBox="0 0 16 16" width="10" height="10" fill="currentColor" aria-hidden="true"><path d="M4 2h3v12H4zM9 2h3v12H9z"/></svg>`;
 const BUTTON =
   "preview-btn mr-2 inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-zinc-700 text-zinc-300 transition hover:border-[#fa2d48] hover:text-white";
-const LINK = "inline-flex items-center gap-1 rounded-lg border border-zinc-700 px-2.5 py-1 text-[11px] font-semibold text-zinc-300 transition hover:border-zinc-500 hover:text-white";
 
 function player() {
   if (!audio) {
@@ -116,30 +115,31 @@ export async function attachPreviews(list, slug, opts = {}) {
     }
   });
 
+  // Apple's embedded album player, so the whole album plays here: previews for everyone,
+  // full tracks for visitors signed in to Apple Music in this browser.
   const target = opts.linksTarget || list.parentElement;
   target.querySelector("[data-listen-links]")?.remove();
-  const links = document.createElement("div");
-  links.dataset.listenLinks = "";
-  links.className = "mt-3 flex flex-wrap items-center gap-2";
-  const add = (href, label) => {
-    if (!href) return;
-    const a = document.createElement("a");
-    a.href = href;
-    a.target = "_blank";
-    a.rel = "noopener";
-    a.className = LINK;
-    a.textContent = label;
-    links.append(a);
-  };
-  add(data.appleUrl, "Listen on Apple Music ↗");
-  add(data.spotifyUrl, "Listen on Spotify ↗");
-  if ((data.previews || []).some(Boolean)) {
-    const note = document.createElement("span");
-    note.className = "text-[10px] text-zinc-500";
-    note.textContent = "Previews courtesy of Apple Music";
-    links.append(note);
-  }
-  target.append(links);
+  if (!/^\d{5,15}$/.test(String(data.appleId || ""))) return;
+  const wrap = document.createElement("div");
+  wrap.dataset.listenLinks = "";
+  wrap.className = "mt-4";
+  const frame = document.createElement("iframe");
+  frame.src = `https://embed.music.apple.com/gb/album/${data.appleId}?theme=dark`;
+  frame.title = `${opts.albumTitle ? `${opts.albumTitle} on ` : ""}Apple Music`;
+  frame.loading = "lazy";
+  frame.height = "175";
+  frame.className = "block w-full overflow-hidden rounded-xl border-0 bg-transparent";
+  frame.setAttribute("allow", "autoplay *; encrypted-media *; fullscreen *; clipboard-write");
+  frame.setAttribute(
+    "sandbox",
+    "allow-forms allow-popups allow-same-origin allow-scripts allow-storage-access-by-user-activation allow-top-navigation-by-user-activation"
+  );
+  wrap.append(frame);
+  const note = document.createElement("p");
+  note.className = "mt-1 text-[10px] text-zinc-500";
+  note.textContent = "Previews courtesy of Apple Music. Sign in to Apple Music in the player to hear full tracks.";
+  wrap.append(note);
+  target.append(wrap);
 }
 
 // Server-rendered album page: <script type="module" src="/js/previews.js" data-slug="…">.

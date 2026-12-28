@@ -5,3 +5,7 @@ node_modules
 !.dev.vars.example
 .DS_Store
 __pycache__/
+
+# Local credentials, never commit or deploy
+cloudflare_api_token
+secrets/

@@ -108,9 +108,9 @@ export async function getAlbumPreviews(request, env, { slug }, ctx) {
   try {
     const apple = await appleAlbum(row.apple_id, ctx);
     const previews = matchPreviews(JSON.parse(row.tracks_json || "[]"), apple.tracks);
-    return json({ appleUrl: apple.collectionViewUrl || fallbackUrl, spotifyUrl, previews }, 200, headers);
+    return json({ appleId: row.apple_id, appleUrl: apple.collectionViewUrl || fallbackUrl, spotifyUrl, previews }, 200, headers);
   } catch (err) {
     console.log(`Apple previews for ${slug} failed: ${err?.message || err}`);
-    return json({ appleUrl: fallbackUrl, spotifyUrl, previews: [] }, 200, { "Cache-Control": "public, max-age=300" });
+    return json({ appleId: row.apple_id, appleUrl: fallbackUrl, spotifyUrl, previews: [] }, 200, { "Cache-Control": "public, max-age=300" });
   }
 }

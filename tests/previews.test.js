@@ -66,6 +66,7 @@ test("previews API returns matched previews and the Apple album link", async () 
     async () => {
       const body = await (await get()).json();
       assert.equal(body.appleUrl, "https://music.apple.com/gb/album/abbey-road/1441164426");
+      assert.equal(body.appleId, "1441164426");
       assert.deepEqual(body.previews, ["https://audio.example/1.m4a", "https://audio.example/2.m4a"]);
       assert.match(body.spotifyUrl, /^https:\/\/open\.spotify\.com\/search\//);
     }

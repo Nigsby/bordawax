@@ -105,11 +105,11 @@ The Worker renders plain-HTML pages that search engines and link previews can re
 
 ### Track previews
 
-Album pages and the pop-up show a ▶ button on each track that plays Apple's 30-second preview, plus "Listen on Apple Music / Spotify" links. Spotify's API no longer returns previews for new apps, so all audio comes from Apple.
+Album pages and the pop-up show a ▶ button on each track that plays Apple's 30-second preview, and below the tracklist an embedded Apple Music album player (`embed.music.apple.com`), so listening stays on the site: everyone gets previews, and visitors signed in to Apple Music hear full tracks. There are no outbound "Listen on" links. Spotify's API no longer returns previews for new apps, so all audio comes from Apple.
 
 - `GET /api/albums/:slug/previews` looks the album up with the iTunes lookup API (GB store, then US; cached for 24 hours) and matches previews to the tracklist by title, falling back to position. It returns `{appleUrl, spotifyUrl, previews}`, where `previews` has one URL or `null` per track.
 - The Apple album is stored in `albums.apple_id` (migration `0007_apple_music.sql`). New imports record it from the matched cover; `node scripts/backfill_apple_ids.mjs [--remote] [--limit N] [--dry-run]` fills in existing albums and writes a report to `/tmp/bwp/apple-report.md`. Admins can correct it in Admin → Albums ("Apple Music album ID").
-- Albums without an `apple_id` get no ▶ buttons, and their Apple link is a search.
+- Albums without an `apple_id` get no ▶ buttons and no player.
 
 ## Deployment
 
