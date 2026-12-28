@@ -16,6 +16,7 @@ import { handleAlbumPage } from "./pages/album.js";
 import { handleListPage } from "./pages/list.js";
 import { handleSitemap } from "./pages/sitemap.js";
 import { handleApi, rebuildCommunity } from "./routes.js";
+import { handleSecurityTxt } from "./security-txt.js";
 
 export default {
   /**
@@ -33,6 +34,7 @@ export default {
       if (url.pathname.startsWith("/album/")) return handleAlbumPage(request, env);
       if (url.pathname.startsWith("/list/")) return handleListPage(request, env);
       if (url.pathname === "/sitemap.xml") return handleSitemap(env);
+      if (url.pathname === "/.well-known/security.txt") return handleSecurityTxt();
     }
     return env.ASSETS.fetch(request);
   },

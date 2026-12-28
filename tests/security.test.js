@@ -68,3 +68,15 @@ test("IndexNow payload only includes https bordawax.com URLs, deduplicated", asy
   assert.equal(p.host, "bordawax.com");
   assert.equal(p.keyLocation, `https://bordawax.com/${INDEXNOW_KEY}.txt`);
 });
+
+test("security.txt names the contact and an Expires date under a year ahead", async () => {
+  const { default: worker } = await import("../src/worker.js");
+  const res = await worker.fetch(new Request("https://bordawax.com/.well-known/security.txt"), {});
+  assert.equal(res.status, 200);
+  assert.match(res.headers.get("Content-Type"), /^text\/plain/);
+  const body = await res.text();
+  assert.match(body, /^Contact: mailto:security@bordawax\.com$/m);
+  const expires = Date.parse(body.match(/^Expires: (.+)$/m)[1]);
+  const days = (expires - Date.now()) / 86_400_000;
+  assert.ok(days > 150 && days < 365, `${days} days`);
+});
