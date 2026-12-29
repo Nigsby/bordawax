@@ -581,3 +581,10 @@ test("writers: closing a bracket left open by an except-where-noted cut", () => 
     "==Track listing==\n{{Track listing\n| all_writing = [[Modest Mouse]] (Isaac Brock, Eric Judy and Jeremiah Green, except where noted.\n| title1 = Heart Cooks Brain\n| length1 = 4:03\n}}\n";
   assert.equal(w.parsePage(page).tracks[0].writer, "Modest Mouse (Isaac Brock, Eric Judy and Jeremiah Green)");
 });
+
+test("matching folds accents and straightens curly quotes typed in a suggestion", () => {
+  assert.equal(w.norm("Sinéad O'Connor"), w.norm("Sinead O'Connor"));
+  assert.equal(w.norm("Björk"), "bjork");
+  assert.equal(w.straightQuotes("I Do Not Want What I Haven’t Got"), "I Do Not Want What I Haven't Got");
+  assert.equal(w.straightQuotes("“Heroes”"), '"Heroes"');
+});

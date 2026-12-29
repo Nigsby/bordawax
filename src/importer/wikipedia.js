@@ -26,7 +26,17 @@ export class TransientError extends Error {
   }
 }
 
-export const norm = (s) => String(s).toLowerCase().replaceAll("&", "and").replace(/[^a-z0-9]/g, "");
+// Accents are folded ("Sinéad" and "Sinead" match), not dropped ("sinad").
+export const norm = (s) =>
+  String(s)
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .toLowerCase()
+    .replaceAll("&", "and")
+    .replace(/[^a-z0-9]/g, "");
+
+/** Curly quotes typed on phones and Macs ("Haven’t") as Wikipedia's straight ones ("Haven't"). */
+export const straightQuotes = (s) => String(s).replace(/[‘’ʼ]/g, "'").replace(/[“”]/g, '"');
 
 /**
  * GET with polite retries on rate limiting. Returns the body bytes.
@@ -742,7 +752,8 @@ function yearOk(text, album) {
  * @param {{ title: string, artist: string, year?: number | string | null }} album
  */
 export async function resolve(album) {
-  const { title: t, artist: a } = album;
+  // Page titles must match exactly, and Wikipedia uses straight quotes.
+  const [t, a] = [straightQuotes(album.title), straightQuotes(album.artist)];
   const year = Number.parseInt(album.year, 10) || null;
   const named = [...(year ? [`${t} (${year} album)`, `${t} (${year} ${a} album)`] : []), `${t} (${a} album)`, `${t} (album)`, t];
   const ok = (text) => text && infoboxOk(text, album) && yearOk(text, album);
