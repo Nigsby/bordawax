@@ -339,7 +339,7 @@ function publishRankingStructuredData() {
   const data = {
     "@context": "https://schema.org",
     "@type": "ItemList",
-    name: "The Community Consensus Top 100 Albums of All Time",
+    name: "The Consensus Top 100 Albums of All Time",
     description: "Albums ranked by combining the Apple Music, Rolling Stone, Consequence, NME, BBC Radio 2 and Pitchfork readers' album lists with a Borda count.",
     itemListOrder: "https://schema.org/ItemListOrderAscending",
     numberOfItems: albums.length,

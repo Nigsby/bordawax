@@ -105,7 +105,7 @@ export function pageShell(page) {
         <img src="/assets/logo-mark.jpg" alt="Bordawax" width="40" height="40" class="h-10 w-10 shrink-0 rounded-xl shadow-lg shadow-black/50 ring-1 ring-white/10" />
         <span>
           <span class="block text-base font-extrabold tracking-tight text-white sm:text-lg">BORDAWAX</span>
-          <span class="block text-[11px] font-medium uppercase tracking-wider text-zinc-400">The Community Consensus Top 100 Albums</span>
+          <span class="block text-[11px] font-medium uppercase tracking-wider text-zinc-400">Six great-album lists, one consensus</span>
         </span>
       </a>
       <a href="/" class="hidden rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs font-semibold text-zinc-200 transition hover:border-zinc-600 hover:text-white sm:inline-flex">Explore the Top 100</a>
@@ -116,7 +116,7 @@ ${page.body}
   </main>
   <footer class="mt-12 border-t border-zinc-800/80 bg-[#09090b] py-8">
     <div class="mx-auto flex max-w-5xl flex-col items-center justify-between gap-2 px-4 text-xs text-zinc-500 sm:flex-row sm:px-6">
-      <p>Bordawax &middot; The Community Consensus Top 100 Albums of All Time</p>
+      <p>Bordawax &middot; The Consensus Top 100 Albums of All Time</p>
       <p><a href="/list/consensus" class="underline hover:text-zinc-300">Top 100</a> &middot; <a href="/list/apple-music" class="underline hover:text-zinc-300">Apple Music</a> &middot; <a href="/list/rolling-stone" class="underline hover:text-zinc-300">Rolling Stone</a> &middot; <a href="/list/consequence" class="underline hover:text-zinc-300">Consequence</a> &middot; <a href="/list/nme" class="underline hover:text-zinc-300">NME</a> &middot; <a href="/list/bbc-radio-2" class="underline hover:text-zinc-300">BBC Radio 2</a> &middot; <a href="/list/pitchfork-readers" class="underline hover:text-zinc-300">Pitchfork Readers</a> &middot; <a href="/best" class="underline hover:text-zinc-300">Browse</a> &middot; <a href="/blog" class="underline hover:text-zinc-300">Blog</a> &middot; <a href="/privacy" class="underline hover:text-zinc-300">Privacy</a></p>
     </div>
   </footer>
