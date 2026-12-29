@@ -181,6 +181,10 @@ npm run db:migrate:remote   # production: note a Time Travel bookmark first (wra
 
 `0007_apple_music.sql` adds the nullable `albums.apple_id` column for track previews; apply it, then run `node scripts/backfill_apple_ids.mjs --remote`.
 
+### Analytics
+
+Cloudflare Web Analytics (cookie-free; dashboard: Analytics & Logs → Web Analytics) is on with **automatic setup**: Cloudflare injects its beacon into every HTML page at the edge, including the Worker's album and list pages, and the beacon reports to `/cdn-cgi/rum` on the site itself. There is no snippet in the code. Keep HTML responses free of `Cache-Control: no-transform`, which stops the injection, and if a Content Security Policy is ever added, allow `https://static.cloudflareinsights.com` in `script-src`. The privacy page describes it.
+
 ### Catalogue backups
 
 Every night at 03:30 UTC (second cron in `wrangler.jsonc`, `src/backup.js`) the Worker writes every `albums` row, hidden ones included, as gzipped JSON to the R2 bucket at `backups/catalog/<YYYY-MM-DD>.json.gz`, keeping 30 days. Covers need no copy: their keys are content-hashed and never overwritten. Backups are not publicly served. To restore (upserts the backed-up rows; albums added since are left alone):
