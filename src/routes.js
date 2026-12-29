@@ -501,6 +501,24 @@ async function getMySubmissions(request, env) {
 
 // --- Admin review (signed-in admin) ---
 
+/**
+ * GET /api/admin/attention: what's waiting for an admin, for the badge shown after sign-in.
+ * Comments count until an admin deletes or restores them (which sets reviewed_at); a new
+ * report after that review counts again.
+ */
+async function adminAttention(request, env) {
+  await requireAdmin(request, env);
+  const [subs, comments] = await Promise.all([
+    env.DB.prepare("SELECT COUNT(*) AS n FROM album_submissions WHERE status = 'pending'").first(),
+    env.DB.prepare(
+      `SELECT COUNT(*) AS n FROM comments c
+        WHERE c.deleted_at IS NULL AND c.report_count > 0
+          AND (c.reviewed_at IS NULL OR EXISTS (SELECT 1 FROM comment_reports r WHERE r.comment_id = c.id AND r.created_at > c.reviewed_at))`
+    ).first(),
+  ]);
+  return json({ pendingSubmissions: subs?.n || 0, reportedComments: comments?.n || 0 }, 200, { "Cache-Control": "no-store" });
+}
+
 async function adminListSubmissions(request, env) {
   await requireAdmin(request, env);
   const status = new URL(request.url).searchParams.get("status") || "pending";
@@ -753,6 +771,7 @@ const ROUTES = [
   ["GET", "/api/u/:handle/:slug", getPublicList],
   ["GET", "/api/submissions", getMySubmissions],
   ["POST", "/api/submissions", createSubmission],
+  ["GET", "/api/admin/attention", adminAttention],
   ["GET", "/api/admin/submissions", adminListSubmissions],
   ["POST", "/api/admin/submissions/:id/approve", adminApprove],
   ["POST", "/api/admin/submissions/:id/reject", adminReject],

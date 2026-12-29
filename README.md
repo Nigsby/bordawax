@@ -144,6 +144,8 @@ Admins (`users.is_admin = 1`) get **Admin** in the account menu, `#/admin/<tab>`
 - **Comments**: recent or reported (`#/admin/comments/reported`); remove with a reason, restore, or keep (mark reviewed).
 - **Users**: search by handle or name (`#/admin/users/<query>`), see comment counts and recent comments, block or unblock commenting.
 
+
+When an admin signs in, the account button and the Admin menu item show a red count of what's waiting: album suggestions awaiting approval and reported comments not yet reviewed (deleting or restoring a comment reviews it; a new report after that counts again). The Submissions and Comments tabs show their own counts, the first sign-in of a session also says so in a message, and the counts update as items are dealt with (`GET /api/admin/attention`).
 ### Secrets
 
 Set each with `npx wrangler secret put <NAME>` (local values go in `.dev.vars`; see `.dev.vars.example`):

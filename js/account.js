@@ -24,6 +24,7 @@ const account = {
   lists: null, // cached GET /api/lists result
   minLength: 25,
   onOpenAlbum: null,
+  attention: null, // admins: { pendingSubmissions, reportedComments } from /api/admin/attention
 };
 
 const view = {
@@ -224,6 +225,7 @@ async function refreshSession(nextHash) {
   account.user = me.user;
   listsChanged();
   renderAccountArea();
+  refreshAttention({ announce: true });
   sessionListeners.forEach((cb) => cb());
   if (nextHash && location.hash !== nextHash) location.hash = nextHash;
   else route();
@@ -416,6 +418,54 @@ async function loadLists(force = false) {
 // Header account menu
 // ---------------------------------------------------------------------------
 
+const ATTENTION_SEEN = "bordawax_admin_attention_seen";
+
+/** Total items waiting for an admin (0 for everyone else). */
+function attentionTotal() {
+  const a = account.attention;
+  return a ? a.pendingSubmissions + a.reportedComments : 0;
+}
+
+/** Red count badge, or "" for 0. */
+function countBadge(n, extra = "") {
+  return n ? `<span class="inline-flex min-w-[1.1rem] items-center justify-center rounded-full bg-[#fa2d48] px-1 text-[10px] font-bold leading-4 text-white ${extra}">${n > 99 ? "99+" : n}</span>` : "";
+}
+
+/**
+ * Admins: fetches what's waiting (pending suggestions, reported comments), updates the
+ * menu badge and tabs and, the first time the counts are seen this session, says so.
+ * @param {{ announce?: boolean }} [opts]
+ */
+async function refreshAttention({ announce = false } = {}) {
+  if (!account.user?.isAdmin) {
+    account.attention = null;
+    return;
+  }
+  try {
+    account.attention = await api("/api/admin/attention");
+  } catch (_) {
+    return;
+  }
+  renderAccountArea();
+  document.querySelectorAll("[data-admin-tab-count]").forEach((el) => {
+    const n = el.dataset.adminTabCount === "submissions" ? account.attention.pendingSubmissions : account.attention.reportedComments;
+    el.innerHTML = countBadge(n, "ml-1");
+  });
+  if (!announce || !attentionTotal()) return;
+  // Once per browser session, and again if something new has come in since.
+  const key = `${account.attention.pendingSubmissions}/${account.attention.reportedComments}`;
+  try {
+    if (sessionStorage.getItem(ATTENTION_SEEN) === key) return;
+    sessionStorage.setItem(ATTENTION_SEEN, key);
+  } catch (_) {}
+  const { pendingSubmissions: p, reportedComments: c } = account.attention;
+  showToast(
+    [p ? `${p} album suggestion${p === 1 ? "" : "s"} awaiting approval` : "", c ? `${c} reported comment${c === 1 ? "" : "s"} to review` : ""]
+      .filter(Boolean)
+      .join(" · ") + ". Open Admin to deal with them."
+  );
+}
+
 function renderAccountArea() {
   if (!account.available) {
     view.area.innerHTML = "";
@@ -436,11 +486,12 @@ function renderAccountArea() {
       ? `<img src="${escapeHtml(u.avatarUrl)}" alt="" class="h-5 w-5 rounded-full object-cover" referrerpolicy="no-referrer" />`
       : `<span class="flex h-5 w-5 items-center justify-center rounded-full bg-zinc-700 text-[10px] font-bold">${escapeHtml(u.name.slice(0, 1).toUpperCase())}</span>`;
     const item = "block rounded-lg px-2.5 py-2 text-xs font-semibold text-zinc-200 transition hover:bg-zinc-800 hover:text-white";
-    view.area.innerHTML = `<button id="accountMenuBtn" type="button" class="${btn}" aria-haspopup="true" aria-expanded="false">${avatar}<span class="hidden max-w-[10rem] truncate sm:inline">${escapeHtml(u.name)}</span></button>
+    const waiting = attentionTotal();
+    view.area.innerHTML = `<button id="accountMenuBtn" type="button" class="${btn} relative" aria-haspopup="true" aria-expanded="false"${waiting ? ` aria-label="${escapeHtml(u.name)}: ${waiting} admin item${waiting === 1 ? "" : "s"} waiting"` : ""}>${avatar}<span class="hidden max-w-[10rem] truncate sm:inline">${escapeHtml(u.name)}</span>${countBadge(waiting, "absolute -right-1.5 -top-1.5")}</button>
       <div id="accountMenu" class="${menu}">
         <a href="#/my-lists" class="${item}">My Lists</a>
         <a href="#/account" class="${item}">Account</a>
-        ${u.isAdmin ? `<a href="#/admin" class="${item}">Admin</a>` : ""}
+        ${u.isAdmin ? `<a href="#/admin" class="${item} flex items-center justify-between">Admin ${countBadge(waiting)}</a>` : ""}
         <button id="signOutBtn" type="button" class="${item} w-full text-left">Sign out</button>
       </div>`;
     document.getElementById("signOutBtn").addEventListener("click", async () => {
@@ -1166,9 +1217,15 @@ const ADMIN_TABS = [
 
 /** Shows an admin page with the tab bar above it. */
 function showAdminView(active, html) {
+  const tabCount = (key) => {
+    if (key !== "submissions" && key !== "comments") return "";
+    const a = account.attention;
+    const n = a ? (key === "submissions" ? a.pendingSubmissions : a.reportedComments) : 0;
+    return `<span data-admin-tab-count="${key}">${countBadge(n, "ml-1")}</span>`;
+  };
   const tabs = ADMIN_TABS.map(
     ([key, label]) =>
-      `<a href="#/admin/${key}" data-admin-tab="${key}" class="rounded-lg px-3 py-1.5 text-xs font-semibold transition ${key === active ? "bg-zinc-800 text-white" : "text-zinc-400 hover:text-white"}">${label}</a>`
+      `<a href="#/admin/${key === "comments" && account.attention?.reportedComments ? "comments/reported" : key}" data-admin-tab="${key}" class="inline-flex items-center rounded-lg px-3 py-1.5 text-xs font-semibold transition ${key === active ? "bg-zinc-800 text-white" : "text-zinc-400 hover:text-white"}">${label}${tabCount(key)}</a>`
   ).join("");
   showAccountView(`
     <div class="mb-4 flex flex-wrap items-center justify-between gap-3">
@@ -1188,6 +1245,7 @@ function showAdminView(active, html) {
 function renderAdmin(tab = "submissions", arg = "", arg2 = "") {
   if (!account.user) return requireSignInView("Admin");
   if (!account.user.isAdmin) return showAccountView(panel(`<p class="text-sm text-zinc-400">Only the site admin can see this page.</p>`));
+  refreshAttention();
   if (tab === "imports") return renderAdminImports();
   if (tab === "albums") return arg === "q" ? renderAdminAlbums(arg2 || "") : arg ? renderAdminAlbumEditor(arg) : renderAdminAlbums();
   if (tab === "comments") return renderAdminComments(arg === "reported" ? "reported" : "recent");
@@ -1373,6 +1431,7 @@ async function renderAdminSubmissions(status = "pending") {
         body: { albumSlug: form.albumSlug.value, genre: form.genre.value, label: form.label.value, note: form.note.value },
       });
       removeCard(article);
+      refreshAttention();
       return r;
     } catch (err) {
       errorEl.textContent = err.message;
@@ -1398,6 +1457,7 @@ async function renderAdminSubmissions(status = "pending") {
         await api(`/api/admin/submissions/${encodeURIComponent(article.dataset.id)}/reject`, { method: "POST", body: { reason } });
         showToast("Rejected");
         removeCard(article);
+        refreshAttention();
       } catch (err) {
         showToast(err.message);
       }
@@ -1603,6 +1663,7 @@ function bindAdminCommentActions(root, reload) {
           await api(`/api/admin/comments/${encodeURIComponent(id)}/restore`, { method: "POST" });
           showToast("Comment restored");
         }
+        refreshAttention();
         reload();
       } catch (err) {
         showToast(err.message);
@@ -2443,6 +2504,7 @@ export async function initAccount({ onOpenAlbum } = {}) {
   }
   renderAccountArea();
   refreshListBadge();
+  refreshAttention({ announce: true });
   window.addEventListener("hashchange", () => {
     closeListPicker();
     route();
