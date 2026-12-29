@@ -46,7 +46,8 @@
   <link rel="stylesheet" href="./styles/main.css" />
   <link rel="stylesheet" href="./styles/tailwind.css" />
 </head>
-<body class="min-h-screen antialiased selection:bg-[#fa2d48] selection:text-white">
+<body class="min-h-screen antialiased selection:bg-[#d91c37] selection:text-white">
+  <a href="#albums" data-jump="albums" class="skip-link">Skip to the albums</a>
 
   <!-- Sticky Top Navigation & Global Actions -->
   <header class="sticky top-0 z-40 border-b border-zinc-800/80 bg-[#09090b]/85 backdrop-blur-xl">
@@ -56,7 +57,7 @@
         <!-- Logo mark: the record from assets/logo.jpeg (full logo with wordmark) -->
         <img src="./assets/logo-mark.jpg" alt="Bordawax" width="40" height="40" class="h-10 w-10 shrink-0 rounded-xl shadow-lg shadow-black/50 ring-1 ring-white/10" />
         <div>
-          <h1 class="text-base font-extrabold tracking-tight text-white sm:text-lg">BORDAWAX</h1>
+          <p class="text-base font-extrabold tracking-tight text-white sm:text-lg">BORDAWAX</p>
           <p class="text-[11px] font-medium uppercase tracking-wider text-zinc-400">Six great-album lists, one consensus</p>
         </div>
       </a>
@@ -67,7 +68,8 @@
           <button id="searchJumpBtn" type="button" class="header-icon" aria-label="Search albums" title="Search albums (press / or &#8984;K)">
             <svg class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"></circle><path d="m20.5 20.5-4.2-4.2"></path></svg>
           </button>
-          <a id="myListsBtn" href="#/my-lists" class="header-pill" aria-label="My Lists" title="My Lists">
+          <a id="myListsBtn" href="#/my-lists" class="header-pill" title="My Lists">
+            <span class="sr-only">My Lists:</span>
             <svg class="h-[18px] w-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h12M3 12h12M3 18h8M18 15v6M15 18h6"></path></svg>
             <span id="myListsCount" class="list-count is-empty">0 Lists</span>
           </a>
@@ -84,23 +86,37 @@
   <!-- Main Workspace -->
   <main id="archiveView" class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
 
+    <!-- Intro for first-time visitors: what the site is, and where to start -->
+    <section id="intro" class="mb-6" aria-labelledby="introHeading">
+      <h1 id="introHeading" class="text-2xl font-black tracking-tight text-white sm:text-4xl">The Consensus Top 100 Albums of All Time</h1>
+      <p class="mt-2 max-w-3xl text-sm leading-relaxed text-zinc-300 sm:text-base">Six well-known &ldquo;greatest albums&rdquo; lists, from Apple Music, Rolling Stone, Consequence, NME, BBC Radio 2 and Pitchfork readers, combined into one ranking. Each album earns points for how high it places on each list, so the records most lists agree on rise to the top.</p>
+      <div class="mt-4 flex flex-wrap items-center gap-2">
+        <a href="#albums" data-jump="albums" class="inline-flex items-center gap-2 rounded-xl bg-[#d91c37] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#c01831]">See the Top 100
+          <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"></path></svg>
+        </a>
+        <button id="introHowBtn" type="button" class="rounded-xl border border-zinc-700 px-4 py-2.5 text-sm font-semibold text-zinc-200 transition hover:border-zinc-500 hover:text-white">How it&rsquo;s ranked</button>
+      </div>
+      <p class="mt-3 hidden text-xs text-zinc-400 sm:block">Pick one list below to see it on its own, or open any album for its rankings, tracklist and previews.</p>
+    </section>
+
     <!-- Canonical List Switcher Bar -->
     <section class="mb-6">
-      <div id="listTabs" class="flex flex-wrap items-center gap-2 rounded-2xl border border-zinc-800/80 bg-[#121216] p-2">
+      <!-- One scrolling row on phones (so the albums stay near the top), wrapping from sm up -->
+      <div id="listTabs" role="group" aria-label="Choose a list" class="flex items-center gap-2 overflow-x-auto rounded-2xl border border-zinc-800/80 bg-[#121216] p-2 sm:flex-wrap">
         <!-- Populated from LIST_META by js/ui.js -->
       </div>
     </section>
 
     <!-- Collapsible Stats & Methodology Panel -->
     <section class="mb-6">
-      <button id="insightsToggle" type="button" aria-expanded="true" aria-controls="insightsBody" class="flex w-full items-center justify-between rounded-xl border border-zinc-800/80 bg-[#121216] px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-zinc-400 transition hover:border-zinc-700 hover:text-white">
+      <button id="insightsToggle" type="button" aria-expanded="false" aria-controls="insightsBody" class="flex w-full items-center justify-between rounded-xl border border-zinc-800/80 bg-[#121216] px-4 py-2.5 text-xs font-semibold uppercase tracking-wider text-zinc-400 transition hover:border-zinc-700 hover:text-white">
         <span>Stats &amp; Methodology</span>
         <svg id="insightsChevron" class="h-4 w-4 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <polyline points="6 9 12 15 18 9"></polyline>
         </svg>
       </button>
 
-      <div id="insightsBody" class="mt-3 space-y-3">
+      <div id="insightsBody" class="mt-3 hidden space-y-3">
     <!-- Summary Stats Bar -->
     <section id="statsSection" class="grid grid-cols-1 gap-3 sm:grid-cols-2">
       <div class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-4">
@@ -159,7 +175,8 @@
       </div>
     </section>
 
-    <!-- Search, Filters, Sort & View Switcher -->
+    <!-- Search, Filters, Sort & View Switcher (target of the skip link and "See the Top 100") -->
+    <h2 id="albums" tabindex="-1" class="sr-only scroll-mt-24">Albums</h2>
     <section class="mb-6 rounded-2xl border border-zinc-800/80 bg-[#121216] p-3.5 sm:p-4">
       <div class="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
         <!-- Search Input -->
@@ -185,7 +202,7 @@
         <!-- Dropdown Filters & View Switcher -->
         <div class="flex flex-wrap items-center gap-2">
           <!-- Decade Filter -->
-          <select id="decadeFilter" class="rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2.5 text-xs font-medium text-zinc-200 outline-none transition focus:border-[#fa2d48]/70 sm:text-sm">
+          <select id="decadeFilter" aria-label="Filter by decade" class="rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2.5 text-xs font-medium text-zinc-200 outline-none transition focus:border-[#fa2d48]/70 sm:text-sm">
             <option value="all">All Decades</option>
             <option value="1950s">1950s</option>
             <option value="1960s">1960s</option>
@@ -198,12 +215,12 @@
           </select>
 
           <!-- Genre Filter (populated by js/ui.js) -->
-          <select id="genreFilter" class="rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2.5 text-xs font-medium text-zinc-200 outline-none transition focus:border-[#fa2d48]/70 sm:text-sm">
+          <select id="genreFilter" aria-label="Filter by genre" class="rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2.5 text-xs font-medium text-zinc-200 outline-none transition focus:border-[#fa2d48]/70 sm:text-sm">
             <option value="all">All Genres</option>
           </select>
 
           <!-- Sort Select -->
-          <select id="sortSelect" class="rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2.5 text-xs font-medium text-zinc-200 outline-none transition focus:border-[#fa2d48]/70 sm:text-sm">
+          <select id="sortSelect" aria-label="Sort albums by" class="rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2.5 text-xs font-medium text-zinc-200 outline-none transition focus:border-[#fa2d48]/70 sm:text-sm">
             <option value="rank-asc">Rank: 1 &ndash; 100</option>
             <option value="rank-desc">Rank: 100 &ndash; 1</option>
             <option value="consensus-desc">Consensus Score</option>
@@ -322,7 +339,7 @@
   <div id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-3 backdrop-blur-sm sm:p-4">
     <div id="detailModalContent" class="relative max-h-[92vh] w-full max-w-2xl overflow-y-auto rounded-3xl border border-zinc-800 bg-[#121216] shadow-2xl animate-fade-in">
       <!-- Close Button -->
-      <button id="closeDetailBtn" class="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full border border-white/30 bg-black/70 text-white shadow-lg backdrop-blur transition hover:border-white hover:bg-white hover:text-black focus:outline-none focus-visible:ring-2 focus-visible:ring-white" aria-label="Close modal">
+      <button id="closeDetailBtn" class="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full border border-white/30 bg-black/70 text-white shadow-lg backdrop-blur transition hover:border-white hover:bg-white hover:text-black focus:outline-none focus-visible:ring-2 focus-visible:ring-white" aria-label="Close album details">
         <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
           <line x1="18" y1="6" x2="6" y2="18"></line>
           <line x1="6" y1="6" x2="18" y2="18"></line>
@@ -416,7 +433,7 @@
             <span id="modalTrackCount" class="text-[11px] text-zinc-400">&mdash;</span>
           </div>
           <div class="relative border-y border-zinc-800">
-            <ol id="modalTrackList" class="max-h-64 space-y-0.5 overflow-y-auto py-1.5 pr-1 text-xs text-zinc-300">
+            <ol id="modalTrackList" tabindex="0" aria-label="Tracklist" class="max-h-64 space-y-0.5 overflow-y-auto py-1.5 pr-1 text-xs text-zinc-300">
               <li class="text-zinc-500">Select an album to view tracks.</li>
             </ol>
             <div id="modalTrackFade" class="pointer-events-none absolute inset-x-0 bottom-0 hidden h-8 bg-gradient-to-t from-[#121216] to-transparent"></div>

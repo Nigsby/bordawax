@@ -145,7 +145,7 @@ const authInput =
   "mt-1 w-full rounded-xl border border-white/20 bg-[#0f1013] px-3 py-2 text-sm text-white placeholder-zinc-500 outline-none transition focus:border-[#fa2d48]/70 focus:ring-2 focus:ring-[#fa2d48]/25";
 const authLabel = "block text-[11px] font-semibold text-zinc-300";
 const authSubmit =
-  "w-full rounded-xl bg-[#fa2d48] px-3.5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-rose-950/40 transition hover:bg-[#e0223d] disabled:opacity-50";
+  "w-full rounded-xl bg-[#d91c37] px-3.5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-rose-950/40 transition hover:bg-[#c01831] disabled:opacity-50";
 const oauthPill =
   "flex items-center justify-center gap-2.5 rounded-full border border-white/15 bg-white/[0.03] px-4 py-2 text-xs font-semibold text-zinc-100 transition hover:border-white/30 hover:bg-white/[0.07]";
 
@@ -400,7 +400,6 @@ export function refreshListBadge() {
     if (lists || !albums) parts.push(plural(lists, "List"));
     label.textContent = parts.join(" · ");
     label.classList.toggle("is-empty", !albums && !lists);
-    link.setAttribute("aria-label", `My Lists (${parts.join(", ")})`);
   }, 150);
 }
 
@@ -428,7 +427,7 @@ function attentionTotal() {
 
 /** Red count badge, or "" for 0. */
 function countBadge(n, extra = "") {
-  return n ? `<span class="inline-flex min-w-[1.1rem] items-center justify-center rounded-full bg-[#fa2d48] px-1 text-[10px] font-bold leading-4 text-white ${extra}">${n > 99 ? "99+" : n}</span>` : "";
+  return n ? `<span class="inline-flex min-w-[1.1rem] items-center justify-center rounded-full bg-[#d91c37] px-1 text-[10px] font-bold leading-4 text-white ${extra}">${n > 99 ? "99+" : n}</span>` : "";
 }
 
 /**
@@ -667,7 +666,7 @@ async function renderMyLists() {
     ${panel(
       `<form id="newListForm" class="flex flex-col gap-2 sm:flex-row">
         <input id="newListTitle" maxlength="80" required placeholder="New list title, e.g. Desert Island Discs" class="flex-1 rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2 text-sm text-zinc-100 placeholder-zinc-500 outline-none focus:border-zinc-600" />
-        <button class="rounded-xl bg-[#fa2d48] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#e0223d]">Create list</button>
+        <button class="rounded-xl bg-[#d91c37] px-4 py-2 text-sm font-semibold text-white transition hover:bg-[#c01831]">Create list</button>
       </form>`,
       "mt-4"
     )}`);

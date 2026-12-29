@@ -98,7 +98,7 @@ export function pageShell(page) {
   <link rel="stylesheet" href="/styles/main.css" />
   <link rel="stylesheet" href="/styles/tailwind.css" />
 </head>
-<body class="min-h-screen antialiased selection:bg-[#fa2d48] selection:text-white">
+<body class="min-h-screen antialiased selection:bg-[#d91c37] selection:text-white">
   <header class="sticky top-0 z-40 border-b border-zinc-800/80 bg-[#09090b]/85 backdrop-blur-xl">
     <div class="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
       <a href="/" class="flex items-center gap-3">

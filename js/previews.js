@@ -37,7 +37,7 @@ function setState(entry, playing) {
   const { button, row, title } = entry;
   button.innerHTML = playing ? PAUSE : PLAY;
   button.classList.toggle("border-[#fa2d48]", playing);
-  button.classList.toggle("bg-[#fa2d48]", playing);
+  button.classList.toggle("bg-[#d91c37]", playing);
   button.classList.toggle("text-white", playing);
   button.setAttribute("aria-pressed", playing ? "true" : "false");
   button.setAttribute("aria-label", `${playing ? "Pause" : "Play"} 30-second preview of ${title}`);

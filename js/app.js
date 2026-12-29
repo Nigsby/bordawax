@@ -65,6 +65,8 @@ export const state = {
 };
 
 const INSIGHTS_COLLAPSED_KEY = "bordawax_insights_collapsed";
+// Scroll behaviour that honours the system "reduce motion" setting.
+const scrollMotion = () => (matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth");
 
 /**
  * Recomputes Borda consensus scores using current weights and renders the view.
@@ -180,14 +182,14 @@ function bindEvents() {
     if (state.page > 1) {
       state.page -= 1;
       rerender();
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo({ top: 0, behavior: scrollMotion() });
     }
   });
 
   el.nextPageBtn?.addEventListener("click", () => {
     state.page += 1;
     rerender();
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    window.scrollTo({ top: 0, behavior: scrollMotion() });
   });
 
   // Delegated card/row clicks for the detail modal
@@ -265,10 +267,11 @@ function bindEvents() {
     rerender();
   });
 
-  // Collapsible stats & methodology panel (state persisted across visits)
-  let insightsCollapsed = false;
+  // Collapsible stats & methodology panel (state persisted across visits). Folded by default so a
+  // first-time visitor sees the albums straight away; it stays open for anyone who has opened it.
+  let insightsCollapsed = true;
   try {
-    insightsCollapsed = localStorage.getItem(INSIGHTS_COLLAPSED_KEY) === "1";
+    insightsCollapsed = localStorage.getItem(INSIGHTS_COLLAPSED_KEY) !== "0";
   } catch (_) {}
   setInsightsCollapsed(insightsCollapsed);
   const saveInsightsCollapsed = () => {
@@ -293,19 +296,31 @@ function bindEvents() {
   };
   const jumpToSearch = () =>
     onArchive(() => {
-      document.getElementById("searchBox").scrollIntoView({ behavior: "smooth", block: "start" });
+      document.getElementById("searchBox").scrollIntoView({ behavior: scrollMotion(), block: "start" });
       el.searchInput.focus({ preventScroll: true });
       el.searchInput.select();
     });
   document.getElementById("searchJumpBtn").addEventListener("click", jumpToSearch);
-  document.getElementById("infoBtn").addEventListener("click", () =>
+  const showMethodology = () =>
     onArchive(() => {
       if (insightsCollapsed) {
         insightsCollapsed = false;
         setInsightsCollapsed(false);
         saveInsightsCollapsed();
       }
-      document.getElementById("methodologySection").scrollIntoView({ behavior: "smooth", block: "start" });
+      document.getElementById("methodologySection").scrollIntoView({ behavior: scrollMotion(), block: "start" });
+    });
+  document.getElementById("infoBtn").addEventListener("click", showMethodology);
+  document.getElementById("introHowBtn").addEventListener("click", showMethodology);
+  // Skip link and "See the Top 100": scroll to the albums and move keyboard focus there too.
+  document.querySelectorAll('[data-jump="albums"]').forEach((link) =>
+    link.addEventListener("click", (e) => {
+      e.preventDefault();
+      onArchive(() => {
+        const target = document.getElementById("albums");
+        target.scrollIntoView({ behavior: scrollMotion(), block: "start" });
+        target.focus({ preventScroll: true });
+      });
     })
   );
   // "/" or Cmd/Ctrl+K jumps to search from anywhere (but "/" still types normally inside a field).

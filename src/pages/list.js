@@ -158,7 +158,7 @@ export function listBody(view) {
         <h1 class="text-2xl font-black tracking-tight text-white sm:text-3xl">${escapeHtml(listHeading(view))}</h1>
         <p class="mt-3 text-sm leading-relaxed text-zinc-300">${intro(view)}</p>
         <div class="mt-4 flex flex-wrap gap-2">
-          <a href="/" class="rounded-xl bg-[#fa2d48] px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-[#e0223d]">Explore it in the archive</a>
+          <a href="/" class="rounded-xl bg-[#d91c37] px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-[#c01831]">Explore it in the archive</a>
           ${view.key === "consensus" ? `<a href="/#methodologySection" class="rounded-xl border border-zinc-700 px-3.5 py-2 text-xs font-semibold text-zinc-200 transition hover:text-white">How the ranking works</a>` : ""}
         </div>
       </section>

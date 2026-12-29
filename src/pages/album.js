@@ -267,7 +267,7 @@ export function albumBody(view, tracksDoc, comments) {
           ${album.note ? `<p class="mt-4 text-sm leading-relaxed text-zinc-300">${escapeHtml(album.note)}</p>` : ""}
           ${summary.length ? `<p class="mt-3 text-sm leading-relaxed text-zinc-400">${summary.map(escapeHtml).join(" ")}</p>` : ""}
           <div class="mt-5 flex flex-wrap gap-2">
-            <a href="${deepLink}" class="rounded-xl bg-[#fa2d48] px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-[#e0223d]">Open in the archive</a>
+            <a href="${deepLink}" class="rounded-xl bg-[#d91c37] px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-[#c01831]">Open in the archive</a>
             <a href="/" class="rounded-xl border border-zinc-700 px-3.5 py-2 text-xs font-semibold text-zinc-200 transition hover:text-white">See the full Top 100</a>
           </div>
         </div>
@@ -352,7 +352,7 @@ function notFoundPage(slug) {
     body: `    <section class="rounded-2xl border border-zinc-800/80 bg-[#121216] p-6 text-center">
       <h1 class="text-xl font-black text-white">Album not found</h1>
       <p class="mt-2 text-sm text-zinc-400">There's no album at this address in the Bordawax catalogue.</p>
-      <a href="/" class="mt-4 inline-block rounded-xl bg-[#fa2d48] px-3.5 py-2 text-xs font-semibold text-white">See the Top 100</a>
+      <a href="/" class="mt-4 inline-block rounded-xl bg-[#d91c37] px-3.5 py-2 text-xs font-semibold text-white">See the Top 100</a>
     </section>`,
   });
 }

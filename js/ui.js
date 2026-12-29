@@ -180,7 +180,7 @@ export function syncWeightUI(state) {
  */
 export function buildListControls() {
   const tabBase =
-    "list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm";
+    "list-tab flex-none min-w-[140px] sm:flex-1 whitespace-nowrap rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:whitespace-normal sm:text-sm";
   LIST_META.consensus.badge = `All ${LIST_KEYS.length} Lists`;
   el.listTabs.innerHTML = [
     `<button data-list="consensus" class="${tabBase} ${LIST_META.consensus.tabIdle}">
@@ -326,7 +326,7 @@ function updateMetadata(state, filteredList, isFiltered, callbacks = {}) {
     (d) => `
       <button data-decade="${d}" class="decade-pill inline-flex items-center justify-between gap-1.5 rounded-lg border border-zinc-800 bg-[#09090b] px-2.5 py-1 text-xs transition hover:border-[#fa2d48]/60 hover:text-white">
         <span class="font-semibold text-zinc-300">${d}</span>
-        <span class="rounded bg-zinc-800 px-1.5 py-0.5 text-[10px] font-bold text-[#fa2d48]">${decadeCounts[d]}</span>
+        <span class="rounded bg-zinc-800 px-1.5 py-0.5 text-[10px] font-bold text-[#fc5a6e]">${decadeCounts[d]}</span>
       </button>
     `
   ).join("");
@@ -417,9 +417,10 @@ export function renderAll(state, callbacks = {}) {
   el.listTabs.querySelectorAll(".list-tab").forEach((tab) => {
     const key = tab.getAttribute("data-list");
     const meta = LIST_META[key] || LIST_META.consensus;
-    tab.className = `list-tab flex-1 min-w-[140px] rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:text-sm ${
+    tab.className = `list-tab flex-none min-w-[140px] sm:flex-1 whitespace-nowrap rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:whitespace-normal sm:text-sm ${
       key === state.list ? meta.tabActive : meta.tabIdle
     }`;
+    tab.setAttribute("aria-pressed", String(key === state.list));
   });
 
   el.resetFiltersBtn.classList.toggle("hidden", !isFiltered);
@@ -635,6 +636,11 @@ export function setWeightsExpanded(expanded) {
   el.weightsChevron.classList.toggle("-rotate-90", !expanded);
 }
 
+// Keyboard / screen-reader handling for the album pop-up: the element to refocus on close,
+// and the page regions made inert while it is open.
+let modalReturnFocus = null;
+let modalInerted = [];
+
 /**
  * Opens the album detail modal, populates rank comparisons and metadata,
  * and asynchronously loads track listings and personnel credits.
@@ -689,9 +695,17 @@ export function openDetailModal(key, state) {
   if (el.modalMusiciansList) el.modalMusiciansList.innerHTML = "";
   if (el.modalProductionList) el.modalProductionList.innerHTML = "";
 
+  const wasClosed = el.detailModal.classList.contains("hidden");
   el.detailModal.classList.remove("hidden");
   el.detailModal.classList.add("flex");
   document.body.style.overflow = "hidden";
+  if (wasClosed) {
+    // Move focus into the pop-up and shut the page behind it off from Tab and screen readers.
+    modalReturnFocus = document.activeElement;
+    modalInerted = [...document.body.children].filter((node) => node !== el.detailModal && node.id !== "toast" && node.tagName !== "SCRIPT" && !node.inert);
+    modalInerted.forEach((node) => (node.inert = true));
+    document.getElementById("closeDetailBtn")?.focus({ preventScroll: true });
+  }
 
   getAlbumDetails(album).then(({ tracks, personnel }) => {
     if (state.selectedAlbum?.key !== album.key) return;
@@ -752,6 +766,10 @@ export function closeDetailModal(state) {
   el.detailModal.classList.add("hidden");
   el.detailModal.classList.remove("flex");
   document.body.style.overflow = "";
+  modalInerted.forEach((node) => (node.inert = false));
+  modalInerted = [];
+  if (modalReturnFocus?.isConnected) modalReturnFocus.focus({ preventScroll: true });
+  modalReturnFocus = null;
 }
 
 /**
