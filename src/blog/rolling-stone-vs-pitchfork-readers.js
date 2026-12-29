@@ -34,7 +34,7 @@ ${table([
   ["<em>Kid A</em>, Radiohead (2000)", "/album/kid-a-radiohead", "#20", "<strong>#1</strong>"],
   ["<em>OK Computer</em>, Radiohead (1997)", "/album/ok-computer-radiohead", "#42", "<strong>#2</strong>"],
   ["<em>Blonde</em>, Frank Ocean (2016)", "/album/blonde-frank-ocean", "#79", "<strong>#6</strong>"],
-  ["<em>good kid, m.A.A.d city</em>, Kendrick Lamar (2012)", "/album/good-kid-maad-city-kendrick-lamar", "#93", "<strong>#9</strong>"],
+  ["<em>good kid, m.A.A.d city</em>, Kendrick Lamar (2012)", "/album/good-kid-m-a-a-d-city-kendrick-lamar", "#93", "<strong>#9</strong>"],
   ["<em>The Miseducation of Lauryn Hill</em> (1998)", "/album/the-miseducation-of-lauryn-hill-lauryn-hill", "<strong>#10</strong>", "#50"],
   ["<em>Voodoo</em>, D'Angelo (2000)", "/album/voodoo-d-angelo", "<strong>#28</strong>", "#86"],
 ])}
