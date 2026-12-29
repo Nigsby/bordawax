@@ -22,12 +22,19 @@ export default {
     "Rolling Stone's all-time list and Pitchfork readers' favourite albums of 1996–2021 share only 15 albums. Here's where critics and fans split, and why.",
   published: "2026-12-29",
   image: "kid-a-radiohead",
+  // The chart, as the preview image for links shared on Reddit and social sites.
+  imagePath: "/assets/blog/rs-vs-pitchfork-readers.png",
   body: `
 <p>Rolling Stone's all-time list and Pitchfork readers' favourite albums measure different things. One is a magazine ranking all of recorded music; the other is a fan vote on the albums of 1996 to 2021, taken for Pitchfork's 25th anniversary. Put side by side, they still show clearly where critics and fans part ways.</p>
 <p>Bordawax combines six "greatest albums" lists into one consensus ranking, including <a href="/list/rolling-stone">Rolling Stone's 2023 top 100</a> and the top 100 of <a href="/list/pitchfork-readers">the Pitchfork readers' poll</a>. Here's what comparing the two shows.</p>
 
 <h2>They agree on only 15 albums</h2>
 <p>Only <strong>15 albums appear on both lists</strong>. That's less of a split than it sounds: just 20 albums in Rolling Stone's top 100 come from 1996–2021 at all, the years the Pitchfork poll covers, and <strong>15 of those 20 are on the fans' list too</strong>. Within that window, critics and fans mostly agree on <em>which</em> albums matter. They disagree about <em>how much</em>.</p>
+
+<figure class="my-2">
+  <a href="/assets/blog/rs-vs-pitchfork-readers.png"><img src="/assets/blog/rs-vs-pitchfork-readers.svg" width="1200" height="1262" alt="Scatter chart of the 15 albums on both lists, Rolling Stone rank against Pitchfork readers' rank. Points above the diagonal, such as Kid A, OK Computer, Blonde and good kid, m.A.A.d city, rank higher with the fans; points below it, such as The Miseducation of Lauryn Hill and Voodoo, rank higher with Rolling Stone." class="h-auto w-full rounded-xl border border-zinc-800" loading="lazy" /></a>
+  <figcaption class="mt-2 text-xs text-zinc-500">Each dot is an album on both lists. Above the dashed line the fans rank it higher; below it, Rolling Stone does. Labels show Rolling Stone rank / Pitchfork readers' rank.</figcaption>
+</figure>
 
 <h2>The biggest gaps in ranking</h2>
 ${table([

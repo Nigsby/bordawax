@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1262" width="1200" height="1262" font-family="Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+<rect width="1200" height="1262" fill="#09090b"/>
+<text x="120" y="62" fill="#ffffff" font-size="34" font-weight="800">Rolling Stone vs. Pitchfork readers</text>
+<text x="120" y="102" fill="#e4e4e7" font-size="21">Rank of the 15 albums on both lists. Rolling Stone's all-time top 100 (2023) against</text>
+<text x="120" y="130" fill="#e4e4e7" font-size="21">the top 100 of Pitchfork readers' poll of the best albums of 1996–2021 (2021).</text>
+<line x1="120" y1="190" x2="120" y2="1052" stroke="#27272a" stroke-width="1"/>
+<line x1="120" y1="190" x2="1130" y2="190" stroke="#27272a" stroke-width="1"/>
+<text x="120" y="1082" fill="#a1a1aa" font-size="18" text-anchor="middle">#1</text>
+<text x="106" y="196" fill="#a1a1aa" font-size="18" text-anchor="end">#1</text>
+<line x1="364.8484848484849" y1="190" x2="364.8484848484849" y2="1052" stroke="#27272a" stroke-width="1"/>
+<line x1="120" y1="398.969696969697" x2="1130" y2="398.969696969697" stroke="#27272a" stroke-width="1"/>
+<text x="364.8484848484849" y="1082" fill="#a1a1aa" font-size="18" text-anchor="middle">#25</text>
+<text x="106" y="404.969696969697" fill="#a1a1aa" font-size="18" text-anchor="end">#25</text>
+<line x1="619.8989898989898" y1="190" x2="619.8989898989898" y2="1052" stroke="#27272a" stroke-width="1"/>
+<line x1="120" y1="616.6464646464647" x2="1130" y2="616.6464646464647" stroke="#27272a" stroke-width="1"/>
+<text x="619.8989898989898" y="1082" fill="#a1a1aa" font-size="18" text-anchor="middle">#50</text>
+<text x="106" y="622.6464646464647" fill="#a1a1aa" font-size="18" text-anchor="end">#50</text>
+<line x1="874.949494949495" y1="190" x2="874.949494949495" y2="1052" stroke="#27272a" stroke-width="1"/>
+<line x1="120" y1="834.3232323232323" x2="1130" y2="834.3232323232323" stroke="#27272a" stroke-width="1"/>
+<text x="874.949494949495" y="1082" fill="#a1a1aa" font-size="18" text-anchor="middle">#75</text>
+<text x="106" y="840.3232323232323" fill="#a1a1aa" font-size="18" text-anchor="end">#75</text>
+<line x1="1130" y1="190" x2="1130" y2="1052" stroke="#27272a" stroke-width="1"/>
+<line x1="120" y1="1052" x2="1130" y2="1052" stroke="#27272a" stroke-width="1"/>
+<text x="1130" y="1082" fill="#a1a1aa" font-size="18" text-anchor="middle">#100</text>
+<text x="106" y="1058" fill="#a1a1aa" font-size="18" text-anchor="end">#100</text>
+<text x="625" y="1120" fill="#e4e4e7" font-size="20" font-weight="700" text-anchor="middle">Rolling Stone rank (#1 = best)</text>
+<text transform="translate(42 621) rotate(-90)" fill="#e4e4e7" font-size="20" font-weight="700" text-anchor="middle">Pitchfork readers' rank (#1 = best)</text>
+<line x1="120" y1="190" x2="1130" y2="1052" stroke="#52525b" stroke-width="2" stroke-dasharray="8 8"/>
+<text transform="translate(956.5656565656566 889.979797979798) rotate(40.4796079902497)" fill="#71717a" font-size="16" text-anchor="middle">same rank on both</text>
+<text x="1099.3939393939395" y="329.3131313131313" fill="#38bdf8" font-size="19" font-weight="700" text-anchor="end">Fans rank it higher ↗</text>
+<text x="150.6060606060606" y="1025.878787878788" fill="#f5b942" font-size="19" font-weight="700">↙ Rolling Stone ranks it higher</text>
+<circle cx="211.8181818181818" cy="616.6464646464647" r="9" fill="#f5b942" stroke="#09090b" stroke-width="2"/>
+<text x="225.8181818181818" y="621.6464646464647" fill="#e4e4e7" font-size="17" text-anchor="start"><tspan font-style="italic">The Miseducation of Lauryn Hill</tspan><tspan fill="#a1a1aa"> 10/50</tspan></text>
+<circle cx="283.2323232323232" cy="207.41414141414143" r="9" fill="#38bdf8" stroke="#09090b" stroke-width="2"/>
+<text x="297.2323232323232" y="212.41414141414143" fill="#e4e4e7" font-size="17" text-anchor="start"><tspan font-style="italic">MBDTF</tspan><tspan fill="#a1a1aa"> 17/3</tspan></text>
+<circle cx="303.6363636363636" cy="224.82828282828282" r="9" fill="#38bdf8" stroke="#09090b" stroke-width="2"/>
+<text x="317.6363636363636" y="240.82828282828282" fill="#e4e4e7" font-size="17" text-anchor="start"><tspan font-style="italic">To Pimp a Butterfly</tspan><tspan fill="#a1a1aa"> 19/5</tspan></text>
+<circle cx="313.83838383838383" cy="190" r="9" fill="#38bdf8" stroke="#09090b" stroke-width="2"/>
+<text x="313.83838383838383" y="174" fill="#e4e4e7" font-size="17" text-anchor="middle"><tspan font-style="italic">Kid A</tspan><tspan fill="#a1a1aa"> 20/1</tspan></text>
+<circle cx="395.45454545454544" cy="930.10101010101" r="9" fill="#f5b942" stroke="#09090b" stroke-width="2"/>
+<text x="409.45454545454544" y="935.10101010101" fill="#e4e4e7" font-size="17" text-anchor="start"><tspan font-style="italic">Voodoo</tspan><tspan fill="#a1a1aa"> 28/86</tspan></text>
+<circle cx="436.26262626262627" cy="494.74747474747477" r="9" fill="#f5b942" stroke="#09090b" stroke-width="2"/>
+<text x="450.26262626262627" y="490.74747474747477" fill="#e4e4e7" font-size="17" text-anchor="start"><tspan font-style="italic">Lemonade</tspan><tspan fill="#a1a1aa"> 32/36</tspan></text>
+<circle cx="446.4646464646465" cy="581.8181818181818" r="9" fill="#f5b942" stroke="#09090b" stroke-width="2"/>
+<text x="460.4646464646465" y="593.8181818181818" fill="#e4e4e7" font-size="17" text-anchor="start"><tspan font-style="italic">Back to Black</tspan><tspan fill="#a1a1aa"> 33/46</tspan></text>
+<circle cx="538.2828282828283" cy="198.7070707070707" r="9" fill="#38bdf8" stroke="#09090b" stroke-width="2"/>
+<text x="552.2828282828283" y="203.7070707070707" fill="#e4e4e7" font-size="17" text-anchor="start"><tspan font-style="italic">OK Computer</tspan><tspan fill="#a1a1aa"> 42/2</tspan></text>
+<circle cx="609.6969696969697" cy="512.1616161616162" r="9" fill="#38bdf8" stroke="#09090b" stroke-width="2"/>
+<text x="623.6969696969697" y="524.1616161616162" fill="#e4e4e7" font-size="17" text-anchor="start"><tspan font-style="italic">Aquemini</tspan><tspan fill="#a1a1aa"> 49/38</tspan></text>
+<circle cx="762.7272727272727" cy="573.1111111111111" r="9" fill="#38bdf8" stroke="#09090b" stroke-width="2"/>
+<text x="776.7272727272727" y="578.1111111111111" fill="#e4e4e7" font-size="17" text-anchor="start"><tspan font-style="italic">Stankonia</tspan><tspan fill="#a1a1aa"> 64/45</tspan></text>
+<circle cx="864.7474747474747" cy="625.3535353535353" r="9" fill="#38bdf8" stroke="#09090b" stroke-width="2"/>
+<text x="878.7474747474747" y="630.3535353535353" fill="#e4e4e7" font-size="17" text-anchor="start"><tspan font-style="italic">The College Dropout</tspan><tspan fill="#a1a1aa"> 74/51</tspan></text>
+<circle cx="915.7575757575758" cy="233.53535353535352" r="9" fill="#38bdf8" stroke="#09090b" stroke-width="2"/>
+<text x="901.7575757575758" y="238.53535353535352" fill="#e4e4e7" font-size="17" text-anchor="end"><tspan font-style="italic">Blonde</tspan><tspan fill="#a1a1aa"> 79/6</tspan></text>
+<circle cx="1058.5858585858587" cy="259.65656565656565" r="9" fill="#38bdf8" stroke="#09090b" stroke-width="2"/>
+<text x="1044.5858585858587" y="264.65656565656565" fill="#e4e4e7" font-size="17" text-anchor="end"><tspan font-style="italic">good kid, m.A.A.d city</tspan><tspan fill="#a1a1aa"> 93/9</tspan></text>
+<circle cx="1089.1919191919192" cy="433.7979797979798" r="9" fill="#38bdf8" stroke="#09090b" stroke-width="2"/>
+<text x="1075.1919191919192" y="438.7979797979798" fill="#e4e4e7" font-size="17" text-anchor="end"><tspan font-style="italic">Discovery</tspan><tspan fill="#a1a1aa"> 96/29</tspan></text>
+<circle cx="1130" cy="407.67676767676767" r="9" fill="#38bdf8" stroke="#09090b" stroke-width="2"/>
+<text x="1116" y="412.67676767676767" fill="#e4e4e7" font-size="17" text-anchor="end"><tspan font-style="italic">Homogenic</tspan><tspan fill="#a1a1aa"> 100/26</tspan></text>
+<text x="120" y="1164" fill="#e4e4e7" font-size="19">Not plotted: 85 of the fans' top 100 aren't on Rolling Stone's list, and 5 of Rolling Stone's 20 albums</text>
+<text x="120" y="1192" fill="#e4e4e7" font-size="19">from 1996–2021 aren't in the fans' top 100. Labels: Rolling Stone rank / Pitchfork readers' rank.</text>
+<text x="120" y="1220" fill="#a1a1aa" font-size="17">MBDTF: My Beautiful Dark Twisted Fantasy (Kanye West).</text>
+<text x="120" y="1256" fill="#a1a1aa" font-size="16">Sources: Rolling Stone (2023); Pitchfork, "The 200 Best Albums of the Last 25 Years, According to Pitchfork Readers" (2021).</text>
+<text x="1130" y="1256" fill="#fa2d48" font-size="16" font-weight="700" text-anchor="end">bordawax.com</text>
+</svg>

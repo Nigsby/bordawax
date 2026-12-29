@@ -66,12 +66,23 @@ test("a post page is an article with its date, canonical URL and BlogPosting dat
   assert.equal(crumbs["@type"], "BreadcrumbList");
 });
 
+test("every post's images exist in assets/", () => {
+  for (const post of POSTS) {
+    for (const [, src] of post.body.matchAll(/<img[^>]+src="(\/[^"]+)"/g)) assert.ok(fs.existsSync(path.join(root, src)), `${post.slug}: ${src}`);
+    if (post.imagePath) assert.ok(fs.existsSync(path.join(root, post.imagePath)), `${post.slug}: ${post.imagePath}`);
+  }
+});
+
 test("every internal link in every post goes to a page that exists", async () => {
   const env = fakeEnv();
   for (const post of POSTS) {
     const links = [...new Set([...post.body.matchAll(/href="(\/[^"]*)"/g)].map((m) => m[1]))];
     for (const href of links) {
       if (href === "/") continue;
+      if (href.startsWith("/assets/")) {
+        assert.ok(fs.existsSync(path.join(root, href)), `${post.slug} links to missing file ${href}`);
+        continue;
+      }
       const res = await worker.fetch(new Request(`https://bordawax.com${href}`), env);
       // The tests use the static catalogue (data/albums.json), which lacks albums imported
       // since, so album, artist and browse pages that only exist with the live catalogue may

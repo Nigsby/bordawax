@@ -17,8 +17,9 @@ export function longDate(iso) {
   return d.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 }
 
-/** Absolute URL of a post's preview image (its album's cover), or undefined. */
+/** Absolute URL of a post's preview image: its own image file, or its album's cover. */
 async function postImage(env, post) {
+  if (post.imagePath) return `${SITE_ORIGIN}${post.imagePath}`;
   if (!post.image) return undefined;
   await loadSiteCatalog(env);
   const album = CATALOG.get(post.image);

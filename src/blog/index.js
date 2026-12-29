@@ -4,7 +4,8 @@
  * appears at /blog/<slug>, on /blog and in the sitemap after the next deploy.
  *
  * A post is { slug, title, description, published: "YYYY-MM-DD", updated?, image?: album
- * slug for the preview image, body: HTML }. Bodies are written by hand and trusted (they
+ * slug for the preview image, imagePath?: a site image to use instead (e.g. a chart in
+ * assets/blog/), body: HTML }. Bodies are written by hand and trusted (they
  * are not user content), and use plain tags: h2, p, ul/ol, table, a, em, strong.
  */
 
