@@ -147,3 +147,24 @@ test("sitemap lists the homepage, privacy and every album page", async () => {
   assert.match(sitemapXml(["x"], "2026-12-24"), /<lastmod>2026-12-24<\/lastmod>/);
   assert.doesNotMatch(sitemapXml(["x"], "not a date"), /<lastmod>/);
 });
+
+test("album pages summarise how the lists rank the album, in plain words", async () => {
+  const { albumSummary } = await import("../src/pages/album.js");
+  const kidA = await getAlbumView(fakeEnv(), "kid-a-radiohead");
+  const text = albumSummary(kidA).join(" ");
+  assert.match(text, new RegExp(`Kid A is #${kidA.rank} in the Bordawax Consensus Top 100`));
+  assert.match(text, /The lists (disagree|broadly agree)/);
+  assert.match(text, /#\d+ of \d+ Radiohead albums/);
+  const html = await (await get("kid-a-radiohead")).text();
+  assert.ok(html.includes(albumSummary(kidA)[0]), "summary is on the page");
+
+  // A list that only covers 1996–2021 isn't counted as missing for a 1969 album.
+  const abbey = albumSummary(await getAlbumView(fakeEnv(), "abbey-road-the-beatles")).join(" ");
+  assert.doesNotMatch(abbey, /Pitchfork/);
+});
+
+test("every album has its own description of at most 160 characters", async () => {
+  const descriptions = await Promise.all(Object.keys(albums).map(async (slug) => albumDescription(await getAlbumView(fakeEnv(), slug))));
+  assert.ok(descriptions.every((d) => d.length <= 160));
+  assert.equal(new Set(descriptions).size, descriptions.length);
+});

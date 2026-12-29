@@ -47,14 +47,84 @@ export function albumTitle(album) {
   return `${truncate(full, 52)} | Bordawax`;
 }
 
-/** Meta description (max 160 characters) from the rank, list coverage and archive note. */
+// Lists that only cover some years: an album from outside them can't be on the list.
+const LIST_YEARS_COVERED = { pf: [1996, 2021] };
+const couldBeOn = (l, album) => !LIST_YEARS_COVERED[l.key] || !album.year || (album.year >= LIST_YEARS_COVERED[l.key][0] && album.year <= LIST_YEARS_COVERED[l.key][1]);
+
+const NUMBER_WORDS = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"];
+const words = (n) => NUMBER_WORDS[n] || String(n);
+
+/** "A", "A and B", "A, B and C" */
+function joinNames(names) {
+  return names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} and ${names[names.length - 1]}`;
+}
+
+/**
+ * Plain-text sentences on how the lists rank this album: its consensus place, where the
+ * lists agree and disagree, and where it ranks for its year, decade, genre and artist.
+ * Built from Bordawax's own data, so each album page says something no tracklist site does.
+ * @returns {string[]}
+ */
+export function albumSummary(view) {
+  const { album, rank, listCount, totalLists, lists } = view;
+  const on = lists.filter((l) => l.rank !== null).sort((a, b) => a.rank - b.rank);
+  const off = lists.filter((l) => l.rank === null && couldBeOn(l, album));
+  const out = [];
+
+  const onLists = listCount === totalLists ? `all ${words(totalLists)} lists` : `${words(listCount)} of the ${words(totalLists)} lists`;
+  if (rank) out.push(`${album.title} is #${rank} in the Bordawax Consensus Top 100, appearing on ${onLists}.`);
+  else if (listCount) out.push(`${album.title} appears on ${onLists} but is outside the Consensus Top 100.`);
+  else out.push(`${album.title} isn't on any of the ${words(totalLists)} lists Bordawax combines.`);
+
+  if (on.length === 1) {
+    out.push(`It's only on the ${on[0].column} list, at #${on[0].rank}.`);
+  } else if (on.length > 1) {
+    const best = on[0];
+    const worst = on[on.length - 1];
+    if (worst.rank - best.rank >= 15) out.push(`The lists disagree: it's #${best.rank} on ${best.column} but only #${worst.rank} on ${worst.column}.`);
+    else out.push(`The lists broadly agree, placing it between #${best.rank} (${best.column}) and #${worst.rank} (${worst.column}).`);
+  }
+  if (listCount && listCount === totalLists)
+    out.push(view.onAllLists > 1 ? `It's one of only ${view.onAllLists} albums on every list.` : `It's the only album on every list.`);
+  else if (listCount && off.length <= 3) out.push(`It isn't on the ${joinNames(off.map((l) => l.column))} list${off.length === 1 ? "" : "s"}.`);
+
+  const where = (view.browse || [])
+    .filter((b) => b.position && b.count > 1)
+    .map((b) =>
+      b.type === "year"
+        ? `#${b.position} of ${b.count} albums from ${b.label}`
+        : b.type === "decade"
+          ? `#${b.position} of ${b.count} from the ${b.label}`
+          : b.type === "genre"
+            ? `#${b.position} of ${b.count} ${b.label} albums`
+            : `#${b.position} of ${b.count} ${b.label} albums`
+    );
+  if (where.length && listCount) out.push(`On Bordawax it ranks ${joinNames(where)}.`);
+  return out;
+}
+
+/** Meta description (max 160 characters): its consensus place and how the lists rank it. */
 export function albumDescription(view) {
-  const { album, rank, listCount, totalLists } = view;
+  const { album, rank, listCount, totalLists, lists } = view;
+  const name = `${album.title} by ${album.artist}${album.year ? ` (${album.year})` : ""}`;
+  const on = lists.filter((l) => l.rank !== null).sort((a, b) => a.rank - b.rank);
   const lead = rank
-    ? `${album.title} by ${album.artist} is #${rank} in the Bordawax Consensus Top 100 Albums of All Time`
-    : `${album.title} by ${album.artist}${album.year ? ` (${album.year})` : ""} on Bordawax`;
-  const lists = listCount ? `, appearing on ${listCount} of ${totalLists} source lists.` : ".";
-  return truncate(`${lead}${lists} ${album.note || "Tracklist, credits and rankings."}`, 160);
+    ? `${name}: #${rank} in the Bordawax Consensus Top 100, on ${listCount === totalLists ? `all ${totalLists}` : `${listCount} of ${totalLists}`} all-time lists.`
+    : listCount
+      ? `${name}: on ${listCount} of ${totalLists} all-time album lists, outside the Consensus Top 100.`
+      : `${name} on Bordawax.`;
+  const spread =
+    on.length > 1
+      ? ` Ranked #${on[0].rank} by ${on[0].column}, #${on[on.length - 1].rank} by ${on[on.length - 1].column}.`
+      : on.length === 1
+        ? ` Ranked #${on[0].rank} by ${on[0].column}.`
+        : "";
+  const full = `${lead}${spread}`;
+  if (full.length <= 160) {
+    const room = 160 - full.length - 1;
+    return album.note && album.note.length <= room ? `${full} ${album.note}` : full;
+  }
+  return truncate(lead, 160);
 }
 
 /** schema.org MusicAlbum (with tracks) and breadcrumb for the page. */
@@ -125,6 +195,7 @@ function albumLink(a, label) {
 export function albumBody(view, tracksDoc, comments) {
   const { album, rank, score, lists, prev, next, byArtist } = view;
   const browse = view.browse || [];
+  const summary = albumSummary(view);
   const cover = coverPath(album);
   const style = getGenreStyle(album.genre);
   const tracks = Array.isArray(tracksDoc?.tracks) ? tracksDoc.tracks : [];
@@ -194,6 +265,7 @@ export function albumBody(view, tracksDoc, comments) {
             ${album.label ? `<span class="rounded-full border border-zinc-700 px-2.5 py-0.5 text-zinc-400">${escapeHtml(album.label)}</span>` : ""}
           </p>
           ${album.note ? `<p class="mt-4 text-sm leading-relaxed text-zinc-300">${escapeHtml(album.note)}</p>` : ""}
+          ${summary.length ? `<p class="mt-3 text-sm leading-relaxed text-zinc-400">${summary.map(escapeHtml).join(" ")}</p>` : ""}
           <div class="mt-5 flex flex-wrap gap-2">
             <a href="${deepLink}" class="rounded-xl bg-[#fa2d48] px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-[#e0223d]">Open in the archive</a>
             <a href="/" class="rounded-xl border border-zinc-700 px-3.5 py-2 text-xs font-semibold text-zinc-200 transition hover:text-white">See the full Top 100</a>

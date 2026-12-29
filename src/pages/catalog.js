@@ -88,6 +88,7 @@ export async function getAlbumView(env, slug) {
     key,
     name: LIST_META[key]?.name || key,
     short: LIST_META[key]?.short || key,
+    column: LIST_META[key]?.column || LIST_META[key]?.name || key,
     year: LIST_YEARS[key] || null,
     rank: album.ranks[key],
   }));
@@ -104,8 +105,10 @@ export async function getAlbumView(env, slug) {
     prev: rank && rank > 1 ? site.top[rank - 2] : null,
     next: rank && rank < site.top.length ? site.top[rank] : null,
     byArtist,
-    // The year, decade, genre and artist pages this album is on.
-    browse: forAlbum(album).map((p) => ({ path: p.path, type: p.type, label: p.label })),
+    // The year, decade, genre and artist pages this album is on, and where it ranks on each.
+    browse: forAlbum(album).map((p) => ({ path: p.path, type: p.type, label: p.label, position: p.albums.indexOf(album) + 1, count: p.albums.length })),
+    // How many catalogue albums are on every source list (for "one of N on all six").
+    onAllLists: ALL_CATALOG.filter((a) => site.albums.has(a.slug) && lists.every((l) => a.ranks[l.key] !== null)).length,
     updated: site.updated,
   };
 }
