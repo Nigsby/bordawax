@@ -38,7 +38,7 @@ function fakeEnv({ comments = [] } = {}) {
 }
 
 const { handleAlbumPage, albumTitle, albumDescription } = await import("../src/pages/album.js");
-const { getAlbumView } = await import("../src/pages/catalog.js");
+const { getAlbumView, sitemapEntries } = await import("../src/pages/catalog.js");
 const { escapeHtml, isoDuration, truncate } = await import("../src/pages/html.js");
 const { sitemapXml, handleSitemap } = await import("../src/pages/sitemap.js");
 
@@ -130,8 +130,12 @@ test("sitemap lists the homepage, privacy and every album page", async () => {
   const xml = await res.text();
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   // Homepage, privacy, 7 list pages (consensus + six sources; Community is left out until
-  // published) and every album.
-  assert.equal(locs.length, Object.keys(albums).length + 2 + 7);
+  // published), the browse pages (/best and each decade, year, genre and artist page) and
+  // every album.
+  const { browse } = await sitemapEntries(fakeEnv());
+  assert.ok(browse.includes("/best") && browse.includes("/best/1970s"));
+  assert.equal(locs.length, Object.keys(albums).length + 2 + 7 + browse.length);
+  assert.ok(locs.includes("https://bordawax.com/best/1970s"));
   assert.ok(locs.includes("https://bordawax.com/list/rolling-stone"));
   assert.ok(locs.includes("https://bordawax.com/list/bbc-radio-2"));
   assert.ok(locs.includes("https://bordawax.com/list/pitchfork-readers"));

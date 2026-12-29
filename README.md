@@ -98,7 +98,8 @@ The Worker renders plain-HTML pages that search engines and link previews can re
 
 - `/album/<slug>`: cover, ranks on every list, consensus score, tracklist, personnel, latest comments, neighbours and more by the artist, with `MusicAlbum` structured data. Unknown slugs return a `noindex` 404.
 - `/list/consensus`, `/list/apple-music`, `/list/rolling-stone`, `/list/consequence`, `/list/nme`, `/list/bbc-radio-2`, `/list/pitchfork-readers`: the full ranked list plus facts unique to it. `/list/community` is `noindex` until the Community ranking is published.
-- `/sitemap.xml` is generated from the catalogue (homepage, privacy, list pages, every album).
+- **Browse pages** answer searches like "best albums of 1977", "best hip-hop albums" or "best Radiohead albums": `/best/<decade>` (`/best/1970s`), `/best/<year>`, `/best/<genre>` (`/best/hip-hop`, `/best/r-and-b-soul`) and `/artist/<artist>` (`/artist/radiohead`), each ranking its albums by consensus score, with an index at `/best`. A group only gets a page once it is big enough (`BROWSE_MIN` in `src/pages/catalog.js`: 5 albums for a decade or year, 8 for a genre, 3 for an artist), so pages appear by themselves as the catalogue grows; smaller ones are `noindex` 404s. Album pages link to theirs under "Explore more".
+- `/sitemap.xml` is generated from the catalogue (homepage, privacy, list pages, browse pages, every album).
 - **IndexNow**: `node scripts/indexnow_submit.mjs` submits every sitemap URL (via Bing's endpoint) after bulk changes; new albums are submitted automatically when their import finishes. The key file is `1d6de466fc5876b0e6cc6c8efad89df8.txt` in the repo root.
 - The archive links every album title to its page (a plain click still opens the pop-up), and `/#/album/<slug>` opens the archive with that album's pop-up.
 

@@ -79,7 +79,7 @@ export function thumbPath(album) {
  * @returns {Promise<object | null>}
  */
 export async function getAlbumView(env, slug) {
-  const site = await loadSiteCatalog(env);
+  const { site, forAlbum } = await loadBrowse(env);
   if (!site.albums.has(slug)) return null;
   const album = CATALOG.get(slug);
   const rank = site.rankBySlug.get(slug) || null;
@@ -103,6 +103,8 @@ export async function getAlbumView(env, slug) {
     prev: rank && rank > 1 ? site.top[rank - 2] : null,
     next: rank && rank < site.top.length ? site.top[rank] : null,
     byArtist,
+    // The year, decade, genre and artist pages this album is on.
+    browse: forAlbum(album).map((p) => ({ path: p.path, type: p.type, label: p.label })),
     updated: site.updated,
   };
 }
@@ -200,9 +202,144 @@ export async function getListView(env, slug) {
   };
 }
 
+/**
+ * Browse pages: the catalogue grouped by decade, year, genre and artist, each ranked by
+ * consensus score, for searches like "best albums of 1977" or "best Radiohead albums".
+ * A group only gets a page once it has enough albums to be worth one.
+ */
+export const BROWSE_MIN = { decade: 5, year: 5, genre: 8, artist: 3 };
+
+/** URL path of a browse page: /best/1970s, /best/1977, /best/hip-hop, /artist/radiohead. */
+export function browsePath(type, slug) {
+  return type === "artist" ? `/artist/${slug}` : `/best/${slug}`;
+}
+
+/** Same slug rules as album slugs ("R&B/Soul" -> "r-and-b-soul", "Björk" -> "bjork"). */
+function browseSlug(text) {
+  return String(text)
+    .toLowerCase()
+    .replace(/[æøßœðþłđ]/g, (c) => ({ æ: "ae", ø: "o", ß: "ss", œ: "oe", ð: "d", þ: "th", ł: "l", đ: "d" })[c])
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/&/g, " and ")
+    .replace(/'/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+}
+
+/**
+ * Every browse page, built once per catalogue load.
+ * @returns {{ pages: Map<string, object>, forAlbum: (album: object) => object[] }}
+ *   pages is keyed by path; each page is { type, slug, path, label, value, albums }.
+ */
+function buildBrowse(site) {
+  const groups = new Map();
+  const add = (type, value, label, album) => {
+    const slug = type === "decade" ? label.toLowerCase() : type === "year" ? String(value) : browseSlug(label);
+    const path = browsePath(type, slug);
+    if (!groups.has(path)) groups.set(path, { type, slug, path, label, value, albums: [] });
+    groups.get(path).albums.push(album);
+  };
+  for (const album of ALL_CATALOG) {
+    if (!site.albums.has(album.slug)) continue;
+    if (album.year) {
+      const decade = Math.floor(album.year / 10) * 10;
+      add("decade", decade, `${decade}s`, album);
+      add("year", album.year, String(album.year), album);
+    }
+    if (album.genre && album.genre !== "Uncategorized") add("genre", album.genre, album.genre, album);
+    if (album.artist) add("artist", album.artist, album.artist, album);
+  }
+  const pages = new Map();
+  for (const [path, g] of groups) {
+    if (g.albums.length < BROWSE_MIN[g.type]) continue;
+    g.albums.sort((a, b) => compareConsensus(a, b));
+    pages.set(path, g);
+  }
+  const forAlbum = (album) =>
+    [
+      album.year && browsePath("year", String(album.year)),
+      album.year && browsePath("decade", `${Math.floor(album.year / 10) * 10}s`),
+      album.genre && browsePath("genre", browseSlug(album.genre)),
+      album.artist && browsePath("artist", browseSlug(album.artist)),
+    ]
+      .filter((p) => p && pages.has(p))
+      .map((p) => pages.get(p));
+  return { pages, forAlbum };
+}
+
+/** The browse pages for the current catalogue (cached with it). */
+export async function loadBrowse(env) {
+  const site = await loadSiteCatalog(env);
+  if (!site.browse) site.browse = buildBrowse(site);
+  return { site, ...site.browse };
+}
+
+/**
+ * Everything a browse page needs, or null when there is no page at that path.
+ * @param {object} env
+ * @param {string} path e.g. "/best/1977"
+ */
+export async function getBrowseView(env, path) {
+  const { site, pages } = await loadBrowse(env);
+  const page = pages.get(path);
+  if (!page) return null;
+  const all = [...pages.values()];
+  const ofType = (type) => all.filter((p) => p.type === type);
+  let related;
+  if (page.type === "year") {
+    // The decade, then the nearest years that have pages.
+    const decade = pages.get(browsePath("decade", `${Math.floor(page.value / 10) * 10}s`));
+    const years = ofType("year").filter((p) => p !== page).sort((a, b) => Math.abs(a.value - page.value) - Math.abs(b.value - page.value) || a.value - b.value).slice(0, 8).sort((a, b) => a.value - b.value);
+    related = [...(decade ? [decade] : []), ...years];
+  } else if (page.type === "decade") {
+    const years = ofType("year").filter((p) => Math.floor(p.value / 10) * 10 === page.value).sort((a, b) => a.value - b.value);
+    related = [...ofType("decade").filter((p) => p !== page).sort((a, b) => a.value - b.value), ...years];
+  } else if (page.type === "genre") {
+    related = ofType("genre").filter((p) => p !== page).sort((a, b) => b.albums.length - a.albums.length);
+  } else {
+    // Artists sharing this artist's main genre, the most-featured first.
+    const genre = page.albums[0]?.genre;
+    related = ofType("artist").filter((p) => p !== page).sort((a, b) => (b.albums[0]?.genre === genre) - (a.albums[0]?.genre === genre) || b.albums.length - a.albums.length || a.label.localeCompare(b.label)).slice(0, 10);
+  }
+  const count = (key) => {
+    const m = new Map();
+    for (const a of page.albums) if (a[key]) m.set(a[key], (m.get(a[key]) || 0) + 1);
+    return [...m];
+  };
+  const decades = (() => {
+    const m = new Map();
+    for (const a of page.albums) if (a.year) m.set(`${Math.floor(a.year / 10) * 10}s`, (m.get(`${Math.floor(a.year / 10) * 10}s`) || 0) + 1);
+    return [...m].sort((a, b) => a[0].localeCompare(b[0]));
+  })();
+  return {
+    ...page,
+    consensusRank: (a) => site.rankBySlug.get(a.slug) || null,
+    inTop: page.albums.filter((a) => site.rankBySlug.has(a.slug)).length,
+    topArtists: page.type === "artist" ? [] : count("artist").filter(([, n]) => n > 1).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 5),
+    genres: page.type === "genre" ? [] : count("genre").sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])),
+    decades: page.type === "decade" || page.type === "year" ? [] : decades,
+    related,
+    updated: site.updated,
+  };
+}
+
+/** Every browse page, grouped by type, for the /best index. */
+export async function getBrowseIndex(env) {
+  const { pages } = await loadBrowse(env);
+  const all = [...pages.values()];
+  const by = (type, sort) => all.filter((p) => p.type === type).sort(sort);
+  return {
+    decades: by("decade", (a, b) => a.value - b.value),
+    genres: by("genre", (a, b) => b.albums.length - a.albums.length),
+    years: by("year", (a, b) => a.value - b.value),
+    artists: by("artist", (a, b) => a.label.localeCompare(b.label)),
+  };
+}
+
 /** Slugs and last-updated date for the sitemap. */
 export async function sitemapEntries(env) {
-  const site = await loadSiteCatalog(env);
+  const { site, pages } = await loadBrowse(env);
   const lists = Object.keys(LIST_PAGES).filter((slug) => slug !== "community" || site.communityPublished);
-  return { slugs: [...site.albums].sort(), lists, updated: site.updated };
+  return { slugs: [...site.albums].sort(), lists, browse: ["/best", ...[...pages.keys()].sort()], updated: site.updated };
 }

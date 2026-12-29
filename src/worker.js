@@ -13,6 +13,7 @@ import { BACKUP_CRON, backupCatalog } from "./backup.js";
 import { handleMedia } from "./catalog-db.js";
 import { handleImportBatch } from "./imports.js";
 import { handleAlbumPage } from "./pages/album.js";
+import { handleBrowsePage } from "./pages/browse.js";
 import { handleListPage } from "./pages/list.js";
 import { handleSitemap } from "./pages/sitemap.js";
 import { handleApi, rebuildCommunity } from "./routes.js";
@@ -33,6 +34,7 @@ export default {
     if (request.method === "GET" || request.method === "HEAD") {
       if (url.pathname.startsWith("/album/")) return handleAlbumPage(request, env);
       if (url.pathname.startsWith("/list/")) return handleListPage(request, env);
+      if (url.pathname === "/best" || url.pathname.startsWith("/best/") || url.pathname.startsWith("/artist/")) return handleBrowsePage(request, env);
       if (url.pathname === "/sitemap.xml") return handleSitemap(env);
       if (url.pathname === "/.well-known/security.txt") return handleSecurityTxt();
     }

@@ -124,6 +124,7 @@ function albumLink(a, label) {
  */
 export function albumBody(view, tracksDoc, comments) {
   const { album, rank, score, lists, prev, next, byArtist } = view;
+  const browse = view.browse || [];
   const cover = coverPath(album);
   const style = getGenreStyle(album.genre);
   const tracks = Array.isArray(tracksDoc?.tracks) ? tracksDoc.tracks : [];
@@ -249,6 +250,21 @@ export function albumBody(view, tracksDoc, comments) {
           ? `<section class="${section}">
         <h2 class="${h2}">More by ${escapeHtml(album.artist)}</h2>
         <div class="mt-3 grid gap-3 sm:grid-cols-2">${byArtist.slice(0, 6).map((a) => albumLink(withCover(a), "")).join("")}</div>
+      </section>`
+          : ""
+      }
+
+      ${
+        browse.length
+          ? `<section class="${section}">
+        <h2 class="${h2}">Explore more</h2>
+        <div class="mt-3 flex flex-wrap gap-2">${browse
+          .map((b) => {
+            const text =
+              b.type === "year" ? `Best albums of ${b.label}` : b.type === "decade" ? `Best albums of the ${b.label}` : b.type === "genre" ? `Best ${b.label} albums` : `${b.label} albums ranked`;
+            return `<a href="${escapeHtml(b.path)}" class="rounded-xl border border-zinc-800/80 bg-[#09090b] px-3 py-2 text-sm font-semibold text-zinc-200 transition hover:border-zinc-600 hover:text-white">${escapeHtml(text)}</a>`;
+          })
+          .join("")}</div>
       </section>`
           : ""
       }
