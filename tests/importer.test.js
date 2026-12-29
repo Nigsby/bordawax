@@ -10,8 +10,8 @@ import { fieldDefects, validatePlan } from "../src/importer/validate.js";
 import * as w from "../src/importer/wikipedia.js";
 import { png } from "./helpers/d1.mjs";
 
-// Node ports of scripts/tests/test_wikipedia.py and the validation/image tests in
-// scripts/tests/test_catalog.py, plus real Wikipedia pages (tests/fixtures/wikipedia)
+// Importer tests (first ported from the retired Python importer's tests), plus real
+// Wikipedia pages (tests/fixtures/wikipedia)
 // parsed into exactly the committed data/tracks files.
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const albums = JSON.parse(fs.readFileSync(path.join(root, "data/albums.json"), "utf8")).albums;

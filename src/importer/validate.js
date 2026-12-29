@@ -1,6 +1,6 @@
 /**
- * @fileoverview Import validation: a JavaScript port of Catalog.validate in
- * scripts/bordawax_import/catalog.py. Every album is fully prepared in memory
+ * @fileoverview Import validation (first ported from the retired Python importer).
+ * Every album is fully prepared in memory
  * first; errors block the import, warnings are reported but don't.
  */
 
@@ -37,7 +37,7 @@ export function unbalanced(s, quotes = true) {
  * Field-level problems in tracks and personnel, the kind a bad parse leaves behind
  * (stray brackets in credits, production notes as writers, template leftovers).
  * Each is { path: "tracks.3.credit" | "personnel.production.2.roles", level: "error" | "warning", message }.
- * Used by validatePlan and by scripts/fix_album_data.mjs.
+ * Used by validatePlan.
  * @param {{ number?: number, title?: string, duration?: string, writer?: string, credit?: string }[]} tracks
  * @param {{ musicians?: { name: string, roles: string }[], production?: { name: string, roles: string }[] } | null} personnel
  */

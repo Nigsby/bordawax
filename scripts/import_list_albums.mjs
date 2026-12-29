@@ -18,7 +18,7 @@
  * OK in the state file (<out>/state.json) of an earlier run, are skipped. Writes
  * <out>/covers/, <out>/import.sql (every OK album so far) and the report
  * (<out>/import-report.md, or --report FILE). Wikipedia/iTunes responses are cached
- * as in scripts/importer_parity.mjs; iTunes requests are 3 s apart.
+ * (scripts/wiki_cache.mjs); iTunes requests are 3 s apart.
  */
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";

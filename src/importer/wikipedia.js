@@ -1,11 +1,10 @@
 /**
  * @fileoverview Wikipedia album parser: track listings, writers, personnel, cover
- * image and release year. A faithful JavaScript port of
- * scripts/bordawax_import/wikipedia.py, whose rules were tuned while building
- * data/tracks/ for the original albums (they skip bonus/deluxe/reissue/live track
- * lists, expand surname-only writer credits, and split personnel into musicians and
- * production). Keep behaviour changes deliberate, and check them with
- * scripts/importer_parity.mjs.
+ * image and release year. First ported from the retired Python importer, whose rules
+ * were tuned while building data/tracks/ for the original albums (they skip
+ * bonus/deluxe/reissue/live track lists, expand surname-only writer credits, and split
+ * personnel into musicians and production). Keep behaviour changes deliberate, and
+ * check them against the saved pages in tests/importer.test.js.
  */
 
 import { joinUnique, lstrip, pyInt, pyLen, re, reSplitOnce, splitOnce, splitlines, strip, words } from "./py.js";

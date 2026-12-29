@@ -286,5 +286,5 @@ test("imports refuse to run before the catalogue has been migrated into D1", asy
   await DB.prepare("DELETE FROM albums").run();
   mockFetch();
   assert.equal(await processImportJob(env, 1), "failed");
-  assert.match((await job(DB, 1)).error, /migrate_catalog/);
+  assert.match((await job(DB, 1)).error, /restore_catalog/);
 });

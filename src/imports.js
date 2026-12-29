@@ -152,7 +152,7 @@ export async function processImportJob(env, jobId) {
     const catalog = await validationCatalog(env);
     if (!catalog.slugs.size) {
       // Importing into an empty table would replace the static catalogue with one album.
-      await finishJob(env, jobId, "failed", "The albums table is empty: run scripts/migrate_catalog.mjs first");
+      await finishJob(env, jobId, "failed", "The albums table is empty: restore a catalogue backup (scripts/restore_catalog.mjs) first");
       return "failed";
     }
     plan = await planAlbum(sub);

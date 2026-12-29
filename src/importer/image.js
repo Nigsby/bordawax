@@ -1,7 +1,6 @@
 /**
- * @fileoverview JPEG/PNG header parsing (port of image_info in
- * scripts/bordawax_import/covers.py) and content-hashed R2 cover keys. Plain
- * JavaScript with no dependencies, shared by the Worker and scripts/migrate_catalog.mjs.
+ * @fileoverview JPEG/PNG header parsing and content-hashed R2 cover keys. Plain
+ * JavaScript with no dependencies, shared by the Worker and scripts/import_list_albums.mjs.
  */
 
 const SOF_MARKERS = new Set([0xc0, 0xc1, 0xc2, 0xc3, 0xc5, 0xc6, 0xc7, 0xc9, 0xca, 0xcb, 0xcd, 0xce, 0xcf]);

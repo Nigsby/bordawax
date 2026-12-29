@@ -1,6 +1,6 @@
 /**
- * @fileoverview Album cover lookup: a JavaScript port of
- * scripts/bordawax_import/covers.py. Order of preference, based on what worked
+ * @fileoverview Album cover lookup (first ported from the retired Python importer).
+ * Order of preference, based on what worked
  * when the original covers were fetched:
  * 1. iTunes artist catalogue, strict title + artist match, original release preferred
  *    (1000x1000 artwork). Singles, EPs, compilations and karaoke/tribute releases are excluded.

@@ -1,6 +1,6 @@
 /**
- * @fileoverview Disk cache for the importer's Wikipedia requests, shared by
- * scripts/importer_parity.mjs and scripts/fix_album_data.mjs. Every HTTP response is
+ * @fileoverview Disk cache for the importer's Wikipedia requests, used by
+ * scripts/import_list_albums.mjs. Every HTTP response is
  * cached in $TMPDIR/bordawax-wiki-cache (keyed by URL) so re-runs don't hit
  * Wikipedia; only uncached requests are polite-delayed.
  */

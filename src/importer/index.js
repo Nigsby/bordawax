@@ -1,8 +1,7 @@
 /**
  * @fileoverview Album importer: builds a full import plan for an approved
- * submission (Wikipedia tracks and personnel, cover) and validates it. A port of
- * plan_album in scripts/import_albums.py; run by the import queue consumer
- * (src/imports.js).
+ * submission (Wikipedia tracks and personnel, cover) and validates it; run by the
+ * import queue consumer (src/imports.js) and scripts/import_list_albums.mjs.
  */
 
 import { fetchCover } from "./covers.js";

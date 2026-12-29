@@ -1,6 +1,6 @@
 /**
- * @fileoverview Python string and regex semantics the importer port relies on, so
- * src/importer/*.js behaves like scripts/bordawax_import/*.py on the same input.
+ * @fileoverview Python string and regex semantics the importer relies on: it was
+ * ported from a Python importer (since retired) and keeps its behaviour.
  */
 
 // Python's str-pattern \w is Unicode (letters, numbers, underscore); JavaScript's is ASCII.

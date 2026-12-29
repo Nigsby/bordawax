@@ -44,8 +44,8 @@ bordawax/
 │   ├── indexnow.js       # IndexNow submissions to Bing and other search engines
 │   └── pages/            # Server-rendered pages: album.js, list.js, sitemap.js, catalog.js, html.js
 ├── migrations/           # D1 schema migrations (0001–0006)
-├── scripts/              # Album importer (Python), IndexNow sitemap submitter (not publicly served)
-├── tests/                # node --test suites (consensus, community, auth, comments, pages)
+├── scripts/              # List importer, catalogue restore, Apple ID backfill, IndexNow submitter (not publicly served)
+├── tests/                # node --test suites (consensus, community, auth, comments, pages, importer)
 ├── robots.txt, site.webmanifest, favicon.ico, apple-touch-icon.png
 ├── <IndexNow key>.txt, BingSiteAuth.xml, google<id>.html   # search engine verification files
 ├── wrangler.jsonc        # Cloudflare Worker config (bindings, routes, cron)
@@ -61,23 +61,20 @@ bordawax/
 - **`data/tracks/<slug>.json`** holds `slug`, `source`, and a `tracks` array (`number`, `title`, `duration`, `writer`, `credit`).
 - **`assets/covers/<slug>.(jpg|png)`** provides local cover art; albums without a local cover fall back to an iTunes lookup cached in `localStorage`.
 - **The catalogue of record is now D1**: the `albums` table (details, `tracks_json`, `personnel_json`, `track_source`, `cover_key`, `hidden`) and covers in the R2 bucket `bordawax-covers`, served at `/media/covers/<hash>.<ext>`. The archive reads `/api/catalog` and `/api/albums/<slug>/details`, falling back to the static files above (kept as a backup and for static previews) when the API isn't available. The Worker also falls back to the static files while the `albums` table is empty.
-- `node scripts/migrate_catalog.mjs [--remote]` copies the static catalogue into D1 and R2 (idempotent; albums imported from the admin page are untouched).
-- **Thumbnails**: each album also has a 250 px JPEG thumbnail (`thumb_key`, same R2 bucket), used by the archive grid and tables, My Lists, list pages and album links; the pop-up and album page use the full cover. Imports fetch the thumbnail from the cover's source (iTunes artwork size, Wikimedia `250px-` thumbnail). `node scripts/backfill_thumbs.mjs [--remote]` makes any missing ones from the full covers with macOS `sips`.
+- **Thumbnails**: each album also has a 250 px JPEG thumbnail (`thumb_key`, same R2 bucket), used by the archive grid and tables, My Lists, list pages and album links; the pop-up and album page use the full cover. Imports fetch the thumbnail from the cover's source (iTunes artwork size, Wikimedia `250px-` thumbnail).
 
 ### Adding albums
 
 Readers suggest albums from their lists; an admin approves them on **Admin → Submissions** (setting slug, genre, label and note). Approval queues an import straight away (queue `bordawax-imports`, consumer in `src/imports.js`), which:
 
 1. finds the cover (iTunes, then the Wikipedia infobox) and stores it in R2 under a content-hashed key;
-2. extracts the original-edition tracklist, writers and personnel from Wikipedia (`src/importer/`, a JavaScript port of the old Python importer);
+2. extracts the original-edition tracklist, writers and personnel from Wikipedia (`src/importer/`);
 3. validates the result (errors fail the job, warnings are shown but don't block). Besides the album details and cover, `fieldDefects` in `src/importer/validate.js` checks every track and personnel field for what bad parses used to leave behind: unbalanced brackets or quotes in writers and credits (`Moore, Gordon, Ranaldo, Shelley)`), production notes or sentences in writers (`produced by …`, `with additional writers noted`, a trailing full stop), leftover markup (`{{…}}`, braces, bullets, `&ndash;`), writer credits or notes inside titles, and non-`m:ss` lengths are errors; titles over 120 characters and square brackets in personnel are warnings;
 4. writes the `albums` row, turns readers' pending list entries into the catalogue album, marks the submission imported and submits the new album page to IndexNow.
 
 The album is live within a minute (catalogue caches last 60 s); no commit or deploy is needed. **Admin → Imports** shows each approved album's status (Waiting, Queued, Importing, Imported, Failed) with the error and warnings, and an **Import** / **Retry** button.
 
-`scripts/import_albums.py` is retired (it only supports `--dry-run`); its parser in `scripts/bordawax_import/` stays as the reference for `node scripts/importer_parity.mjs`, which checks the JavaScript port against it and against the stored tracklists. The JavaScript parser has since been fixed where the Python one was wrong (band and per-part credits, production notes as writers, `{{hlist}}` and apostrophe-template titles, bonus editions behind `{{nobold}}` headlines, hidden tracks, personnel dashes and role lists); the parity script reports those albums as "improved" rather than "port bug". Pages it got wrong are kept as offline test fixtures in `tests/fixtures/wikipedia-excerpts/`.
-
-To repair albums imported before a parser fix, dump the live table and run `node scripts/fix_album_data.mjs dump.json`: it re-parses only albums with field defects (never `canonical` ones or defect-free rows), changes only the defective fields, and writes `fixes.sql` (each `UPDATE` guarded by the row's `updated_at`, with an `album_edits` audit row) and `fixes-report.md` next to the dump for review. Try it locally first: `npx wrangler d1 migrations apply bordawax --local`, `node scripts/load_albums_dump.mjs dump.json`, then `npx wrangler d1 execute bordawax --local --file fixes.sql`.
+Pages the importer once got wrong are kept as offline test fixtures in `tests/fixtures/wikipedia-excerpts/`. To repair an album imported before a parser fix, edit it in **Admin → Albums** or re-import it.
 
 ### Adding a source list
 
@@ -180,7 +177,7 @@ npm run db:migrate:remote   # production: note a Time Travel bookmark first (wra
 
 `0002_identities_passwords.sql` rebuilds `users` and its child tables without triggering `ON DELETE CASCADE` (see the comments in the file). The new Worker code needs it applied, and the old code does not work against the new schema, so apply it immediately before the deploy that ships it.
 
-`0004_catalog.sql` only adds the `albums` and `import_jobs` tables, so it is safe to apply before the deploy; then run `node scripts/migrate_catalog.mjs --remote` to fill them.
+`0004_catalog.sql` only adds the `albums` and `import_jobs` tables, so it is safe to apply before the deploy. (The static catalogue was copied into them once; to refill an empty table, restore a nightly backup with `node scripts/restore_catalog.mjs`.)
 
 `0007_apple_music.sql` adds the nullable `albums.apple_id` column for track previews; apply it, then run `node scripts/backfill_apple_ids.mjs --remote`.
 
@@ -198,7 +195,7 @@ D1 Time Travel (any minute in the last 30 days, whole database) remains the firs
 
 `0006_album_edits.sql` adds the `album_edits` audit table (Admin → Albums). It's additive (nothing existing changes), so it's safe to apply any time before the deploy; that deploy needs it, because every album edit writes to it: `npm run db:migrate:remote` first, then deploy.
 
-`0005_cover_thumbs.sql` adds `albums.thumb_key`. Apply it **before** the deploy that ships it (the new code reads the column), then run `node scripts/backfill_thumbs.mjs --remote`.
+`0005_cover_thumbs.sql` adds `albums.thumb_key`. Apply it **before** the deploy that ships it (the new code reads the column).
 
 `0003_comments.sql` only adds the `comments` and `comment_reports` tables and the `users.comments_blocked` column, so it is safe to apply before the deploy that ships comments (the current code ignores them).
 
@@ -214,7 +211,7 @@ npm run db:migrate:local
 npx wrangler dev            # http://localhost:8787 ; DEV_LOGIN=1 in .dev.vars enables a localhost-only dev sign-in
 ```
 
-A plain static server (`python3 -m http.server 8000`) still previews the archive itself; account features hide themselves when the API isn't available.
+A plain static server (for example `npx serve .`) still previews the archive itself; account features hide themselves when the API isn't available.
 
 Styles come from `styles/main.css` and a prebuilt Tailwind file, `styles/tailwind.css` (Tailwind 3, default theme; configured in `tailwind.config.cjs`, which also safelists the class names `js/ui.js` builds at runtime). After adding or changing Tailwind classes anywhere in `index.html`, `privacy.html`, `js/` or `src/`, rebuild it and commit the result; `npm test` fails while it is stale:
 
@@ -225,8 +222,7 @@ npm run build:css
 Tests:
 
 ```sh
-npm test                                        # Worker, ranking, pages (node --test)
-python3 -m unittest discover -s scripts/tests   # importer
+npm test    # Worker, importer, ranking, pages (node --test)
 ```
 
 ## To Do
@@ -252,10 +248,10 @@ All 195 albums in `albums.json` have a track file in `data/tracks/`. 17 are hand
 ### Fix known data errors
 
 - [x] Blue (Joni Mitchell): running order, "Carey", lengths and personnel corrected from the liner notes (fixed in Admin → Albums).
-- [x] Daydream Nation (Sonic Youth): the "Trilogy" medley title contains its sub-parts as bulleted wiki markup (fixed in Admin → Albums; track 1's stray-bracket credit is in the `fix_album_data.mjs` fixes).
+- [x] Daydream Nation (Sonic Youth): the "Trilogy" medley title contains its sub-parts as bulleted wiki markup (fixed in Admin → Albums and the bulk data fixes).
 - [x] Paul's Boutique (Beastie Boys): the "B-Boy Bouillabaisse" title contains its sections as bulleted wiki markup (fixed in Admin → Albums).
-- [x] Enter the Wu-Tang (36 Chambers) (Wu-Tang Clan): production roles for "Da Mystery of Chessboxin'" contain a leftover `{{' "}}` template (importer fixed; titles, writers and roles are in the `fix_album_data.mjs` fixes).
-- [ ] Apply the reviewed `fix_album_data.mjs` fixes to production (32 albums: stray brackets in credits, "produced by" writers, Pure Heroine's bonus tracks, template leftovers, personnel typos).
+- [x] Enter the Wu-Tang (36 Chambers) (Wu-Tang Clan): production roles for "Da Mystery of Chessboxin'" contain a leftover `{{' "}}` template (importer and data fixed).
+- [x] Apply the reviewed data fixes to production (32 albums: stray brackets in credits, "produced by" writers, Pure Heroine's bonus tracks, template leftovers, personnel typos).
 - [ ] Live at the Apollo (James Brown): track 7's medley title is over 120 characters, and the importer's page lookup finds a different album for it (Revolution of the Mind: Live at the Apollo, Volume III); check the page lookup before re-importing.
 - [ ] Exile in Guyville (Liz Phair): Brad Wood's personnel roles are over the 300-character limit of the album editor; shorten them before editing the album in Admin → Albums.
 
@@ -274,7 +270,7 @@ These albums use one blanket writer credit for every track, but their Wikipedia 
 - [ ] The Modern Lovers (The Modern Lovers): "except where noted"
 - [ ] Pure Heroine (Lorde): "except where noted"
 - [ ] Enter the Wu-Tang (36 Chambers) (Wu-Tang Clan): "except where noted"
-- [ ] Importer: teach `scripts/bordawax_import/wikipedia.py` to apply the "except …" clause, then re-check all `wikipedia` track files for regressions.
+- [ ] Importer: apply the "except …" clause to the writers of the tracks it names (`src/importer/wikipedia.js`), then re-check the `wikipedia` albums for regressions.
 
 ### Fill in missing writers
 
