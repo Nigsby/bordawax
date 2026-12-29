@@ -492,7 +492,9 @@ export function renderAll(state, callbacks = {}) {
             <h3 class="line-clamp-2 text-sm font-bold leading-snug text-white group-hover:text-[#fa2d48] transition"><a href="/album/${encodeURIComponent(a.key)}" data-album-link>${escapeHtml(a.title)}</a></h3>
             <p class="mt-0.5 line-clamp-1 text-xs text-zinc-400">${escapeHtml(a.artist)}</p>
 
-            <div class="mt-2 flex flex-wrap gap-1">
+            <!-- Phones get one plain summary line; the per-list badges show from sm up (and in the pop-up) -->
+            <p class="mt-1.5 text-[11px] text-zinc-400 sm:hidden">On ${a.listCount} of ${LIST_KEYS.length} lists${a.avgRank ? ` · avg #${a.avgRank}` : ""}</p>
+            <div class="mt-2 hidden flex-wrap gap-1 sm:flex">
               ${renderRankBadges(a)}
             </div>
 
