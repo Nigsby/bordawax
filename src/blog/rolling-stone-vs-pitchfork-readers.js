@@ -56,7 +56,7 @@ ${table([
 </ul>
 <p>It's essentially the 2000s indie canon, and the genre tallies say the same. On the fans' list, alternative is the biggest group by far (37 albums), followed by electronic (17) and hip-hop (15). Rolling Stone's 20 albums from the same years are mostly hip-hop (8) and R&amp;B/soul (6), with only 2 alternative records.</p>
 
-<h2>And what Rolling Stone has that the fans skipped</h2>
+<h2>What Rolling Stone has that the fans skipped</h2>
 <p>Five of Rolling Stone's 1996–2021 picks aren't in the fans' top 100:</p>
 <ul>
   <li><a href="/album/the-blueprint-jay-z"><em>The Blueprint</em></a> and <a href="/album/reasonable-doubt-jay-z"><em>Reasonable Doubt</em></a>, Jay-Z</li>
