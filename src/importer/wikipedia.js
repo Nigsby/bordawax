@@ -213,7 +213,8 @@ export function clean(s) {
 export function findTemplates(text, names) {
   const found = [];
   let i = 0;
-  const pat = re(`\\{\\{\\s*(${names.join("|")})\\s*[|\\n]`, "gi");
+  // An HTML comment may sit between the name and the first field ("{{Infobox album<!-- … -->").
+  const pat = re(`\\{\\{\\s*(${names.join("|")})\\s*(?:<!--[\\s\\S]*?-->\\s*)*[|\\n]`, "gi");
   for (;;) {
     pat.lastIndex = i;
     const m = pat.exec(text);
@@ -394,7 +395,12 @@ export function parseTracklists(text, defaultWriter, { keepExtra = false } = {})
     hadSide = hadSide || SIDE_WORDS.test(head);
     if (tracks.length && nums[0] === 1 && !SIDE_WORDS.test(head)) break;
     if (tracks.length && nums[0] === 1 && re("side\\s*(?:one|a|1)\\b", "i").test(head)) break;
-    const cut = (v) => writerText(clean(v).replace(re(",?\\s*(?:except|unless)\\b.*$|;.*$", "gis"), ""));
+    const cut = (v) => {
+      const t = writerText(clean(v).replace(re(",?\\s*(?:except|unless)\\b.*$|;.*$", "gis"), ""));
+      // Cutting "…, except where noted.)" can leave "Band (A, B and C" open: close it.
+      const open = (t.match(/\(/g) || []).length - (t.match(/\)/g) || []).length;
+      return open > 0 ? `${t.replace(/[\s.,]+$/, "")}${")".repeat(open)}` : t;
+    };
     const aw = cut(get("all_writing"));
     const al = cut(get("all_lyrics"));
     const am = cut(get("all_music"));
@@ -406,7 +412,8 @@ export function parseTracklists(text, defaultWriter, { keepExtra = false } = {})
     const extraLyrics = /lyric/i.test(extraCol);
     const extraMusic = !extraLyrics && /music|compos|writ/i.test(extraCol);
     for (const n of nums) {
-      const title = titleText(kv[`title${n}`]);
+      // A track left untitled on the record (it has a length but no title) is "Untitled".
+      const title = titleText(kv[`title${n}`]) || "Untitled";
       const extra = clean(get(`extra${n}`));
       // "(instrumental)" in a lyrics column means no lyricist, not a writer.
       const lyrics = (clean(get(`lyrics${n}`)) || (extraLyrics ? extra : "")).replace(/^\(?instrumental\)?$/i, "");
@@ -654,8 +661,16 @@ export function parsePersonnel(text) {
     if (!s.startsWith("*")) continue;
     const body = clean(lstrip(s, "*").trim());
     if (!body) continue;
+    // "Richard Dodd (1–4, 6–10)": a name with only the tracks they play on, no role.
+    const tracksOnly = re("^([^()–—−:]+?)\\s*\\((?:tracks?\\s*)?([\\d\\s,–—-]+(?:\\s*and\\s*\\d+)?)\\)$", "i").exec(body);
+    if (tracksOnly && !ROLEY.test(tracksOnly[1]) && !/\bby\b/i.test(tracksOnly[1])) {
+      const entry = { name: strip(tracksOnly[1], " ,"), roles: `Musician (tracks ${tracksOnly[2].trim().replace(/,?\s+and\s+/, " and ")})` };
+      (mode === "p" ? production : musicians).push(entry);
+      continue;
+    }
     // A dash between digits is a track range ("tracks 1–3"), not the name/roles separator.
-    const parts = reSplitOnce(re("\\s+[–—-]\\s+|(?<!\\d)\\s*[–—]\\s*(?!\\d)"), body);
+    // "−" (a minus sign) is sometimes typed for the dash.
+    const parts = reSplitOnce(re("\\s+[–—−-]\\s+|(?<!\\d)\\s*[–—−]\\s*(?!\\d)"), body);
     let name;
     let roles;
     if (parts.length === 2) {

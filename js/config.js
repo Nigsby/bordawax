@@ -13,7 +13,7 @@ export const ART_CACHE_KEY = "top100_album_art_cache_v2";
  * LIST_META entry and lists.json data) to bring another list into every
  * calculation, tab, rank column and weight slider.
  */
-export const LIST_KEYS = ["apple", "rs", "cos", "nme", "bbc"];
+export const LIST_KEYS = ["apple", "rs", "cos", "nme", "bbc", "pf"];
 
 /**
  * Display metadata per list. `pill` is shared by the album-tile rank badges,
@@ -76,6 +76,17 @@ export const LIST_META = {
     tabActive: "border-lime-500/60 bg-lime-500/20 text-lime-100 shadow-lg shadow-lime-950/40",
     tabIdle: "border-transparent text-lime-300/80 hover:bg-lime-500/10 hover:text-lime-200",
   },
+  pf: {
+    name: "Pitchfork Readers' Top 100",
+    badge: "Pitchfork Readers",
+    short: "P4K",
+    column: "Pitchfork Readers",
+    hue: "sky",
+    color: "bg-sky-500/15 text-sky-300",
+    pill: "bg-sky-500/15 text-sky-300 border border-sky-500/25",
+    tabActive: "border-sky-500/60 bg-sky-500/20 text-sky-100 shadow-lg shadow-sky-950/40",
+    tabIdle: "border-transparent text-sky-300/80 hover:bg-sky-500/10 hover:text-sky-200",
+  },
   // Bordawax users' counted lists (added to LIST_KEYS at load time once published).
   community: {
     name: "Bordawax Community",
@@ -101,10 +112,10 @@ export const LIST_META = {
 };
 
 export const WEIGHT_PRESETS = {
-  equal: { apple: 1.0, rs: 1.0, cos: 1.0, nme: 1.0, bbc: 1.0 },
-  classic: { apple: 0.6, rs: 1.6, cos: 1.1, nme: 1.0, bbc: 1.2 },
-  modern: { apple: 1.8, rs: 0.9, cos: 0.8, nme: 0.7, bbc: 0.6 },
-  ukindie: { apple: 0.5, rs: 0.8, cos: 1.3, nme: 1.8, bbc: 0.8 },
+  equal: { apple: 1.0, rs: 1.0, cos: 1.0, nme: 1.0, bbc: 1.0, pf: 1.0 },
+  classic: { apple: 0.6, rs: 1.6, cos: 1.1, nme: 1.0, bbc: 1.2, pf: 0.4 },
+  modern: { apple: 1.8, rs: 0.9, cos: 0.8, nme: 0.7, bbc: 0.6, pf: 1.6 },
+  ukindie: { apple: 0.5, rs: 0.8, cos: 1.3, nme: 1.8, bbc: 0.8, pf: 1.2 },
 };
 
 /**

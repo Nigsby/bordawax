@@ -349,6 +349,9 @@ test("warnings do not block", () => {
 test("cover titles: live and edition suffixes match the original title", () => {
   assert.ok(titleOk("At San Quentin (Live)", "At San Quentin"));
   assert.ok(titleOk("Abbey Road (Remastered)", "Abbey Road"));
+  assert.ok(titleOk("The Idler Wheel Is Wiser than the Driver of the Screw and Whipping Cords", "The Idler Wheel..."));
+  assert.ok(!titleOk("Abbey Road", "Abbey..."), "too short a prefix to trust");
+  assert.ok(!titleOk("Abbey Road", "Abbey"));
   assert.equal(titleOk("At San Quentin (Legacy Edition) [Live]", "At San Quentin"), false);
   assert.equal(titleOk("At Folsom Prison (Live)", "At San Quentin"), false);
 });
@@ -410,9 +413,9 @@ test("a roles parenthesis the page never closes is closed at the end of the line
   assert.match(niki.roles, /^Rhythm guitar \(except on .*Love”\)$/u);
 });
 
-test("an untitled track with a length is kept; only empty placeholders are dropped", () => {
+test("an untitled track with a length is kept as Untitled; only empty placeholders are dropped", () => {
   const page = "==Track listing==\n{{Track listing\n| all_writing = Noel Gallagher\n| title1 = Hello\n| length1 = 3:21\n| title2 = \n| length2 = 0:44\n| title3 = \n| length3 = \n}}\n";
-  assert.deepEqual(w.parsePage(page).tracks.map((t) => [t.title, t.duration]), [["Hello", "3:21"], ["", "0:44"]]);
+  assert.deepEqual(w.parsePage(page).tracks.map((t) => [t.title, t.duration]), [["Hello", "3:21"], ["Untitled", "0:44"]]);
 });
 
 test('a second edition subheading ("===Très Chic===") or a "re-issue" ends the listing', () => {
@@ -554,4 +557,27 @@ test("itunesCover also returns the matched album's collectionId", async () => {
     w.io.fetch = realFetch;
     w.io.sleep = realSleep;
   }
+});
+
+test("infobox: an HTML comment after the template name is allowed", () => {
+  const text = "{{Infobox album<!-- See Wikipedia:WikiProject_Albums -->\n| released = {{start date|2011|1|25}}\n| label = [[Merge Records|Merge]]\n}}";
+  const ib = w.infobox(text);
+  assert.equal(ib.label, "[[Merge Records|Merge]]");
+  assert.match(ib.released, /2011/);
+});
+
+test("personnel: names with only track numbers, and a minus sign used as the dash", () => {
+  const page =
+    "==Personnel==\n'''Musicians'''\n* Richard Dodd (1–4, 6–10)\n* Kenny Gilmore (4, and 8)\n* Andrew Whiteman − performer, guitar\n";
+  assert.deepEqual(w.parsePersonnel(page).musicians, [
+    { name: "Richard Dodd", roles: "Musician (tracks 1–4, 6–10)" },
+    { name: "Kenny Gilmore", roles: "Musician (tracks 4 and 8)" },
+    { name: "Andrew Whiteman", roles: "Performer, guitar" },
+  ]);
+});
+
+test("writers: closing a bracket left open by an except-where-noted cut", () => {
+  const page =
+    "==Track listing==\n{{Track listing\n| all_writing = [[Modest Mouse]] (Isaac Brock, Eric Judy and Jeremiah Green, except where noted.\n| title1 = Heart Cooks Brain\n| length1 = 4:03\n}}\n";
+  assert.equal(w.parsePage(page).tracks[0].writer, "Modest Mouse (Isaac Brock, Eric Judy and Jeremiah Green)");
 });

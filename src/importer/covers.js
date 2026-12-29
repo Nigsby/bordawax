@@ -21,7 +21,10 @@ const EDITION_SUFFIX = re(
 const fold = (s) => norm(String(s).normalize("NFD").replace(/\p{M}/gu, "").replace(/\s\+\s/g, " and "));
 
 export function titleOk(collection, title) {
-  return fold(collection.replace(EDITION_SUFFIX, "")) === fold(title);
+  const c = fold(collection.replace(EDITION_SUFFIX, ""));
+  // A title shortened with "..." ("The Idler Wheel...") matches the full title it starts.
+  const short = /(?:\.{3}|…)\s*$/.test(title) ? fold(title.replace(/(?:\.{3}|…)\s*$/, "")) : null;
+  return c === fold(title) || (short !== null && short.length >= 8 && c.startsWith(short));
 }
 
 export function artistOk(name, artist) {

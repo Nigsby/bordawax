@@ -93,12 +93,14 @@ node scripts/import_list_albums.mjs to-import.json --remote           # producti
 
 The BBC Radio 2 Top 100 Favourite Albums (a 2013 listeners' vote from Radio 2's most-played albums, one per artist, studio albums only; https://www.bbc.co.uk/radio2/vote/top-albums/) was added this way: 29 of its albums were already in the catalogue and 71 were imported. It counts at equal weight in the default consensus.
 
+The Pitchfork Readers' list (the top 100 of "The 200 Best Albums of the Last 25 Years, According to Pitchfork Readers", published 15 October 2021 for Pitchfork's 25th anniversary and covering 1996–2021; https://pitchfork.com/features/lists-and-guides/peoples-list-25th-anniversary/) was added the same way: 33 of its albums were already in the catalogue and 67 were imported. Its page renders the list with JavaScript, so it was read from headless Chrome rather than the HTML. It counts at equal weight in the default consensus; `tests/fixtures/consensus-baseline-5lists.json` holds the scores from before it, and the consensus tests check that weighting it 0 gives them back.
+
 ## Album and list pages (SEO)
 
 The Worker renders plain-HTML pages that search engines and link previews can read without JavaScript, using the archive's own ranking code (`js/data.js`) so ranks always match:
 
 - `/album/<slug>`: cover, ranks on every list, consensus score, tracklist, personnel, latest comments, neighbours and more by the artist, with `MusicAlbum` structured data. Unknown slugs return a `noindex` 404.
-- `/list/consensus`, `/list/apple-music`, `/list/rolling-stone`, `/list/consequence`, `/list/nme`, `/list/bbc-radio-2`: the full ranked list plus facts unique to it. `/list/community` is `noindex` until the Community ranking is published.
+- `/list/consensus`, `/list/apple-music`, `/list/rolling-stone`, `/list/consequence`, `/list/nme`, `/list/bbc-radio-2`, `/list/pitchfork-readers`: the full ranked list plus facts unique to it. `/list/community` is `noindex` until the Community ranking is published.
 - `/sitemap.xml` is generated from the catalogue (homepage, privacy, list pages, every album).
 - **IndexNow**: `node scripts/indexnow_submit.mjs` submits every sitemap URL (via Bing's endpoint) after bulk changes; new albums are submitted automatically when their import finishes. The key file is `1d6de466fc5876b0e6cc6c8efad89df8.txt` in the repo root.
 - The archive links every album title to its page (a plain click still opens the pop-up), and `/#/album/<slug>` opens the archive with that album's pop-up.

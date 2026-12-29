@@ -28,6 +28,8 @@ const LIST_SLOT_MAP = {
   nme: "nme",
   "bbc-radio-2": "bbc",
   bbc: "bbc",
+  "pitchfork-readers": "pf",
+  pf: "pf",
 };
 
 /**

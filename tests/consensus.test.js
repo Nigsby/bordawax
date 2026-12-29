@@ -46,24 +46,32 @@ for (const key of LIST_KEYS) {
   });
 }
 
-// Adding a list must not change the maths: with BBC Radio 2 weighted 0, every album's
-// score is its four-list score (consensus-baseline-4lists.json, captured before the fifth
-// list) scaled by 5/4, as scores are a weighted mean times the number of lists.
-const fourLists = JSON.parse(fs.readFileSync(path.join(root, "tests/fixtures/consensus-baseline-4lists.json"), "utf8"));
-test("a zero-weighted fifth list leaves the four-list consensus order and scores intact", () => {
-  for (const [name, weights] of Object.entries({ ...WEIGHT_PRESETS, ...fourLists._weights })) {
-    data.recomputeConsensus({ ...weights, bbc: 0 });
-    const bySlug = new Map(data.ALL_CATALOG.map((a) => [a.slug, a]));
-    for (const [slug, [score, , avg]] of Object.entries(fourLists[name].scores)) {
-      assert.ok(Math.abs(bySlug.get(slug).consensusScore - (score * 5) / 4) <= 0.15, `${name} ${slug}`);
-      if (!bySlug.get(slug).ranks.bbc) assert.equal(bySlug.get(slug).avgRank, avg, `${name} ${slug}`);
+// Adding a list must not change the maths: with the newer lists weighted 0, every album's
+// score is its score from before they were added, scaled by (lists now) / (lists then), as
+// scores are a weighted mean times the number of lists. The fixtures were captured before
+// BBC Radio 2 (4 lists) and before the Pitchfork readers' list (5 lists).
+const n = LIST_KEYS.length;
+for (const [file, zeroed] of [
+  ["consensus-baseline-4lists.json", ["bbc", "pf"]],
+  ["consensus-baseline-5lists.json", ["pf"]],
+]) {
+  const before = JSON.parse(fs.readFileSync(path.join(root, "tests/fixtures", file), "utf8"));
+  const m = n - zeroed.length;
+  test(`zero-weighting ${zeroed.join(" and ")} leaves the ${m}-list consensus order and scores intact`, () => {
+    for (const [name, weights] of Object.entries({ ...WEIGHT_PRESETS, ...before._weights })) {
+      data.recomputeConsensus({ ...weights, ...Object.fromEntries(zeroed.map((k) => [k, 0])) });
+      const bySlug = new Map(data.ALL_CATALOG.map((a) => [a.slug, a]));
+      for (const [slug, [score, , avg]] of Object.entries(before[name].scores)) {
+        assert.ok(Math.abs(bySlug.get(slug).consensusScore - (score * n) / m) <= 0.15, `${name} ${slug}`);
+        if (zeroed.every((k) => !bySlug.get(slug).ranks[k])) assert.equal(bySlug.get(slug).avgRank, avg, `${name} ${slug}`);
+      }
+      const top = data.getActiveListAlbums("consensus").map((a) => a.slug);
+      if (name !== "equal") assert.deepEqual(top, before[name].top, name);
     }
-    const top = data.getActiveListAlbums("consensus").map((a) => a.slug);
-    if (name !== "equal") assert.deepEqual(top, fourLists[name].top, name);
-  }
-});
+  });
+}
 
-test("every preset weights all five source lists, and the equal preset weights them 1.0", () => {
+test("every preset weights every source list, and the equal preset weights them 1.0", () => {
   for (const [name, weights] of Object.entries(WEIGHT_PRESETS)) {
     assert.deepEqual(Object.keys(weights).sort(), LIST_KEYS.filter((k) => k !== "community").sort(), name);
   }

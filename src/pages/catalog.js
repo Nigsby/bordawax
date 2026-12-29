@@ -122,10 +122,15 @@ export const LIST_PAGES = {
     about:
       "BBC Radio 2 listeners voted for their favourite albums in 2013, and the top 100 was counted down on 1 April 2013. The vote allowed one album per artist and studio albums only.",
   },
+  "pitchfork-readers": {
+    key: "pf",
+    about:
+      "Pitchfork readers voted for their favourite albums released between 1996 and 2021 to mark the site's 25th anniversary; Bordawax counts their top 100 of the 200 published.",
+  },
   community: { key: "community", name: "The Bordawax Community Top 100 Albums", short: "Community" },
 };
 
-const SOURCE_LIST_SLUGS = ["apple-music", "rolling-stone", "consequence", "nme", "bbc-radio-2"];
+const SOURCE_LIST_SLUGS = ["apple-music", "rolling-stone", "consequence", "nme", "bbc-radio-2", "pitchfork-readers"];
 
 /** URL slug for an internal list key ("rs" -> "rolling-stone"). */
 export function listSlug(key) {
