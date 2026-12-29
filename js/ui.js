@@ -198,7 +198,7 @@ export function buildListControls() {
   el.modalRankGrid.classList.add(`sm:grid-cols-${LIST_KEYS.length}`);
   el.modalRankGrid.innerHTML = LIST_KEYS.map(
     (key) => `<div class="px-2 py-2 text-center">
-      <div class="whitespace-nowrap text-[10px] font-semibold uppercase tracking-wider text-${LIST_META[key].hue}-400">${escapeHtml(LIST_META[key].column)}</div>
+      <div class="flex min-h-[2.5em] items-end justify-center text-[10px] font-semibold uppercase leading-tight tracking-wider text-${LIST_META[key].hue}-400">${escapeHtml(LIST_META[key].column)}</div>
       <div data-rank-key="${key}" class="mt-0.5 text-sm font-black text-white">&mdash;</div>
       <div data-pts-key="${key}" class="text-[10px] font-mono text-zinc-500">0 pts</div>
     </div>`
@@ -208,7 +208,7 @@ export function buildListControls() {
   el.weightSliders.innerHTML = LIST_KEYS.map(
     (key) => `<label class="flex flex-col gap-1.5">
       <span class="flex h-4 items-baseline justify-between gap-2 whitespace-nowrap text-[11px] font-semibold">
-        <span class="text-${LIST_META[key].hue}-400">${escapeHtml(LIST_META[key].short)} <span data-list-year="${key}" class="font-normal text-zinc-500"></span></span>
+        <span class="text-${LIST_META[key].hue}-400">${escapeHtml(LIST_META[key].short)} <span data-list-year="${key}" class="font-normal text-zinc-500 sm:hidden"></span></span>
         <span data-weight-label="${key}" class="font-mono text-zinc-200">1.0×</span>
       </span>
       <input data-weight-key="${key}" type="range" min="0" max="2" step="0.1" value="1" class="h-1.5 w-full cursor-pointer appearance-none rounded-lg bg-zinc-800 accent-${LIST_META[key].hue}-400" aria-label="${escapeHtml(LIST_META[key].name)} weight" />
