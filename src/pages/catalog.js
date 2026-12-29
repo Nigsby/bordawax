@@ -11,6 +11,7 @@ import { LIST_KEYS, LIST_META, defaultWeights, enableList } from "../../js/confi
 import { ALL_CATALOG, CATALOG, LIST_NAMES, LIST_YEARS, buildCatalog, compareConsensus, getActiveListAlbums, recomputeConsensus } from "../../js/data.js";
 import { getVerifiedCoverUrl } from "../../js/art.js";
 import { loadCatalogPayload } from "../catalog-db.js";
+import { POSTS } from "../blog/index.js";
 
 const CACHE_MS = 60_000;
 let cached = null;
@@ -341,5 +342,6 @@ export async function getBrowseIndex(env) {
 export async function sitemapEntries(env) {
   const { site, pages } = await loadBrowse(env);
   const lists = Object.keys(LIST_PAGES).filter((slug) => slug !== "community" || site.communityPublished);
-  return { slugs: [...site.albums].sort(), lists, browse: ["/best", ...[...pages.keys()].sort()], updated: site.updated };
+  const blog = ["/blog", ...POSTS.map((p) => `/blog/${p.slug}`)];
+  return { slugs: [...site.albums].sort(), lists, browse: ["/best", ...[...pages.keys()].sort()], blog, updated: site.updated };
 }
