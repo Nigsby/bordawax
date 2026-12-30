@@ -840,16 +840,17 @@ function renderEditorItems() {
   if (!ol) return;
   const items = editor.list.items;
   if (!items.length) {
-    ol.innerHTML = `<li class="px-2 py-6 text-center text-sm text-zinc-500">No albums yet. Search the catalogue below to add some.</li>`;
+    ol.innerHTML = `<li class="px-2 py-6 text-center text-sm text-zinc-500">No albums yet. Search the catalogue above to add some.</li>`;
     return;
   }
   const iconBtn =
-    "rounded-md px-1.5 py-1 text-xs text-zinc-500 transition hover:bg-zinc-800 hover:text-white disabled:opacity-30";
+    // 32 px square: big enough to tap reliably (WCAG asks for at least 24 px).
+    "inline-flex h-8 w-8 items-center justify-center rounded-md text-sm text-zinc-400 transition hover:bg-zinc-800 hover:text-white disabled:opacity-30";
   ol.innerHTML = items
     .map((item, idx) => {
       const { title, artist, album, status } = itemLabel(item);
       return `<li data-idx="${idx}" class="editor-item flex items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-zinc-800/40">
-        <button type="button" data-drag-handle class="drag-handle shrink-0 cursor-grab touch-none rounded-md px-1 py-1 text-zinc-500 transition hover:bg-zinc-800 hover:text-white active:cursor-grabbing" aria-label="Drag to reorder ${escapeHtml(title)} (or use the arrow keys)" title="Drag to reorder">
+        <button type="button" data-drag-handle class="drag-handle inline-flex h-8 w-8 shrink-0 cursor-grab touch-none items-center justify-center rounded-md text-zinc-500 transition hover:bg-zinc-800 hover:text-white active:cursor-grabbing" aria-label="Drag to reorder ${escapeHtml(title)} (or use the arrow keys)" title="Drag to reorder">
           <svg viewBox="0 0 10 16" width="10" height="16" fill="currentColor" aria-hidden="true"><circle cx="2" cy="2" r="1.5"/><circle cx="8" cy="2" r="1.5"/><circle cx="2" cy="8" r="1.5"/><circle cx="8" cy="8" r="1.5"/><circle cx="2" cy="14" r="1.5"/><circle cx="8" cy="14" r="1.5"/></svg>
         </button>
         <span data-position class="w-7 shrink-0 text-right font-mono text-xs text-zinc-500">${idx + 1}</span>
@@ -1039,6 +1040,7 @@ async function renderEditor(id) {
     "rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2 text-sm text-zinc-100 placeholder-zinc-500 outline-none focus:border-zinc-600";
 
   showAccountView(`
+    <h1 class="sr-only">Edit list: ${escapeHtml(list.title)}</h1>
     <div class="mb-3 flex items-center justify-between gap-3">
       <a href="#/my-lists" class="text-xs font-semibold text-zinc-400 hover:text-white">&larr; My Lists</a>
       <span id="saveStatus" class="text-[11px] text-zinc-500"></span>
@@ -1053,16 +1055,14 @@ async function renderEditor(id) {
       </div>
       <div id="editorMeta" class="mt-3"></div>
     `)}
-    ${panel(`
-      <div class="mb-2 flex items-center justify-between">
-        <h3 class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Ranking</h3>
-        <span class="text-[11px] text-zinc-500">Drag to reorder, or use the arrows</span>
-      </div>
-      <ol id="editorItems" class="space-y-0.5"></ol>
-    `, "mt-3")}
-    ${panel(`
-      <h3 class="text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Add albums</h3>
-      <input id="albumSearch" type="search" autocomplete="off" placeholder="Search the catalogue by title, artist or year&hellip;" class="${input} mt-2 w-full" />
+    <!-- Adding albums comes first, so a long list never pushes it off screen; it's the
+         editor's main action, so it stands out from the plain panels around it. -->
+    <section aria-labelledby="addAlbumsHeading" class="mt-3 rounded-2xl border border-[#fa2d48]/40 bg-[#1b1b22] p-4 shadow-lg shadow-black/40 ring-1 ring-white/5 sm:p-5">
+      <h2 id="addAlbumsHeading" class="flex items-center gap-2 text-sm font-bold text-white">
+        <svg class="h-4 w-4 text-[#fc5a6e]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+        Add albums
+      </h2>
+      <input id="albumSearch" type="search" autocomplete="off" placeholder="Search the catalogue by title, artist or year&hellip;" aria-labelledby="addAlbumsHeading" class="${input} mt-3 w-full py-3 text-sm" />
       <div id="albumSearchResults" class="mt-2 space-y-0.5"></div>
       <details class="group mt-3 border-t border-zinc-800/80 pt-3">
         <summary class="cursor-pointer list-none text-xs font-semibold text-zinc-400 transition hover:text-white">+ Suggest an album that isn't in the catalogue</summary>
@@ -1078,7 +1078,15 @@ async function renderEditor(id) {
           </div>
         </form>
       </details>
-    `, "mt-3")}`);
+    </section>
+    ${panel(`
+      <div class="mb-2 flex items-center justify-between">
+        <h2 class="text-sm font-bold text-white">Your ranking</h2>
+        <span class="text-[11px] text-zinc-500">Drag to reorder, or use the arrows</span>
+      </div>
+      <ol id="editorItems" class="space-y-0.5"></ol>
+    `, "mt-3")}
+`);
 
   renderEditorMeta();
   renderEditorItems();
