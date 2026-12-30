@@ -118,11 +118,13 @@ export function validatePlan(plan, catalog) {
     errors.push("no usable cover found (iTunes or Wikipedia)");
   } else {
     if (cover.data.length < MIN_COVER_BYTES) errors.push(`cover is only ${cover.data.length} bytes`);
+    const why = cover.itunesNote ? ` from Wikipedia; ${cover.itunesNote}` : "";
     if (Math.min(cover.width, cover.height) < MIN_COVER_PX) {
-      errors.push(`cover is too small (${cover.width}x${cover.height}, need ${MIN_COVER_PX}px)`);
+      errors.push(`cover is too small (${cover.width}x${cover.height}${why}, need ${MIN_COVER_PX}px)`);
     } else if (Math.min(cover.width, cover.height) < 600) {
       warnings.push(`cover is low resolution (${cover.width}x${cover.height})`);
     }
+    if (cover.itunesNote) warnings.push(`no Apple Music match, so no previews (${cover.itunesNote})`);
   }
 
   const tracks = plan.tracks.tracks;

@@ -115,18 +115,26 @@ async function fetchThumb(url, width) {
  * Downloads the best available cover, plus a THUMB_SIZE thumbnail when the source has one
  * (`thumb` is null when the cover is small enough to use as it is, or no thumbnail came back).
  * `appleId` is the strict iTunes album match, kept even when the cover itself came from Wikipedia.
- * @returns {Promise<{ data: Uint8Array, ext: string, width: number, height: number, source: string, thumb: object | null, appleId: string | null } | null>}
+ * `itunesNote` says why iTunes gave no cover when it fell back to Wikipedia (null when iTunes was used).
+ * @returns {Promise<{ data: Uint8Array, ext: string, width: number, height: number, source: string, thumb: object | null, appleId: string | null, itunesNote: string | null } | null>}
  */
 export async function fetchCover(title, artist, year = null, wikipediaUrl = null) {
   const attempts = [];
   let appleId = null;
-  try {
-    const [url, desc, id] = await itunesCover(title, artist, year);
-    appleId = id ?? null;
-    if (url) attempts.push([url, desc]);
-  } catch (err) {
-    // network trouble shouldn't stop the Wikipedia fallback
-    attempts.push([null, `iTunes lookup failed: ${err?.message || err}`]);
+  // Why iTunes gave no cover ("no match" or the error), reported when the import falls back.
+  let itunesNote = null;
+  for (let attempt = 0; attempt < 2 && !appleId; attempt++) {
+    try {
+      const [url, desc, id] = await itunesCover(title, artist, year);
+      appleId = id ?? null;
+      itunesNote = url ? null : "no matching iTunes album";
+      if (url) attempts.push([url, desc]);
+      break;
+    } catch (err) {
+      // network trouble shouldn't stop the Wikipedia fallback; try iTunes once more first
+      itunesNote = `iTunes lookup failed: ${err?.message || err}`;
+      if (attempt === 0) await io.sleep(5000);
+    }
   }
   if (wikipediaUrl) attempts.push([wikipediaUrl, `Wikipedia: ${wikipediaUrl.split("/").pop()}`]);
 
@@ -139,7 +147,7 @@ export async function fetchCover(title, artist, year = null, wikipediaUrl = null
       continue;
     }
     const { ext, width, height } = imageInfo(data);
-    if (ext) return { data, ext, width, height, source: desc, thumb: await fetchThumb(url, width), appleId };
+    if (ext) return { data, ext, width, height, source: desc, thumb: await fetchThumb(url, width), appleId, itunesNote };
   }
   return null;
 }
