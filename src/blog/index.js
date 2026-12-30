@@ -9,9 +9,10 @@
  * are not user content), and use plain tags: h2, p, ul/ol, table, a, em, strong.
  */
 
+import bestSellingAlbumsMissingFromTheLists from "./best-selling-albums-missing-from-the-lists.js";
 import rollingStoneVsPitchforkReaders from "./rolling-stone-vs-pitchfork-readers.js";
 
-export const POSTS = [rollingStoneVsPitchforkReaders].sort((a, b) => b.published.localeCompare(a.published));
+export const POSTS = [bestSellingAlbumsMissingFromTheLists, rollingStoneVsPitchforkReaders].sort((a, b) => b.published.localeCompare(a.published));
 
 /** The post with this slug, or null. */
 export function findPost(slug) {
