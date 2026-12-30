@@ -268,8 +268,16 @@ async function adminImports(request, env, deps) {
   )
     .bind(Date.now() - RECENT_DONE_MS)
     .all();
+  // A failed run that a later run for the same suggestion replaced is history, not a to-do.
   const { results: recent } = await env.DB.prepare(
-    `SELECT j.*, s.title, s.artist FROM import_jobs j LEFT JOIN album_submissions s ON s.id = j.submission_id ORDER BY j.id DESC LIMIT 20`
+    `SELECT j.*, s.title, s.artist FROM import_jobs j LEFT JOIN album_submissions s ON s.id = j.submission_id
+      WHERE NOT (j.status = 'failed' AND EXISTS (SELECT 1 FROM import_jobs k WHERE k.submission_id = j.submission_id AND k.id > j.id))
+      ORDER BY j.id DESC LIMIT 20`
+  ).all();
+  // Published albums with no Apple Music match (no previews, usually a small Wikipedia cover):
+  // fixed from the admin's browser, since Apple refuses requests from our server.
+  const { results: noApple } = await env.DB.prepare(
+    `SELECT slug, title, artist, year, cover_width, cover_source FROM albums WHERE apple_id IS NULL AND hidden = 0 ORDER BY updated_at DESC LIMIT 100`
   ).all();
   return json({
     queueConfigured: Boolean(env.IMPORT_QUEUE),
@@ -285,6 +293,7 @@ async function adminImports(request, env, deps) {
       job: publicJob(r),
     })),
     recentJobs: recent.map((r) => ({ ...publicJob(r, ""), submissionId: r.submission_id, slug: r.slug, title: r.title, artist: r.artist })),
+    noApple: noApple.map((r) => ({ slug: r.slug, title: r.title, artist: r.artist, year: r.year, coverWidth: r.cover_width, coverSource: r.cover_source })),
   });
 }
 

@@ -151,6 +151,48 @@ test("an imported row shows the job that did the import, not a later failed dupl
   assert.equal(row.job.error, null);
 });
 
+test("recent jobs skip failed runs a later run replaced, and albums without an Apple match are listed", async () => {
+  const { DB, call } = await setup();
+  const now = Date.now();
+  for (const [status, error] of [["failed", "cover is too small"], ["failed", "cover is too small"], ["done", null]]) {
+    await DB.prepare("INSERT INTO import_jobs (submission_id, slug, status, attempts, error, created_at, updated_at) VALUES ('sub1', 'test-album-test-artist', ?, 1, ?, ?, ?)")
+      .bind(status, error, now, now)
+      .run();
+  }
+  await DB.prepare("INSERT INTO import_jobs (submission_id, slug, status, attempts, error, created_at, updated_at) VALUES ('sub2', 'other-album', 'failed', 1, 'no tracks', ?, ?)")
+    .bind(now, now)
+    .run();
+  await DB.prepare(
+    "INSERT INTO albums (slug, title, artist, year, genre, label, note, tracks_json, track_source, hidden, apple_id, cover_width, created_at, updated_at) VALUES ('no-apple', 'No Apple', 'Someone', 1990, 'Rock', 'L', '', '[]', 'wikipedia', 0, NULL, 300, ?, ?), ('has-apple', 'Has Apple', 'Someone', 1990, 'Rock', 'L', '', '[]', 'wikipedia', 0, '123456', 1000, ?, ?)"
+  )
+    .bind(now, now, now, now)
+    .run();
+  const list = await (await call("GET", "/api/admin/imports")).json();
+  assert.deepEqual(
+    list.recentJobs.map((j) => [j.slug, j.status]),
+    [["other-album", "failed"], ["test-album-test-artist", "done"]],
+    "the latest failure still shows; failures followed by a later run don't"
+  );
+  const noApple = list.noApple.map((a) => a.slug);
+  assert.ok(noApple.includes("no-apple"));
+  assert.ok(!noApple.includes("has-apple"));
+  assert.equal(list.noApple.find((a) => a.slug === "no-apple").coverWidth, 300);
+});
+
+test("the Apple match found in the browser is stored with the import job", async () => {
+  const { DB, call } = await setup();
+  const res = await call("POST", "/api/admin/submissions/sub1/approve", {
+    albumSlug: "test-album-test-artist",
+    genre: "Rock",
+    label: "Test Records",
+    note: "A test album.",
+    apple: { appleId: "1586832328", artworkUrl: "https://is1-ssl.mzstatic.com/a/1000x1000bb.jpg", source: "iTunes: X - Y", junk: "dropped" },
+  });
+  assert.equal(res.status, 200);
+  const row = await job(DB, 1);
+  assert.deepEqual(JSON.parse(row.apple_json), { appleId: "1586832328", artworkUrl: "https://is1-ssl.mzstatic.com/a/1000x1000bb.jpg", source: "iTunes: X - Y" });
+});
+
 test("import admin routes are admin-only and same-origin", async () => {
   const { env, DB } = await setup();
   const fan = await signIn(DB, { id: "u3", handle: "other", isAdmin: false });

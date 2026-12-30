@@ -1537,7 +1537,7 @@ function importRow(s) {
   const warnings = s.job?.warnings || [];
   const action =
     state === "done"
-      ? `<a href="/album/${encodeURIComponent(s.albumSlug)}" class="${smallBtn} inline-block">View album</a>`
+      ? `${warnings.length ? `<a href="#/admin/albums/${encodeURIComponent(s.albumSlug)}" class="${smallBtn} inline-block">Edit album</a>` : ""}<a href="/album/${encodeURIComponent(s.albumSlug)}" class="${smallBtn} inline-block">View album</a>`
       : state === "waiting" || state === "failed"
         ? `<button type="button" data-import="${escapeHtml(s.id)}" class="rounded-lg bg-emerald-500/90 px-3 py-1.5 text-xs font-semibold text-black hover:bg-emerald-400">${state === "failed" ? "Retry" : "Import"}</button>`
         : "";
@@ -1583,6 +1583,24 @@ async function renderAdminImports({ quiet = false } = {}) {
       </li>`
     )
     .join("");
+  const noApple = data.noApple || [];
+  const noAppleHtml = noApple.length
+    ? panel(`<div class="flex flex-wrap items-start justify-between gap-3">
+        <div>
+          <h3 class="text-base font-bold text-white">Albums without an Apple Music match</h3>
+          <p class="mt-1 text-sm text-zinc-400">No track previews, and usually a small Wikipedia cover. Finding the album on Apple Music adds both: the Apple ID, and Apple's 1000&times;1000 cover when it's larger.</p>
+        </div>
+        ${noApple.length > 1 ? `<button type="button" data-apple-all class="rounded-xl bg-emerald-500/90 px-3 py-2 text-xs font-semibold text-black hover:bg-emerald-400">Find all on Apple Music</button>` : ""}
+      </div>
+      <ul class="mt-3">${noApple
+        .map(
+          (a) => `<li data-apple-row="${escapeHtml(a.slug)}" class="flex flex-wrap items-center justify-between gap-2 border-b border-zinc-800/70 py-2 last:border-0">
+            <span class="text-sm text-zinc-200">${escapeHtml(a.title)} <span class="text-zinc-400">&middot; ${escapeHtml(a.artist)}</span> <span class="text-[11px] text-zinc-500">&middot; cover ${escapeHtml(a.coverWidth || "?")}px</span></span>
+            <span class="flex items-center gap-2"><span data-apple-status class="text-[11px] text-zinc-400"></span><a href="#/admin/albums/${encodeURIComponent(a.slug)}" class="${smallBtn} inline-block">Edit album</a><button type="button" data-apple-find="${escapeHtml(a.slug)}" class="${smallBtn}">Find on Apple Music</button></span>
+          </li>`
+        )
+        .join("")}</ul>`)
+    : "";
   showAdminView(
     "imports",
     `<div class="space-y-4">
@@ -1597,9 +1615,53 @@ async function renderAdminImports({ quiet = false } = {}) {
             <tbody>${rows}</tbody>
           </table>
         </div>`)}
+      ${noAppleHtml}
       ${recent ? panel(`<h3 class="text-base font-bold text-white">Recent import jobs</h3><ul class="mt-2">${recent}</ul>`) : ""}
     </div>`
   );
+  const findOnApple = async (album) => {
+    const row = view.account.querySelector(`[data-apple-row="${CSS.escape(album.slug)}"]`);
+    const status = row?.querySelector("[data-apple-status]");
+    const button = row?.querySelector("[data-apple-find]");
+    if (button) button.disabled = true;
+    if (status) status.textContent = "Looking it up…";
+    const hit = await appleMatch(album);
+    if (!hit || hit.error) {
+      if (status) status.textContent = hit?.error ? `Apple lookup failed: ${hit.error}` : "Not found on Apple Music";
+      if (button) button.disabled = false;
+      return false;
+    }
+    try {
+      const path = `/api/admin/albums/${encodeURIComponent(album.slug)}`;
+      await api(path, { method: "PUT", body: { apple_id: hit.appleId } });
+      // Apple's artwork is 1000×1000; only replace a smaller cover.
+      if (!album.coverWidth || album.coverWidth < 1000) await api(`${path}/cover`, { method: "POST", body: { url: hit.artworkUrl } });
+      if (status) status.textContent = `Matched: ${hit.source.replace(/^iTunes: /, "")}`;
+      row?.querySelector("[data-apple-find]")?.remove();
+      return true;
+    } catch (err) {
+      if (status) status.textContent = err.message;
+      if (button) button.disabled = false;
+      return false;
+    }
+  };
+  view.account.querySelectorAll("[data-apple-find]").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      clearTimeout(importPollTimer); // a background refresh would wipe the results
+      findOnApple(noApple.find((a) => a.slug === btn.dataset.appleFind));
+    })
+  );
+  view.account.querySelector("[data-apple-all]")?.addEventListener("click", async (e) => {
+    clearTimeout(importPollTimer);
+    const btn = e.currentTarget;
+    btn.disabled = true;
+    let matched = 0;
+    for (const [i, album] of noApple.entries()) {
+      btn.textContent = `Finding ${i + 1} of ${noApple.length}…`;
+      if (view.account.querySelector(`[data-apple-row="${CSS.escape(album.slug)}"] [data-apple-find]`) && (await findOnApple(album))) matched++;
+    }
+    btn.textContent = `Matched ${matched} of ${noApple.length}`;
+  });
   view.account.querySelectorAll("[data-edit-import]").forEach((btn) => {
     const s = data.submissions.find((x) => x.id === btn.dataset.editImport);
     btn.addEventListener("click", () => {
