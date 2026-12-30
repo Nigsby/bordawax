@@ -14,6 +14,7 @@ import { HttpError, json, readJson } from "./http.js";
 import { THUMB_SIZE } from "./importer/covers.js";
 import { coverContentType, coverKey } from "./importer/image.js";
 import { planAlbum, validatePlan } from "./importer/index.js";
+import { albumWarnings } from "./importer/validate.js";
 import { submitToIndexNow } from "./indexnow.js";
 
 /** Total attempts per job for transient failures (the queue's max_retries is 2). */
@@ -257,8 +258,10 @@ async function adminImports(request, env, deps) {
   await deps.requireAdmin(request, env);
   const { results } = await env.DB.prepare(
     `SELECT s.id, s.title, s.artist, s.year, s.album_slug, s.genre, s.label, s.status, s.reviewed_at, s.imported_at,
-            ${JOB_COLUMNS.map((c) => `j.${c} AS job_${c}`).join(", ")}
+            ${JOB_COLUMNS.map((c) => `j.${c} AS job_${c}`).join(", ")},
+            a.slug AS album_row, a.cover_width, a.cover_height, a.apple_id, a.tracks_json, a.personnel_json
        FROM album_submissions s
+       LEFT JOIN albums a ON a.slug = s.album_slug AND s.status = 'imported'
        -- The latest job; once imported, the one that did the import (none if the suggestion was
        -- linked to an album already in the catalogue), not a failed earlier or duplicate run.
        LEFT JOIN import_jobs j ON j.id = (SELECT MAX(id) FROM import_jobs
@@ -290,7 +293,8 @@ async function adminImports(request, env, deps) {
       genre: r.genre,
       label: r.label,
       status: r.status,
-      job: publicJob(r),
+      // An imported album's warnings are worked out from the album now, so fixes show at once.
+      job: r.album_row && publicJob(r) ? { ...publicJob(r), warnings: albumWarnings(r) } : publicJob(r),
     })),
     recentJobs: recent.map((r) => ({ ...publicJob(r, ""), submissionId: r.submission_id, slug: r.slug, title: r.title, artist: r.artist })),
     noApple: noApple.map((r) => ({ slug: r.slug, title: r.title, artist: r.artist, year: r.year, coverWidth: r.cover_width, coverSource: r.cover_source })),

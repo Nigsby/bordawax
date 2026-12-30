@@ -34,6 +34,27 @@ export function unbalanced(s, quotes = true) {
 }
 
 /**
+ * What still needs fixing on a published album, from its row as it is now (the import's own
+ * warnings are a snapshot, so they'd go on reporting problems an admin has since fixed).
+ * @param {{ cover_width?: number, cover_height?: number, apple_id?: string | null, tracks_json?: string, personnel_json?: string | null }} row
+ * @returns {string[]}
+ */
+export function albumWarnings(row) {
+  const out = [];
+  const side = Math.min(row.cover_width || 0, row.cover_height || 0);
+  if (side && side < 600) out.push(`cover is low resolution (${row.cover_width}x${row.cover_height})`);
+  if (!row.apple_id) out.push("no Apple Music match, so no previews");
+  const tracks = JSON.parse(row.tracks_json || "[]");
+  const missingWriter = tracks.filter((t) => !t.writer).map((t, i) => t.number || i + 1);
+  const missingDuration = tracks.filter((t) => !t.duration).map((t, i) => t.number || i + 1);
+  if (missingWriter.length) out.push(`missing writers on tracks ${pyRepr(missingWriter)}`);
+  if (missingDuration.length) out.push(`missing durations on tracks ${pyRepr(missingDuration)}`);
+  const personnel = row.personnel_json ? JSON.parse(row.personnel_json) : null;
+  if (!personnel?.musicians?.length && !personnel?.production?.length) out.push("no personnel found");
+  return out;
+}
+
+/**
  * Field-level problems in tracks and personnel, the kind a bad parse leaves behind
  * (stray brackets in credits, production notes as writers, template leftovers).
  * Each is { path: "tracks.3.credit" | "personnel.production.2.roles", level: "error" | "warning", message }.

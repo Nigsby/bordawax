@@ -330,3 +330,22 @@ test("imports refuse to run before the catalogue has been migrated into D1", asy
   assert.equal(await processImportJob(env, 1), "failed");
   assert.match((await job(DB, 1)).error, /restore_catalog/);
 });
+
+test("an imported row's warnings come from the album as it is now, so fixes clear them", async () => {
+  const { DB, call } = await setup();
+  const now = Date.now();
+  await DB.prepare("UPDATE album_submissions SET status = 'imported', album_slug = 'fixed-album', reviewed_at = ?, imported_at = ? WHERE id = 'sub1'").bind(now, now).run();
+  await DB.prepare(
+    "INSERT INTO import_jobs (submission_id, slug, status, attempts, warnings_json, created_at, updated_at) VALUES ('sub1', 'fixed-album', 'done', 1, ?, ?, ?)"
+  )
+    .bind(JSON.stringify(["cover is low resolution (300x300)", "no Apple Music match, so no previews", "missing writers on tracks [1]"]), now, now)
+    .run();
+  const tracks = JSON.stringify([{ number: 1, title: "A", writer: "Someone", duration: "3:00" }, { number: 2, title: "B", writer: "", duration: "4:00" }]);
+  await DB.prepare(
+    "INSERT INTO albums (slug, title, artist, year, genre, label, note, tracks_json, personnel_json, track_source, hidden, apple_id, cover_width, cover_height, created_at, updated_at) VALUES ('fixed-album', 'Fixed', 'Someone', 1990, 'Rock', 'L', '', ?, ?, 'wikipedia', 0, '123456', 1000, 1000, ?, ?)"
+  )
+    .bind(tracks, JSON.stringify({ musicians: [{ name: "X", roles: "vocals" }], production: [] }), now, now)
+    .run();
+  const list = await (await call("GET", "/api/admin/imports")).json();
+  assert.deepEqual(list.submissions.find((x) => x.id === "sub1").job.warnings, ["missing writers on tracks [2]"]);
+});
