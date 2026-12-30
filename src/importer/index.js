@@ -15,9 +15,10 @@ export { validatePlan };
  * Fetches and assembles everything for one submission (nothing is stored).
  * @param {{ id: string, title: string, artist: string, year?: number | null, album_slug: string, genre: string, label: string, note: string, page?: string | null }} sub
  *   `page` names the Wikipedia page to use instead of searching for one
+ * @param {object | null} [apple] Apple match found in the admin's browser (see fetchCover)
  * @returns {Promise<object>} plan: { submission_id, slug, entry, page, wikipedia_year, cover, apple_id, tracks, errors, warnings }
  */
-export async function planAlbum(sub) {
+export async function planAlbum(sub, apple = undefined) {
   const slug = sub.album_slug;
   const details = await albumDetails(sub.title, sub.artist, sub.year || null, sub.page || null);
   const year = sub.year || details.year;
@@ -44,7 +45,7 @@ export async function planAlbum(sub) {
     writer: t.writer,
     credit: t.credit || t.writer,
   }));
-  const cover = await fetchCover(entry.title, entry.artist, entry.year, details.cover_url);
+  const cover = await fetchCover(entry.title, entry.artist, entry.year, details.cover_url, apple);
   return {
     submission_id: sub.id,
     slug,

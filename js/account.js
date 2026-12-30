@@ -13,6 +13,7 @@ import { GENRE_STYLES, getGenreStyle, getInitials } from "./config.js";
 import { ALL_CATALOG, CATALOG } from "./data.js";
 import { getThumbUrl } from "./art.js";
 import { escapeHtml, showToast } from "./ui.js";
+import { findAppleAlbum } from "./apple-match.js";
 
 const LOCAL_LIST_KEY = "bordawax_my_list";
 const MAX_LIST_LENGTH = 100;
@@ -1294,6 +1295,24 @@ function editSubmissionDetails(target, s, onSaved) {
   });
 }
 
+/**
+ * Looks the album up on Apple from this browser, for the import to use: Apple answers 403
+ * to Cloudflare's servers, so the Worker can't. Returns { appleId, artworkUrl, source },
+ * null for no match, or { error } (the import then falls back to the Wikipedia cover).
+ */
+async function appleMatch({ title, artist, year }) {
+  const getJson = async (url) => {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  };
+  try {
+    return await findAppleAlbum(title, artist, year || null, { getJson, wait: (ms) => new Promise((r) => setTimeout(r, ms / 6)) });
+  } catch (err) {
+    return { error: err?.message || String(err) };
+  }
+}
+
 async function renderAdminSubmissions(status = "pending") {
   showAdminView("submissions", panel(`<p class="text-sm text-zinc-400">Loading submissions&hellip;</p>`));
   let data;
@@ -1425,9 +1444,11 @@ async function renderAdminSubmissions(status = "pending") {
     const errorEl = form.querySelector("[data-approve-error]");
     errorEl.classList.add("hidden");
     try {
+      const sub = data.submissions.find((x) => x.id === article.dataset.id);
+      const apple = sub ? await appleMatch(sub) : undefined;
       const r = await api(`/api/admin/submissions/${encodeURIComponent(article.dataset.id)}/approve`, {
         method: "POST",
-        body: { albumSlug: form.albumSlug.value, genre: form.genre.value, label: form.label.value, note: form.note.value },
+        body: { albumSlug: form.albumSlug.value, genre: form.genre.value, label: form.label.value, note: form.note.value, apple },
       });
       removeCard(article);
       refreshAttention();
@@ -1590,7 +1611,9 @@ async function renderAdminImports({ quiet = false } = {}) {
     btn.addEventListener("click", async () => {
       btn.disabled = true;
       try {
-        await api(`/api/admin/imports/${encodeURIComponent(btn.dataset.import)}`, { method: "POST" });
+        const sub = data.submissions.find((x) => x.id === btn.dataset.import);
+        const apple = sub ? await appleMatch(sub) : undefined;
+        await api(`/api/admin/imports/${encodeURIComponent(btn.dataset.import)}`, { method: "POST", body: { apple } });
         showToast("Import queued");
       } catch (err) {
         showToast(err.message);

@@ -28,7 +28,7 @@ import { buildCommunityRanking, COMMUNITY_DEFAULTS } from "./community.js";
 import { HttpError, autoCapitalize, cleanText, error, isSameOrigin, json, randomId, readJson, safeEqual, sha256, slugify } from "./http.js";
 import { albumAdminRoutes } from "./album-admin.js";
 import { getAlbumPreviews } from "./previews.js";
-import { activeJob, completeImport, importRoutes, startImport, submissionKey } from "./imports.js";
+import { activeJob, cleanApple, completeImport, importRoutes, startImport, submissionKey } from "./imports.js";
 import { authKeys, rateLimit } from "./ratelimit.js";
 
 const MAX_LISTS_PER_USER = 50;
@@ -568,7 +568,7 @@ async function adminApprove(request, env, { id }) {
   let job = null;
   if (env.IMPORT_QUEUE) {
     try {
-      job = await startImport(env, { id, album_slug: albumSlug }, admin.id);
+      job = await startImport(env, { id, album_slug: albumSlug }, admin.id, cleanApple(body.apple));
     } catch (err) {
       if (!(err instanceof HttpError)) throw err;
     }

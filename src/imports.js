@@ -10,7 +10,7 @@
 import { GENRE_STYLES, normKey } from "../js/config.js";
 import { VERIFIED_ORIGINAL_COVERS } from "../js/art.js";
 import { invalidateCatalog, upsertAlbumStatement } from "./catalog-db.js";
-import { HttpError, json } from "./http.js";
+import { HttpError, json, readJson } from "./http.js";
 import { THUMB_SIZE } from "./importer/covers.js";
 import { coverContentType, coverKey } from "./importer/image.js";
 import { planAlbum, validatePlan } from "./importer/index.js";
@@ -77,25 +77,42 @@ export async function activeJob(env, submissionId) {
 }
 
 /**
+ * The browser's Apple match from a request body, cleaned for storage: { appleId, artworkUrl,
+ * source }, { error } when the lookup failed, null for no match, or undefined when the
+ * browser sent none (the importer then searches iTunes itself).
+ */
+export function cleanApple(apple) {
+  if (apple === undefined) return undefined;
+  if (apple === null || typeof apple !== "object") return null;
+  const str = (v, max) => (typeof v === "string" ? v.slice(0, max) : null);
+  if (apple.error) return { error: str(String(apple.error), 200) };
+  const appleId = /^\d{5,15}$/.test(String(apple.appleId || "")) ? String(apple.appleId) : null;
+  const artworkUrl = str(apple.artworkUrl, 500);
+  if (!appleId || !artworkUrl) return null;
+  return { appleId, artworkUrl, source: str(apple.source, 200) || "iTunes" };
+}
+
+/**
  * Creates an import job for an approved submission and queues it.
  * @param {object} env
  * @param {{ id: string, album_slug: string }} sub
  * @param {string | null} userId admin starting the import
+ * @param {object | null} [apple] the browser's Apple match (see cleanApple)
  * @returns {Promise<{ id: number, status: string }>}
  */
-export async function startImport(env, sub, userId) {
+export async function startImport(env, sub, userId, apple = undefined) {
   if (!env.IMPORT_QUEUE) throw new HttpError(503, "The import queue isn't configured");
   const now = Date.now();
   // One statement, so two approvals at once (a double click, or Approve and Approve all)
   // can't both queue a job: it inserts nothing if one is already queued or running, or
   // the suggestion is no longer approved.
   const res = await env.DB.prepare(
-    `INSERT INTO import_jobs (submission_id, slug, status, attempts, created_by, created_at, updated_at)
-     SELECT ?, ?, 'queued', 0, ?, ?, ?
+    `INSERT INTO import_jobs (submission_id, slug, status, attempts, created_by, created_at, updated_at, apple_json)
+     SELECT ?, ?, 'queued', 0, ?, ?, ?, ?
       WHERE EXISTS (SELECT 1 FROM album_submissions WHERE id = ? AND status = 'approved')
         AND NOT EXISTS (SELECT 1 FROM import_jobs WHERE submission_id = ? AND (status = 'queued' OR (status = 'running' AND updated_at > ?)))`
   )
-    .bind(sub.id, sub.album_slug, userId, now, now, sub.id, sub.id, now - STALE_RUNNING_MS)
+    .bind(sub.id, sub.album_slug, userId, now, now, apple === undefined ? null : JSON.stringify(apple), sub.id, sub.id, now - STALE_RUNNING_MS)
     .run();
   if (!res.meta.changes) throw new HttpError(409, "An import is already queued or running for this album");
   const id = res.meta.last_row_id;
@@ -155,7 +172,8 @@ export async function processImportJob(env, jobId) {
       await finishJob(env, jobId, "failed", "The albums table is empty: restore a catalogue backup (scripts/restore_catalog.mjs) first");
       return "failed";
     }
-    plan = await planAlbum(sub);
+    // No stored match (a job queued without one) leaves the importer to search iTunes itself.
+    plan = await planAlbum(sub, job.apple_json ? JSON.parse(job.apple_json) : undefined);
     validatePlan(plan, catalog);
   } catch (err) {
     const message = err?.message || String(err);
@@ -270,13 +288,15 @@ async function adminImports(request, env, deps) {
   });
 }
 
-/** POST /api/admin/imports/:submissionId: queue (or retry) the import. */
+/** POST /api/admin/imports/:submissionId: queue (or retry) the import. Body (optional): { apple }. */
 async function adminStartImport(request, env, deps, { submissionId }) {
   const user = await deps.requireAdmin(request, env);
   const sub = await env.DB.prepare("SELECT id, status, album_slug FROM album_submissions WHERE id = ?").bind(submissionId).first();
   if (!sub) throw new HttpError(404, "Submission not found");
   if (sub.status !== "approved" || !sub.album_slug) throw new HttpError(409, `Submission is ${sub.status}, not approved`);
-  return json({ job: await startImport(env, sub, user.id) }, 202);
+  // The body is optional: older pages (and scripts) start an import with no body at all.
+  const body = (request.headers.get("Content-Type") || "").startsWith("application/json") ? await readJson(request, 8 * 1024) : {};
+  return json({ job: await startImport(env, sub, user.id, cleanApple(body?.apple)) }, 202);
 }
 
 /**

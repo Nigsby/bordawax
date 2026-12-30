@@ -55,35 +55,17 @@ function withFetch(impl, fn) {
   return fn().finally(() => (globalThis.fetch = real));
 }
 
-test("previews API returns matched previews and the Apple album link", async () => {
+test("previews API returns the Apple album and our track titles without calling Apple", async () => {
+  // Apple answers 403 to Cloudflare's servers: the browser fetches Apple's tracks itself.
   const get = await setup("1441164426");
   await withFetch(
-    async (url) => {
-      assert.match(String(url), /itunes\.apple\.com\/lookup\?id=1441164426/);
-      return Response.json({
-        results: [{ wrapperType: "collection", collectionViewUrl: "https://music.apple.com/gb/album/abbey-road/1441164426" }, apple("Something", 2), apple("Come Together", 1)],
-      });
-    },
+    async () => assert.fail("the server must not call Apple"),
     async () => {
       const body = await (await get()).json();
-      assert.equal(body.appleUrl, "https://music.apple.com/gb/album/abbey-road/1441164426");
       assert.equal(body.appleId, "1441164426");
-      assert.deepEqual(body.previews, ["https://audio.example/1.m4a", "https://audio.example/2.m4a"]);
-      assert.match(body.spotifyUrl, /^https:\/\/open\.spotify\.com\/search\//);
-    }
-  );
-});
-
-test("previews API still returns links when Apple is down", async () => {
-  const get = await setup("1441164426");
-  await withFetch(
-    async () => new Response("down", { status: 503 }),
-    async () => {
-      const res = await get();
-      assert.equal(res.status, 200);
-      const body = await res.json();
       assert.equal(body.appleUrl, "https://music.apple.com/album/1441164426");
-      assert.deepEqual(body.previews, []);
+      assert.deepEqual(body.titles, ["Come Together", "Something"]);
+      assert.match(body.spotifyUrl, /^https:\/\/open\.spotify\.com\/search\//);
     }
   );
 });
@@ -95,7 +77,19 @@ test("previews API falls back to an Apple Music search without an apple_id", asy
     async () => {
       const body = await (await get()).json();
       assert.equal(body.appleUrl, "https://music.apple.com/search?term=Abbey%20Road%20The%20Beatles");
-      assert.deepEqual(body.previews, []);
+      assert.equal(body.appleId, undefined);
+      assert.deepEqual(body.titles, []);
     }
   );
+});
+
+test("appleTracks asks the GB store, then the US one when GB has no tracks", async () => {
+  const { appleTracks } = await import("../js/apple-match.js");
+  const asked = [];
+  const results = await appleTracks("1441164426", async (url) => {
+    asked.push(new URL(url).searchParams.get("country"));
+    return { results: asked.length === 1 ? [{ wrapperType: "collection" }] : [apple("Come Together", 1)] };
+  });
+  assert.deepEqual(asked, ["GB", "US"]);
+  assert.deepEqual(matchPreviews([{ title: "Come Together" }], results), ["https://audio.example/1.m4a"]);
 });

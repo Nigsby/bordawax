@@ -6,6 +6,8 @@
  * <script type="module" src="/js/previews.js" data-slug="…"> (the album pages).
  */
 
+import { appleTracks, matchPreviews } from "./apple-match.js";
+
 let audio = null;
 let current = null; // { button, row }
 
@@ -67,6 +69,24 @@ function toggle(entry, url) {
   a.play().catch(() => setState(entry, false));
 }
 
+// Apple's track list per album, for this page view (Apple answers 403 to our server, so the
+// browser asks it directly; its search API allows any site).
+const appleCache = new Map();
+
+/** Preview URL (or null) for each of our tracks, from Apple's track list for data.appleId. */
+async function previewUrls(data) {
+  if (!/^\d{5,15}$/.test(String(data.appleId || "")) || !data.titles?.length) return [];
+  if (!appleCache.has(data.appleId)) {
+    const getJson = async (url) => {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`iTunes ${res.status}`);
+      return res.json();
+    };
+    appleCache.set(data.appleId, appleTracks(data.appleId, getJson).catch(() => (appleCache.delete(data.appleId), [])));
+  }
+  return matchPreviews(data.titles.map((title) => ({ title })), await appleCache.get(data.appleId));
+}
+
 /**
  * Adds ▶ buttons to the rows of a tracklist and "Listen on" links after it.
  * @param {Element} list the tracklist; rows are its direct children, in track order
@@ -87,8 +107,10 @@ export async function attachPreviews(list, slug, opts = {}) {
     return; // the static preview has no API; the tracklist simply has no previews
   }
   if (opts.isCurrent && !opts.isCurrent()) return;
+  const previews = await previewUrls(data);
+  if (opts.isCurrent && !opts.isCurrent()) return;
   const rows = [...list.children];
-  (data.previews || []).forEach((url, i) => {
+  previews.forEach((url, i) => {
     const row = rows[i];
     if (!url || !row || row.querySelector(".preview-btn")) return;
     const title = opts.titles?.[i] || row.dataset.trackTitle || `track ${i + 1}`;

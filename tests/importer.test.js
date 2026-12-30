@@ -588,3 +588,67 @@ test("matching folds accents and straightens curly quotes typed in a suggestion"
   assert.equal(w.straightQuotes("I Do Not Want What I Haven’t Got"), "I Do Not Want What I Haven't Got");
   assert.equal(w.straightQuotes("“Heroes”"), '"Heroes"');
 });
+
+test("fetchCover uses the Apple match found in the browser, without searching iTunes", async () => {
+  // Apple answers 403 to Cloudflare's servers, so the admin's browser does the iTunes search.
+  const { fetchCover } = await import("../src/importer/covers.js");
+  const { png } = await import("./helpers/d1.mjs");
+  const realFetch = w.io.fetch;
+  const realSleep = w.io.sleep;
+  w.io.sleep = async () => {};
+  const asked = [];
+  w.io.fetch = async (url) => {
+    asked.push(String(url));
+    if (String(url).includes("itunes.apple.com")) return new Response("forbidden", { status: 403 });
+    return new Response(String(url).includes("mzstatic") ? png(1000, 1000) : png(293, 300));
+  };
+  try {
+    const apple = { appleId: "1586832328", artworkUrl: "https://is1-ssl.mzstatic.com/a/1000x1000bb.jpg", source: "iTunes: Cat Stevens - Teaser And The Firecat (2021 Remaster)" };
+    const cover = await fetchCover("Teaser and the Firecat", "Cat Stevens", 1971, "https://upload.wikimedia.org/x.jpg", apple);
+    assert.equal(cover.width, 1000);
+    assert.equal(cover.appleId, "1586832328");
+    assert.match(cover.source, /^iTunes: Cat Stevens/);
+    assert.equal(cover.itunesNote, null);
+    assert.ok(!asked.some((u) => u.includes("itunes.apple.com")), "no iTunes search from the server");
+
+    // Only Apple's image servers are trusted for an "Apple" cover; anything else falls back.
+    asked.length = 0;
+    const bad = await fetchCover("Teaser and the Firecat", "Cat Stevens", 1971, "https://upload.wikimedia.org/x.jpg", { ...apple, artworkUrl: "https://evil.example/x.jpg" });
+    assert.equal(bad.width, 293);
+    assert.equal(bad.appleId, null);
+    assert.equal(bad.itunesNote, "no matching iTunes album");
+    assert.ok(!asked.some((u) => u.includes("evil.example")));
+
+    // A failed browser lookup is reported, and the server doesn't try iTunes itself.
+    asked.length = 0;
+    const failed = await fetchCover("Teaser and the Firecat", "Cat Stevens", 1971, "https://upload.wikimedia.org/x.jpg", { error: "HTTP 503" });
+    assert.match(failed.itunesNote, /failed in the browser: HTTP 503/);
+    assert.ok(!asked.some((u) => u.includes("itunes.apple.com")));
+  } finally {
+    w.io.fetch = realFetch;
+    w.io.sleep = realSleep;
+  }
+});
+
+test("cleanApple keeps only a well-formed Apple match from the browser", async () => {
+  const { cleanApple } = await import("../src/imports.js");
+  assert.equal(cleanApple(undefined), undefined, "no match sent: the importer searches itself");
+  assert.equal(cleanApple(null), null);
+  assert.equal(cleanApple("x"), null);
+  assert.equal(cleanApple({ appleId: "abc", artworkUrl: "https://is1-ssl.mzstatic.com/a.jpg" }), null);
+  assert.deepEqual(cleanApple({ appleId: 1586832328, artworkUrl: "https://is1-ssl.mzstatic.com/a.jpg", extra: 1 }), {
+    appleId: "1586832328",
+    artworkUrl: "https://is1-ssl.mzstatic.com/a.jpg",
+    source: "iTunes",
+  });
+  assert.deepEqual(cleanApple({ error: "HTTP 503" }), { error: "HTTP 503" });
+});
+
+test("isAppleArtwork accepts only https mzstatic.com addresses", async () => {
+  const { isAppleArtwork } = await import("../js/apple-match.js");
+  assert.ok(isAppleArtwork("https://is1-ssl.mzstatic.com/image/thumb/a/1000x1000bb.jpg"));
+  assert.ok(!isAppleArtwork("http://is1-ssl.mzstatic.com/a.jpg"));
+  assert.ok(!isAppleArtwork("https://mzstatic.com.evil.example/a.jpg"));
+  assert.ok(!isAppleArtwork("https://evilmzstatic.com/a.jpg"));
+  assert.ok(!isAppleArtwork("not a url"));
+});

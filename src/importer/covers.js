@@ -4,81 +4,29 @@
  * when the original covers were fetched:
  * 1. iTunes artist catalogue, strict title + artist match, original release preferred
  *    (1000x1000 artwork). Singles, EPs, compilations and karaoke/tribute releases are excluded.
+ *    The rules live in js/apple-match.js; in the Worker the match comes from the admin's
+ *    browser (Apple refuses Cloudflare's servers), locally the importer searches itself.
  * 2. The Wikipedia album infobox image (typically the original sleeve).
  */
 
+import { artistOk, findAppleAlbum, isAppleArtwork, titleOk } from "../../js/apple-match.js";
 import { imageInfo } from "./image.js";
-import { pyInt, re } from "./py.js";
-import { get, getJson, io, norm } from "./wikipedia.js";
+import { get, getJson, io } from "./wikipedia.js";
 
-const BAD_RELEASE = re("\\b(single|ep|best of|greatest hits|very best|live at|tribute|karaoke|instrumental)\\b", "i");
-const EDITION_SUFFIX = re(
-  "\\s*[\\(\\[][^\\)\\]]*(remaster|version|edition|deluxe|mix|anniversary|expanded|bonus|mono|stereo|live)[^\\)\\]]*[\\)\\]]\\s*$",
-  "i"
-);
-
-// iTunes and Wikipedia differ on accents ("Céline"/"Celine") and "+" for "and" ("Flesh + Blood").
-const fold = (s) => norm(String(s).normalize("NFD").replace(/\p{M}/gu, "").replace(/\s\+\s/g, " and "));
-
-export function titleOk(collection, title) {
-  const c = fold(collection.replace(EDITION_SUFFIX, ""));
-  // A title shortened with "..." ("The Idler Wheel...") matches the full title it starts.
-  const short = /(?:\.{3}|…)\s*$/.test(title) ? fold(title.replace(/(?:\.{3}|…)\s*$/, "")) : null;
-  return c === fold(title) || (short !== null && short.length >= 8 && c.startsWith(short));
-}
-
-export function artistOk(name, artist) {
-  const a = fold(name);
-  const b = fold(artist);
-  return Boolean(a) && (a === b || b.includes(a) || a.includes(b));
-}
-
-async function itunes(path, params) {
-  const data = await getJson(`https://itunes.apple.com/${path}?${new URLSearchParams(params)}`);
-  await io.sleep(3000); // iTunes rate-limits aggressively
-  return data?.results || [];
-}
+export { artistOk, titleOk };
 
 /**
  * Best strict iTunes match as [artworkUrl, description, collectionId], or [null, null, null].
  * The collectionId (as a string) is stored as albums.apple_id for Apple Music previews.
+ * Apple refuses requests from Cloudflare's servers, so the Worker importer normally gets this
+ * from the admin's browser instead (see fetchCover's `apple`); scripts run locally use it.
  * @param {string} title
  * @param {string} artist
  * @param {number | null} [year]
  */
 export async function itunesCover(title, artist, year = null) {
-  const releaseYear = (r) => pyInt((r.releaseDate || "0").slice(0, 4) || 0);
-  const best = (candidates) => {
-    const ok = candidates.filter(
-      (r) =>
-        (r.wrapperType === undefined || r.wrapperType === null || r.wrapperType === "collection") &&
-        r.artworkUrl100 &&
-        titleOk(r.collectionName || "", title) &&
-        artistOk(r.artistName || "", artist) &&
-        !BAD_RELEASE.test(r.collectionName || "")
-    );
-    const key = (r) => [EDITION_SUFFIX.test(r.collectionName) ? 1 : 0, year ? Math.abs(releaseYear(r) - pyInt(year || 0)) : 0];
-    ok.sort((x, y) => {
-      const [a, b] = [key(x), key(y)];
-      return a[0] - b[0] || a[1] - b[1];
-    });
-    return ok.length ? ok[0] : null;
-  };
-
-  for (const country of ["US", "GB"]) {
-    let hit = best(await itunes("search", { term: `${artist} ${title}`, entity: "album", limit: 50, country }));
-    if (!hit) {
-      for (const artistRow of await itunes("search", { term: artist, entity: "musicArtist", limit: 3, country })) {
-        if (!artistOk(artistRow.artistName || "", artist)) continue;
-        hit = best(await itunes("lookup", { id: artistRow.artistId, entity: "album", limit: 200, country }));
-        if (hit) break;
-      }
-    }
-    if (hit) {
-      return [hit.artworkUrl100.replaceAll("100x100bb", "1000x1000bb"), `iTunes: ${hit.artistName} - ${hit.collectionName}`, hit.collectionId ? String(hit.collectionId) : null];
-    }
-  }
-  return [null, null, null];
+  const hit = await findAppleAlbum(title, artist, year, { getJson, wait: (ms) => io.sleep(ms) });
+  return hit ? [hit.artworkUrl, hit.source, hit.appleId] : [null, null, null];
 }
 
 /** Width of the cover thumbnails used in the archive grid, tables and list pages. */
@@ -118,12 +66,22 @@ async function fetchThumb(url, width) {
  * `itunesNote` says why iTunes gave no cover when it fell back to Wikipedia (null when iTunes was used).
  * @returns {Promise<{ data: Uint8Array, ext: string, width: number, height: number, source: string, thumb: object | null, appleId: string | null, itunesNote: string | null } | null>}
  */
-export async function fetchCover(title, artist, year = null, wikipediaUrl = null) {
+export async function fetchCover(title, artist, year = null, wikipediaUrl = null, apple = undefined) {
   const attempts = [];
   let appleId = null;
   // Why iTunes gave no cover ("no match" or the error), reported when the import falls back.
   let itunesNote = null;
-  for (let attempt = 0; attempt < 2 && !appleId; attempt++) {
+  if (apple !== undefined) {
+    // Looked up in the admin's browser: { appleId, artworkUrl, source }, or null for no match.
+    if (apple?.artworkUrl && isAppleArtwork(apple.artworkUrl)) {
+      appleId = /^\d{5,15}$/.test(String(apple.appleId || "")) ? String(apple.appleId) : null;
+      attempts.push([apple.artworkUrl, String(apple.source || "iTunes").slice(0, 200)]);
+      itunesNote = "the Apple cover could not be downloaded";
+    } else {
+      itunesNote = apple?.error ? `iTunes lookup failed in the browser: ${String(apple.error).slice(0, 200)}` : "no matching iTunes album";
+    }
+  }
+  for (let attempt = 0; apple === undefined && attempt < 2 && !appleId; attempt++) {
     try {
       const [url, desc, id] = await itunesCover(title, artist, year);
       appleId = id ?? null;
@@ -147,7 +105,9 @@ export async function fetchCover(title, artist, year = null, wikipediaUrl = null
       continue;
     }
     const { ext, width, height } = imageInfo(data);
-    if (ext) return { data, ext, width, height, source: desc, thumb: await fetchThumb(url, width), appleId, itunesNote };
+    // The note explains a fall back to Wikipedia; an Apple cover needs none.
+    const note = desc.startsWith("iTunes") ? null : itunesNote;
+    if (ext) return { data, ext, width, height, source: desc, thumb: await fetchThumb(url, width), appleId, itunesNote: note };
   }
   return null;
 }
