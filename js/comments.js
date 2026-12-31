@@ -112,7 +112,7 @@ function renderComposer() {
   }
   view.composer.innerHTML = `<form data-composer>
     <label for="modalCommentBody" class="sr-only">Write a public comment</label>
-    <textarea id="modalCommentBody" name="body" rows="3" maxlength="${MAX_LENGTH * 2}" placeholder="Share your thoughts on this album&hellip;" class="w-full resize-y rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2 text-sm text-zinc-100 placeholder-zinc-500 outline-none transition focus:border-zinc-600"></textarea>
+    <textarea id="modalCommentBody" name="body" rows="3" maxlength="${MAX_LENGTH * 2}" placeholder="Ranked too high or too low? Tell us why&hellip;" class="w-full resize-y rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2 text-sm text-zinc-100 placeholder-zinc-500 outline-none transition focus:border-zinc-600"></textarea>
     <div class="mt-1 flex items-center justify-between gap-2">
       <span class="text-[11px] text-zinc-500">Public, shown with your name &middot; <span data-count>0</span>/${MAX_LENGTH}</span>
       <button type="submit" class="rounded-xl bg-zinc-100 px-3 py-1.5 text-xs font-semibold text-zinc-950 transition hover:bg-white disabled:opacity-50" disabled>Post</button>

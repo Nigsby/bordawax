@@ -309,6 +309,7 @@ export function albumBody(view, tracksDoc, comments) {
 
       <section class="${section}">
         <h2 class="${h2}">Comments</h2>
+        <p class="mt-1 text-sm text-zinc-300">Ranked too high or too low? Tell us why.</p>
         ${commentRows ? `<ul class="mt-1">${commentRows}</ul>` : `<p class="mt-2 text-sm text-zinc-400">No comments yet.</p>`}
         <a href="${deepLink}" class="mt-3 inline-block text-xs font-semibold text-zinc-300 underline hover:text-white">Join the discussion</a>
       </section>
