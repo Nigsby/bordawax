@@ -14,7 +14,7 @@ import { ALL_CATALOG, CATALOG } from "./data.js";
 import { getThumbUrl } from "./art.js";
 import { escapeHtml, showToast } from "./ui.js";
 import { findAppleAlbum } from "./apple-match.js";
-import { COLLECTIONS, collectionItems, loadCollection, setCollection } from "./collection.js";
+import { COLLECTIONS, collectionItems, loadCollection, onCollectionChange, setCollection } from "./collection.js";
 
 const LOCAL_LIST_KEY = "bordawax_my_list";
 const MAX_LIST_LENGTH = 100;
@@ -378,6 +378,8 @@ const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
  * when signed out, or a muted "0 Lists" when nothing is saved. Debounced; safe to call often.
  * @returns {void}
  */
+onCollectionChange(() => refreshListBadge());
+
 export function refreshListBadge() {
   clearTimeout(badgeTimer);
   badgeTimer = setTimeout(async () => {
@@ -388,9 +390,11 @@ export function refreshListBadge() {
     let lists = 0;
     try {
       if (account.user) {
-        const all = await loadLists();
-        lists = all.length;
-        albums = new Set(all.flatMap((l) => l.items.filter((i) => i.album).map((i) => i.album))).size;
+        const [all] = await Promise.all([loadLists(), loadCollection()]);
+        // Owned and Wish list count as lists once they hold an album.
+        const collected = ["owned", "wanted"].map((kind) => collectionItems(kind).map((x) => x.album));
+        lists = all.length + collected.filter((c) => c.length).length;
+        albums = new Set([...all.flatMap((l) => l.items.filter((i) => i.album).map((i) => i.album)), ...collected.flat()]).size;
       } else {
         albums = readLocalList().length;
       }
@@ -614,6 +618,39 @@ function readLocalList() {
 }
 
 /** #/my-lists/owned and #/my-lists/wanted: the albums in one collection, newest first. */
+/** A "Filter this list" box for the rows of the [data-filter-list] list that follows it. */
+function listFilterInput(label) {
+  return `<input type="search" data-list-filter autocomplete="off" placeholder="${escapeHtml(label)} by title, artist or year&hellip;" aria-label="${escapeHtml(label)}" class="mb-2 w-full rounded-xl border border-zinc-800 bg-[#09090b] px-3 py-2 text-sm text-zinc-100 placeholder-zinc-500 outline-none focus:border-zinc-600" />`;
+}
+
+/** Shows only the rows whose data-filter-text contains every word typed in the filter box. */
+function applyListFilter(root) {
+  const input = root.querySelector("[data-list-filter]");
+  const list = root.querySelector("[data-filter-list]");
+  if (!input || !list) return;
+  const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+  let shown = 0;
+  list.querySelectorAll(":scope > li[data-filter-text]").forEach((li) => {
+    const match = words.every((w) => li.dataset.filterText.includes(w));
+    li.hidden = !match;
+    if (match) shown++;
+  });
+  let none = list.querySelector(":scope > [data-filter-none]");
+  if (words.length && !shown) {
+    if (!none) {
+      none = document.createElement("li");
+      none.dataset.filterNone = "";
+      none.className = "px-2 py-4 text-center text-sm text-zinc-500";
+      none.textContent = "No albums in this list match.";
+      list.append(none);
+    }
+  } else none?.remove();
+}
+
+function bindListFilter(root) {
+  root.querySelector("[data-list-filter]")?.addEventListener("input", () => applyListFilter(root));
+}
+
 async function renderCollection(kind) {
   const c = COLLECTIONS[kind];
   if (!account.user) return requireSignInView(c.title);
@@ -624,9 +661,9 @@ async function renderCollection(kind) {
   const rows = items
     .map(({ album: slug }) => {
       const a = CATALOG.get(slug);
-      return `<li data-slug="${escapeHtml(slug)}" class="flex items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-zinc-800/40">
+      return `<li data-slug="${escapeHtml(slug)}" data-filter-text="${escapeHtml(`${a.title} ${a.artist} ${a.year || ""}`.toLowerCase())}" class="flex items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-zinc-800/40">
         ${albumThumb(a)}
-        <a href="#/album/${encodeURIComponent(slug)}" class="min-w-0 flex-1">
+        <a href="/album/${encodeURIComponent(slug)}" class="min-w-0 flex-1 hover:underline">
           <span class="block truncate text-sm font-semibold text-white">${escapeHtml(a.title)}</span>
           <span class="block truncate text-[11px] text-zinc-400">${escapeHtml(a.artist)}${a.year ? ` &middot; ${a.year}` : ""}</span>
         </a>
@@ -643,7 +680,12 @@ async function renderCollection(kind) {
       </div>
       <a href="#/my-lists" class="text-xs font-semibold text-zinc-400 hover:text-white">&larr; My Lists</a>
     </div>
-    ${panel(items.length ? `<ul class="space-y-0.5">${rows}</ul>` : `<p class="text-sm text-zinc-400">${escapeHtml(c.empty)}</p>`)}`);
+    ${panel(
+      items.length
+        ? `${items.length > 5 ? listFilterInput(`Filter ${c.title}`) : ""}<ul data-filter-list class="space-y-0.5">${rows}</ul>`
+        : `<p class="text-sm text-zinc-400">${escapeHtml(c.empty)}</p>`
+    )}`);
+  bindListFilter(view.account);
   view.account.querySelectorAll("li[data-slug]").forEach((li) => {
     const slug = li.dataset.slug;
     const act = async (next, message) => {
@@ -914,14 +956,16 @@ function renderEditorItems() {
   ol.innerHTML = items
     .map((item, idx) => {
       const { title, artist, album, status } = itemLabel(item);
-      return `<li data-idx="${idx}" class="editor-item flex items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-zinc-800/40">
+      return `<li data-idx="${idx}" data-filter-text="${escapeHtml(`${title} ${artist} ${album?.year || ""}`.toLowerCase())}" class="editor-item flex items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-zinc-800/40">
         <button type="button" data-drag-handle class="drag-handle inline-flex h-8 w-8 shrink-0 cursor-grab touch-none items-center justify-center rounded-md text-zinc-500 transition hover:bg-zinc-800 hover:text-white active:cursor-grabbing" aria-label="Drag to reorder ${escapeHtml(title)} (or use the arrow keys)" title="Drag to reorder">
           <svg viewBox="0 0 10 16" width="10" height="16" fill="currentColor" aria-hidden="true"><circle cx="2" cy="2" r="1.5"/><circle cx="8" cy="2" r="1.5"/><circle cx="2" cy="8" r="1.5"/><circle cx="8" cy="8" r="1.5"/><circle cx="2" cy="14" r="1.5"/><circle cx="8" cy="14" r="1.5"/></svg>
         </button>
         <span data-position class="w-7 shrink-0 text-right font-mono text-xs text-zinc-500">${idx + 1}</span>
         ${albumThumb(album, "h-9 w-9")}
         <div class="min-w-0 flex-1">
-          <div class="truncate text-sm font-semibold text-white">${escapeHtml(title)}</div>
+          <div class="truncate text-sm font-semibold text-white">${
+            item.album && album ? `<a href="/album/${encodeURIComponent(item.album)}" class="hover:underline">${escapeHtml(title)}</a>` : escapeHtml(title)
+          }</div>
           <div class="truncate text-[11px] text-zinc-400">${escapeHtml(artist)}${
             status ? ` &middot; <span class="text-amber-300">${escapeHtml(status === "approved" ? "approved, awaiting import" : status)}</span>` : ""
           }</div>
@@ -934,6 +978,7 @@ function renderEditorItems() {
       </li>`;
     })
     .join("");
+  applyListFilter(ol.parentElement);
 }
 
 /**
@@ -989,6 +1034,11 @@ function enableDragReorder(ol) {
   };
 
   ol.addEventListener("pointerdown", (e) => {
+    if (e.target.closest("[data-drag-handle]") && document.querySelector("#editorItems")?.parentElement?.querySelector("[data-list-filter]")?.value) {
+      clearEditorFilter();
+      renderEditorItems();
+      return;
+    }
     const handle = e.target.closest("[data-drag-handle]");
     if (!handle || e.button > 0 || drag) return;
     const li = handle.closest(".editor-item");
@@ -1026,7 +1076,14 @@ function enableDragReorder(ol) {
   });
 }
 
+/** Empties the editor's filter box (reordering only makes sense with every album showing). */
+function clearEditorFilter() {
+  const input = document.querySelector("#editorItems")?.parentElement?.querySelector("[data-list-filter]");
+  if (input?.value) input.value = "";
+}
+
 function moveItem(from, to) {
+  clearEditorFilter();
   const items = editor.list.items;
   if (to < 0 || to >= items.length || from === to) return;
   const [moved] = items.splice(from, 1);
@@ -1149,12 +1206,14 @@ async function renderEditor(id) {
         <h2 class="text-sm font-bold text-white">Your ranking</h2>
         <span class="text-[11px] text-zinc-500">Drag to reorder, or use the arrows</span>
       </div>
-      <ol id="editorItems" class="space-y-0.5"></ol>
+      ${listFilterInput("Filter this list")}
+      <ol id="editorItems" data-filter-list class="space-y-0.5"></ol>
     `, "mt-3")}
 `);
 
   renderEditorMeta();
   renderEditorItems();
+  bindListFilter(document.getElementById("editorItems").parentElement);
 
   const titleInput = document.getElementById("listTitleInput");
   titleInput.addEventListener("change", () => {
