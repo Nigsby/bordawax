@@ -14,6 +14,7 @@ import {
 } from "./data.js";
 import { applyArtToDOM, getAlbumDetails, getCoverUrl, getThumbUrl, queueArtFetch } from "./art.js";
 import { attachPreviews, stopPreviews } from "./previews.js";
+import { COLLECTIONS, collectionKind } from "./collection.js";
 
 /** Cached DOM element handles used across UI rendering and event binding. */
 export const el = {
@@ -179,6 +180,14 @@ export function syncWeightUI(state) {
  * Call once before the first render (and again if LIST_KEYS changes).
  * @returns {void}
  */
+/** The ✓ Owned / ♡ Wish list mark on an album card, or "" (signed out, or in neither). */
+function collectionMark(slug) {
+  const kind = collectionKind(slug);
+  if (!kind) return "";
+  const cls = kind === "owned" ? "border-emerald-400/40 bg-emerald-500/15 text-emerald-200" : "border-rose-400/40 bg-rose-500/15 text-rose-200";
+  return `<span class="rounded-full border px-2 py-0.5 text-[10px] font-semibold ${cls}"><span aria-hidden="true">${COLLECTIONS[kind].icon}</span> ${COLLECTIONS[kind].title}</span>`;
+}
+
 export function buildListControls() {
   const tabBase =
     "list-tab flex-none min-w-[140px] sm:flex-1 whitespace-nowrap rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:whitespace-normal sm:text-sm";
@@ -487,6 +496,7 @@ export function renderAll(state, callbacks = {}) {
               <div class="flex flex-col items-end gap-1 self-start">
                 <span class="rounded-full px-2.5 py-0.5 text-[10px] font-semibold ${style.pill}">${escapeHtml(a.genre)}</span>
                 ${isConsensus ? `<span class="text-[10px] font-mono font-semibold text-zinc-400">${badgeVal} pts</span>` : ""}
+                ${collectionMark(a.key)}
               </div>
             </div>
 

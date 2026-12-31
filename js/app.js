@@ -11,10 +11,12 @@ import {
   isSignedIn,
   onSessionChange,
   openListPicker,
+  openSignInModal,
   refreshListBadge,
   syncModalListButton,
 } from "./account.js";
 import { initComments, loadModalComments } from "./comments.js";
+import { clearCollection, loadCollection, mountCollectionButtons, onCollectionChange } from "./collection.js";
 import { getActiveListAlbums, loadCatalog, recomputeConsensus } from "./data.js";
 import { applyArtToDOM, getCoverUrl, setArtResolvedCallback } from "./art.js";
 import {
@@ -389,6 +391,8 @@ function publishRankingStructuredData() {
  * @param {string} key album slug
  * @returns {void}
  */
+let unmountCollection = null;
+
 function openAlbum(key) {
   closeListPicker();
   openDetailModal(key, state);
@@ -396,6 +400,13 @@ function openAlbum(key) {
   if (state.selectedAlbum) {
     syncModalListButton(state.selectedAlbum);
     loadModalComments(state.selectedAlbum);
+    unmountCollection?.();
+    unmountCollection = mountCollectionButtons(document.getElementById("modalCollection"), state.selectedAlbum, {
+      signedIn: isSignedIn,
+      onSignInNeeded: (button) => openSignInModal({ trigger: button }),
+      onDone: showToast,
+      onError: showToast,
+    });
   }
 }
 
@@ -434,6 +445,10 @@ async function init() {
   initComments({ getAlbum: () => state.selectedAlbum });
   // Signing in from the modal re-renders its comments with the composer.
   onSessionChange(() => state.selectedAlbum && loadModalComments(state.selectedAlbum));
+  // Owned / wanted marks on the album cards follow the signed-in user's collection.
+  onSessionChange(() => (isSignedIn() ? loadCollection(true) : clearCollection()));
+  onCollectionChange(rerender);
+  if (isSignedIn()) loadCollection();
 }
 
 init();

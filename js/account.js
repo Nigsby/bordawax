@@ -14,6 +14,7 @@ import { ALL_CATALOG, CATALOG } from "./data.js";
 import { getThumbUrl } from "./art.js";
 import { escapeHtml, showToast } from "./ui.js";
 import { findAppleAlbum } from "./apple-match.js";
+import { COLLECTIONS, collectionItems, loadCollection, setCollection } from "./collection.js";
 
 const LOCAL_LIST_KEY = "bordawax_my_list";
 const MAX_LIST_LENGTH = 100;
@@ -612,6 +613,56 @@ function readLocalList() {
   }
 }
 
+/** #/my-lists/owned and #/my-lists/wanted: the albums in one collection, newest first. */
+async function renderCollection(kind) {
+  const c = COLLECTIONS[kind];
+  if (!account.user) return requireSignInView(c.title);
+  showAccountView(panel(`<p class="text-sm text-zinc-400">Loading ${escapeHtml(c.title)}&hellip;</p>`));
+  await loadCollection(true);
+  const items = collectionItems(kind).filter((x) => CATALOG.has(x.album));
+  const other = kind === "owned" ? "wanted" : "owned";
+  const rows = items
+    .map(({ album: slug }) => {
+      const a = CATALOG.get(slug);
+      return `<li data-slug="${escapeHtml(slug)}" class="flex items-center gap-3 rounded-lg px-2 py-1.5 hover:bg-zinc-800/40">
+        ${albumThumb(a)}
+        <a href="#/album/${encodeURIComponent(slug)}" class="min-w-0 flex-1">
+          <span class="block truncate text-sm font-semibold text-white">${escapeHtml(a.title)}</span>
+          <span class="block truncate text-[11px] text-zinc-400">${escapeHtml(a.artist)}${a.year ? ` &middot; ${a.year}` : ""}</span>
+        </a>
+        ${kind === "wanted" ? `<button type="button" data-move class="shrink-0 rounded-lg border border-zinc-700 px-2.5 py-1.5 text-[11px] font-semibold text-zinc-300 transition hover:border-emerald-400/60 hover:text-white">Got it</button>` : ""}
+        <button type="button" data-remove aria-label="Remove ${escapeHtml(a.title)} from ${escapeHtml(c.title)}" class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md text-sm text-zinc-400 transition hover:bg-zinc-800 hover:text-rose-300">&times;</button>
+      </li>`;
+    })
+    .join("");
+  showAccountView(`
+    <div class="mb-4 flex flex-wrap items-end justify-between gap-3">
+      <div>
+        <h1 class="text-xl font-black text-white"><span aria-hidden="true">${c.icon}</span> ${escapeHtml(c.title)}</h1>
+        <p class="mt-1 text-sm text-zinc-400">${items.length} album${items.length === 1 ? "" : "s"}. Only you can see this.</p>
+      </div>
+      <a href="#/my-lists" class="text-xs font-semibold text-zinc-400 hover:text-white">&larr; My Lists</a>
+    </div>
+    ${panel(items.length ? `<ul class="space-y-0.5">${rows}</ul>` : `<p class="text-sm text-zinc-400">${escapeHtml(c.empty)}</p>`)}`);
+  view.account.querySelectorAll("li[data-slug]").forEach((li) => {
+    const slug = li.dataset.slug;
+    const act = async (next, message) => {
+      li.querySelectorAll("button").forEach((b) => (b.disabled = true));
+      try {
+        await setCollection(slug, next);
+        li.remove();
+        showToast(message);
+      } catch (err) {
+        showToast(err.message);
+        li.querySelectorAll("button").forEach((b) => (b.disabled = false));
+      }
+    };
+    const title = CATALOG.get(slug).title;
+    li.querySelector("[data-remove]").addEventListener("click", () => act(null, `${title} removed from ${c.title}`));
+    li.querySelector("[data-move]")?.addEventListener("click", () => act(other, `${title} moved to ${COLLECTIONS[other].title}`));
+  });
+}
+
 async function renderMyLists() {
   if (!account.user) return requireSignInView("My Lists");
   showAccountView(panel(`<p class="text-sm text-zinc-400">Loading your lists&hellip;</p>`));
@@ -655,6 +706,17 @@ async function renderMyLists() {
         .join("")
     : `<p class="text-sm text-zinc-400">No lists yet. Create one below, add at least ${account.minLength} albums, and mark it as counted to add your vote to the Community ranking.</p>`;
 
+  await loadCollection(true);
+  const collectionCards = Object.entries(COLLECTIONS)
+    .map(([kind, c]) => {
+      const n = collectionItems(kind).length;
+      return `<a href="#/my-lists/${kind}" class="flex items-center gap-3 rounded-2xl border border-zinc-800/80 bg-[#121216] p-4 transition hover:border-zinc-600">
+        <span aria-hidden="true" class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full ${kind === "owned" ? "bg-emerald-500/15 text-emerald-200" : "bg-rose-500/15 text-rose-200"} text-base">${c.icon}</span>
+        <span class="min-w-0"><span class="block text-sm font-bold text-white">${c.title}</span><span class="block text-[11px] text-zinc-400">${n} album${n === 1 ? "" : "s"} &middot; private</span></span>
+      </a>`;
+    })
+    .join("");
+
   showAccountView(`${importBanner}
     <div class="mb-4 flex flex-wrap items-end justify-between gap-3">
       <div>
@@ -663,6 +725,9 @@ async function renderMyLists() {
       </div>
       <a href="#/" class="text-xs font-semibold text-zinc-400 hover:text-white">&larr; Back to the archive</a>
     </div>
+    <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Your collection</h3>
+    <div class="mb-5 grid grid-cols-1 gap-3 sm:grid-cols-2">${collectionCards}</div>
+    <h3 class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-zinc-500">Ranked lists</h3>
     <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">${cards}</div>
     ${panel(
       `<form id="newListForm" class="flex flex-col gap-2 sm:flex-row">
@@ -2568,6 +2633,7 @@ function route() {
     return showAccountView(panel(`<p class="text-sm text-zinc-400">Accounts aren't available on this server.</p><a href="#/" class="mt-3 inline-block text-xs font-semibold text-zinc-300 hover:text-white">&larr; Back to the archive</a>`));
   }
   if (parts[0] === "my-lists" && parts.length === 1) return renderMyLists();
+  if (parts[0] === "my-lists" && parts.length === 2 && Object.hasOwn(COLLECTIONS, parts[1])) return renderCollection(parts[1]);
   if (parts[0] === "my-lists" && parts.length === 2) return renderEditor(parts[1]);
   if (parts[0] === "u" && parts.length === 3) return renderPublicList(parts[1], parts[2]);
   if (parts[0] === "admin") return renderAdmin(parts[1], parts[2], parts[3]);

@@ -275,6 +275,9 @@ export function albumBody(view, tracksDoc, comments) {
             <a href="${deepLink}" class="rounded-xl bg-[#d91c37] px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-[#c01831]">Open in the archive</a>
             <a href="/" class="rounded-xl border border-zinc-700 px-3.5 py-2 text-xs font-semibold text-zinc-200 transition hover:text-white">See the full Top 100</a>
           </div>
+          <!-- Own it / Want it (js/collection.js); signed out, they open the album in the archive to sign in -->
+          <div data-collection-buttons data-slug="${escapeHtml(album.slug)}" data-title="${escapeHtml(album.title)}" class="mt-3 flex flex-wrap gap-2"></div>
+          <script type="module" src="/js/collection.js"></script>
         </div>
       </section>
 
