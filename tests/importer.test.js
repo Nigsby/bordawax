@@ -652,3 +652,13 @@ test("isAppleArtwork accepts only https mzstatic.com addresses", async () => {
   assert.ok(!isAppleArtwork("https://evilmzstatic.com/a.jpg"));
   assert.ok(!isAppleArtwork("not a url"));
 });
+
+test("genreList turns the infobox genre field into display names", () => {
+  assert.deepEqual(w.genreList("{{hlist|[[Grunge]]|[[alternative rock]]}}<!--DO NOT CHANGE-->"), ["Grunge", "Alternative rock"]);
+  assert.deepEqual(w.genreList("{{hlist|[[Soft rock]]<ref>{{cite book|title=X}}</ref>|[[Pop music|pop]]<ref name=a/>}}"), ["Soft rock", "Pop"]);
+  assert.deepEqual(w.genreList("{{flatlist|\n* [[R&B]]\n* [[Soul music|soul]]\n}}"), ["R&B", "Soul"]);
+  assert.deepEqual(w.genreList("Rock, pop"), ["Rock", "Pop"]);
+  // Duplicates spelled differently are dropped, and the list is capped.
+  assert.deepEqual(w.genreList("[[Hip hop music|Hip-hop]], [[hip hop]], [[a]], [[b]], [[c]], [[d]], [[e]]"), ["Hip-hop", "A", "B", "C", "D"]);
+  assert.deepEqual(w.genreList(""), []);
+});

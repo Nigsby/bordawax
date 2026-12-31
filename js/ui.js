@@ -57,6 +57,7 @@ export const el = {
   myListLabel: document.getElementById("myListLabel"),
   modalTrackFade: document.getElementById("modalTrackFade"),
   modalGenrePill: document.getElementById("modalGenrePill"),
+  modalSubgenres: document.getElementById("modalSubgenres"),
   modalTitle: document.getElementById("modalTitle"),
   modalArtist: document.getElementById("modalArtist"),
   modalMetaYear: document.getElementById("modalMetaYear"),
@@ -670,6 +671,8 @@ export function openDetailModal(key, state) {
   el.modalGenrePill.className =
     "inline-flex rounded-full bg-black/35 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-white border border-white/20";
   el.modalGenrePill.textContent = album.genre;
+  el.modalSubgenres.textContent = (album.subgenres || []).join(" · ");
+  el.modalSubgenres.classList.toggle("hidden", !album.subgenres?.length);
   el.modalTitle.textContent = album.title;
   el.modalArtist.textContent = album.artist;
   el.modalMetaYear.textContent = album.year;

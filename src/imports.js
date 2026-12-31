@@ -210,6 +210,7 @@ export async function processImportJob(env, jobId) {
     cover: { key, width: cover.width, height: cover.height, source: cover.source, thumbKey },
     details: plan.tracks,
     appleId: plan.apple_id ?? null,
+    subgenres: plan.subgenres,
   });
   await completeImport(env, sub, [albumRow]);
   await finishJob(env, jobId, "done", null, plan.warnings);

@@ -141,7 +141,7 @@ export function albumStructuredData(view, tracksDoc) {
     name: album.title,
     byArtist: { "@type": "MusicGroup", name: album.artist },
     ...(album.year ? { datePublished: String(album.year) } : {}),
-    ...(album.genre && album.genre !== "Uncategorized" ? { genre: album.genre } : {}),
+    ...(album.genre && album.genre !== "Uncategorized" ? { genre: [album.genre, ...(album.subgenres || [])] } : {}),
     ...(album.label && album.label !== "Independent" ? { recordLabel: { "@type": "Organization", name: album.label } } : {}),
     ...(cover ? { image: `${SITE_ORIGIN}${cover}` } : {}),
     ...(album.note ? { description: album.note } : {}),
@@ -264,6 +264,11 @@ export function albumBody(view, tracksDoc, comments) {
             ${album.genre ? `<span class="rounded-full px-2.5 py-0.5 font-semibold ${escapeHtml(style.pill || "bg-zinc-800 text-zinc-200")}">${escapeHtml(album.genre)}</span>` : ""}
             ${album.label ? `<span class="rounded-full border border-zinc-700 px-2.5 py-0.5 text-zinc-400">${escapeHtml(album.label)}</span>` : ""}
           </p>
+          ${
+            album.subgenres?.length
+              ? `<p class="mt-2 text-xs text-zinc-400"><span class="sr-only">Styles: </span>${album.subgenres.map(escapeHtml).join(` <span aria-hidden="true">&middot;</span> `)}</p>`
+              : ""
+          }
           ${album.note ? `<p class="mt-4 text-sm leading-relaxed text-zinc-300">${escapeHtml(album.note)}</p>` : ""}
           ${summary.length ? `<p class="mt-3 text-sm leading-relaxed text-zinc-400">${summary.map(escapeHtml).join(" ")}</p>` : ""}
           <div class="mt-5 flex flex-wrap gap-2">

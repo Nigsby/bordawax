@@ -26,7 +26,7 @@ async function readAsset(env, path) {
 async function albumRows(env) {
   try {
     const { results } = await env.DB.prepare(
-      "SELECT slug, title, artist, year, genre, label, note, cover_key, thumb_key, hidden, updated_at FROM albums ORDER BY slug"
+      "SELECT slug, title, artist, year, genre, label, note, cover_key, thumb_key, subgenres_json, hidden, updated_at FROM albums ORDER BY slug"
     ).all();
     return results || [];
   } catch (err) {
@@ -64,6 +64,8 @@ export async function loadCatalogPayload(env) {
         thumb: coverUrl(r.thumb_key),
         version: r.updated_at || 0, // lets browsers drop cached details after an edit
       };
+      const subgenres = displaySubgenres(r.subgenres_json, r.genre);
+      if (subgenres.length) albums[r.slug].subgenres = subgenres;
     }
     payload = { source: "d1", updated: latest ? isoDate(latest) : null, albums };
   } else {
@@ -75,6 +77,26 @@ export async function loadCatalogPayload(env) {
   cached = payload;
   cachedAt = Date.now();
   return payload;
+}
+
+/**
+ * An album's Wikipedia genres to show as tags: the stored list without any that only repeat
+ * its site genre ("Pop" on a Pop album, "Soul" on R&B/Soul), at most four.
+ * @param {string | null} json albums.subgenres_json
+ * @param {string} siteGenre
+ * @returns {string[]}
+ */
+export function displaySubgenres(json, siteGenre) {
+  let list;
+  try {
+    list = JSON.parse(json || "[]");
+  } catch (_) {
+    return [];
+  }
+  if (!Array.isArray(list)) return [];
+  const key = (s) => String(s).toLowerCase().replace(/[^a-z0-9]/g, "");
+  const site = new Set(String(siteGenre || "").split("/").map(key).concat(key(siteGenre)));
+  return list.filter((g) => typeof g === "string" && g && !site.has(key(g)) && !site.has(key(g).replace(/music$/, ""))).slice(0, 4);
 }
 
 /** Drops this isolate's cached catalogue (other isolates refresh within a minute). */
@@ -124,13 +146,14 @@ export function upsertAlbumStatement(env, album) {
   const now = Date.now();
   return env.DB.prepare(
     `INSERT INTO albums (slug, title, artist, year, genre, label, note, cover_key, cover_width, cover_height, cover_source,
-                         thumb_key, tracks_json, personnel_json, track_source, apple_id, created_at, updated_at)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                         thumb_key, tracks_json, personnel_json, track_source, apple_id, subgenres_json, created_at, updated_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
      ON CONFLICT(slug) DO UPDATE SET title = excluded.title, artist = excluded.artist, year = excluded.year,
        genre = excluded.genre, label = excluded.label, note = excluded.note, cover_key = excluded.cover_key,
        cover_width = excluded.cover_width, cover_height = excluded.cover_height, cover_source = excluded.cover_source,
        thumb_key = excluded.thumb_key, tracks_json = excluded.tracks_json, personnel_json = excluded.personnel_json, track_source = excluded.track_source,
-       apple_id = COALESCE(excluded.apple_id, albums.apple_id), updated_at = excluded.updated_at`
+       apple_id = COALESCE(excluded.apple_id, albums.apple_id),
+       subgenres_json = COALESCE(excluded.subgenres_json, albums.subgenres_json), updated_at = excluded.updated_at`
   ).bind(
     album.slug,
     album.title,
@@ -148,6 +171,7 @@ export function upsertAlbumStatement(env, album) {
     album.details?.personnel ? JSON.stringify(album.details.personnel) : null,
     album.details?.source ?? null,
     album.appleId ?? null,
+    Array.isArray(album.subgenres) ? JSON.stringify(album.subgenres) : null,
     now,
     now
   );

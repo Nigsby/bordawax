@@ -57,6 +57,9 @@ function createEntry(slug, album = {}) {
     version: album.version || 0,
     tracks: Array.isArray(album.tracks) ? album.tracks : null,
     personnel: album.personnel || null,
+    // Wikipedia's more specific genres ("Folk rock", "Blues rock"), shown as tags; the broad
+    // site genre above is what filters, browse pages and the genre ranking use.
+    subgenres: Array.isArray(album.subgenres) ? album.subgenres : [],
     ranks: Object.fromEntries(LIST_KEYS.map((key) => [key, null])),
     listCount: 0,
     bordaRaw: Object.fromEntries(LIST_KEYS.map((key) => [key, 0])),

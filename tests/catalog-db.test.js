@@ -137,3 +137,23 @@ test("upsertAlbumStatement stores apple_id and a null one keeps the existing mat
   await upsertAlbumStatement(env, { ...album, slug: "new-one-someone", appleId: "12345" }).run();
   assert.equal((await env.DB.prepare("SELECT apple_id FROM albums WHERE slug = 'new-one-someone'").first()).apple_id, "12345");
 });
+
+test("displaySubgenres drops tags that repeat the site genre and keeps at most four", async () => {
+  const { displaySubgenres } = await import("../src/catalog-db.js");
+  assert.deepEqual(displaySubgenres(JSON.stringify(["Soul", "Progressive soul", "Psychedelic soul", "R&B"]), "R&B/Soul"), ["Progressive soul", "Psychedelic soul"]);
+  assert.deepEqual(displaySubgenres(JSON.stringify(["Pop music", "Art pop"]), "Pop"), ["Art pop"]);
+  assert.deepEqual(displaySubgenres(JSON.stringify(["A", "B", "C", "D", "E"]), "Rock"), ["A", "B", "C", "D"]);
+  assert.deepEqual(displaySubgenres(null, "Rock"), []);
+  assert.deepEqual(displaySubgenres("not json", "Rock"), []);
+});
+
+test("subgenres stored on an album reach /api/catalog and the album page", async () => {
+  const env = await seededEnv();
+  await env.DB.prepare("UPDATE albums SET subgenres_json = ? WHERE slug = 'abbey-road-the-beatles'").bind(JSON.stringify(["Rock", "Pop rock", "Art rock"])).run();
+  invalidateCatalog();
+  const body = await (await worker.fetch(new Request("https://bordawax.com/api/catalog"), env)).json();
+  assert.deepEqual(body.albums["abbey-road-the-beatles"].subgenres, ["Pop rock", "Art rock"]);
+  const html = await (await worker.fetch(new Request("https://bordawax.com/album/abbey-road-the-beatles"), env)).text();
+  assert.match(html, /Pop rock <span aria-hidden="true">&middot;<\/span> Art rock/);
+  assert.match(html, /"genre":\["Rock","Pop rock","Art rock"\]/);
+});

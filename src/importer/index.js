@@ -16,7 +16,7 @@ export { validatePlan };
  * @param {{ id: string, title: string, artist: string, year?: number | null, album_slug: string, genre: string, label: string, note: string, page?: string | null }} sub
  *   `page` names the Wikipedia page to use instead of searching for one
  * @param {object | null} [apple] Apple match found in the admin's browser (see fetchCover)
- * @returns {Promise<object>} plan: { submission_id, slug, entry, page, wikipedia_year, cover, apple_id, tracks, errors, warnings }
+ * @returns {Promise<object>} plan: { submission_id, slug, entry, page, wikipedia_year, cover, apple_id, tracks, subgenres, errors, warnings }
  */
 export async function planAlbum(sub, apple = undefined) {
   const slug = sub.album_slug;
@@ -55,6 +55,7 @@ export async function planAlbum(sub, apple = undefined) {
     cover,
     apple_id: cover?.appleId ?? null,
     tracks: { slug, source: "wikipedia", tracks, personnel: details.personnel },
+    subgenres: details.genres || [],
     errors: [],
     warnings: [],
   };

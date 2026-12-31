@@ -830,7 +830,7 @@ export function parsePage(text, artist = "") {
 
 /**
  * Resolves an album's Wikipedia page and extracts everything the import needs:
- * { page, tracks, personnel: { musicians, production }, year, cover_url, title, artist }.
+ * { page, tracks, personnel: { musicians, production }, year, cover_url, title, artist, label, genres }.
  * Missing pieces are null/empty; validation decides what is fatal.
  * @param {string} title
  * @param {string} artist
@@ -841,7 +841,7 @@ export async function albumDetails(title, artist, year = null, pageTitle = null)
   // An explicit page (an import override) is used as it is, without the infobox artist check.
   const [page, text] = pageTitle ? await wikitext(pageTitle) : await resolve({ title, artist, year });
   if (!text) {
-    return { page: null, tracks: [], personnel: { musicians: [], production: [] }, year: null, cover_url: null, title: null, artist: null, label: null };
+    return { page: null, tracks: [], personnel: { musicians: [], production: [] }, year: null, cover_url: null, title: null, artist: null, label: null, genres: [] };
   }
   const { tracks, personnel: pers } = parsePage(text, artist);
   const box = infobox(text);
@@ -860,7 +860,37 @@ export async function albumDetails(title, artist, year = null, pageTitle = null)
     title: clean(field(box, "name")) || null,
     artist: clean(field(box, "artist")) || null,
     label: labelText(field(box, "label")),
+    genres: genreList(field(box, "genre")),
   };
+}
+
+/** Most subgenres kept per album (Wikipedia lists run from one to a dozen). */
+export const MAX_SUBGENRES = 5;
+
+/**
+ * The infobox genre field as display names, Wikipedia's order: "{{hlist|[[Grunge]]|[[alternative
+ * rock]]}}" -> ["Grunge", "Alternative rock"]. Comments and references are dropped, links give
+ * their text, and plain lists ("Rock, pop") are split; at most MAX_SUBGENRES, no duplicates.
+ * @param {string} raw uncleaned infobox value
+ * @returns {string[]}
+ */
+export function genreList(raw) {
+  const s = String(raw || "")
+    .replace(/<!--[\s\S]*?-->/g, "")
+    .replace(/<ref[^>]*\/>/g, "")
+    .replace(/<ref[\s\S]*?<\/ref>/g, "");
+  const links = [...s.matchAll(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g)].map((m) => m[2] || m[1]);
+  const items = links.length ? links : s.replace(/\{\{[^|}]*\|?|\}\}/g, "").split(/,|<br\s*\/?>|\||\n/);
+  const seen = new Set();
+  const out = [];
+  for (const item of items) {
+    const g = clean(item).replace(/\s+/g, " ").trim();
+    if (!g || g.length > 40 || /^(file|image|category):/i.test(g) || seen.has(norm(g))) continue;
+    seen.add(norm(g));
+    out.push(g[0].toUpperCase() + g.slice(1));
+    if (out.length === MAX_SUBGENRES) break;
+  }
+  return out;
 }
 
 /**
