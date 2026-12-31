@@ -138,54 +138,56 @@ export function defaultWeights(overrides = {}) {
   return Object.fromEntries(LIST_KEYS.map((key) => [key, Number(overrides[key] ?? 1)]));
 }
 
+// One hue per genre, spread round the colour wheel so no two genres look alike
+// (Metal is steel-grey slate, distinct from the plain zinc used when there's no genre).
 export const GENRE_STYLES = {
   "Hip-Hop": {
-    gradient: "from-amber-500 to-orange-700",
-    pill: "bg-amber-500/15 text-amber-300 border border-amber-500/30",
+    gradient: "from-orange-500 to-orange-800",
+    pill: "bg-orange-500/15 text-orange-300 border border-orange-500/30",
   },
   "R&B/Soul": {
-    gradient: "from-rose-500 to-purple-700",
-    pill: "bg-rose-500/15 text-rose-300 border border-rose-500/30",
+    gradient: "from-purple-500 to-purple-800",
+    pill: "bg-purple-500/15 text-purple-300 border border-purple-500/30",
   },
   Rock: {
-    gradient: "from-red-600 to-zinc-800",
+    gradient: "from-red-500 to-red-800",
     pill: "bg-red-500/15 text-red-300 border border-red-500/30",
   },
   Pop: {
-    gradient: "from-pink-500 to-fuchsia-700",
+    gradient: "from-pink-500 to-pink-800",
     pill: "bg-pink-500/15 text-pink-300 border border-pink-500/30",
   },
   Alternative: {
-    gradient: "from-indigo-500 to-slate-800",
+    gradient: "from-indigo-500 to-indigo-800",
     pill: "bg-indigo-500/15 text-indigo-300 border border-indigo-500/30",
   },
   Electronic: {
-    gradient: "from-cyan-500 to-blue-700",
-    pill: "bg-cyan-500/15 text-cyan-300 border border-cyan-500/30",
+    gradient: "from-sky-500 to-sky-800",
+    pill: "bg-sky-500/15 text-sky-300 border border-sky-500/30",
   },
   Jazz: {
-    gradient: "from-emerald-500 to-teal-800",
-    pill: "bg-emerald-500/15 text-emerald-300 border border-emerald-500/30",
+    gradient: "from-teal-500 to-teal-800",
+    pill: "bg-teal-500/15 text-teal-300 border border-teal-500/30",
   },
   Folk: {
-    gradient: "from-lime-500 to-emerald-800",
+    gradient: "from-lime-500 to-lime-800",
     pill: "bg-lime-500/15 text-lime-300 border border-lime-500/30",
   },
   Reggae: {
-    gradient: "from-yellow-500 to-green-700",
-    pill: "bg-yellow-500/15 text-yellow-300 border border-yellow-500/30",
+    gradient: "from-green-500 to-green-800",
+    pill: "bg-green-500/15 text-green-300 border border-green-500/30",
   },
   Metal: {
-    gradient: "from-zinc-500 to-neutral-900",
-    pill: "bg-zinc-500/20 text-zinc-200 border border-zinc-500/30",
+    gradient: "from-slate-500 to-slate-800",
+    pill: "bg-slate-500/15 text-slate-300 border border-slate-500/30",
   },
   Latin: {
-    gradient: "from-orange-500 to-rose-700",
-    pill: "bg-orange-500/15 text-orange-300 border border-orange-500/30",
+    gradient: "from-fuchsia-500 to-fuchsia-800",
+    pill: "bg-fuchsia-500/15 text-fuchsia-300 border border-fuchsia-500/30",
   },
   Country: {
-    gradient: "from-amber-400 to-yellow-700",
-    pill: "bg-amber-400/15 text-amber-200 border border-amber-400/30",
+    gradient: "from-yellow-500 to-yellow-800",
+    pill: "bg-yellow-500/15 text-yellow-300 border border-yellow-500/30",
   },
 };
 
