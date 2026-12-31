@@ -1,0 +1,149 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+
+// The daily "Beat the Intro" quiz (src/quiz.js).
+const { buildQuiz, quizDate, QUESTIONS_PER_DAY } = await import("../src/quiz.js");
+
+const GENRES = ["Rock", "Pop", "Hip-Hop", "Jazz"];
+const pool = Array.from({ length: 60 }, (_, i) => ({
+  slug: `album-${i}`,
+  title: `Album ${i}`,
+  artist: `Artist ${i % 30}`,
+  year: 1960 + (i % 6) * 10,
+  genre: GENRES[i % 4],
+  appleId: String(100000 + i),
+}));
+
+test("everyone gets the same quiz for a date, and a different one the next day", () => {
+  const a = buildQuiz("2027-01-05", pool);
+  const b = buildQuiz("2027-01-05", [...pool].reverse());
+  assert.deepEqual(b, a, "the same albums in a different order give the identical quiz");
+  assert.notDeepEqual(buildQuiz("2027-01-06", pool).questions.map((q) => q.answer), a.questions.map((q) => q.answer));
+  assert.equal(a.number, 6, "quiz #1 was launch day, 31 December 2026");
+});
+
+test("each question has four different albums by four artists, including the answer", () => {
+  const quiz = buildQuiz("2027-02-14", pool);
+  assert.equal(quiz.questions.length, QUESTIONS_PER_DAY);
+  assert.equal(new Set(quiz.questions.map((q) => pool.find((p) => p.slug === q.answer).artist)).size, QUESTIONS_PER_DAY, "no artist twice in a day");
+  for (const q of quiz.questions) {
+    assert.equal(q.options.length, 4);
+    assert.ok(q.options.some((o) => o.slug === q.answer));
+    assert.equal(new Set(q.options.map((o) => o.slug)).size, 4);
+    assert.equal(new Set(q.options.map((o) => o.artist)).size, 4);
+    assert.match(q.appleId, /^\d+$/);
+    assert.ok(Number.isInteger(q.trackSeed));
+  }
+});
+
+test("wrong answers come from the answer's genre or decade where possible", () => {
+  const quiz = buildQuiz("2027-03-01", pool);
+  for (const q of quiz.questions) {
+    const answer = pool.find((p) => p.slug === q.answer);
+    for (const o of q.options) {
+      const album = pool.find((p) => p.slug === o.slug);
+      assert.ok(album.genre === answer.genre || Math.floor(album.year / 10) === Math.floor(answer.year / 10), `${o.slug} is close to ${answer.slug}`);
+    }
+  }
+});
+
+test("a quiz needs enough albums, and the day is the UTC date", () => {
+  assert.throws(() => buildQuiz("2027-01-01", pool.slice(0, 10)), /Not enough albums/);
+  assert.equal(quizDate(Date.UTC(2027, 0, 1, 23, 59)), "2027-01-01");
+});
+
+// ---- API: answers checked on the server, members' answers, leaderboards, stats ----
+const { createD1, repoAssets, signIn } = await import("./helpers/d1.mjs");
+const { default: worker } = await import("../src/worker.js");
+const { invalidateCatalog } = await import("../src/catalog-db.js");
+const { quizStats } = await import("../src/quiz.js");
+
+async function apiSetup() {
+  invalidateCatalog();
+  const DB = createD1();
+  const now = Date.now();
+  for (const a of pool) {
+    await DB.prepare(
+      "INSERT INTO albums (slug, title, artist, year, genre, label, note, tracks_json, track_source, hidden, apple_id, created_at, updated_at) VALUES (?, ?, ?, ?, ?, 'L', '', '[]', 'wikipedia', 0, ?, ?, ?)"
+    )
+      .bind(a.slug, a.title, a.artist, a.year, a.genre, a.appleId, now, now)
+      .run();
+  }
+  const ann = await signIn(DB, { id: "u1", handle: "ann", isAdmin: false });
+  const bob = await signIn(DB, { id: "u2", handle: "bob", isAdmin: false });
+  const env = { DB, ASSETS: repoAssets };
+  const call = (method, path, body, cookie) =>
+    worker.fetch(
+      new Request(`https://bordawax.com${path}`, {
+        method,
+        headers: { ...(cookie ? { Cookie: cookie } : {}), Origin: "https://bordawax.com", ...(body ? { "Content-Type": "application/json" } : {}) },
+        body: body ? JSON.stringify(body) : undefined,
+      }),
+      env
+    );
+  const answerOf = async (i) => JSON.parse((await DB.prepare("SELECT quiz_json FROM quiz_days").first()).quiz_json).questions[i].answer;
+  return { DB, call, ann, bob, answerOf };
+}
+
+test("the quiz API never sends the answers, and checks a guess on the server", async () => {
+  const { call, answerOf } = await apiSetup();
+  const quiz = await (await call("GET", "/api/quiz")).json();
+  assert.equal(quiz.questions.length, QUESTIONS_PER_DAY);
+  assert.ok(quiz.questions.every((q) => !("answer" in q)), "no answers in the quiz");
+  assert.equal(quiz.mine, null);
+  const right = await answerOf(0);
+  const wrong = quiz.questions[0].options.find((o) => o.slug !== right).slug;
+  const ok = await (await call("POST", "/api/quiz/answer", { date: quiz.date, question: 0, pick: right, stage: 1 })).json();
+  assert.deepEqual([ok.correct, ok.points, ok.recorded], [true, 2, false]);
+  const no = await (await call("POST", "/api/quiz/answer", { date: quiz.date, question: 0, pick: wrong, stage: 0 })).json();
+  assert.deepEqual([no.correct, no.points, no.answer], [false, 0, right]);
+  assert.equal((await call("POST", "/api/quiz/answer", { date: "2000-01-01", question: 0, pick: right, stage: 0 })).status, 409);
+  assert.equal((await call("POST", "/api/quiz/answer", { date: quiz.date, question: 0, pick: "not-an-option", stage: 0 })).status, 400);
+});
+
+test("a member's first answer counts, carries over to another visit, and the day's quiz is fixed", async () => {
+  const { DB, call, ann, answerOf } = await apiSetup();
+  const quiz = await (await call("GET", "/api/quiz", null, ann)).json();
+  const right = await answerOf(2);
+  const wrong = quiz.questions[2].options.find((o) => o.slug !== right).slug;
+  await call("POST", "/api/quiz/answer", { date: quiz.date, question: 2, pick: wrong, stage: 0 }, ann);
+  const retry = await (await call("POST", "/api/quiz/answer", { date: quiz.date, question: 2, pick: right, stage: 0 }, ann)).json();
+  assert.deepEqual([retry.correct, retry.points, retry.recorded], [false, 0, true], "a second try gets the first answer's result");
+  const again = await (await call("GET", "/api/quiz", null, ann)).json();
+  assert.deepEqual(again.mine.map((a) => [a.question, a.picked, a.answer]), [[2, wrong, right]]);
+  // Albums changing later in the day don't change today's quiz.
+  await DB.prepare("UPDATE albums SET apple_id = NULL WHERE slug = ?").bind(right).run();
+  invalidateCatalog();
+  assert.equal(await answerOf(2), right);
+});
+
+test("today's and all-time leaderboards rank members by points", async () => {
+  const { call, ann, bob, answerOf } = await apiSetup();
+  const quiz = await (await call("GET", "/api/quiz")).json();
+  for (let i = 0; i < QUESTIONS_PER_DAY; i++) {
+    await call("POST", "/api/quiz/answer", { date: quiz.date, question: i, pick: await answerOf(i), stage: 0 }, ann);
+    if (i < 2) await call("POST", "/api/quiz/answer", { date: quiz.date, question: i, pick: await answerOf(i), stage: 2 }, bob);
+  }
+  const board = await (await call("GET", "/api/quiz/leaderboard", null, bob)).json();
+  assert.deepEqual(board.daily.map((r) => [r.handle, r.points, r.you]), [["ann", 15, false], ["bob", 2, true]]);
+  assert.deepEqual(board.allTime.map((r) => [r.handle, r.points, r.days]), [["ann", 15, 1], ["bob", 2, 1]]);
+  assert.deepEqual(board.me.daily, { rank: 2, of: 2, points: 2 });
+  const me = await (await call("GET", "/api/quiz/me", null, ann)).json();
+  assert.equal(me.bestScore, 15);
+  assert.ok(me.badges.find((b) => b.id === "perfect").earned);
+  assert.equal((await call("GET", "/api/quiz/me")).status, 401);
+});
+
+test("quizStats counts streaks back from today and awards badges", () => {
+  const rows = (dates, points = 3, stage = 0) => dates.flatMap((d) => Array.from({ length: 5 }, () => ({ quiz_date: d, points, stage })));
+  const s = quizStats(rows(["2027-01-01", "2027-01-02", "2027-01-03", "2027-01-05", "2027-01-06"]), "2027-01-06");
+  assert.equal(s.played, 5);
+  assert.equal(s.streak, 2, "5th and 6th");
+  assert.equal(s.bestStreak, 3, "1st to 3rd");
+  assert.equal(s.bestScore, 15);
+  const earned = s.badges.filter((b) => b.earned).map((b) => b.id);
+  assert.deepEqual(earned, ["first", "perfect", "streak3", "sharp25"]);
+  // Not played today yet: the streak still runs from yesterday.
+  assert.equal(quizStats(rows(["2027-01-05", "2027-01-06"]), "2027-01-07").streak, 2);
+  assert.equal(quizStats(rows(["2027-01-04"]), "2027-01-07").streak, 0);
+});

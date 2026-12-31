@@ -1,0 +1,335 @@
+/**
+ * @fileoverview The daily "Beat the intro" quiz: five albums a day, the same for everyone,
+ * picked from albums with an Apple Music match (albums.apple_id) so the browser can play
+ * a 30-second preview from each (Apple refuses our server, see js/apple-match.js).
+ *
+ *   GET  /api/quiz              today's quiz (UTC day), answers left out: { date, number,
+ *                               questions: [{ appleId, trackSeed, options: [{ slug, title, artist,
+ *                               year, cover }] }], mine: [answers so far] | null (signed out) }
+ *   POST /api/quiz/answer       { date, question, pick, stage } -> { correct, answer, points };
+ *                               members' first answer to each question is recorded
+ *   GET  /api/quiz/leaderboard  today's and all-time tables, top 20 plus your own place
+ *   GET  /api/quiz/me           your score history, streaks and badges (members)
+ *   GET  /quiz                  the quiz page (js/quiz.js plays it)
+ *
+ * Wrong options come from the same genre or decade as the answer, so the quiz is about
+ * recognising the record, not ruling out the obviously different ones. Answers are checked
+ * here, so the leaderboard can't be topped by reading them. How much of the clip a player
+ * heard (the stage) is reported by the browser and taken on trust.
+ */
+
+import { currentUser } from "./auth.js";
+import { loadCatalogPayload } from "./catalog-db.js";
+import { HttpError, json, readJson } from "./http.js";
+import { SITE_ORIGIN, pageShell } from "./pages/html.js";
+
+export const QUESTIONS_PER_DAY = 5;
+export const STAGE_POINTS = [3, 2, 1]; // 5 s, 10 s, 30 s
+const BOARD_SIZE = 20;
+const OPTIONS_PER_QUESTION = 4;
+// Day 1 of the quiz, so each day's quiz has a number to share ("Bordawax Quiz #12").
+const FIRST_DAY = Date.UTC(2026, 11, 31); // launch day
+
+/** "YYYY-MM-DD" for a time in UTC. */
+export function quizDate(now = Date.now()) {
+  return new Date(now).toISOString().slice(0, 10);
+}
+
+/** Small seeded PRNG (mulberry32), so every visitor gets the same quiz for a date. */
+function random(seedText) {
+  let h = 1779033703 ^ seedText.length;
+  for (let i = 0; i < seedText.length; i++) h = Math.imul(h ^ seedText.charCodeAt(i), 3432918353), (h = (h << 13) | (h >>> 19));
+  let a = h >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+const shuffle = (items, rand) => {
+  const a = [...items];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+};
+
+/**
+ * Builds the quiz for a date from the albums that have an Apple Music match.
+ * @param {string} date "YYYY-MM-DD"
+ * @param {{ slug: string, title: string, artist: string, year: number, genre: string, cover?: string | null, appleId: string }[]} pool
+ */
+export function buildQuiz(date, pool) {
+  if (pool.length < QUESTIONS_PER_DAY * OPTIONS_PER_QUESTION) throw new HttpError(503, "Not enough albums with previews for a quiz");
+  // Sorted first: the database returns rows in no fixed order, and every visitor must get the same quiz.
+  pool = [...pool].sort((a, b) => a.slug.localeCompare(b.slug));
+  const rand = random(`bordawax-quiz-${date}`);
+  // Avoid two questions from the same artist on one day.
+  const answers = [];
+  for (const album of shuffle(pool, rand)) {
+    if (answers.some((a) => a.artist === album.artist)) continue;
+    answers.push(album);
+    if (answers.length === QUESTIONS_PER_DAY) break;
+  }
+  const decade = (y) => Math.floor((y || 0) / 10);
+  const option = (a) => ({ slug: a.slug, title: a.title, artist: a.artist, year: a.year || null, cover: a.cover || null });
+  const questions = answers.map((answer) => {
+    const others = pool.filter((a) => a.artist !== answer.artist);
+    // Closest decoys first: same genre and decade, then either, then anything.
+    const tiers = [
+      others.filter((a) => a.genre === answer.genre && decade(a.year) === decade(answer.year)),
+      others.filter((a) => a.genre === answer.genre || decade(a.year) === decade(answer.year)),
+      others,
+    ];
+    const decoys = [];
+    for (const tier of tiers) {
+      for (const a of shuffle(tier, rand)) {
+        if (decoys.length === OPTIONS_PER_QUESTION - 1) break;
+        if (!decoys.includes(a) && !decoys.some((d) => d.artist === a.artist)) decoys.push(a);
+      }
+    }
+    return {
+      appleId: answer.appleId,
+      // Which preview to play is chosen in the browser from Apple's track list; this keeps it the same for everyone.
+      trackSeed: Math.floor(rand() * 1_000_000),
+      answer: answer.slug,
+      options: shuffle([answer, ...decoys], rand).map(option),
+    };
+  });
+  return { date, number: Math.floor((Date.parse(`${date}T00:00:00Z`) - FIRST_DAY) / 86_400_000) + 1, questions };
+}
+
+async function quizPool(env) {
+  const payload = await loadCatalogPayload(env);
+  if (payload.source === "static") return [];
+  const { results } = await env.DB.prepare("SELECT slug, apple_id FROM albums WHERE apple_id IS NOT NULL AND hidden = 0").all();
+  return results
+    .filter((r) => payload.albums[r.slug])
+    .map((r) => ({ ...payload.albums[r.slug], slug: r.slug, appleId: String(r.apple_id), cover: payload.albums[r.slug].thumb || payload.albums[r.slug].cover }));
+}
+
+/**
+ * Today's quiz. Built from the albums with previews the first time it's asked for, then saved
+ * (quiz_days) so it stays the same all day for everyone, whatever is imported meanwhile.
+ */
+// Kept in memory per database (the Worker has one; tests make many).
+const cachedQuiz = new WeakMap();
+async function todaysQuiz(env) {
+  const date = quizDate();
+  if (cachedQuiz.get(env.DB)?.date === date) return cachedQuiz.get(env.DB);
+  let row = await env.DB.prepare("SELECT quiz_json FROM quiz_days WHERE quiz_date = ?").bind(date).first();
+  if (!row) {
+    const built = buildQuiz(date, await quizPool(env));
+    // Two first requests at once: the first insert wins and both read it back.
+    await env.DB.prepare("INSERT OR IGNORE INTO quiz_days (quiz_date, quiz_json, created_at) VALUES (?, ?, ?)")
+      .bind(date, JSON.stringify(built), Date.now())
+      .run();
+    row = await env.DB.prepare("SELECT quiz_json FROM quiz_days WHERE quiz_date = ?").bind(date).first();
+  }
+  const quiz = JSON.parse(row.quiz_json);
+  cachedQuiz.set(env.DB, quiz);
+  return quiz;
+}
+
+/** The quiz as sent to players: no answers. */
+export function publicQuiz(quiz) {
+  return { ...quiz, questions: quiz.questions.map(({ answer, ...q }) => q) };
+}
+
+async function myAnswers(env, userId, date) {
+  const { results } = await env.DB.prepare("SELECT question, picked, stage, points FROM quiz_answers WHERE user_id = ? AND quiz_date = ? ORDER BY question")
+    .bind(userId, date)
+    .all();
+  return results;
+}
+
+/** GET /api/quiz */
+export async function getQuiz(request, env) {
+  const quiz = await todaysQuiz(env);
+  const user = await currentUser(request, env);
+  // A member's answers so far (with each answered question's correct album), so a quiz
+  // started on one device carries on on another and can't be replayed for a better score.
+  const mine = user
+    ? (await myAnswers(env, user.id, quiz.date)).map((a) => ({ ...a, answer: quiz.questions[a.question]?.answer || null }))
+    : null;
+  const headers = { "Cache-Control": user ? "private, no-store" : "public, max-age=300", Vary: "Cookie" };
+  return json({ ...publicQuiz(quiz), mine, signedIn: Boolean(user) }, 200, headers);
+}
+
+/** POST /api/quiz/answer  { date, question, pick: slug | null (no clip), stage: 0-2 } */
+async function postAnswer(request, env) {
+  const body = await readJson(request, 2048);
+  const quiz = await todaysQuiz(env);
+  if (body?.date !== quiz.date) throw new HttpError(409, "That quiz has ended: a new one has started");
+  const index = Number(body.question);
+  const q = Number.isInteger(index) ? quiz.questions[index] : null;
+  if (!q) throw new HttpError(400, "Unknown question");
+  const stage = Number(body.stage);
+  if (![0, 1, 2].includes(stage)) throw new HttpError(400, "stage must be 0, 1 or 2");
+  const pick = body.pick === null ? null : String(body.pick || "");
+  if (pick !== null && !q.options.some((o) => o.slug === pick)) throw new HttpError(400, "That album isn't one of the options");
+  const correct = pick === q.answer;
+  const points = correct ? STAGE_POINTS[stage] : 0;
+  const user = await currentUser(request, env);
+  if (user) {
+    // First answer only: a second try (another tab, a replay) gets the recorded result.
+    await env.DB.prepare(
+      "INSERT OR IGNORE INTO quiz_answers (user_id, quiz_date, question, picked, stage, points, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)"
+    )
+      .bind(user.id, quiz.date, index, pick, stage, points, Date.now())
+      .run();
+    const saved = await env.DB.prepare("SELECT picked, points FROM quiz_answers WHERE user_id = ? AND quiz_date = ? AND question = ?")
+      .bind(user.id, quiz.date, index)
+      .first();
+    return json({ correct: saved.picked === q.answer, answer: q.answer, points: saved.points, recorded: true });
+  }
+  return json({ correct, answer: q.answer, points, recorded: false });
+}
+
+const displayName = (r) => r.name || r.handle;
+
+/** GET /api/quiz/leaderboard */
+async function getLeaderboard(request, env) {
+  const date = quizDate();
+  const user = await currentUser(request, env);
+  // Today: everyone who answered at least one question, most points first, then who finished first.
+  const { results: daily } = await env.DB.prepare(
+    `SELECT a.user_id, u.handle, u.name, SUM(a.points) AS points, COUNT(*) AS answered, MAX(a.created_at) AS finished
+       FROM quiz_answers a JOIN users u ON u.id = a.user_id
+      WHERE a.quiz_date = ? GROUP BY a.user_id ORDER BY points DESC, answered DESC, finished ASC`
+  )
+    .bind(date)
+    .all();
+  const { results: allTime } = await env.DB.prepare(
+    `SELECT a.user_id, u.handle, u.name, SUM(a.points) AS points, COUNT(DISTINCT a.quiz_date) AS days
+       FROM quiz_answers a JOIN users u ON u.id = a.user_id
+      GROUP BY a.user_id ORDER BY points DESC, days ASC, u.handle ASC`
+  ).all();
+  const table = (rows, extra) =>
+    rows.slice(0, BOARD_SIZE).map((r, i) => ({ rank: i + 1, name: displayName(r), handle: r.handle, points: r.points, ...extra(r), you: r.user_id === user?.id }));
+  const place = (rows) => {
+    const i = user ? rows.findIndex((r) => r.user_id === user.id) : -1;
+    return i < 0 ? null : { rank: i + 1, of: rows.length, points: rows[i].points };
+  };
+  return json(
+    {
+      date,
+      daily: table(daily, (r) => ({ answered: r.answered })),
+      allTime: table(allTime, (r) => ({ days: r.days })),
+      me: user ? { daily: place(daily), allTime: place(allTime) } : null,
+    },
+    200,
+    { "Cache-Control": "private, no-store" }
+  );
+}
+
+export const BADGES = [
+  { id: "first", name: "First spin", text: "Played your first quiz" },
+  { id: "perfect", name: "Perfect pitch", text: "Scored 15 out of 15" },
+  { id: "streak3", name: "On a roll", text: "Played 3 days in a row" },
+  { id: "streak7", name: "Week-long run", text: "Played 7 days in a row" },
+  { id: "streak30", name: "Heavy rotation", text: "Played 30 days in a row" },
+  { id: "played10", name: "Regular", text: "Played 10 quizzes" },
+  { id: "played50", name: "Crate digger", text: "Played 50 quizzes" },
+  { id: "played100", name: "Record collector", text: "Played 100 quizzes" },
+  { id: "sharp25", name: "Sharp ears", text: "Named 25 albums from the first 5 seconds" },
+];
+
+/**
+ * Score history, streaks and badges from a member's answer rows.
+ * @param {{ quiz_date: string, stage: number, points: number }[]} rows
+ * @param {string} today
+ */
+export function quizStats(rows, today) {
+  const byDay = new Map();
+  for (const r of rows) {
+    const d = byDay.get(r.quiz_date) || { date: r.quiz_date, points: 0, answered: 0 };
+    d.points += r.points;
+    d.answered += 1;
+    byDay.set(r.quiz_date, d);
+  }
+  const days = [...byDay.values()].sort((a, b) => b.date.localeCompare(a.date));
+  const prev = (date) => new Date(Date.parse(`${date}T00:00:00Z`) - 86_400_000).toISOString().slice(0, 10);
+  let best = 0;
+  let run = 0;
+  let last = null;
+  for (const d of [...days].reverse()) {
+    run = last && prev(d.date) === last ? run + 1 : 1;
+    best = Math.max(best, run);
+    last = d.date;
+  }
+  // The current streak runs back from today (or yesterday, if today's quiz isn't played yet).
+  let streak = 0;
+  let expect = byDay.has(today) ? today : prev(today);
+  while (byDay.has(expect)) {
+    streak++;
+    expect = prev(expect);
+  }
+  const max = QUESTIONS_PER_DAY * STAGE_POINTS[0];
+  const sharp = rows.filter((r) => r.stage === 0 && r.points === STAGE_POINTS[0]).length;
+  const earned = new Set();
+  if (days.length) earned.add("first");
+  if (days.some((d) => d.points === max)) earned.add("perfect");
+  if (best >= 3) earned.add("streak3");
+  if (best >= 7) earned.add("streak7");
+  if (best >= 30) earned.add("streak30");
+  if (days.length >= 10) earned.add("played10");
+  if (days.length >= 50) earned.add("played50");
+  if (days.length >= 100) earned.add("played100");
+  if (sharp >= 25) earned.add("sharp25");
+  return {
+    played: days.length,
+    totalPoints: days.reduce((n, d) => n + d.points, 0),
+    bestScore: days.reduce((n, d) => Math.max(n, d.points), 0),
+    streak,
+    bestStreak: best,
+    history: days.slice(0, 60),
+    badges: BADGES.map((b) => ({ ...b, earned: earned.has(b.id) })),
+  };
+}
+
+/** GET /api/quiz/me */
+async function getMyStats(request, env, deps) {
+  const user = await deps.requireUser(request, env);
+  const { results } = await env.DB.prepare("SELECT quiz_date, stage, points FROM quiz_answers WHERE user_id = ?").bind(user.id).all();
+  return json(quizStats(results, quizDate()), 200, { "Cache-Control": "private, no-store" });
+}
+
+/**
+ * Quiz API routes, in the [method, pattern, handler] shape used by routes.js.
+ * @param {{ requireUser: Function }} deps
+ */
+export function quizRoutes(deps) {
+  return [
+    ["GET", "/api/quiz", (req, env) => getQuiz(req, env)],
+    ["POST", "/api/quiz/answer", (req, env) => postAnswer(req, env)],
+    ["GET", "/api/quiz/leaderboard", (req, env) => getLeaderboard(req, env)],
+    ["GET", "/api/quiz/me", (req, env) => getMyStats(req, env, deps)],
+  ];
+}
+
+/** GET /quiz */
+export function handleQuizPage() {
+  const body = `
+    <section class="mx-auto max-w-2xl">
+      <p class="text-[11px] font-bold uppercase tracking-wider text-[#fa2d48]">Daily quiz</p>
+      <h1 class="mt-1 text-3xl font-black tracking-tight text-white sm:text-4xl">Beat the Intro</h1>
+      <p class="mt-2 text-sm leading-relaxed text-zinc-300">Five great albums, a few seconds of each. Name the album from the first 5 seconds for 3 points, 10 seconds for 2, or the whole 30-second clip for 1. A new quiz every day at midnight UTC.</p>
+      <div id="quiz" class="mt-6" aria-live="polite"><p class="text-sm text-zinc-400">Loading today's quiz&hellip;</p></div>
+      <noscript><p class="mt-4 text-sm text-rose-300">The quiz needs JavaScript to play the clips.</p></noscript>
+    </section>
+    <script type="module" src="/js/quiz.js"></script>`;
+  return new Response(
+    pageShell({
+      title: "Beat the Intro: the daily album quiz | Bordawax",
+      description: "Five great albums a day. Name each from its first few seconds. A new quiz every day, with a streak to keep.",
+      canonical: `${SITE_ORIGIN}/quiz`,
+      body,
+    }),
+    { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=300" } }
+  );
+}
+

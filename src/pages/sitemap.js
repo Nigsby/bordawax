@@ -25,6 +25,7 @@ export function sitemapXml(slugs, updated, lists = [], browse = [], blog = []) {
     ...lists.map((slug) => url(`${SITE_ORIGIN}/list/${slug}`, "weekly", "0.9")),
     ...browse.map((path) => url(`${SITE_ORIGIN}${path}`, "weekly", "0.8")),
     ...blog.map((path) => url(`${SITE_ORIGIN}${path}`, "monthly", "0.6")),
+    url(`${SITE_ORIGIN}/quiz`, "daily", "0.6"),
     ...slugs.map((slug) => url(`${SITE_ORIGIN}/album/${encodeURIComponent(slug)}`, "weekly", "0.7")),
     "</urlset>",
     "",

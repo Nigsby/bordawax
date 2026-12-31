@@ -353,11 +353,11 @@ function showAccountView(html) {
   window.scrollTo({ top: 0 });
 }
 
-function requireSignInView(title) {
+function requireSignInView(title, { redirect = currentPath(), text = "Sign in to create lists, choose the one that counts towards the Bordawax Community ranking, and suggest missing albums." } = {}) {
   showAccountView(
     panel(`<h2 class="text-lg font-extrabold text-white">${escapeHtml(title)}</h2>
-      <p class="mt-1 text-sm text-zinc-400">Sign in to create lists, choose the one that counts towards the Bordawax Community ranking, and suggest missing albums.</p>
-      <div class="mt-4 max-w-sm">${signInPanel(currentPath())}</div>`)
+      <p class="mt-1 text-sm text-zinc-400">${escapeHtml(text)}</p>
+      <div class="mt-4 max-w-sm">${signInPanel(redirect)}</div>`)
   );
   bindSignInPanel(view.account);
 }
@@ -2692,6 +2692,11 @@ function route() {
     return showAccountView(panel(`<p class="text-sm text-zinc-400">Accounts aren't available on this server.</p><a href="#/" class="mt-3 inline-block text-xs font-semibold text-zinc-300 hover:text-white">&larr; Back to the archive</a>`));
   }
   if (parts[0] === "my-lists" && parts.length === 1) return renderMyLists();
+  // #/sign-in/quiz: from the quiz page, which then reopens with your scores (fixed page only).
+  if (parts[0] === "sign-in" && parts[1] === "quiz") {
+    if (account.user) return void (location.href = "/quiz");
+    return requireSignInView("Sign in to join the leaderboard", { redirect: "/quiz", text: "Members keep their quiz history, earn badges and appear on the daily and all-time leaderboards." });
+  }
   if (parts[0] === "my-lists" && parts.length === 2 && Object.hasOwn(COLLECTIONS, parts[1])) return renderCollection(parts[1]);
   if (parts[0] === "my-lists" && parts.length === 2) return renderEditor(parts[1]);
   if (parts[0] === "u" && parts.length === 3) return renderPublicList(parts[1], parts[2]);

@@ -131,11 +131,12 @@ test("sitemap lists the homepage, privacy and every album page", async () => {
   const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
   // Homepage, privacy, 7 list pages (consensus + six sources; Community is left out until
   // published), the browse pages (/best and each decade, year, genre and artist page), the
-  // blog and every album.
+  // blog, the daily quiz and every album.
   const { browse, blog } = await sitemapEntries(fakeEnv());
   assert.ok(browse.includes("/best") && browse.includes("/best/1970s"));
   assert.ok(blog.includes("/blog"));
-  assert.equal(locs.length, Object.keys(albums).length + 2 + 7 + browse.length + blog.length);
+  assert.equal(locs.length, Object.keys(albums).length + 2 + 7 + browse.length + blog.length + 1);
+  assert.ok(locs.includes("https://bordawax.com/quiz"));
   assert.ok(locs.includes("https://bordawax.com/best/1970s"));
   assert.ok(locs.includes("https://bordawax.com/list/rolling-stone"));
   assert.ok(locs.includes("https://bordawax.com/list/bbc-radio-2"));

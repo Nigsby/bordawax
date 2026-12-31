@@ -14,6 +14,7 @@ import { handleMedia } from "./catalog-db.js";
 import { handleImportBatch } from "./imports.js";
 import { handleAlbumPage } from "./pages/album.js";
 import { handleBlogPage } from "./pages/blog.js";
+import { handleQuizPage } from "./quiz.js";
 import { handleBrowsePage } from "./pages/browse.js";
 import { handleListPage } from "./pages/list.js";
 import { handleSitemap } from "./pages/sitemap.js";
@@ -37,6 +38,7 @@ export default {
       if (url.pathname.startsWith("/list/")) return handleListPage(request, env);
       if (url.pathname === "/best" || url.pathname.startsWith("/best/") || url.pathname.startsWith("/artist/")) return handleBrowsePage(request, env);
       if (url.pathname === "/blog" || url.pathname.startsWith("/blog/")) return handleBlogPage(request, env);
+      if (url.pathname === "/quiz") return handleQuizPage();
       if (url.pathname === "/sitemap.xml") return handleSitemap(env);
       if (url.pathname === "/.well-known/security.txt") return handleSecurityTxt();
     }

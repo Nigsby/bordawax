@@ -28,6 +28,7 @@ import { buildCommunityRanking, COMMUNITY_DEFAULTS } from "./community.js";
 import { HttpError, autoCapitalize, cleanText, error, isSameOrigin, json, randomId, readJson, safeEqual, sha256, slugify } from "./http.js";
 import { albumAdminRoutes } from "./album-admin.js";
 import { getAlbumPreviews } from "./previews.js";
+import { quizRoutes } from "./quiz.js";
 import { collectionRoutes } from "./collections.js";
 import { activeJob, cleanApple, completeImport, importRoutes, startImport, submissionKey } from "./imports.js";
 import { authKeys, rateLimit } from "./ratelimit.js";
@@ -785,6 +786,7 @@ const ROUTES = [
   ["GET", "/api/albums/:slug/details", getAlbumDetailsJson],
   ["GET", "/api/albums/:slug/previews", getAlbumPreviews],
   ...collectionRoutes({ requireUser, getCatalog }),
+  ...quizRoutes({ requireUser }),
   ...importRoutes({ requireAdmin }),
   ...albumAdminRoutes({ requireAdmin }),
   ...commentRoutes({ currentUser, requireUser, requireAdmin, getCatalog }),
