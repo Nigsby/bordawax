@@ -6,7 +6,7 @@
  * leaderboards; guests' answers and streak are kept in this browser (localStorage).
  */
 
-import { appleTracks } from "./apple-match.js";
+import { appleTracks, normTitle, titleKey } from "./apple-match.js";
 
 const STAGES = [5, 10, 30]; // seconds of the clip heard at each stage
 const POINTS = [3, 2, 1];
@@ -14,6 +14,10 @@ const MARKS = ["🟩", "🟨", "🟧"]; // shared result per question; ⬛ for a
 const STORE = "bordawax_quiz_v1";
 
 const root = document.getElementById("quiz");
+// ?mode=hard: name the track (from four on the album) rather than the album.
+const MODE = new URLSearchParams(location.search).get("mode") === "hard" ? "hard" : "normal";
+const HARD = MODE === "hard";
+const MODE_LABEL = HARD ? "Hard" : "Normal";
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const panelCls = "rounded-2xl border border-zinc-800/80 bg-[#121216] p-5";
 
@@ -42,7 +46,14 @@ function writeStore(data) {
   } catch (_) {}
 }
 
+// Guests' answers per day and mode ("2027-01-02" for Normal, as before; "2027-01-02:hard").
+const dayKey = (quiz) => (quiz.mode === "hard" ? `${quiz.date}:hard` : quiz.date);
+const keptDays = (store, quiz) => Object.fromEntries(Object.entries(store.days || {}).filter(([k]) => k.startsWith(quiz.date)));
 const dayBefore = (date) => new Date(Date.parse(`${date}T00:00:00Z`) - 86_400_000).toISOString().slice(0, 10);
+/** Questions that count each day (the rest of quiz.questions are reserves for unplayable clips). */
+const countOf = (quiz) => quiz.count || quiz.questions.length;
+/** The next question to try: the first not answered and not skipped in this browser. */
+const nextIndex = (quiz, day) => quiz.questions.findIndex((_, i) => !day.answers.some((a) => a.question === i) && !(day.skipped || []).includes(i));
 const totalOf = (answers) => answers.reduce((n, a) => n + (a?.points || 0), 0);
 
 /** Guests: records a finished day in this browser and updates the streak. */
@@ -87,14 +98,25 @@ async function clipFor(question) {
     if (!res.ok) throw new Error(`iTunes ${res.status}`);
     return res.json();
   };
-  const tracks = (await appleTracks(question.appleId, getJson)).filter((t) => t.wrapperType === "track" && t.previewUrl);
+  const all = (await appleTracks(question.appleId, getJson)).filter((t) => t.wrapperType === "track");
+  if (HARD) {
+    // Apple's track with the answer's title, wherever it sits on Apple's edition; failing that,
+    // the one at the same position if its title is one of the options. Otherwise no fair clip.
+    const byTitle = all.find((t) => t.previewUrl && titleKey(t.trackName) === question.trackKey);
+    if (byTitle) return byTitle.previewUrl;
+    const sorted = [...all].sort((a, b) => (a.discNumber || 1) - (b.discNumber || 1) || a.trackNumber - b.trackNumber);
+    const t = sorted[question.trackIndex];
+    const titles = question.options.map((o) => normTitle(o.title));
+    return t?.previewUrl && titles.includes(normTitle(t.trackName)) ? t.previewUrl : null;
+  }
+  const tracks = all.filter((t) => t.previewUrl);
   if (!tracks.length) return null;
   return tracks[question.trackSeed % tracks.length].previewUrl;
 }
 
 function shareText(quiz, answers) {
   const marks = answers.map((a) => (a.points ? MARKS[POINTS.indexOf(a.points)] : "⬛")).join("");
-  return `Bordawax Beat the Intro #${quiz.number}: ${totalOf(answers)}/${quiz.questions.length * POINTS[0]}\n${marks}\nhttps://bordawax.com/quiz`;
+  return `Bordawax Beat the Intro #${quiz.number}${HARD ? " (Hard)" : ""}: ${totalOf(answers)}/${countOf(quiz) * POINTS[0]}\n${marks}\nhttps://bordawax.com/quiz${HARD ? "?mode=hard" : ""}`;
 }
 
 function untilTomorrow() {
@@ -125,12 +147,12 @@ function leaderboardHtml(board) {
   return `
     <div class="grid gap-3 sm:grid-cols-2">
       <section class="${panelCls}" aria-labelledby="boardToday">
-        <h2 id="boardToday" class="text-sm font-bold text-white">Today's leaderboard</h2>
+        <h2 id="boardToday" class="text-sm font-bold text-white">Today's leaderboard <span class="font-normal text-zinc-400">${MODE_LABEL}</span></h2>
         ${table(board.daily, (r) => (r.answered < 5 ? `${r.answered}/5` : ""))}
         ${place(board.me?.daily, "today")}
       </section>
       <section class="${panelCls}" aria-labelledby="boardAll">
-        <h2 id="boardAll" class="text-sm font-bold text-white">All-time leaderboard</h2>
+        <h2 id="boardAll" class="text-sm font-bold text-white">All-time leaderboard <span class="font-normal text-zinc-400">${MODE_LABEL}</span></h2>
         ${table(board.allTime, (r) => `${r.days} day${r.days === 1 ? "" : "s"}`)}
         ${place(board.me?.allTime, "all time")}
       </section>
@@ -158,7 +180,7 @@ function historyHtml(history) {
     <ol class="mt-2 flex flex-wrap gap-1.5">${history
       .slice(0, 30)
       .map(
-        (d) => `<li class="rounded-lg bg-zinc-900 px-2 py-1 text-center" title="${esc(d.date)}"><span class="block text-[10px] text-zinc-400">${esc(d.date.slice(5))}</span><span class="block text-sm font-bold text-white">${d.points}</span></li>`
+        (d) => `<li class="rounded-lg bg-zinc-900 px-2 py-1 text-center" title="${esc(d.date)}${d.mode === "hard" ? " (Hard)" : ""}"><span class="block text-[10px] text-zinc-400">${esc(d.date.slice(5))}${d.mode === "hard" ? " H" : ""}</span><span class="block text-sm font-bold text-white">${d.points}</span></li>`
       )
       .join("")}</ol>
   </section>`;
@@ -166,16 +188,19 @@ function historyHtml(history) {
 
 async function renderResults(quiz, day, ctx) {
   const total = totalOf(day.answers);
-  const max = quiz.questions.length * POINTS[0];
-  const rows = quiz.questions
-    .map((q, i) => {
-      const a = day.answers[i];
-      const right = q.options.find((o) => o.slug === a.answer) || q.options[0];
+  const max = countOf(quiz) * POINTS[0];
+  const rows = [...day.answers]
+    .sort((a, b) => a.question - b.question)
+    .map((a) => {
+      const q = quiz.questions[a.question];
+      const album = HARD ? q.album : q.options.find((o) => o.slug === a.answer) || q.options[0];
+      const heading = HARD ? a.answer || "Track" : album.title;
+      const sub = HARD ? `${album.title} · ${album.artist}` : album.artist;
       return `<li class="flex items-center gap-3 py-2">
-        ${right.cover ? `<img src="${esc(right.cover)}" alt="" width="40" height="40" class="h-10 w-10 shrink-0 rounded-md object-cover" />` : ""}
-        <span class="min-w-0 flex-1"><a href="/album/${encodeURIComponent(right.slug)}" class="block truncate text-sm font-semibold text-white hover:underline">${esc(right.title)}</a>
-        <span class="block truncate text-[11px] text-zinc-400">${esc(right.artist)}</span></span>
-        <span class="shrink-0 text-sm font-bold ${a.points ? "text-emerald-300" : "text-zinc-400"}">${a.points ? `+${a.points}` : a.skipped ? "no clip" : "missed"}</span>
+        ${album.cover ? `<img src="${esc(album.cover)}" alt="" width="40" height="40" class="h-10 w-10 shrink-0 rounded-md object-cover" />` : ""}
+        <span class="min-w-0 flex-1"><a href="/album/${encodeURIComponent(album.slug)}" class="block truncate text-sm font-semibold text-white hover:underline">${esc(heading)}</a>
+        <span class="block truncate text-[11px] text-zinc-400">${esc(sub)}</span></span>
+        <span class="shrink-0 text-sm font-bold ${a.points ? "text-emerald-300" : "text-zinc-400"}">${a.points ? `+${a.points}` : "missed"}</span>
       </li>`;
     })
     .join("");
@@ -183,12 +208,12 @@ async function renderResults(quiz, day, ctx) {
   let stats;
   let extras = "";
   if (ctx.signedIn) {
-    const [me, board] = await Promise.all([api("/api/quiz/me").catch(() => null), api("/api/quiz/leaderboard").catch(() => null)]);
+    const [me, board] = await Promise.all([api("/api/quiz/me").catch(() => null), api(`/api/quiz/leaderboard?mode=${MODE}`).catch(() => null)]);
     stats = me || {};
     extras = `${board ? leaderboardHtml(board) : ""}${me ? badgesHtml(me.badges) + historyHtml(me.history) : ""}`;
   } else {
     stats = finishGuestDay(ctx.store, quiz, total);
-    ctx.store.days = { [quiz.date]: day };
+    ctx.store.days = { [dayKey(quiz)]: day };
     writeStore(ctx.store);
     extras = `<section class="${panelCls}">
       <h2 class="text-sm font-bold text-white">Join the leaderboard</h2>
@@ -200,7 +225,7 @@ async function renderResults(quiz, day, ctx) {
   root.innerHTML = `
     <div class="space-y-3">
       <div class="${panelCls}">
-        <p class="text-[11px] font-semibold uppercase tracking-wider text-zinc-400">Quiz #${quiz.number} &middot; ${esc(quiz.date)}</p>
+        <p class="text-[11px] font-semibold uppercase tracking-wider text-zinc-400">${MODE_LABEL} quiz #${quiz.number} &middot; ${esc(quiz.date)}</p>
         <p class="mt-1 text-4xl font-black text-white">${total}<span class="text-xl text-zinc-400"> / ${max}</span></p>
         <p class="mt-1 text-sm text-zinc-300">${total === max ? "Perfect. Every intro, first time." : total >= max * 0.6 ? "Great ears." : total ? "Not bad. Tomorrow's another five." : "Tough one. Tomorrow's another five."}</p>
         <dl class="mt-4 grid grid-cols-3 gap-2 text-center">
@@ -211,7 +236,9 @@ async function renderResults(quiz, day, ctx) {
           <button type="button" id="quizShare" class="rounded-xl bg-[#d91c37] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#c01831]">Share result</button>
           <a href="/" class="rounded-xl border border-zinc-700 px-4 py-2.5 text-sm font-semibold text-zinc-200 transition hover:text-white">Explore the Top 100</a>
         </div>
-        <p class="mt-3 text-xs text-zinc-400">Next quiz in ${untilTomorrow()}.</p>
+        <p class="mt-3 text-xs text-zinc-400">Next quiz in ${untilTomorrow()}.${
+          HARD ? "" : ` Fancy a challenge? <a href="/quiz?mode=hard" class="underline hover:text-white">Try today's Hard quiz</a>.`
+        }</p>
       </div>
       ${extras}
     </div>`;
@@ -228,27 +255,29 @@ async function renderResults(quiz, day, ctx) {
 }
 
 async function submit(quiz, i, pick, stage) {
-  return api("/api/quiz/answer", { date: quiz.date, question: i, pick, stage });
+  return api("/api/quiz/answer", { date: quiz.date, mode: MODE, question: i, pick, stage });
 }
 
 async function renderQuestion(quiz, day, ctx) {
-  const i = day.answers.length;
-  if (i >= quiz.questions.length) return renderResults(quiz, day, ctx);
+  const i = nextIndex(quiz, day);
+  // Done after five answers, or (rarely) when every reserve was unplayable too.
+  if (day.answers.length >= countOf(quiz) || i < 0) return renderResults(quiz, day, ctx);
   const q = quiz.questions[i];
+  const position = day.answers.length + 1;
   const saveGuest = () => {
     if (ctx.signedIn) return;
-    ctx.store.days = { [quiz.date]: day };
+    ctx.store.days = { ...keptDays(ctx.store, quiz), [dayKey(quiz)]: day };
     writeStore(ctx.store);
   };
-  root.innerHTML = `<p class="text-sm text-zinc-400">Loading question ${i + 1}&hellip;</p>`;
+  root.innerHTML = `<p class="text-sm text-zinc-400">Loading question ${position}&hellip;</p>`;
   let clip = null;
   try {
     clip = await clipFor(q);
   } catch (_) {}
   if (!clip) {
-    // No preview from Apple right now: the question is skipped (it scores nothing, and says so).
-    const result = await submit(quiz, i, null, 2).catch(() => ({ answer: null, points: 0 }));
-    day.answers.push({ picked: null, points: 0, answer: result.answer, skipped: true });
+    // No playable clip (no Apple preview, or Apple's edition lacks the track): move on to the
+    // next reserve question without recording anything.
+    day.skipped = [...(day.skipped || []), i];
     saveGuest();
     return renderQuestion(quiz, day, ctx);
   }
@@ -257,7 +286,7 @@ async function renderQuestion(quiz, day, ctx) {
   root.innerHTML = `
     <div class="${panelCls}">
       <div class="flex items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
-        <span>Question ${i + 1} of ${quiz.questions.length}</span>
+        <span>Question ${position} of ${countOf(quiz)}</span>
         <span>Score ${totalOf(day.answers)}</span>
       </div>
       <div class="mt-4 flex items-center gap-3">
@@ -270,11 +299,23 @@ async function renderQuestion(quiz, day, ctx) {
         </div>
       </div>
       <button type="button" id="quizMore" class="mt-3 text-xs font-semibold text-zinc-300 underline-offset-2 hover:text-white hover:underline"></button>
-      <p class="mt-5 text-sm font-semibold text-white" id="quizAsk">Which album is this?</p>
+      ${
+        HARD
+          ? `<div class="mt-5 flex items-center gap-3">
+              ${q.album.cover ? `<img src="${esc(q.album.cover)}" alt="" width="48" height="48" class="h-12 w-12 shrink-0 rounded-lg object-cover" />` : ""}
+              <p class="min-w-0 text-sm text-zinc-300">From <span class="font-semibold text-white">${esc(q.album.title)}</span> by ${esc(q.album.artist)}${q.album.year ? ` (${q.album.year})` : ""}</p>
+            </div>
+            <p class="mt-3 text-sm font-semibold text-white" id="quizAsk">Which track is this?</p>`
+          : `<p class="mt-5 text-sm font-semibold text-white" id="quizAsk">Which album is this?</p>`
+      }
       <div class="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-2" role="group" aria-labelledby="quizAsk">
         ${q.options
-          .map(
-            (o) => `<button type="button" data-slug="${esc(o.slug)}" class="quiz-option flex min-h-[3.25rem] items-center gap-3 rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-left transition hover:border-zinc-600 disabled:cursor-default">
+          .map((o) =>
+            HARD
+              ? `<button type="button" data-pick="${esc(o.title)}" class="quiz-option flex min-h-[3.25rem] items-center rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-left transition hover:border-zinc-600 disabled:cursor-default">
+              <span class="min-w-0 truncate text-sm font-semibold text-white">${esc(o.title)}</span>
+            </button>`
+              : `<button type="button" data-pick="${esc(o.slug)}" class="quiz-option flex min-h-[3.25rem] items-center gap-3 rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-left transition hover:border-zinc-600 disabled:cursor-default">
               <span class="min-w-0"><span class="block truncate text-sm font-semibold text-white">${esc(o.title)}</span><span class="block truncate text-[11px] text-zinc-400">${esc(o.artist)}${o.year ? ` &middot; ${o.year}` : ""}</span></span>
             </button>`
           )
@@ -315,7 +356,7 @@ async function renderQuestion(quiz, day, ctx) {
       const after = document.getElementById("quizAfter");
       let result;
       try {
-        result = await submit(quiz, i, btn.dataset.slug, stage);
+        result = await submit(quiz, i, btn.dataset.pick, stage);
       } catch (err) {
         after.innerHTML = `<p class="text-sm text-rose-300" role="alert">${esc(err.message)}</p>`;
         if (/ended/.test(err.message)) return;
@@ -324,16 +365,20 @@ async function renderQuestion(quiz, day, ctx) {
         return;
       }
       root.querySelectorAll(".quiz-option").forEach((b) => {
-        if (b.dataset.slug === result.answer) b.classList.add("border-emerald-400", "bg-emerald-500/15");
+        if (b.dataset.pick === result.answer) b.classList.add("border-emerald-400", "bg-emerald-500/15");
         else if (b === btn) b.classList.add("border-rose-400", "bg-rose-500/15");
       });
-      day.answers.push({ picked: btn.dataset.slug, points: result.points, answer: result.answer });
+      day.answers.push({ question: i, picked: btn.dataset.pick, points: result.points, answer: result.answer });
       saveGuest();
-      const answer = q.options.find((o) => o.slug === result.answer);
-      const last = day.answers.length === quiz.questions.length;
+      const answer = HARD ? { slug: q.album.slug, title: result.answer } : q.options.find((o) => o.slug === result.answer);
+      const last = day.answers.length >= countOf(quiz);
       after.innerHTML = `
         <p class="text-sm font-semibold ${result.correct ? "text-emerald-300" : "text-rose-300"}" role="status">${
-          result.correct ? `Correct! +${result.points}` : `Not quite. It was <a href="/album/${encodeURIComponent(answer.slug)}" class="underline">${esc(answer.title)}</a>.`
+          result.correct
+            ? `Correct! +${result.points}`
+            : HARD
+              ? `Not quite. It was &ldquo;${esc(answer.title)}&rdquo;.`
+              : `Not quite. It was <a href="/album/${encodeURIComponent(answer.slug)}" class="underline">${esc(answer.title)}</a>.`
         }</p>
         <button type="button" id="quizNext" class="mt-3 rounded-xl bg-zinc-100 px-4 py-2.5 text-sm font-bold text-zinc-950 transition hover:bg-white">${last ? "See your score" : "Next question"}</button>`;
       const next = document.getElementById("quizNext");
@@ -344,10 +389,22 @@ async function renderQuestion(quiz, day, ctx) {
   playBtn.focus();
 }
 
+/** Normal / Hard tabs above the quiz. */
+function modeTabs() {
+  const tab = (mode, label, hint) =>
+    `<a href="/quiz${mode === "hard" ? "?mode=hard" : ""}" ${mode === MODE ? 'aria-current="page"' : ""} class="flex-1 rounded-lg px-3 py-2 text-center text-sm font-semibold transition ${
+      mode === MODE ? "bg-zinc-100 text-zinc-950" : "text-zinc-300 hover:bg-zinc-800 hover:text-white"
+    }">${label}<span class="block text-[11px] font-normal ${mode === MODE ? "text-zinc-700" : "text-zinc-400"}">${hint}</span></a>`;
+  return `<nav aria-label="Quiz mode" class="mb-3 flex gap-1 rounded-xl border border-zinc-800 bg-[#121216] p-1">
+    ${tab("normal", "Normal", "Name the album")}${tab("hard", "Hard", "Name the track")}
+  </nav>`;
+}
+
 async function start() {
+  root.insertAdjacentHTML("beforebegin", modeTabs());
   let quiz;
   try {
-    quiz = await api("/api/quiz");
+    quiz = await api(`/api/quiz?mode=${MODE}`);
   } catch (_) {
     root.innerHTML = `<p class="text-sm text-rose-300">Today's quiz couldn't load. Try again in a moment.</p>`;
     return;
@@ -356,15 +413,19 @@ async function start() {
   const ctx = { signedIn: Boolean(quiz.signedIn), store };
   // Members carry on from their recorded answers (any device); guests from this browser.
   const day = ctx.signedIn
-    ? { answers: (quiz.mine || []).sort((a, b) => a.question - b.question).map((a) => ({ picked: a.picked, points: a.points, answer: a.answer, skipped: a.picked === null })) }
-    : store.days?.[quiz.date] || { answers: [] };
-  if (day.answers.length >= quiz.questions.length) return renderResults(quiz, day, ctx);
+    ? { answers: (quiz.mine || []).map((a) => ({ question: a.question, picked: a.picked, points: a.points, answer: a.answer })) }
+    : store.days?.[dayKey(quiz)] || { answers: [] };
+  // Guests' answers saved before reserve questions existed are in question order.
+  day.answers.forEach((a, n) => (a.question ??= n));
+  if (day.answers.length >= countOf(quiz)) return renderResults(quiz, day, ctx);
   if (day.answers.length) return renderQuestion(quiz, day, ctx);
   const streakNote = !ctx.signedIn && store.streak && store.lastPlayed === dayBefore(quiz.date) ? ` You're on a ${store.streak}-day streak.` : "";
   root.innerHTML = `
     <div class="${panelCls}">
-      <p class="text-[11px] font-semibold uppercase tracking-wider text-zinc-400">Quiz #${quiz.number} &middot; ${esc(quiz.date)}</p>
-      <p class="mt-2 text-sm text-zinc-300">${quiz.questions.length} albums. Turn your sound on.${streakNote}</p>
+      <p class="text-[11px] font-semibold uppercase tracking-wider text-zinc-400">${MODE_LABEL} quiz #${quiz.number} &middot; ${esc(quiz.date)}</p>
+      <p class="mt-2 text-sm text-zinc-300">${
+        HARD ? `${countOf(quiz)} albums. You'll see each album; name the track from four on it.` : `${countOf(quiz)} albums. Name each one from its intro.`
+      } Turn your sound on.${streakNote}</p>
       ${ctx.signedIn ? "" : `<p class="mt-1 text-xs text-zinc-400"><a href="/#/sign-in/quiz" class="underline hover:text-white">Sign in</a> first to save your score and join the leaderboard.</p>`}
       <button type="button" id="quizStart" class="mt-4 rounded-xl bg-[#d91c37] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#c01831]">Start today's quiz</button>
     </div>`;

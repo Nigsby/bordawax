@@ -103,6 +103,19 @@ export function isAppleArtwork(url) {
  * "(Single Version)", "(… Mix)", "(Live 1962)", "[…]") and punctuation removed.
  * @param {string} title
  */
+/**
+ * A short fingerprint of a track title (FNV-1a of normTitle, hex): the Hard quiz sends this
+ * for the track to play, so the browser can find it on Apple's album by title wherever it
+ * sits, without the quiz naming the answer outright.
+ * @param {string} title
+ * @returns {string}
+ */
+export function titleKey(title) {
+  let h = 0x811c9dc5;
+  for (const ch of normTitle(title)) h = Math.imul(h ^ ch.codePointAt(0), 0x01000193) >>> 0;
+  return h.toString(16).padStart(8, "0");
+}
+
 export function normTitle(title) {
   return String(title || "")
     .normalize("NFD")
