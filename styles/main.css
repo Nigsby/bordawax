@@ -5,6 +5,32 @@ body {
   color: var(--color-text);
   font-family: var(--font-sans);
   overflow-x: hidden;
+  /* Keeps the background record (below) behind the page but above the body colour. */
+  isolation: isolate;
+}
+
+/* The Bordawax record (assets/bg-record.webp, cut from assets/logo.jpeg) as a faint, fixed
+   background on every page: large, off the right edge, dim enough that text over it keeps
+   its contrast. */
+body::before {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  top: 50%;
+  right: max(-22vmin, -260px);
+  width: min(100vmin, 980px);
+  aspect-ratio: 1;
+  transform: translateY(-45%);
+  background: url("../assets/bg-record.webp") center / contain no-repeat;
+  opacity: 0.09;
+  pointer-events: none;
+}
+@media (max-width: 640px) {
+  body::before {
+    right: -45vmin;
+    width: 125vmin;
+    opacity: 0.07;
+  }
 }
 
 /* Custom Scrollbar */
