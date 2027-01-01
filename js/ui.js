@@ -19,6 +19,7 @@ import { COLLECTIONS, collectionKind } from "./collection.js";
 /** Cached DOM element handles used across UI rendering and event binding. */
 export const el = {
   listTabs: document.getElementById("listTabs"),
+  listSelect: document.getElementById("listSelect"),
   modalRankGrid: document.getElementById("modalRankGrid"),
   weightSliders: document.getElementById("weightSliders"),
   methodologyLists: document.getElementById("methodologyLists"),
@@ -188,9 +189,11 @@ function collectionMark(slug) {
   return `<span class="rounded-full border px-2 py-0.5 text-[10px] font-semibold ${cls}"><span aria-hidden="true">${COLLECTIONS[kind].icon}</span> ${COLLECTIONS[kind].title}</span>`;
 }
 
+// The list tabs (shown from md up; phones use #listSelect).
+const LIST_TAB_CLASS = "list-tab flex-1 rounded-xl border px-3 py-2 text-xs font-bold leading-snug transition lg:text-sm";
+
 export function buildListControls() {
-  const tabBase =
-    "list-tab flex-none min-w-[140px] sm:flex-1 whitespace-nowrap rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:whitespace-normal sm:text-sm";
+  const tabBase = LIST_TAB_CLASS;
   LIST_META.consensus.badge = `All ${LIST_KEYS.length} Lists`;
   el.listTabs.innerHTML = [
     `<button data-list="consensus" class="${tabBase} ${LIST_META.consensus.tabIdle}">
@@ -204,6 +207,10 @@ export function buildListControls() {
     </button>`
     ),
   ].join("");
+  // Phones get the same choice as one dropdown.
+  el.listSelect.innerHTML = ["consensus", ...LIST_KEYS]
+    .map((key) => `<option value="${key}">${escapeHtml(key === "consensus" ? "Consensus Top 100" : LIST_META[key].name)}</option>`)
+    .join("");
 
   el.modalRankGrid.classList.add(`sm:grid-cols-${LIST_KEYS.length}`);
   el.modalRankGrid.innerHTML = LIST_KEYS.map(
@@ -427,11 +434,10 @@ export function renderAll(state, callbacks = {}) {
   el.listTabs.querySelectorAll(".list-tab").forEach((tab) => {
     const key = tab.getAttribute("data-list");
     const meta = LIST_META[key] || LIST_META.consensus;
-    tab.className = `list-tab flex-none min-w-[140px] sm:flex-1 whitespace-nowrap rounded-xl border px-3.5 py-2.5 text-xs font-bold transition sm:whitespace-normal sm:text-sm ${
-      key === state.list ? meta.tabActive : meta.tabIdle
-    }`;
+    tab.className = `${LIST_TAB_CLASS} ${key === state.list ? meta.tabActive : meta.tabIdle}`;
     tab.setAttribute("aria-pressed", String(key === state.list));
   });
+  if (el.listSelect.value !== state.list) el.listSelect.value = state.list;
 
   el.resetFiltersBtn.classList.toggle("hidden", !isFiltered);
   el.clearSearchBtn.classList.toggle("hidden", !state.search);

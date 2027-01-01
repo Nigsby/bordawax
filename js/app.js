@@ -117,15 +117,18 @@ function resetFilters() {
  */
 function bindEvents() {
   // List tab switching resets decade and pagination
-  el.listTabs.addEventListener("click", (e) => {
-    const tab = e.target.closest(".list-tab");
-    if (!tab) return;
-    state.list = tab.getAttribute("data-list");
+  const chooseList = (key) => {
+    state.list = key;
     state.decade = "all";
     state.page = 1;
     el.decadeFilter.value = "all";
     rerender();
+  };
+  el.listTabs.addEventListener("click", (e) => {
+    const tab = e.target.closest(".list-tab");
+    if (tab) chooseList(tab.getAttribute("data-list"));
   });
+  el.listSelect.addEventListener("change", () => chooseList(el.listSelect.value));
 
   // Search & filter controls
   el.searchInput.addEventListener("input", (e) => {
@@ -323,7 +326,7 @@ function bindEvents() {
     setTimeout(action, 0);
   }
   document.getElementById("introHowBtn").addEventListener("click", showMethodology);
-  // Skip link and "See the Top 100": scroll to the albums and move keyboard focus there too.
+  // Skip link and the header's Top 100 link: scroll to the albums and move keyboard focus there too.
   document.querySelectorAll('[data-jump="albums"]').forEach((link) =>
     link.addEventListener("click", (e) => {
       e.preventDefault();
@@ -400,6 +403,62 @@ function publishRankingStructuredData() {
  * @param {string} key album slug
  * @returns {void}
  */
+/**
+ * The homepage intro's explanation shows on a first visit; after that the intro is one line
+ * (the heading and the quiz ticket), so the albums start higher up.
+ */
+function initIntro() {
+  // Phones: a search placeholder that fits beside the Stats and view buttons.
+  const phone = window.matchMedia("(max-width: 767px)");
+  const full = el.searchInput.placeholder;
+  const fit = () => (el.searchInput.placeholder = phone.matches ? "Search albums…" : full);
+  fit();
+  phone.addEventListener("change", fit);
+
+  const KEY = "bordawax_seen_intro";
+  let seen = false;
+  try {
+    seen = localStorage.getItem(KEY) === "1";
+    localStorage.setItem(KEY, "1");
+  } catch (_) {}
+  document.getElementById("introText")?.classList.toggle("hidden", seen);
+}
+
+/** The intro's quiz ticket: today's quiz number, or your score once you've played it. */
+async function initQuizTicket() {
+  const ticket = document.getElementById("quizTicket");
+  if (!ticket) return;
+  let quiz;
+  try {
+    const res = await fetch("/api/quiz", { credentials: "same-origin", headers: { Accept: "application/json" } });
+    if (!res.ok) return;
+    quiz = await res.json();
+  } catch (_) {
+    return;
+  }
+  document.getElementById("quizTicketNumber").textContent = quiz.number;
+  // Members' answers come with the quiz; guests' are kept in this browser by js/quiz.js.
+  let answers = quiz.mine;
+  if (!answers) {
+    try {
+      answers = JSON.parse(localStorage.getItem("bordawax_quiz_v1") || "{}").days?.[quiz.date]?.answers || [];
+    } catch (_) {
+      answers = [];
+    }
+  }
+  const count = quiz.count || quiz.questions?.length || 5;
+  const label = document.getElementById("quizTicketLabel");
+  if (answers.length >= count) {
+    const score = answers.reduce((n, a) => n + (a.points || 0), 0);
+    label.textContent = `Played today: ${score}/${count * 3}`;
+    ticket.classList.add("is-played");
+    ticket.setAttribute("aria-label", `Today's quiz, number ${quiz.number}: played, ${score} out of ${count * 3}. See your result`);
+  } else {
+    label.textContent = answers.length ? "Finish today's quiz" : "Play today's quiz";
+    ticket.setAttribute("aria-label", `${label.textContent}, number ${quiz.number}`);
+  }
+}
+
 let unmountCollection = null;
 
 function openAlbum(key) {
@@ -450,6 +509,8 @@ async function init() {
     showToast("Failed to load archive data JSON files.");
   }
 
+  initIntro();
+  initQuizTicket();
   await initAccount({ onOpenAlbum: openAlbum });
   initComments({ getAlbum: () => state.selectedAlbum });
   // Signing in from the modal re-renders its comments with the composer.

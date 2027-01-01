@@ -482,7 +482,7 @@ function renderAccountArea() {
     return;
   }
   const btn =
-    "inline-flex items-center gap-2 rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs font-semibold text-zinc-200 transition hover:border-zinc-600 hover:text-white";
+    "inline-flex items-center gap-2 whitespace-nowrap rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-xs font-semibold text-zinc-200 transition hover:border-zinc-600 hover:text-white";
   const menu =
     "absolute right-0 top-full z-50 mt-2 hidden w-60 rounded-xl border border-zinc-800 bg-[#121216] p-2 shadow-2xl";
   if (!account.user) {

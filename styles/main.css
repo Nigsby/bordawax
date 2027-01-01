@@ -151,6 +151,55 @@ body::before {
   color: #fff;
   background-color: rgba(255, 255, 255, 0.08);
 }
+/* Homepage quiz ticket (index.html #quizTicket): a ticket with a numbered stub, after Farflung's
+   "Play Daily Expedition · No 89". js/app.js fills in the number and, once played, the score. */
+.quiz-ticket {
+  display: inline-flex;
+  align-items: stretch;
+  flex: none;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid rgba(250, 45, 72, 0.55);
+  background: linear-gradient(135deg, #1f1d2b, #15141c);
+  box-shadow: 0 8px 24px -12px rgba(217, 28, 55, 0.6);
+  transition: border-color 0.15s, transform 0.15s;
+}
+.quiz-ticket:hover {
+  border-color: #fa2d48;
+  transform: translateY(-1px);
+}
+.quiz-ticket:focus-visible {
+  outline: 2px solid rgba(250, 45, 72, 0.8);
+  outline-offset: 2px;
+}
+.quiz-ticket-main {
+  padding: 8px 14px;
+}
+.quiz-ticket-stub {
+  display: flex;
+  min-width: 52px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 6px 10px;
+  border-left: 2px dashed rgba(250, 45, 72, 0.45);
+  background: rgba(217, 28, 55, 0.14);
+}
+.quiz-ticket.is-played {
+  border-color: rgba(52, 211, 153, 0.5);
+  box-shadow: none;
+}
+.quiz-ticket.is-played .quiz-ticket-stub {
+  border-left-color: rgba(52, 211, 153, 0.45);
+  background: rgba(16, 185, 129, 0.12);
+}
+@media (prefers-reduced-motion: reduce) {
+  .quiz-ticket:hover {
+    transform: none;
+  }
+}
+
 .header-pill.is-current {
   color: #fff;
   background-color: rgba(255, 255, 255, 0.06);
