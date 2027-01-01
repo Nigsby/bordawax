@@ -461,10 +461,12 @@ export function quizRoutes(deps) {
 export function handleQuizPage() {
   const body = `
     <section class="mx-auto max-w-2xl">
-      <p class="text-[11px] font-bold uppercase tracking-wider text-[#fa2d48]">Daily quiz</p>
-      <h1 class="mt-1 text-3xl font-black tracking-tight text-white sm:text-4xl">Beat the Intro</h1>
-      <p class="mt-2 text-sm leading-relaxed text-zinc-300">Five great albums, a few seconds of each. Name it from the first 5 seconds for 3 points, 10 seconds for 2, or the whole 30-second clip for 1. Too easy? Hard mode tells you the album and asks which track it is. New quizzes every day at midnight UTC.</p>
-      <div id="quiz" class="mt-6" aria-live="polite"><p class="text-sm text-zinc-400">Loading today's quiz&hellip;</p></div>
+      <!-- While a question is on screen (body.quiz-playing, js/quiz.js) the label and explanation fold
+           away and the title shrinks, so the clip, the four answers and Next fit on one phone screen. -->
+      <p class="quiz-intro-extra text-[11px] font-bold uppercase tracking-wider text-[#fa2d48]">Daily quiz</p>
+      <h1 class="quiz-title mt-1 text-3xl font-black tracking-tight text-white sm:text-4xl">Beat the Intro</h1>
+      <p class="quiz-intro-extra mt-2 text-sm leading-relaxed text-zinc-300">Five great albums, a few seconds of each. Name it from the first 5 seconds for 3 points, 10 seconds for 2, or the whole 30-second clip for 1. Too easy? Hard mode tells you the album and asks which track it is. New quizzes every day at midnight UTC.</p>
+      <div id="quiz" class="mt-4" aria-live="polite"><p class="text-sm text-zinc-400">Loading today's quiz&hellip;</p></div>
       <noscript><p class="mt-4 text-sm text-rose-300">The quiz needs JavaScript to play the clips.</p></noscript>
     </section>
     <script type="module" src="/js/quiz.js"></script>`;

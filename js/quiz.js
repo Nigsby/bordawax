@@ -199,6 +199,7 @@ function historyHtml(history) {
 }
 
 async function renderResults(quiz, day, ctx) {
+  document.body.classList.remove("quiz-playing");
   const total = totalOf(day.answers);
   const max = countOf(quiz) * POINTS[0];
   const rows = [...day.answers]
@@ -255,11 +256,11 @@ async function renderResults(quiz, day, ctx) {
         </dl>`
             : `<p class="mt-2 text-xs text-zinc-400">Practice from the archive: this score doesn't count towards leaderboards, streaks or badges.</p>`
         }
-        <ol class="mt-4 divide-y divide-zinc-800/70">${rows}</ol>
         <div class="mt-4 flex flex-wrap items-center gap-2">
           <button type="button" id="quizShare" class="rounded-xl bg-[#d91c37] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#c01831]">Share result</button>
           <a href="/" class="rounded-xl border border-zinc-700 px-4 py-2.5 text-sm font-semibold text-zinc-200 transition hover:text-white">Explore the Top 100</a>
         </div>
+        <ol class="mt-4 divide-y divide-zinc-800/70">${rows}</ol>
         <p class="mt-3 text-xs text-zinc-400">${
           ctx.practice
             ? `<a href="${quizUrl(MODE)}" class="underline hover:text-white">Play today's ${MODE_LABEL} quiz</a> for the leaderboard.`
@@ -309,13 +310,16 @@ async function renderQuestion(quiz, day, ctx) {
   }
 
   let stage = 0;
+  document.body.classList.add("quiz-playing");
   root.innerHTML = `
-    <div class="${panelCls}">
+    <div class="${panelCls} max-sm:p-4">
       <div class="flex items-center justify-between text-[11px] font-semibold uppercase tracking-wider text-zinc-400">
         <span>Question ${position} of ${countOf(quiz)}</span>
         <span>Score ${totalOf(day.answers)}</span>
       </div>
-      <div class="mt-4 flex items-center gap-3">
+      <!-- The clip and its controls; after answering, the result and Next take their place. -->
+      <div id="quizPlayer" class="mt-3 min-h-[5.5rem]">
+      <div class="flex items-center gap-3">
         <button type="button" id="quizPlay" class="inline-flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-[#d91c37] text-white transition hover:bg-[#c01831]" aria-label="Play the clip">
           <svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
         </button>
@@ -324,30 +328,31 @@ async function renderQuestion(quiz, day, ctx) {
           <div class="mt-2 h-1.5 overflow-hidden rounded-full bg-zinc-800"><div id="quizBar" class="h-full bg-[#fa2d48]" style="width:0%"></div></div>
         </div>
       </div>
-      <button type="button" id="quizMore" class="mt-3 text-xs font-semibold text-zinc-300 underline-offset-2 hover:text-white hover:underline"></button>
+      <button type="button" id="quizMore" class="mt-2.5 text-xs font-semibold text-zinc-300 underline-offset-2 hover:text-white hover:underline"></button>
+      </div>
       ${
         HARD
-          ? `<div class="mt-5 flex items-center gap-3">
+          ? `<div class="mt-3 flex items-center gap-3">
               ${q.album.cover ? `<img src="${esc(q.album.cover)}" alt="" width="48" height="48" class="h-12 w-12 shrink-0 rounded-lg object-cover" />` : ""}
               <p class="min-w-0 text-sm text-zinc-300">From <span class="font-semibold text-white">${esc(q.album.title)}</span> by ${esc(q.album.artist)}${q.album.year ? ` (${q.album.year})` : ""}</p>
             </div>
-            <p class="mt-3 text-sm font-semibold text-white" id="quizAsk">Which track is this?</p>`
-          : `<p class="mt-5 text-sm font-semibold text-white" id="quizAsk">Which album is this?</p>`
+            <p class="mt-2.5 text-sm font-semibold text-white" id="quizAsk">Which track is this?</p>`
+          : `<p class="mt-3 text-sm font-semibold text-white" id="quizAsk">Which album is this?</p>`
       }
       <div class="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-2" role="group" aria-labelledby="quizAsk">
         ${q.options
           .map((o) =>
             HARD
-              ? `<button type="button" data-pick="${esc(o.title)}" class="quiz-option flex min-h-[3.25rem] items-center rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-left transition hover:border-zinc-600 disabled:cursor-default">
+              ? `<button type="button" data-pick="${esc(o.title)}" class="quiz-option flex min-h-[3rem] items-center rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-left transition hover:border-zinc-600 disabled:cursor-default">
               <span class="min-w-0 truncate text-sm font-semibold text-white">${esc(o.title)}</span>
             </button>`
-              : `<button type="button" data-pick="${esc(o.slug)}" class="quiz-option flex min-h-[3.25rem] items-center gap-3 rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-left transition hover:border-zinc-600 disabled:cursor-default">
+              : `<button type="button" data-pick="${esc(o.slug)}" class="quiz-option flex min-h-[3rem] items-center gap-3 rounded-xl border border-zinc-800 bg-zinc-900 px-3 py-2 text-left transition hover:border-zinc-600 disabled:cursor-default">
               <span class="min-w-0"><span class="block truncate text-sm font-semibold text-white">${esc(o.title)}</span><span class="block truncate text-[11px] text-zinc-400">${esc(o.artist)}${o.year ? ` &middot; ${o.year}` : ""}</span></span>
             </button>`
           )
           .join("")}
       </div>
-      <div id="quizAfter" class="mt-4"></div>
+      <div id="quizAfter" class="mt-3 empty:hidden"></div>
     </div>`;
 
   const playBtn = document.getElementById("quizPlay");
@@ -391,24 +396,33 @@ async function renderQuestion(quiz, day, ctx) {
         return;
       }
       root.querySelectorAll(".quiz-option").forEach((b) => {
-        if (b.dataset.pick === result.answer) b.classList.add("border-emerald-400", "bg-emerald-500/15");
-        else if (b === btn) b.classList.add("border-rose-400", "bg-rose-500/15");
+        // Swap the grey border and fill for green (the answer) or red (a wrong pick): both can't stay,
+        // as the grey ones would win.
+        const mark = b.dataset.pick === result.answer ? ["border-emerald-400", "bg-emerald-500/15"] : b === btn ? ["border-rose-400", "bg-rose-500/15"] : null;
+        if (mark) {
+          b.classList.remove("border-zinc-800", "bg-zinc-900", "hover:border-zinc-600");
+          b.classList.add(...mark);
+        }
       });
       day.answers.push({ question: i, picked: btn.dataset.pick, points: result.points, answer: result.answer });
       saveGuest();
       const answer = HARD ? { slug: q.album.slug, title: result.answer } : q.options.find((o) => o.slug === result.answer);
       const last = day.answers.length >= countOf(quiz);
-      after.innerHTML = `
-        <p class="text-sm font-semibold ${result.correct ? "text-emerald-300" : "text-rose-300"}" role="status">${
+      document.getElementById("quizPlayer").innerHTML = `
+        <div class="flex min-h-[5.5rem] flex-wrap items-center justify-between gap-3 rounded-xl border px-3.5 py-3 ${
+          result.correct ? "border-emerald-400/40 bg-emerald-500/10" : "border-rose-400/40 bg-rose-500/10"
+        }">
+        <p class="min-w-0 flex-1 text-sm font-semibold ${result.correct ? "text-emerald-300" : "text-rose-300"}" role="status">${
           result.correct
             ? `Correct! +${result.points}`
             : HARD
               ? `Not quite. It was &ldquo;${esc(answer.title)}&rdquo;.`
               : `Not quite. It was <a href="/album/${encodeURIComponent(answer.slug)}" class="underline">${esc(answer.title)}</a>.`
         }</p>
-        <button type="button" id="quizNext" class="mt-3 rounded-xl bg-zinc-100 px-4 py-2.5 text-sm font-bold text-zinc-950 transition hover:bg-white">${last ? "See your score" : "Next question"}</button>`;
+        <button type="button" id="quizNext" class="shrink-0 rounded-xl bg-zinc-100 px-4 py-2.5 text-sm font-bold text-zinc-950 transition hover:bg-white">${last ? "See your score" : "Next question"}</button>
+        </div>`;
       const next = document.getElementById("quizNext");
-      next.focus();
+      next.focus({ preventScroll: true });
       next.addEventListener("click", () => renderQuestion(quiz, day, ctx));
     })
   );
@@ -432,10 +446,13 @@ async function archiveHtml(ctx) {
     }">${mode === "hard" ? "Hard" : "Normal"}${done ? ` <span aria-hidden="true">✓</span> ${totalOf(d.answers)}<span class="sr-only"> points, played</span>` : ""}</a>`;
   };
   const label = (date) => new Date(`${date}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
-  return `<section class="${panelCls}" aria-labelledby="archiveHeading">
-    <h2 id="archiveHeading" class="text-sm font-bold text-white">Missed a day?</h2>
-    <p class="mt-1 text-xs text-zinc-400">Play any of the last ${days.length === 1 ? "day's quizzes" : `${days.length} days' quizzes`} for practice. They don't count towards leaderboards, streaks or badges.</p>
-    <ul class="mt-3 divide-y divide-zinc-800/70">${days
+  return `<details class="${panelCls} group py-3 sm:py-3">
+    <summary class="flex cursor-pointer list-none items-center justify-between gap-3 text-sm font-bold text-white [&::-webkit-details-marker]:hidden">
+      <h2 id="archiveHeading" class="text-sm font-bold">Missed a day? <span class="font-normal text-zinc-400">Play the last ${days.length === 1 ? "day" : `${days.length} days`} for practice</span></h2>
+      <svg class="h-4 w-4 shrink-0 text-zinc-400 transition-transform group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+    </summary>
+    <p class="mt-2 text-xs text-zinc-400">Archive quizzes don't count towards leaderboards, streaks or badges.</p>
+    <ul class="mt-2 divide-y divide-zinc-800/70">${days
       .map(
         (d) => `<li class="flex flex-wrap items-center justify-between gap-2 py-2">
           <span class="text-sm text-zinc-200">#${d.number} <span class="text-zinc-400">&middot; ${esc(label(d.date))}</span></span>
@@ -443,16 +460,16 @@ async function archiveHtml(ctx) {
         </li>`
       )
       .join("")}</ul>
-  </section>`;
+  </details>`;
 }
 
 /** Normal / Hard tabs above the quiz. */
 function modeTabs() {
   const tab = (mode, label, hint) =>
-    `<a href="${quizUrl(mode, DATE)}" ${mode === MODE ? 'aria-current="page"' : ""} class="flex-1 rounded-lg px-3 py-2 text-center text-sm font-semibold transition ${
+    `<a href="${quizUrl(mode, DATE)}" ${mode === MODE ? 'aria-current="page"' : ""} class="flex-1 whitespace-nowrap rounded-lg px-2 py-1.5 text-center text-xs font-semibold transition sm:text-sm ${
       mode === MODE ? "bg-zinc-100 text-zinc-950" : "text-zinc-300 hover:bg-zinc-800 hover:text-white"
-    }">${label}<span class="block text-[11px] font-normal ${mode === MODE ? "text-zinc-700" : "text-zinc-400"}">${hint}</span></a>`;
-  return `<nav aria-label="Quiz mode" class="mb-3 flex gap-1 rounded-xl border border-zinc-800 bg-[#121216] p-1">
+    }">${label}<span class="font-normal ${mode === MODE ? "text-zinc-700" : "text-zinc-400"}"> &middot; ${hint}</span></a>`;
+  return `<nav aria-label="Quiz mode" class="mb-3 mt-4 flex gap-1 rounded-xl border border-zinc-800 bg-[#121216] p-1">
     ${tab("normal", "Normal", "Name the album")}${tab("hard", "Hard", "Name the track")}
   </nav>`;
 }

@@ -200,6 +200,20 @@ body::before {
   }
 }
 
+/* Quiz page (src/quiz.js, js/quiz.js): a one-screen board while a question is on screen. */
+.quiz-playing .quiz-intro-extra,
+.quiz-playing nav[aria-label="Quiz mode"] {
+  display: none;
+}
+.quiz-playing .quiz-title {
+  margin-top: 0;
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+.quiz-playing #quiz {
+  margin-top: 0.75rem;
+}
+
 /* Album page tabs (js/album-tabs.js): Tracks, Credits, Rankings, Comments. */
 .album-tab {
   flex: none;
