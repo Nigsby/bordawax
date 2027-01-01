@@ -200,6 +200,55 @@ body::before {
   }
 }
 
+/* Album page tabs (js/album-tabs.js): Tracks, Credits, Rankings, Comments. */
+.album-tab {
+  flex: none;
+  margin-bottom: -1px;
+  padding: 10px 14px;
+  border-bottom: 2px solid transparent;
+  color: #a1a1aa;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.15s, border-color 0.15s;
+}
+.album-tab:hover {
+  color: #fff;
+}
+.album-tab[aria-selected="true"] {
+  color: #fff;
+  border-bottom-color: #fa2d48;
+}
+.album-tab:focus-visible {
+  outline: 2px solid rgba(250, 45, 72, 0.7);
+  outline-offset: -2px;
+  border-radius: 8px 8px 0 0;
+}
+@media (max-width: 480px) {
+  /* Phones: the four tabs share the width, without their counts (still read by screen readers). */
+  .album-tab {
+    flex: 1 1 0;
+    padding: 10px 4px;
+    font-size: 12.5px;
+  }
+  .album-tab-count {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+/* Before the tabs work (no JavaScript), the panels are separated like sections. */
+[data-album-tabs]:not(.has-tabs) > [role="tabpanel"] + [role="tabpanel"] {
+  border-top: 1px solid rgba(39, 39, 42, 0.8);
+}
+[data-album-tabs] [role="tabpanel"]:focus-visible {
+  outline: 2px solid rgba(250, 45, 72, 0.5);
+  outline-offset: -2px;
+}
+
 .header-pill.is-current {
   color: #fff;
   background-color: rgba(255, 255, 255, 0.06);

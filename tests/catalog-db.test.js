@@ -157,3 +157,19 @@ test("subgenres stored on an album reach /api/catalog and the album page", async
   assert.match(html, /Pop rock <span aria-hidden="true">&middot;<\/span> Art rock/);
   assert.match(html, /"genre":\["Rock","Pop rock","Art rock"\]/);
 });
+
+test("album pages put the tracks, credits, rankings and comments in tabs, all in the page", async () => {
+  const env = await seededEnv();
+  const html = await (await get(env, "/album/only-in-d1-new-artist")).text();
+  const tabs = [...html.matchAll(/<button type="button" role="tab" id="tab-(\w+)" aria-controls="(\w+)"/g)].map((m) => [m[1], m[2]]);
+  assert.deepEqual(tabs, [["tracks", "tracks"], ["credits", "credits"], ["rankings", "rankings"], ["comments", "comments"]]);
+  for (const [id] of tabs) assert.match(html, new RegExp(`<div id="${id}" role="tabpanel" aria-labelledby="tab-${id}"`));
+  // Every panel's content is in the HTML (search engines, no-JavaScript readers).
+  for (const heading of ["Tracklist", "Musicians", "Rankings", "Comments"]) assert.match(html, new RegExp(`<h2 data-panel-heading[^>]*>${heading}</h2>`));
+  assert.match(html, /Only Song/);
+  assert.match(html, /Jo Writer/);
+  // The tab bar only appears once js/album-tabs.js runs.
+  assert.match(html, /<div data-tablist role="tablist" aria-label="About this album" class="hidden /);
+  assert.match(html, /<script type="module" src="\/js\/album-tabs.js"><\/script>/);
+  assert.match(html, /<a href="#rankings" data-tab-link/);
+});

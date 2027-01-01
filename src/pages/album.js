@@ -242,6 +242,44 @@ export function albumBody(view, tracksDoc, comments) {
     )
     .join("");
 
+  // The tabbed sections, in order; each keeps its own heading (hidden visually once the tabs work).
+  const heading = (text) => `<h2 data-panel-heading class="${h2}">${text}</h2>`;
+  const panels = [
+    tracks.length && {
+      id: "tracks",
+      label: "Tracks",
+      count: tracks.length,
+      html: `${heading("Tracklist")}
+        <ol data-tracklist class="mt-2">${trackRows}</ol>
+        <script type="module" src="/js/previews.js" data-slug="${escapeHtml(album.slug)}"></script>`,
+    },
+    (musicians.length || production.length) && {
+      id: "credits",
+      label: "Credits",
+      html: `<div class="grid gap-5 sm:grid-cols-2">
+        ${musicians.length ? `<div>${heading("Musicians")}<ul class="mt-2">${people(musicians)}</ul></div>` : ""}
+        ${production.length ? `<div>${heading("Production")}<ul class="mt-2">${people(production)}</ul></div>` : ""}
+      </div>`,
+    },
+    {
+      id: "rankings",
+      label: "Rankings",
+      html: `${heading("Rankings")}
+        ${summary.length ? `<p class="mt-2 text-sm leading-relaxed text-zinc-300">${summary.map(escapeHtml).join(" ")}</p>` : ""}
+        <ul class="mt-2 divide-y divide-zinc-800/60">${rankRows}</ul>
+        <p class="mt-3 text-[11px] text-zinc-500">The consensus is a Borda count across the lists with equal weights: #1 on a list earns 100 points, #100 earns 1. <a href="/?how=1" class="underline hover:text-zinc-300">How the ranking works</a></p>`,
+    },
+    {
+      id: "comments",
+      label: "Comments",
+      count: comments.length,
+      html: `${heading("Comments")}
+        <p class="mt-1 text-sm text-zinc-300">Ranked too high or too low? Tell us why.</p>
+        ${commentRows ? `<ul class="mt-1">${commentRows}</ul>` : `<p class="mt-2 text-sm text-zinc-400">No comments yet.</p>`}
+        <a href="${deepLink}" class="mt-3 inline-block text-xs font-semibold text-zinc-300 underline hover:text-white">Join the discussion</a>`,
+    },
+  ].filter(Boolean);
+
   return `    <nav aria-label="Breadcrumb" class="mb-4 text-xs text-zinc-500">
       <a href="/" class="hover:text-white">Bordawax</a> <span aria-hidden="true">&rsaquo;</span>
       <a href="/" class="hover:text-white">Top 100 Albums</a> <span aria-hidden="true">&rsaquo;</span>
@@ -249,17 +287,19 @@ export function albumBody(view, tracksDoc, comments) {
     </nav>
 
     <article class="space-y-4">
-      <section class="${section} flex flex-col gap-5 sm:flex-row">
+      <!-- Top: cover beside the title on every screen size (a thumbnail on phones), the key facts,
+           rank and score in one line, and the actions, so the tabs below start on the first screen. -->
+      <section class="${section} grid grid-cols-[6.5rem_minmax(0,1fr)] gap-x-4 gap-y-4 sm:grid-cols-[13rem_minmax(0,1fr)] sm:gap-x-6 lg:grid-cols-[15rem_minmax(0,1fr)]">
         ${
           cover
-            ? `<img src="${escapeHtml(cover)}" alt="${escapeHtml(`${album.title} by ${album.artist} album cover`)}" width="320" height="320" class="aspect-square w-full max-w-[320px] shrink-0 self-center rounded-xl object-cover shadow-2xl sm:self-start" />`
-            : ""
+            ? `<img src="${escapeHtml(cover)}" alt="${escapeHtml(`${album.title} by ${album.artist} album cover`)}" width="320" height="320" class="aspect-square w-full rounded-xl object-cover shadow-2xl shadow-black/60 sm:row-span-2" />`
+            : `<div class="aspect-square w-full rounded-xl bg-gradient-to-br ${escapeHtml(style.gradient || "from-zinc-700 to-zinc-900")} sm:row-span-2" aria-hidden="true"></div>`
         }
-        <div class="min-w-0 flex-1">
+        <div class="min-w-0 self-center sm:self-start">
           ${rank ? `<p class="text-[11px] font-bold uppercase tracking-wider text-[#fa2d48]">#${rank} in the Consensus Top 100</p>` : `<p class="text-[11px] font-bold uppercase tracking-wider text-zinc-500">Bordawax catalogue</p>`}
-          <h1 class="mt-1 text-3xl font-black tracking-tight text-white sm:text-4xl">${escapeHtml(album.title)}</h1>
-          <p class="mt-1 text-lg font-semibold text-zinc-300">${escapeHtml(album.artist)}</p>
-          <p class="mt-3 flex flex-wrap items-center gap-2 text-xs">
+          <h1 class="mt-1 text-2xl font-black leading-tight tracking-tight text-white sm:text-4xl">${escapeHtml(album.title)}</h1>
+          <p class="mt-0.5 text-base font-semibold text-zinc-300 sm:mt-1 sm:text-lg">${escapeHtml(album.artist)}</p>
+          <p class="mt-2 flex flex-wrap items-center gap-1.5 text-xs sm:mt-3 sm:gap-2">
             ${album.year ? `<span class="rounded-full border border-zinc-700 px-2.5 py-0.5 text-zinc-300">${escapeHtml(album.year)}</span>` : ""}
             ${album.genre ? `<span class="rounded-full px-2.5 py-0.5 font-semibold ${escapeHtml(style.pill || "bg-zinc-800 text-zinc-200")}">${escapeHtml(album.genre)}</span>` : ""}
             ${album.label ? `<span class="rounded-full border border-zinc-700 px-2.5 py-0.5 text-zinc-400">${escapeHtml(album.label)}</span>` : ""}
@@ -269,52 +309,26 @@ export function albumBody(view, tracksDoc, comments) {
               ? `<p class="mt-2 text-xs text-zinc-400"><span class="sr-only">Styles: </span>${album.subgenres.map(escapeHtml).join(` <span aria-hidden="true">&middot;</span> `)}</p>`
               : ""
           }
-          ${album.note ? `<p class="mt-4 text-sm leading-relaxed text-zinc-300">${escapeHtml(album.note)}</p>` : ""}
-          ${summary.length ? `<p class="mt-3 text-sm leading-relaxed text-zinc-400">${summary.map(escapeHtml).join(" ")}</p>` : ""}
-          <div class="mt-5 flex flex-wrap gap-2">
+        </div>
+        <div class="col-span-2 min-w-0 sm:col-span-1 sm:col-start-2">
+          <p class="text-sm text-zinc-400"><strong class="text-white">${rank ? `#${rank}` : "Outside the Top 100"}</strong> &middot; consensus score <strong class="text-white">${escapeHtml(score)}</strong> &middot; on ${view.listCount} of ${view.totalLists} lists <a href="#rankings" data-tab-link class="ml-1 text-xs font-semibold text-zinc-300 underline underline-offset-2 hover:text-white">See each list</a></p>
+          ${album.note ? `<p class="mt-3 text-sm leading-relaxed text-zinc-300">${escapeHtml(album.note)}</p>` : ""}
+          <div class="mt-4 flex flex-wrap items-center gap-2">
             <a href="${deepLink}" class="rounded-xl bg-[#d91c37] px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-[#c01831]">Open in the archive</a>
-            <a href="/" class="rounded-xl border border-zinc-700 px-3.5 py-2 text-xs font-semibold text-zinc-200 transition hover:text-white">See the full Top 100</a>
+            <!-- Own it / Want it (js/collection.js); signed out, they open the album in the archive to sign in -->
+            <div data-collection-buttons data-slug="${escapeHtml(album.slug)}" data-title="${escapeHtml(album.title)}" class="contents"></div>
           </div>
-          <!-- Own it / Want it (js/collection.js); signed out, they open the album in the archive to sign in -->
-          <div data-collection-buttons data-slug="${escapeHtml(album.slug)}" data-title="${escapeHtml(album.title)}" class="mt-3 flex flex-wrap gap-2"></div>
           <script type="module" src="/js/collection.js"></script>
         </div>
       </section>
 
-      <section class="${section}">
-        <h2 class="${h2}">Rankings</h2>
-        <div class="mt-2 flex flex-wrap items-baseline gap-x-6 gap-y-1">
-          <p class="text-2xl font-black text-white">${rank ? `#${rank}` : "Outside the Top 100"}</p>
-          <p class="text-sm text-zinc-400">Consensus score <strong class="text-white">${escapeHtml(score)}</strong> &middot; on ${view.listCount} of ${view.totalLists} lists</p>
+      <!-- Tracks, Credits, Rankings and Comments as tabs (js/album-tabs.js). Every panel is in the
+           page for search engines and no-JavaScript readers, who see them one after another. -->
+      <section data-album-tabs class="${section} p-0 sm:p-0">
+        <div data-tablist role="tablist" aria-label="About this album" class="hidden gap-1 overflow-x-auto border-b border-zinc-800/80 px-2 pt-2 sm:px-3">
+          ${panels.map((t) => `<button type="button" role="tab" id="tab-${t.id}" aria-controls="${t.id}" aria-selected="false" tabindex="-1" class="album-tab">${escapeHtml(t.label)}${t.count ? `<span class="album-tab-count"> (${t.count})</span>` : ""}</button>`).join("")}
         </div>
-        <ul class="mt-3 divide-y divide-zinc-800/60">${rankRows}</ul>
-        <p class="mt-3 text-[11px] text-zinc-500">The consensus is a Borda count across the lists with equal weights: #1 on a list earns 100 points, #100 earns 1. <a href="/#methodologySection" class="underline hover:text-zinc-300">How it works</a>.</p>
-      </section>
-
-      ${
-        tracks.length
-          ? `<section class="${section}">
-        <h2 class="${h2}">Tracklist</h2>
-        <ol data-tracklist class="mt-2">${trackRows}</ol>
-        <script type="module" src="/js/previews.js" data-slug="${escapeHtml(album.slug)}"></script>
-      </section>`
-          : ""
-      }
-
-      ${
-        musicians.length || production.length
-          ? `<section class="${section} grid gap-5 sm:grid-cols-2">
-        ${musicians.length ? `<div><h2 class="${h2}">Musicians</h2><ul class="mt-2">${people(musicians)}</ul></div>` : ""}
-        ${production.length ? `<div><h2 class="${h2}">Production</h2><ul class="mt-2">${people(production)}</ul></div>` : ""}
-      </section>`
-          : ""
-      }
-
-      <section class="${section}">
-        <h2 class="${h2}">Comments</h2>
-        <p class="mt-1 text-sm text-zinc-300">Ranked too high or too low? Tell us why.</p>
-        ${commentRows ? `<ul class="mt-1">${commentRows}</ul>` : `<p class="mt-2 text-sm text-zinc-400">No comments yet.</p>`}
-        <a href="${deepLink}" class="mt-3 inline-block text-xs font-semibold text-zinc-300 underline hover:text-white">Join the discussion</a>
+        ${panels.map((t) => `<div id="${t.id}" role="tabpanel" aria-labelledby="tab-${t.id}" tabindex="0" class="scroll-mt-28 p-4 sm:p-5">${t.html}</div>`).join("")}
       </section>
 
       ${
@@ -349,7 +363,8 @@ export function albumBody(view, tracksDoc, comments) {
       </section>`
           : ""
       }
-    </article>`;
+    </article>
+    <script type="module" src="/js/album-tabs.js"></script>`;
 }
 
 function notFoundPage(slug) {
