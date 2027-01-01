@@ -18,6 +18,14 @@ const root = document.getElementById("quiz");
 const MODE = new URLSearchParams(location.search).get("mode") === "hard" ? "hard" : "normal";
 const HARD = MODE === "hard";
 const MODE_LABEL = HARD ? "Hard" : "Normal";
+// ?date=YYYY-MM-DD: a past day's quiz from the archive, played for practice (nothing recorded).
+const DATE = /^\d{4}-\d{2}-\d{2}$/.test(new URLSearchParams(location.search).get("date") || "") ? new URLSearchParams(location.search).get("date") : null;
+const quizUrl = (mode, date) => {
+  const q = new URLSearchParams();
+  if (mode === "hard") q.set("mode", "hard");
+  if (date) q.set("date", date);
+  return `/quiz${q.size ? `?${q}` : ""}`;
+};
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const panelCls = "rounded-2xl border border-zinc-800/80 bg-[#121216] p-5";
 
@@ -48,7 +56,11 @@ function writeStore(data) {
 
 // Guests' answers per day and mode ("2027-01-02" for Normal, as before; "2027-01-02:hard").
 const dayKey = (quiz) => (quiz.mode === "hard" ? `${quiz.date}:hard` : quiz.date);
-const keptDays = (store, quiz) => Object.fromEntries(Object.entries(store.days || {}).filter(([k]) => k.startsWith(quiz.date)));
+// This browser keeps today's and the archive's days (11 in all); older ones are dropped.
+const keptDays = (store, quiz) => {
+  const oldest = new Date(Date.parse(`${quiz.today || quiz.date}T00:00:00Z`) - 10 * 86_400_000).toISOString().slice(0, 10);
+  return Object.fromEntries(Object.entries(store.days || {}).filter(([k]) => k.slice(0, 10) >= oldest));
+};
 const dayBefore = (date) => new Date(Date.parse(`${date}T00:00:00Z`) - 86_400_000).toISOString().slice(0, 10);
 /** Questions that count each day (the rest of quiz.questions are reserves for unplayable clips). */
 const countOf = (quiz) => quiz.count || quiz.questions.length;
@@ -207,13 +219,18 @@ async function renderResults(quiz, day, ctx) {
 
   let stats;
   let extras = "";
-  if (ctx.signedIn) {
+  if (ctx.practice) {
+    stats = null;
+    ctx.store.days = { ...keptDays(ctx.store, quiz), [dayKey(quiz)]: day };
+    writeStore(ctx.store);
+    extras = await archiveHtml(ctx);
+  } else if (ctx.signedIn) {
     const [me, board] = await Promise.all([api("/api/quiz/me").catch(() => null), api(`/api/quiz/leaderboard?mode=${MODE}`).catch(() => null)]);
     stats = me || {};
     extras = `${board ? leaderboardHtml(board) : ""}${me ? badgesHtml(me.badges) + historyHtml(me.history) : ""}`;
   } else {
     stats = finishGuestDay(ctx.store, quiz, total);
-    ctx.store.days = { [dayKey(quiz)]: day };
+    ctx.store.days = { ...keptDays(ctx.store, quiz), [dayKey(quiz)]: day };
     writeStore(ctx.store);
     extras = `<section class="${panelCls}">
       <h2 class="text-sm font-bold text-white">Join the leaderboard</h2>
@@ -221,23 +238,32 @@ async function renderResults(quiz, day, ctx) {
       <a href="/#/sign-in/quiz" class="mt-3 inline-block rounded-xl bg-zinc-100 px-4 py-2.5 text-sm font-bold text-zinc-950 transition hover:bg-white">Sign in or create an account</a>
     </section>`;
   }
+  if (!ctx.practice) extras += await archiveHtml(ctx);
 
   root.innerHTML = `
     <div class="space-y-3">
       <div class="${panelCls}">
         <p class="text-[11px] font-semibold uppercase tracking-wider text-zinc-400">${MODE_LABEL} quiz #${quiz.number} &middot; ${esc(quiz.date)}</p>
         <p class="mt-1 text-4xl font-black text-white">${total}<span class="text-xl text-zinc-400"> / ${max}</span></p>
-        <p class="mt-1 text-sm text-zinc-300">${total === max ? "Perfect. Every intro, first time." : total >= max * 0.6 ? "Great ears." : total ? "Not bad. Tomorrow's another five." : "Tough one. Tomorrow's another five."}</p>
-        <dl class="mt-4 grid grid-cols-3 gap-2 text-center">
+        <p class="mt-1 text-sm text-zinc-300">${
+          total === max ? "Perfect. Every intro, first time." : total >= max * 0.6 ? "Great ears." : `${total ? "Not bad." : "Tough one."} ${ctx.practice ? "Good practice for today's." : "Tomorrow's another five."}`
+        }</p>
+        ${
+          stats
+            ? `<dl class="mt-4 grid grid-cols-3 gap-2 text-center">
           ${stat("Streak", stats.streak || 1)}${stat("Best streak", stats.bestStreak || 1)}${stat("Best score", stats.bestScore || total)}
-        </dl>
+        </dl>`
+            : `<p class="mt-2 text-xs text-zinc-400">Practice from the archive: this score doesn't count towards leaderboards, streaks or badges.</p>`
+        }
         <ol class="mt-4 divide-y divide-zinc-800/70">${rows}</ol>
         <div class="mt-4 flex flex-wrap items-center gap-2">
           <button type="button" id="quizShare" class="rounded-xl bg-[#d91c37] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#c01831]">Share result</button>
           <a href="/" class="rounded-xl border border-zinc-700 px-4 py-2.5 text-sm font-semibold text-zinc-200 transition hover:text-white">Explore the Top 100</a>
         </div>
-        <p class="mt-3 text-xs text-zinc-400">Next quiz in ${untilTomorrow()}.${
-          HARD ? "" : ` Fancy a challenge? <a href="/quiz?mode=hard" class="underline hover:text-white">Try today's Hard quiz</a>.`
+        <p class="mt-3 text-xs text-zinc-400">${
+          ctx.practice
+            ? `<a href="${quizUrl(MODE)}" class="underline hover:text-white">Play today's ${MODE_LABEL} quiz</a> for the leaderboard.`
+            : `Next quiz in ${untilTomorrow()}.${HARD ? "" : ` Fancy a challenge? <a href="/quiz?mode=hard" class="underline hover:text-white">Try today's Hard quiz</a>.`}`
         }</p>
       </div>
       ${extras}
@@ -265,7 +291,7 @@ async function renderQuestion(quiz, day, ctx) {
   const q = quiz.questions[i];
   const position = day.answers.length + 1;
   const saveGuest = () => {
-    if (ctx.signedIn) return;
+    if (ctx.signedIn && !ctx.practice) return;
     ctx.store.days = { ...keptDays(ctx.store, quiz), [dayKey(quiz)]: day };
     writeStore(ctx.store);
   };
@@ -389,10 +415,41 @@ async function renderQuestion(quiz, day, ctx) {
   playBtn.focus();
 }
 
+/** "Missed a day?": the archive's quizzes, with this browser's scores for ones already played. */
+async function archiveHtml(ctx) {
+  let days = [];
+  try {
+    days = (await api("/api/quiz/archive")).days;
+  } catch (_) {}
+  if (!days.length) return "";
+  const played = (date, mode) => ctx.store.days?.[mode === "hard" ? `${date}:hard` : date];
+  const link = (date, mode) => {
+    const d = played(date, mode);
+    const done = d && d.answers?.length >= 5;
+    const current = DATE === date && MODE === mode;
+    return `<a href="${quizUrl(mode, date)}" ${current ? 'aria-current="page"' : ""} class="rounded-lg border px-2.5 py-1 text-xs font-semibold transition ${
+      current ? "border-zinc-300 bg-zinc-100 text-zinc-950" : "border-zinc-800 text-zinc-200 hover:border-zinc-600 hover:text-white"
+    }">${mode === "hard" ? "Hard" : "Normal"}${done ? ` <span aria-hidden="true">✓</span> ${totalOf(d.answers)}<span class="sr-only"> points, played</span>` : ""}</a>`;
+  };
+  const label = (date) => new Date(`${date}T12:00:00Z`).toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" });
+  return `<section class="${panelCls}" aria-labelledby="archiveHeading">
+    <h2 id="archiveHeading" class="text-sm font-bold text-white">Missed a day?</h2>
+    <p class="mt-1 text-xs text-zinc-400">Play any of the last ${days.length === 1 ? "day's quizzes" : `${days.length} days' quizzes`} for practice. They don't count towards leaderboards, streaks or badges.</p>
+    <ul class="mt-3 divide-y divide-zinc-800/70">${days
+      .map(
+        (d) => `<li class="flex flex-wrap items-center justify-between gap-2 py-2">
+          <span class="text-sm text-zinc-200">#${d.number} <span class="text-zinc-400">&middot; ${esc(label(d.date))}</span></span>
+          <span class="flex gap-1.5">${link(d.date, "normal")}${link(d.date, "hard")}</span>
+        </li>`
+      )
+      .join("")}</ul>
+  </section>`;
+}
+
 /** Normal / Hard tabs above the quiz. */
 function modeTabs() {
   const tab = (mode, label, hint) =>
-    `<a href="/quiz${mode === "hard" ? "?mode=hard" : ""}" ${mode === MODE ? 'aria-current="page"' : ""} class="flex-1 rounded-lg px-3 py-2 text-center text-sm font-semibold transition ${
+    `<a href="${quizUrl(mode, DATE)}" ${mode === MODE ? 'aria-current="page"' : ""} class="flex-1 rounded-lg px-3 py-2 text-center text-sm font-semibold transition ${
       mode === MODE ? "bg-zinc-100 text-zinc-950" : "text-zinc-300 hover:bg-zinc-800 hover:text-white"
     }">${label}<span class="block text-[11px] font-normal ${mode === MODE ? "text-zinc-700" : "text-zinc-400"}">${hint}</span></a>`;
   return `<nav aria-label="Quiz mode" class="mb-3 flex gap-1 rounded-xl border border-zinc-800 bg-[#121216] p-1">
@@ -404,31 +461,35 @@ async function start() {
   root.insertAdjacentHTML("beforebegin", modeTabs());
   let quiz;
   try {
-    quiz = await api(`/api/quiz?mode=${MODE}`);
-  } catch (_) {
-    root.innerHTML = `<p class="text-sm text-rose-300">Today's quiz couldn't load. Try again in a moment.</p>`;
+    quiz = await api(`/api/quiz?mode=${MODE}${DATE ? `&date=${DATE}` : ""}`);
+  } catch (err) {
+    root.innerHTML = `<p class="text-sm text-rose-300">${esc(DATE ? err.message : "Today's quiz couldn't load. Try again in a moment.")}</p>
+      ${DATE ? `<p class="mt-2 text-sm"><a href="${quizUrl(MODE)}" class="underline">Play today's quiz</a></p>` : ""}`;
     return;
   }
   const store = readStore();
-  const ctx = { signedIn: Boolean(quiz.signedIn), store };
-  // Members carry on from their recorded answers (any device); guests from this browser.
-  const day = ctx.signedIn
+  const ctx = { signedIn: Boolean(quiz.signedIn), practice: Boolean(quiz.archive), store };
+  // Members carry on from their recorded answers (any device); guests, and everyone's
+  // practice games, from this browser.
+  const day = ctx.signedIn && !ctx.practice
     ? { answers: (quiz.mine || []).map((a) => ({ question: a.question, picked: a.picked, points: a.points, answer: a.answer })) }
     : store.days?.[dayKey(quiz)] || { answers: [] };
   // Guests' answers saved before reserve questions existed are in question order.
   day.answers.forEach((a, n) => (a.question ??= n));
   if (day.answers.length >= countOf(quiz)) return renderResults(quiz, day, ctx);
   if (day.answers.length) return renderQuestion(quiz, day, ctx);
-  const streakNote = !ctx.signedIn && store.streak && store.lastPlayed === dayBefore(quiz.date) ? ` You're on a ${store.streak}-day streak.` : "";
+  const streakNote = !ctx.signedIn && !ctx.practice && store.streak && store.lastPlayed === dayBefore(quiz.date) ? ` You're on a ${store.streak}-day streak.` : "";
   root.innerHTML = `
     <div class="${panelCls}">
-      <p class="text-[11px] font-semibold uppercase tracking-wider text-zinc-400">${MODE_LABEL} quiz #${quiz.number} &middot; ${esc(quiz.date)}</p>
+      <p class="text-[11px] font-semibold uppercase tracking-wider text-zinc-400">${ctx.practice ? "Archive &middot; " : ""}${MODE_LABEL} quiz #${quiz.number} &middot; ${esc(quiz.date)}</p>
+      ${ctx.practice ? `<p class="mt-2 rounded-lg bg-zinc-900 px-3 py-2 text-xs text-zinc-300">Practice: this quiz is from the archive, so it doesn't count towards leaderboards, streaks or badges.</p>` : ""}
       <p class="mt-2 text-sm text-zinc-300">${
         HARD ? `${countOf(quiz)} albums. You'll see each album; name the track from four on it.` : `${countOf(quiz)} albums. Name each one from its intro.`
       } Turn your sound on.${streakNote}</p>
-      ${ctx.signedIn ? "" : `<p class="mt-1 text-xs text-zinc-400"><a href="/#/sign-in/quiz" class="underline hover:text-white">Sign in</a> first to save your score and join the leaderboard.</p>`}
-      <button type="button" id="quizStart" class="mt-4 rounded-xl bg-[#d91c37] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#c01831]">Start today's quiz</button>
-    </div>`;
+      ${ctx.signedIn || ctx.practice ? "" : `<p class="mt-1 text-xs text-zinc-400"><a href="/#/sign-in/quiz" class="underline hover:text-white">Sign in</a> first to save your score and join the leaderboard.</p>`}
+      <button type="button" id="quizStart" class="mt-4 rounded-xl bg-[#d91c37] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#c01831]">${ctx.practice ? "Start this quiz" : "Start today's quiz"}</button>
+    </div>
+    <div class="mt-3">${await archiveHtml(ctx)}</div>`;
   document.getElementById("quizStart").addEventListener("click", () => renderQuestion(quiz, day, ctx));
 }
 

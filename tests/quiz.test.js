@@ -219,3 +219,40 @@ test("reserve questions stand in for unplayable clips: a member still gets only 
   const board = await (await call("GET", "/api/quiz/leaderboard")).json();
   assert.deepEqual(board.daily.map((r) => [r.handle, r.points, r.answered]), [["ann", 15, 5]]);
 });
+
+test("the archive lists the last 10 days back to launch day", async () => {
+  const { archiveDates, ARCHIVE_DAYS } = await import("../src/quiz.js");
+  assert.equal(ARCHIVE_DAYS, 10);
+  assert.deepEqual(archiveDates("2027-01-03"), ["2027-01-02", "2027-01-01", "2026-12-31"], "nothing before launch day");
+  const later = archiveDates("2027-03-01");
+  assert.equal(later.length, 10);
+  assert.deepEqual([later[0], later.at(-1)], ["2027-02-28", "2027-02-19"]);
+});
+
+test("archive quizzes play for practice: checked but never recorded, and old days are refused", async () => {
+  const { DB, call, ann } = await apiSetup();
+  const { archiveDates } = await import("../src/quiz.js");
+  const yesterday = archiveDates()[0];
+  const archive = await (await call("GET", "/api/quiz/archive")).json();
+  assert.equal(archive.days[0].date, yesterday);
+  const past = await (await call("GET", `/api/quiz?date=${yesterday}&mode=hard`, null, ann)).json();
+  assert.deepEqual([past.date, past.mode, past.archive, past.mine], [yesterday, "hard", true, null]);
+  assert.ok(past.questions.every((q) => !("answer" in q)));
+  const saved = JSON.parse((await DB.prepare("SELECT quiz_json FROM quiz_days WHERE quiz_date = ? AND mode = 'hard'").bind(yesterday).first()).quiz_json);
+  const r = await (await call("POST", "/api/quiz/answer", { date: yesterday, mode: "hard", question: 0, pick: saved.questions[0].answer, stage: 0 }, ann)).json();
+  assert.deepEqual([r.correct, r.points, r.recorded, r.archive], [true, 3, false, true]);
+  assert.equal((await DB.prepare("SELECT COUNT(*) AS n FROM quiz_answers").first()).n, 0, "practice answers aren't stored");
+  assert.equal((await (await call("GET", "/api/quiz/leaderboard?mode=hard")).json()).allTime.length, 0);
+  assert.equal((await call("GET", "/api/quiz?date=2020-01-01")).status, 404);
+  assert.equal((await call("GET", "/api/quiz?date=yesterday")).status, 404);
+  assert.equal((await call("POST", "/api/quiz/answer", { date: "2020-01-01", question: 0, pick: "x", stage: 0 })).status, 409);
+});
+
+test("saved quizzes that rotate out of the archive are deleted when a new day's quiz is built", async () => {
+  const { DB, call } = await apiSetup();
+  const old = new Date(Date.now() - 20 * 86_400_000).toISOString().slice(0, 10);
+  await DB.prepare("INSERT INTO quiz_days (quiz_date, mode, quiz_json, created_at) VALUES (?, 'normal', '{}', 0)").bind(old).run();
+  await call("GET", "/api/quiz");
+  assert.equal((await DB.prepare("SELECT COUNT(*) AS n FROM quiz_days WHERE quiz_date = ?").bind(old).first()).n, 0);
+  assert.equal((await DB.prepare("SELECT COUNT(*) AS n FROM quiz_days").first()).n, 1, "today's stays");
+});

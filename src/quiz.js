@@ -14,6 +14,11 @@
  *                               members' first answer to each question is recorded
  *   GET  /api/quiz/leaderboard  today's and all-time tables, top 20 plus your own place
  *   GET  /api/quiz/me           your score history, streaks and badges (members)
+ *   GET  /api/quiz/archive      the last ARCHIVE_DAYS days' quizzes, to play for practice
+ *
+ * Archive quizzes (?date=YYYY-MM-DD on /api/quiz, date in the answer body) are checked the
+ * same way but never recorded: no leaderboards, streaks or badges. Saved quizzes older than
+ * the archive are deleted when a new day's quiz is first built.
  *   GET  /quiz                  the quiz page (js/quiz.js plays it)
  *
  * Wrong options come from the same genre or decade as the answer, so the quiz is about
@@ -33,6 +38,7 @@ export const QUESTIONS_PER_DAY = 5;
 // or Apple's edition lacks the track), so every player still gets five they can hear.
 export const RESERVE_QUESTIONS = 3;
 const TOTAL_QUESTIONS = QUESTIONS_PER_DAY + RESERVE_QUESTIONS;
+export const ARCHIVE_DAYS = 10;
 export const STAGE_POINTS = [3, 2, 1]; // 5 s, 10 s, 30 s
 export const MODES = ["normal", "hard"];
 
@@ -50,6 +56,23 @@ const FIRST_DAY = Date.UTC(2026, 11, 31); // launch day
 /** "YYYY-MM-DD" for a time in UTC. */
 export function quizDate(now = Date.now()) {
   return new Date(now).toISOString().slice(0, 10);
+}
+
+const addDays = (date, n) => quizDate(Date.parse(`${date}T00:00:00Z`) + n * 86_400_000);
+const LAUNCH_DATE = "2026-12-31";
+
+/** The archive's dates, newest first: the ARCHIVE_DAYS days before today, from launch day on. */
+export function archiveDates(today = quizDate()) {
+  return Array.from({ length: ARCHIVE_DAYS }, (_, i) => addDays(today, -(i + 1))).filter((d) => d >= LAUNCH_DATE);
+}
+
+/** The quiz date asked for: today by default, or a day in the archive. */
+function dateOf(value, today = quizDate()) {
+  if (!value || value === today) return today;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || !archiveDates(today).includes(value)) {
+    throw new HttpError(404, `That quiz isn't available: the archive keeps the last ${ARCHIVE_DAYS} days`);
+  }
+  return value;
 }
 
 /** Small seeded PRNG (mulberry32), so every visitor gets the same quiz for a date. */
@@ -187,13 +210,13 @@ async function quizPool(env) {
  * Today's quiz. Built from the albums with previews the first time it's asked for, then saved
  * (quiz_days) so it stays the same all day for everyone, whatever is imported meanwhile.
  */
-// Kept in memory per database (the Worker has one; tests make many) and mode.
+// Kept in memory per database (the Worker has one; tests make many), date and mode.
 const cachedQuiz = new WeakMap();
-async function todaysQuiz(env, mode = "normal") {
-  const date = quizDate();
+async function quizFor(env, mode = "normal", date = quizDate()) {
   const cache = cachedQuiz.get(env.DB) || new Map();
   cachedQuiz.set(env.DB, cache);
-  if (cache.get(mode)?.date === date) return cache.get(mode);
+  const key = `${date}|${mode}`;
+  if (cache.has(key)) return cache.get(key);
   const read = () => env.DB.prepare("SELECT quiz_json FROM quiz_days WHERE quiz_date = ? AND mode = ?").bind(date, mode).first();
   let row = await read();
   if (!row) {
@@ -204,9 +227,13 @@ async function todaysQuiz(env, mode = "normal") {
       .bind(date, mode, JSON.stringify(built), Date.now())
       .run();
     row = await read();
+    // A new day: drop saved quizzes that have rotated out of the archive.
+    const oldest = archiveDates(quizDate()).at(-1) || quizDate();
+    await env.DB.prepare("DELETE FROM quiz_days WHERE quiz_date < ?").bind(oldest).run();
+    for (const k of cache.keys()) if (k.split("|")[0] < oldest) cache.delete(k);
   }
   const quiz = { mode, ...JSON.parse(row.quiz_json) };
-  cache.set(mode, quiz);
+  cache.set(key, quiz);
   return quiz;
 }
 
@@ -226,7 +253,16 @@ async function myAnswers(env, userId, date, mode) {
 
 /** GET /api/quiz */
 export async function getQuiz(request, env) {
-  const quiz = await todaysQuiz(env, modeOf(new URL(request.url).searchParams.get("mode")));
+  const params = new URL(request.url).searchParams;
+  const today = quizDate();
+  const date = dateOf(params.get("date"), today);
+  const quiz = await quizFor(env, modeOf(params.get("mode")), date);
+  if (date !== today) {
+    // Practice: the same for everyone, nothing recorded, so no member state to send.
+    return json({ ...publicQuiz(quiz), archive: true, mine: null, signedIn: Boolean(await currentUser(request, env)) }, 200, {
+      "Cache-Control": "public, max-age=3600",
+    });
+  }
   const user = await currentUser(request, env);
   // A member's answers so far (with each answered question's correct album), so a quiz
   // started on one device carries on on another and can't be replayed for a better score.
@@ -241,8 +277,15 @@ export async function getQuiz(request, env) {
 async function postAnswer(request, env) {
   const body = await readJson(request, 2048);
   const mode = modeOf(body?.mode);
-  const quiz = await todaysQuiz(env, mode);
-  if (body?.date !== quiz.date) throw new HttpError(409, "That quiz has ended: a new one has started");
+  const today = quizDate();
+  // Yesterday's quiz left open past midnight now scores as practice, like any archive day.
+  let date;
+  try {
+    date = dateOf(body?.date, today);
+  } catch (_) {
+    throw new HttpError(409, "That quiz has ended and left the archive");
+  }
+  const quiz = await quizFor(env, mode, date);
   const index = Number(body.question);
   const q = Number.isInteger(index) ? quiz.questions[index] : null;
   if (!q) throw new HttpError(400, "Unknown question");
@@ -253,7 +296,7 @@ async function postAnswer(request, env) {
   if (pick !== null && !q.options.some((o) => optionId(o) === pick)) throw new HttpError(400, "That isn't one of the options");
   const correct = pick === q.answer;
   const points = correct ? STAGE_POINTS[stage] : 0;
-  const user = await currentUser(request, env);
+  const user = date === today ? await currentUser(request, env) : null;
   if (user) {
     // Five answers a day: reserve questions stand in for unplayable clips, not extra points.
     const { n } = await env.DB.prepare("SELECT COUNT(*) AS n FROM quiz_answers WHERE user_id = ? AND quiz_date = ? AND mode = ? AND question != ?")
@@ -271,7 +314,13 @@ async function postAnswer(request, env) {
       .first();
     return json({ correct: saved.picked === q.answer, answer: q.answer, points: saved.points, recorded: true });
   }
-  return json({ correct, answer: q.answer, points, recorded: false });
+  return json({ correct, answer: q.answer, points, recorded: false, archive: date !== today });
+}
+
+/** GET /api/quiz/archive: the days you can still play for practice, newest first. */
+async function getArchive() {
+  const number = (date) => Math.floor((Date.parse(`${date}T00:00:00Z`) - FIRST_DAY) / 86_400_000) + 1;
+  return json({ days: archiveDates().map((date) => ({ date, number: number(date) })), keep: ARCHIVE_DAYS }, 200, { "Cache-Control": "public, max-age=600" });
 }
 
 const displayName = (r) => r.name || r.handle;
@@ -404,6 +453,7 @@ export function quizRoutes(deps) {
     ["POST", "/api/quiz/answer", (req, env) => postAnswer(req, env)],
     ["GET", "/api/quiz/leaderboard", (req, env) => getLeaderboard(req, env)],
     ["GET", "/api/quiz/me", (req, env) => getMyStats(req, env, deps)],
+    ["GET", "/api/quiz/archive", () => getArchive()],
   ];
 }
 
