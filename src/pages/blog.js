@@ -131,6 +131,7 @@ export async function handleBlogPage(request, env) {
   if (url.pathname === "/blog") {
     return html(
       pageShell({
+      current: "blog",
         title: "Blog | Bordawax",
         description: "Articles on the great-album lists: what critics and fans agree on, where they split, and what the numbers say.",
         canonical: `${SITE_ORIGIN}/blog`,
@@ -147,6 +148,7 @@ export async function handleBlogPage(request, env) {
   const image = await postImage(env, post);
   return html(
     pageShell({
+      current: "blog",
       title: `${truncate(post.title, 52)} | Bordawax`,
       description: truncate(post.description, 160),
       canonical: `${SITE_ORIGIN}/blog/${post.slug}`,

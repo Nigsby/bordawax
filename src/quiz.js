@@ -470,6 +470,7 @@ export function handleQuizPage() {
     <script type="module" src="/js/quiz.js"></script>`;
   return new Response(
     pageShell({
+      current: "quiz",
       title: "Beat the Intro: the daily album quiz | Bordawax",
       description: "Five great albums a day. Name each from its first few seconds. A new quiz every day, with a streak to keep.",
       canonical: `${SITE_ORIGIN}/quiz`,

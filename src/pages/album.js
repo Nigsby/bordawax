@@ -353,7 +353,7 @@ export function albumBody(view, tracksDoc, comments) {
 }
 
 function notFoundPage(slug) {
-  return pageShell({
+  return pageShell({ current: "top100",
     title: "Album not found | Bordawax",
     description: "This album isn't in the Bordawax catalogue.",
     canonical: `${SITE_ORIGIN}/album/${encodeURIComponent(slug)}`,
@@ -386,7 +386,7 @@ export async function handleAlbumPage(request, env) {
   if (!view) return html(notFoundPage(slug), 404, "public, max-age=60");
   const [tracksDoc, comments] = await Promise.all([readTracks(env, slug), latestComments(env, slug)]);
   const cover = coverPath(view.album);
-  const page = pageShell({
+  const page = pageShell({ current: "top100",
     title: albumTitle(view.album),
     description: albumDescription(view),
     canonical: albumUrl(slug),

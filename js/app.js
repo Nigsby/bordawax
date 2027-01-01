@@ -313,6 +313,15 @@ function bindEvents() {
       document.getElementById("methodologySection").scrollIntoView({ behavior: scrollMotion(), block: "start" });
     });
   document.getElementById("infoBtn").addEventListener("click", showMethodology);
+  // Search and "how it works" in other pages' headers open the homepage as /?find=1 and /?how=1.
+  const params = new URLSearchParams(location.search);
+  if (params.has("find") || params.has("how")) {
+    const action = params.has("find") ? jumpToSearch : showMethodology;
+    params.delete("find");
+    params.delete("how");
+    history.replaceState(null, "", `${location.pathname}${params.size ? `?${params}` : ""}${location.hash}`);
+    setTimeout(action, 0);
+  }
   document.getElementById("introHowBtn").addEventListener("click", showMethodology);
   // Skip link and "See the Top 100": scroll to the albums and move keyboard focus there too.
   document.querySelectorAll('[data-jump="albums"]').forEach((link) =>

@@ -186,7 +186,7 @@ export function browseIndexBody(index) {
 }
 
 function notFoundPage(path) {
-  return pageShell({
+  return pageShell({ current: "top100",
     title: "Page not found | Bordawax",
     description: "There's no Bordawax page here.",
     canonical: `${SITE_ORIGIN}${path}`,
@@ -210,7 +210,7 @@ export async function handleBrowsePage(request, env) {
 
   if (url.pathname === "/best") {
     const index = await getBrowseIndex(env);
-    const page = pageShell({
+    const page = pageShell({ current: "top100",
       title: "Best Albums by Decade, Year, Genre and Artist | Bordawax",
       description: "The best albums of every decade, year and genre, and each major artist's albums ranked, by how they place across six all-time album lists.",
       canonical: `${SITE_ORIGIN}/best`,
@@ -225,7 +225,7 @@ export async function handleBrowsePage(request, env) {
   if (!view || (match[1] === "artist") !== (view.type === "artist")) return html(notFoundPage(url.pathname), 404, "public, max-age=60");
 
   const first = view.albums[0];
-  const page = pageShell({
+  const page = pageShell({ current: "top100",
     title: browseTitle(view),
     description: browseDescription(view),
     canonical: `${SITE_ORIGIN}${view.path}`,

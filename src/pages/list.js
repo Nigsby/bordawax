@@ -185,7 +185,7 @@ export function listBody(view) {
 }
 
 function notFoundPage(slug) {
-  return pageShell({
+  return pageShell({ current: "top100",
     title: "List not found | Bordawax",
     description: "This list isn't on Bordawax.",
     canonical: `${SITE_ORIGIN}/list/${encodeURIComponent(slug)}`,
@@ -216,7 +216,7 @@ export async function handleListPage(request, env) {
   const view = await getListView(env, match[1]);
   if (!view) return html(notFoundPage(match[1]), 404, "public, max-age=60");
   const first = view.albums[0]?.album;
-  const page = pageShell({
+  const page = pageShell({ current: "top100",
     title: listTitle(view),
     description: listDescription(view),
     canonical: listUrl(view.slug),

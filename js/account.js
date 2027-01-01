@@ -337,6 +337,11 @@ function bindSignInPanel(root) {
   });
 }
 
+/** A path on this site, or "/" (the same rule as safeRedirect in src/auth.js: no open redirects). */
+function sitePath(target) {
+  return typeof target === "string" && target.startsWith("/") && !target.startsWith("//") && !target.includes("\\") ? target : "/";
+}
+
 function currentPath() {
   return `${location.pathname}${location.hash || ""}`;
 }
@@ -2696,6 +2701,12 @@ function route() {
   if (parts[0] === "sign-in" && parts[1] === "quiz") {
     if (account.user) return void (location.href = "/quiz");
     return requireSignInView("Sign in to join the leaderboard", { redirect: "/quiz", text: "Members keep their quiz history, earn badges and appear on the daily and all-time leaderboards." });
+  }
+  // #/sign-in/next/<path>: Sign in from another page's header, then back to that page.
+  if (parts[0] === "sign-in" && parts[1] === "next" && parts.length === 3) {
+    const next = sitePath(parts[2]);
+    if (account.user) return void (location.href = next);
+    return requireSignInView("Sign in", { redirect: next });
   }
   if (parts[0] === "my-lists" && parts.length === 2 && Object.hasOwn(COLLECTIONS, parts[1])) return renderCollection(parts[1]);
   if (parts[0] === "my-lists" && parts.length === 2) return renderEditor(parts[1]);
