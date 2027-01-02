@@ -256,3 +256,21 @@ test("saved quizzes that rotate out of the archive are deleted when a new day's 
   assert.equal((await DB.prepare("SELECT COUNT(*) AS n FROM quiz_days WHERE quiz_date = ?").bind(old).first()).n, 0);
   assert.equal((await DB.prepare("SELECT COUNT(*) AS n FROM quiz_days").first()).n, 1, "today's stays");
 });
+
+test("no album appears twice in a day's quiz, even when the catalogue lists it under two artist spellings", () => {
+  const twin = (a, artist) => ({ ...a, slug: `${a.slug}-twin`, artist, appleId: `${a.appleId}9` });
+  const withTwins = [...pool, twin(pool[3], "The Artist 3"), twin(pool[10], "artist 10!")];
+  const key = (o) => o.title.toLowerCase();
+  for (let day = 0; day < 60; day++) {
+    const date = new Date(Date.UTC(2027, 0, 1 + day)).toISOString().slice(0, 10);
+    const quiz = buildQuiz(date, withTwins);
+    const seen = new Set();
+    for (const q of quiz.questions) {
+      assert.equal(new Set(q.options.map(key)).size, q.options.length, `${date}: an album twice in one question`);
+      for (const o of q.options) {
+        assert.ok(!seen.has(key(o)), `${date}: ${o.title} in two questions`);
+        seen.add(key(o));
+      }
+    }
+  }
+});

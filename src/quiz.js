@@ -107,17 +107,23 @@ export function buildQuiz(date, pool) {
   // Sorted first: the database returns rows in no fixed order, and every visitor must get the same quiz.
   pool = [...pool].sort((a, b) => a.slug.localeCompare(b.slug));
   const rand = random(`bordawax-quiz-${date}`);
+  // The catalogue can hold one album twice under different artist spellings (Doggystyle as
+  // "Snoop Dogg" and "Snoop Doggy Dogg"), so albums and artists are compared loosely.
+  const loose = (text) => String(text || "").toLowerCase().replace(/^the\s+/, "").replace(/[^a-z0-9]/g, "");
+  const albumKey = (a) => loose(a.title);
   // Avoid two questions from the same artist on one day.
   const answers = [];
   for (const album of shuffle(pool, rand)) {
-    if (answers.some((a) => a.artist === album.artist)) continue;
+    if (answers.some((a) => loose(a.artist) === loose(album.artist) || albumKey(a) === albumKey(album))) continue;
     answers.push(album);
     if (answers.length === TOTAL_QUESTIONS) break;
   }
   const decade = (y) => Math.floor((y || 0) / 10);
   const option = (a) => ({ slug: a.slug, title: a.title, artist: a.artist, year: a.year || null, cover: a.cover || null });
+  // No album appears twice in a day's quiz, as an answer or a wrong answer, reserves included.
+  const used = new Set(answers.map(albumKey));
   const questions = answers.map((answer) => {
-    const others = pool.filter((a) => a.artist !== answer.artist);
+    const others = pool.filter((a) => loose(a.artist) !== loose(answer.artist) && !used.has(albumKey(a)));
     // Closest decoys first: same genre and decade, then either, then anything.
     const tiers = [
       others.filter((a) => a.genre === answer.genre && decade(a.year) === decade(answer.year)),
@@ -128,9 +134,10 @@ export function buildQuiz(date, pool) {
     for (const tier of tiers) {
       for (const a of shuffle(tier, rand)) {
         if (decoys.length === OPTIONS_PER_QUESTION - 1) break;
-        if (!decoys.includes(a) && !decoys.some((d) => d.artist === a.artist)) decoys.push(a);
+        if (!decoys.some((d) => albumKey(d) === albumKey(a) || loose(d.artist) === loose(a.artist))) decoys.push(a);
       }
     }
+    for (const d of decoys) used.add(albumKey(d));
     return {
       appleId: answer.appleId,
       // Which preview to play is chosen in the browser from Apple's track list; this keeps it the same for everyone.
