@@ -78,7 +78,7 @@ export const VERIFIED_ORIGINAL_COVERS = {
   [normKey("Discovery Daft Punk")]: "./assets/covers/discovery-daft-punk.jpg",
   [normKey("Disintegration The Cure")]: "./assets/covers/disintegration-the-cure.jpg",
   [normKey("Dog Man Star Suede")]: "./assets/covers/dog-man-star-suede.jpg",
-  [normKey("Doggystyle Snoop Dogg")]: "./assets/covers/doggystyle-snoop-dogg.jpg",
+  [normKey("Doggystyle Snoop Doggy Dogg")]: "./assets/covers/doggystyle-snoop-dogg.jpg",
   [normKey("Doolittle Pixies")]: "./assets/covers/doolittle-pixies.jpg",
   [normKey("Dry PJ Harvey")]: "./assets/covers/dry-pj-harvey.jpg",
   [normKey("Dummy Portishead")]: "./assets/covers/dummy-portishead.jpg",

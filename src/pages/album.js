@@ -387,6 +387,11 @@ function notFoundPage(slug) {
  * @param {object} env
  * @returns {Promise<Response>}
  */
+const MERGED_SLUGS = {
+  "doggystyle-snoop-doggy-dogg": "doggystyle-snoop-dogg",
+  "doolittle-the-pixies": "doolittle-pixies",
+};
+
 export async function handleAlbumPage(request, env) {
   const url = new URL(request.url);
   const match = url.pathname.match(/^\/album\/([a-z0-9-]+)\/?$/);
@@ -397,6 +402,9 @@ export async function handleAlbumPage(request, env) {
   if (url.pathname.endsWith("/")) return Response.redirect(`${url.origin}/album/${match[1]}`, 301);
 
   const slug = match[1];
+  // Albums that were in the catalogue twice, merged into the copy the source lists use
+  // (scripts/merge_duplicate_albums.sql).
+  if (MERGED_SLUGS[slug]) return Response.redirect(`${url.origin}/album/${MERGED_SLUGS[slug]}`, 301);
   const view = await getAlbumView(env, slug);
   if (!view) return html(notFoundPage(slug), 404, "public, max-age=60");
   const [tracksDoc, comments] = await Promise.all([readTracks(env, slug), latestComments(env, slug)]);
