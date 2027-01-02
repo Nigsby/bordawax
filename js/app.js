@@ -16,6 +16,7 @@ import {
   syncModalListButton,
 } from "./account.js";
 import { initComments, loadModalComments } from "./comments.js";
+import { LIST_KEY, readJson, showGuestNudge } from "./guest.js";
 import { clearCollection, loadCollection, mountCollectionButtons, onCollectionChange } from "./collection.js";
 import { getActiveListAlbums, loadCatalog, recomputeConsensus } from "./data.js";
 import { applyArtToDOM, getCoverUrl, setArtResolvedCallback } from "./art.js";
@@ -231,8 +232,15 @@ function bindEvents() {
     }
     const added = toggleMyList(state);
     refreshListBadge();
-    if (state.selectedAlbum) {
-      showToast(added ? `Added ${state.selectedAlbum.title} to My List` : `Removed ${state.selectedAlbum.title} from My List`);
+    if (!state.selectedAlbum) return;
+    if (added) {
+      const n = readGuestList().length;
+      showGuestNudge(el.myListBtn, {
+        text: `${n === 1 ? "1 album" : `${n} albums`} in My List, saved in this browser.`,
+        onSignUp: (button) => openSignInModal({ trigger: button }),
+      });
+    } else {
+      showToast(`Removed ${state.selectedAlbum.title} from My List`);
     }
   });
   let weightsExpanded = false;
@@ -470,13 +478,17 @@ function openAlbum(key) {
     loadModalComments(state.selectedAlbum);
     unmountCollection?.();
     unmountCollection = mountCollectionButtons(document.getElementById("modalCollection"), state.selectedAlbum, {
-      signedIn: isSignedIn,
-      onSignInNeeded: (button) => openSignInModal({ trigger: button }),
+      onSignUp: (button) => openSignInModal({ trigger: button }),
       onDone: showToast,
       onError: showToast,
     });
   }
 }
+
+const readGuestList = () => {
+  const list = readJson(LIST_KEY, []);
+  return Array.isArray(list) ? list : [];
+};
 
 /**
  * Initializes callbacks, DOM bindings, initial UI sync, and catalog loading.
@@ -516,9 +528,10 @@ async function init() {
   // Signing in from the modal re-renders its comments with the composer.
   onSessionChange(() => state.selectedAlbum && loadModalComments(state.selectedAlbum));
   // Owned / wanted marks on the album cards follow the signed-in user's collection.
+  // Guests' marks come from this browser (js/collection.js); signing in moves them to the account.
   onSessionChange(() => (isSignedIn() ? loadCollection(true) : clearCollection()));
   onCollectionChange(rerender);
-  if (isSignedIn()) loadCollection();
+  loadCollection();
 }
 
 init();

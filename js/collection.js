@@ -2,10 +2,13 @@
  * @fileoverview The signed-in user's record collection: "Own it" / "Want it" on album pop-ups
  * and pages, the ✓ / ♡ marks on album cards, and the Owned and Wish list pages under My Lists.
  * An album is either owned or wanted, never both (src/collections.js). Signed out, the
- * buttons ask the visitor to sign in.
+ * collection is kept in this browser, with a nudge to sign up; signing in moves it to the
+ * account (js/guest.js).
  */
 
-const state = { owned: new Set(), wanted: new Set(), loaded: false, loading: null };
+import { COLLECTION_KEY, clearGuestNudge, readJson, showGuestNudge, writeJson } from "./guest.js";
+
+const state = { owned: new Set(), wanted: new Set(), loaded: false, loading: null, guest: false };
 const listeners = new Set();
 
 export const COLLECTIONS = {
@@ -21,8 +24,18 @@ async function request(method, path, body) {
     body: body ? JSON.stringify(body) : undefined,
   });
   const data = await res.json().catch(() => null);
-  if (!res.ok) throw new Error(data?.error || `Request failed (${res.status})`);
+  if (!res.ok) {
+    const err = new Error(data?.error || `Request failed (${res.status})`);
+    err.status = res.status;
+    throw err;
+  }
   return data;
+}
+
+function useItems(data) {
+  state.owned = new Set((data.owned || []).map((x) => x.album));
+  state.wanted = new Set((data.wanted || []).map((x) => x.album));
+  state.items = { owned: [...(data.owned || [])], wanted: [...(data.wanted || [])] };
 }
 
 /** Calls fn whenever the collection changes (or first loads). Returns an unsubscribe function. */
@@ -32,19 +45,24 @@ export function onCollectionChange(fn) {
 }
 const changed = () => listeners.forEach((fn) => fn());
 
-/** Loads the signed-in user's collection (once, unless force). Signed out it stays empty. */
+/** Loads the collection (once, unless force): the account's, or signed out, this browser's. */
 export async function loadCollection(force = false) {
   if (state.loaded && !force) return state;
   if (!state.loading || force) {
     state.loading = request("GET", "/api/collection")
       .then((data) => {
-        state.owned = new Set((data.owned || []).map((x) => x.album));
-        state.wanted = new Set((data.wanted || []).map((x) => x.album));
-        state.items = data;
+        useItems(data);
+        state.guest = false;
         state.loaded = true;
         changed();
       })
-      .catch(() => {})
+      .catch((err) => {
+        if (err.status !== 401) return;
+        useItems(readJson(COLLECTION_KEY, {}));
+        state.guest = true;
+        state.loaded = true;
+        changed();
+      })
       .finally(() => (state.loading = null));
   }
   await state.loading;
@@ -86,12 +104,17 @@ export async function setCollection(slug, kind) {
       for (const key of ["owned", "wanted"]) state.items[key] = (state.items[key] || []).filter((x) => x.album !== slug);
       if (k) state.items[k].unshift({ album: slug, at: Date.now() });
     }
+    // Guests: saved before listeners run, as some read it back (js/header.js).
+    if (state.guest) writeJson(COLLECTION_KEY, state.items);
     changed();
   };
   apply(kind);
+  if (state.guest) return;
   try {
     if (kind) await request("PUT", `/api/collection/${encodeURIComponent(slug)}`, { kind });
     else await request("DELETE", `/api/collection/${encodeURIComponent(slug)}`);
+    // Again once saved, for listeners that ask the server (js/header.js's count).
+    changed();
   } catch (err) {
     apply(before);
     throw err;
@@ -105,10 +128,11 @@ const ON = "border-emerald-300/70 bg-emerald-500/25 text-white";
 
 /**
  * Fills `container` with Own it / Want it toggle buttons for an album and keeps them in step
- * with the collection. `onSignInNeeded(button)` runs instead when the visitor isn't signed in.
+ * with the collection. Guests' choices are kept in this browser, with a nudge to sign up
+ * (`onSignUp` opens the page's sign-in dialog, if it has one).
  * @param {Element} container
  * @param {{ slug: string, title: string }} album
- * @param {{ signedIn: () => boolean, onSignInNeeded: (button: Element) => void, onError?: (message: string) => void, onDone?: (message: string) => void }} opts
+ * @param {{ onSignUp?: (button: Element) => void, onError?: (message: string) => void, onDone?: (message: string) => void }} opts
  * @returns {() => void} detaches the buttons' listener
  */
 export function mountCollectionButtons(container, album, opts) {
@@ -133,31 +157,33 @@ export function mountCollectionButtons(container, album, opts) {
   container.querySelectorAll("[data-collection]").forEach((btn) =>
     btn.addEventListener("click", async (e) => {
       e.stopPropagation();
-      if (!opts.signedIn()) return opts.onSignInNeeded(btn);
+      await loadCollection();
       const kind = btn.dataset.collection;
       const next = collectionKind(album.slug) === kind ? null : kind;
       try {
         await setCollection(album.slug, next);
+        if (state.guest && next) {
+          showGuestNudge(container, { text: `Added to ${next === "owned" ? "Owned" : "your wish list"} in this browser.`, onSignUp: opts.onSignUp });
+          return;
+        }
         opts.onDone?.(next ? `${album.title} added to ${COLLECTIONS[next].title}` : `${album.title} removed from ${COLLECTIONS[kind].title}`);
       } catch (err) {
         opts.onError?.(err.message);
       }
     })
   );
+  // A nudge left from the last album shown in this container.
+  clearGuestNudge(container);
   sync();
-  if (opts.signedIn()) loadCollection();
+  loadCollection();
   return onCollectionChange(sync);
 }
 
 // Server-rendered album page: <div data-collection-buttons data-slug="…" data-title="…">.
-// Signed-out visitors are sent to the album in the archive, where they can sign in.
 const slot = typeof document !== "undefined" ? document.querySelector("[data-collection-buttons][data-slug]") : null;
 if (slot) {
-  let signedIn = false;
   const album = { slug: slot.dataset.slug, title: slot.dataset.title || "This album" };
   mountCollectionButtons(slot, album, {
-    signedIn: () => signedIn,
-    onSignInNeeded: () => (location.href = `/#/album/${encodeURIComponent(album.slug)}`),
     onError: (message) => {
       let note = slot.nextElementSibling?.matches?.("[data-collection-error]") ? slot.nextElementSibling : null;
       if (!note) {
@@ -170,10 +196,4 @@ if (slot) {
       note.textContent = message;
     },
   });
-  request("GET", "/api/me")
-    .then((me) => {
-      signedIn = Boolean(me?.user);
-      if (signedIn) loadCollection();
-    })
-    .catch(() => {});
 }

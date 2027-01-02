@@ -4,7 +4,9 @@
  * My Lists count, the same as the homepage's header does (js/account.js).
  */
 
-const LOCAL_LIST_KEY = "bordawax_my_list"; // guests' saved albums (js/account.js)
+import { onCollectionChange } from "./collection.js";
+import { COLLECTION_KEY, LIST_KEY, carriedText, carryOver, notify, readJson } from "./guest.js";
+
 const area = document.getElementById("accountArea");
 const count = document.getElementById("myListsCount");
 
@@ -28,12 +30,12 @@ function showCount(albums, lists) {
   count.classList.toggle("is-empty", !albums && !lists);
 }
 
+/** Guests: My List and Own it / Want it, kept in this browser (js/guest.js). */
 function guestCount() {
-  let saved = [];
-  try {
-    saved = JSON.parse(localStorage.getItem(LOCAL_LIST_KEY) || "[]");
-  } catch (_) {}
-  showCount(Array.isArray(saved) ? saved.length : 0, 0);
+  const list = readJson(LIST_KEY, []);
+  const collection = readJson(COLLECTION_KEY, {});
+  const albums = new Set([...(Array.isArray(list) ? list : []), ...[...(collection.owned || []), ...(collection.wanted || [])].map((x) => x.album)]);
+  showCount(albums.size, 0);
 }
 
 async function memberCount() {
@@ -48,6 +50,8 @@ function signedOut() {
   const here = `${location.pathname}${location.search}`;
   area.innerHTML = `<a href="/#/sign-in/next/${encodeURIComponent(here)}" class="${btn}">Sign in</a>`;
   guestCount();
+  // Own it / Want it on this page.
+  onCollectionChange(guestCount);
 }
 
 function signedIn(u) {
@@ -85,7 +89,12 @@ function signedIn(u) {
     } catch (_) {}
     location.reload();
   });
-  memberCount().catch(() => showCount(0, 0));
+  // Signed in on this page (e.g. back from Google): anything saved here as a guest moves across first.
+  carryOver()
+    .then((moved) => moved && notify(carriedText(moved)))
+    .finally(() => memberCount().catch(() => showCount(0, 0)));
+  // Own it / Want it on this page.
+  onCollectionChange(() => memberCount().catch(() => {}));
 }
 
 if (area && count) {

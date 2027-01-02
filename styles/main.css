@@ -315,3 +315,17 @@ body::before {
     scroll-behavior: auto !important;
   }
 }
+
+/* "Saved in this browser. Sign up free to keep it" (js/guest.js), under a guest's saved choice. */
+.guest-nudge {
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  line-height: 1.1rem;
+  color: rgb(212 212 216);
+}
+.guest-nudge a {
+  font-weight: 700;
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}

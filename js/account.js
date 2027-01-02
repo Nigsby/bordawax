@@ -15,6 +15,7 @@ import { getThumbUrl } from "./art.js";
 import { escapeHtml, showToast } from "./ui.js";
 import { findAppleAlbum } from "./apple-match.js";
 import { COLLECTIONS, collectionItems, loadCollection, onCollectionChange, setCollection } from "./collection.js";
+import { carriedText, carryOver, guestSummaryText } from "./guest.js";
 
 const LOCAL_LIST_KEY = "bordawax_my_list";
 const MAX_LIST_LENGTH = 100;
@@ -179,7 +180,9 @@ const RESEND_COOLDOWN_SECONDS = 60;
 function signInPanel(redirect) {
   const tab =
     "flex-1 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-semibold text-zinc-400 transition hover:text-white";
+  const keep = guestSummaryText();
   return `<div data-signin>
+    ${keep ? `<p class="mb-3 rounded-lg border border-emerald-400/30 bg-emerald-500/10 px-3 py-2 text-xs text-emerald-100">Sign up or sign in and ${escapeHtml(keep)} will be saved to your account.</p>` : ""}
     ${signInButtons(redirect)}
     <div class="my-4 flex items-center gap-3 text-[11px] font-semibold uppercase tracking-wider text-[#9ca3af]"><span class="h-px flex-1 bg-white/10"></span>or use email<span class="h-px flex-1 bg-white/10"></span></div>
     <div data-tabs class="flex gap-1 rounded-xl border border-white/10 bg-[#0f1013] p-1" role="tablist">
@@ -225,6 +228,7 @@ function setMessage(el, text, tone = "text-rose-300") {
 async function refreshSession(nextHash) {
   const me = await api("/api/me");
   account.user = me.user;
+  await carryGuestData();
   listsChanged();
   renderAccountArea();
   refreshAttention({ announce: true });
@@ -367,6 +371,15 @@ function requireSignInView(title, { redirect = currentPath(), text = "Sign in to
   bindSignInPanel(view.account);
 }
 
+/** Moves a guest's list, collection and today's quiz into the account just signed in to (js/guest.js). */
+async function carryGuestData() {
+  const moved = await carryOver();
+  if (!moved) return;
+  listsChanged();
+  loadCollection(true);
+  showToast(carriedText(moved));
+}
+
 /** Drops the cached lists after a change and refreshes the header's My Lists badge. */
 function listsChanged() {
   account.lists = null;
@@ -401,7 +414,9 @@ export function refreshListBadge() {
         lists = all.length + collected.filter((c) => c.length).length;
         albums = new Set([...all.flatMap((l) => l.items.filter((i) => i.album).map((i) => i.album)), ...collected.flat()]).size;
       } else {
-        albums = readLocalList().length;
+        // My List and Own it / Want it, all kept in this browser.
+        await loadCollection();
+        albums = new Set([...readLocalList(), ...collectionItems("owned").map((x) => x.album), ...collectionItems("wanted").map((x) => x.album)]).size;
       }
     } catch (_) {
       albums = lists = 0;
@@ -2735,6 +2750,8 @@ export async function initAccount({ onOpenAlbum } = {}) {
   } catch (_) {
     account.available = false;
   }
+  // Back from Google or GitHub (or a reload): move anything saved here as a guest.
+  if (account.user) await carryGuestData();
   renderAccountArea();
   refreshListBadge();
   refreshAttention({ announce: true });

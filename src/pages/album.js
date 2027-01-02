@@ -313,9 +313,9 @@ export function albumBody(view, tracksDoc, comments) {
         <div class="col-span-2 min-w-0 sm:col-span-1 sm:col-start-2">
           <p class="text-sm text-zinc-400"><strong class="text-white">${rank ? `#${rank}` : "Outside the Top 100"}</strong> &middot; consensus score <strong class="text-white">${escapeHtml(score)}</strong> &middot; on ${view.listCount} of ${view.totalLists} lists <a href="#rankings" data-tab-link class="ml-1 text-xs font-semibold text-zinc-300 underline underline-offset-2 hover:text-white">See each list</a></p>
           ${album.note ? `<p class="mt-3 text-sm leading-relaxed text-zinc-300">${escapeHtml(album.note)}</p>` : ""}
-          <div class="mt-4 flex flex-wrap items-center gap-2">
+          <div data-nudge-row class="mt-4 flex flex-wrap items-center gap-2">
             <a href="${deepLink}" class="rounded-xl bg-[#d91c37] px-3.5 py-2 text-xs font-semibold text-white transition hover:bg-[#c01831]">Open in the archive</a>
-            <!-- Own it / Want it (js/collection.js); signed out, they open the album in the archive to sign in -->
+            <!-- Own it / Want it (js/collection.js); guests' choices are kept in the browser, with a nudge to sign up -->
             <div data-collection-buttons data-slug="${escapeHtml(album.slug)}" data-title="${escapeHtml(album.title)}" class="contents"></div>
           </div>
           <script type="module" src="/js/collection.js"></script>

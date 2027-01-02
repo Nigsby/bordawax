@@ -7,6 +7,7 @@
  */
 
 import { appleTracks, normTitle, titleKey } from "./apple-match.js";
+import { carryOver } from "./guest.js";
 
 const STAGES = [5, 10, 30]; // seconds of the clip heard at each stage
 const POINTS = [3, 2, 1];
@@ -220,6 +221,7 @@ async function renderResults(quiz, day, ctx) {
 
   let stats;
   let extras = "";
+  let savePrompt = "";
   if (ctx.practice) {
     stats = null;
     ctx.store.days = { ...keptDays(ctx.store, quiz), [dayKey(quiz)]: day };
@@ -233,11 +235,8 @@ async function renderResults(quiz, day, ctx) {
     stats = finishGuestDay(ctx.store, quiz, total);
     ctx.store.days = { ...keptDays(ctx.store, quiz), [dayKey(quiz)]: day };
     writeStore(ctx.store);
-    extras = `<section class="${panelCls}">
-      <h2 class="text-sm font-bold text-white">Join the leaderboard</h2>
-      <p class="mt-1 text-sm text-zinc-300">Sign in to keep your score history, earn badges and see where you rank today and all time.</p>
-      <a href="/#/sign-in/quiz" class="mt-3 inline-block rounded-xl bg-zinc-100 px-4 py-2.5 text-sm font-bold text-zinc-950 transition hover:bg-white">Sign in or create an account</a>
-    </section>`;
+    // Shown under Share result (see below), on the first screen.
+    savePrompt = await guestSaveHtml(total);
   }
   if (!ctx.practice) extras += await archiveHtml(ctx);
 
@@ -260,6 +259,7 @@ async function renderResults(quiz, day, ctx) {
           <button type="button" id="quizShare" class="rounded-xl bg-[#d91c37] px-4 py-2.5 text-sm font-bold text-white transition hover:bg-[#c01831]">Share result</button>
           <a href="/" class="rounded-xl border border-zinc-700 px-4 py-2.5 text-sm font-semibold text-zinc-200 transition hover:text-white">Explore the Top 100</a>
         </div>
+        ${savePrompt}
         <ol class="mt-4 divide-y divide-zinc-800/70">${rows}</ol>
         <p class="mt-3 text-xs text-zinc-400">${
           ctx.practice
@@ -429,6 +429,32 @@ async function renderQuestion(quiz, day, ctx) {
   playBtn.focus();
 }
 
+/**
+ * Guests' results: save today's score. It moves to the account on signing up (js/guest.js),
+ * so say where it would put them on today's leaderboard.
+ */
+async function guestSaveHtml(total) {
+  const board = await api(`/api/quiz/leaderboard?mode=${MODE}`).catch(() => null);
+  const daily = board?.daily || [];
+  const rank = daily.filter((r) => r.points > total).length + 1;
+  const ordinal = (n) => {
+    const teen = n % 100 >= 11 && n % 100 <= 13;
+    return `${n}${teen ? "th" : { 1: "st", 2: "nd", 3: "rd" }[n % 10] || "th"}`;
+  };
+  // The board lists the top players only, so past its end we can't say exactly where.
+  const where = !daily.length
+    ? " Nobody's on today's leaderboard yet, so you'd be top."
+    : rank <= daily.length
+      ? ` That would put you <strong class="text-white">${ordinal(rank)}</strong> on today's leaderboard.`
+      : "";
+  return `<section class="mt-4 rounded-xl border border-emerald-400/30 bg-emerald-500/10 p-4">
+    <h2 class="text-sm font-bold text-white">Save your ${total} point${total === 1 ? "" : "s"}</h2>
+    <p class="mt-1 text-sm text-zinc-300">Sign up free and today's score comes with you.${where} Members also keep their history and streaks, and earn badges.</p>
+    <a href="/#/sign-in/quiz" class="mt-3 inline-block rounded-xl bg-zinc-100 px-4 py-2.5 text-sm font-bold text-zinc-950 transition hover:bg-white">Sign up with Google or GitHub</a>
+    <p class="mt-2 text-xs text-zinc-400">Or use email. Already a member? The same button signs you in.</p>
+  </section>`;
+}
+
 /** "Missed a day?": the archive's quizzes, with this browser's scores for ones already played. */
 async function archiveHtml(ctx) {
   let days = [];
@@ -477,6 +503,8 @@ function modeTabs() {
 async function start() {
   root.insertAdjacentHTML("beforebegin", modeTabs());
   let quiz;
+  // Just signed in: today's guest answers are recorded first, so the quiz opens with them.
+  await carryOver();
   try {
     quiz = await api(`/api/quiz?mode=${MODE}${DATE ? `&date=${DATE}` : ""}`);
   } catch (err) {

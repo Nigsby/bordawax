@@ -142,7 +142,7 @@ export function showToast(message) {
   toastTimeout = setTimeout(() => {
     el.toast.classList.add("opacity-0", "translate-y-4");
     el.toast.classList.remove("opacity-100", "translate-y-0");
-  }, 2400);
+  }, Math.max(2400, message.length * 60)); // long enough to read
 }
 
 /**
